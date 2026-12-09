@@ -26,7 +26,6 @@ BRIEFING_CYCLE = 6        # 1~5회차 기사 발송, 6회차 브리핑 발송
 MAX_STORED_LINKS = 3000
 LOOKBACK_SECONDS = 1800   # 최근 30분 이내 기사 수집
 MAX_TELEGRAM_LEN = 3800
-MAX_SPLIT_PARTS = 3       # 2~3개 메시지로 분할 발송
 
 KST = timezone(timedelta(hours=9))
 
@@ -57,7 +56,7 @@ def load_state(today_str):
     default_state = {
         "date": today_str,
         "cycle_step": 0,       # 0 -> 첫 실행 시 1회차
-        "cycle_articles": [],  # 1~5회차에 수집된 기사만 보관
+        "cycle_articles": [],  # 1~5회차에 수집된 기사(round_step 포함)
     }
     if not os.path.exists(STATE_FILE):
         return default_state
@@ -76,47 +75,64 @@ def load_state(today_str):
 
 
 def save_state(state):
-    state["cycle_articles"] = state["cycle_articles"][-60:]
+    state["cycle_articles"] = state["cycle_articles"][-80:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
-def split_into_parts(text, max_len=MAX_TELEGRAM_LEN, max_parts=MAX_SPLIT_PARTS):
-    """긴 메시지를 줄바꿈 기준으로 2~3개(또는 필요한 만큼) 파트로 깔끔하게 나눕니다."""
+def split_into_2_or_3_parts(text, max_len=MAX_TELEGRAM_LEN):
+    """브리핑 요약본을 자연스럽게 2개 또는 3개 메시지로 나눕니다."""
     text = (text or "").strip()
     if not text:
         return []
-    if len(text) <= max_len:
-        return [text]
 
-    lines = text.split("\n")
-    parts = []
-    current = ""
+    # 먼저 빈 줄(\n\n) 기준으로 블록을 나눕니다.
+    blocks = [b.strip() for b in text.split("\n\n") if b.strip()]
+    if len(blocks) < 2:
+        lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
+        if len(lines) < 2:
+            mid = max(1, len(text) // 2)
+            return [text[:mid].strip(), text[mid:].strip()]
+        mid = len(lines) // 2
+        return ["\n".join(lines[:mid]).strip(), "\n".join(lines[mid:]).strip()]
 
-    for line in lines:
-        candidate = f"{current}\n{line}" if current else line
-        if len(candidate) <= max_len:
-            current = candidate
+    # 글자 수에 따라 목표 파트 수(2개 또는 3개) 결정
+    target_parts = 3 if len(text) > 1200 and len(blocks) >= 3 else 2
+
+    parts = [""] * target_parts
+    total_chars = sum(len(b) for b in blocks)
+    ideal_per_part = max(1, total_chars // target_parts)
+
+    part_idx = 0
+    for block in blocks:
+        candidate = f"{parts[part_idx]}\n\n{block}" if parts[part_idx] else block
+        # 마지막 파트가 아니고, 이미 적당히 채워졌으며, 다음 블록을 더하면 이상적 길이를 넘길 때 다음 파트로 이동
+        if (
+            part_idx < target_parts - 1
+            and parts[part_idx]
+            and len(candidate) > ideal_per_part
+        ):
+            part_idx += 1
+            candidate = block
+        parts[part_idx] = candidate
+
+    # 비어 있는 파트가 생기면 기존 파트에서 블록을 나누어 2~3개 유지
+    non_empty = [p.strip() for p in parts if p.strip()]
+    while len(non_empty) < 2:
+        longest_idx = max(range(len(non_empty)), key=lambda i: len(non_empty[i]))
+        target_str = non_empty[longest_idx]
+        sub_blocks = [sb.strip() for sb in target_str.split("\n\n") if sb.strip()]
+        if len(sub_blocks) >= 2:
+            cut = max(1, len(sub_blocks) // 2)
+            left = "\n\n".join(sub_blocks[:cut]).strip()
+            right = "\n\n".join(sub_blocks[cut:]).strip()
         else:
-            if current:
-                parts.append(current)
-                current = ""
-            if len(line) <= max_len:
-                current = line
-            else:
-                for i in range(0, len(line), max_len):
-                    parts.append(line[i:i + max_len])
+            half = max(1, len(target_str) // 2)
+            left = target_str[:half].strip()
+            right = target_str[half:].strip()
+        non_empty[longest_idx:longest_idx + 1] = [left, right]
 
-    if current:
-        parts.append(current)
-
-    # 최대 파트 수(기본 3개)를 넘으면 마지막 파트에 합쳐 2~3개 형태로 유지
-    if len(parts) > max_parts:
-        head = parts[:max_parts - 1]
-        tail = "\n".join(parts[max_parts - 1:])
-        parts = head + [tail]
-
-    return parts
+    return non_empty[:3]
 
 
 def send_single_telegram_msg(text, use_html=True):
@@ -147,17 +163,15 @@ def send_single_telegram_msg(text, use_html=True):
         return False
 
 
-def send_telegram_msg(text, max_parts=MAX_SPLIT_PARTS):
-    parts = split_into_parts(text, max_len=MAX_TELEGRAM_LEN, max_parts=max_parts)
+def send_briefing_parts(briefing_text):
+    parts = split_into_2_or_3_parts(briefing_text)
     if not parts:
         return False
 
     total = len(parts)
     for idx, part in enumerate(parts, 1):
-        labeled_part = part
-        if total > 1:
-            labeled_part = f"<b>({idx}/{total})</b>\n\n{part}"
-        if not send_single_telegram_msg(labeled_part, use_html=True):
+        msg = f"<b>({idx}/{total})</b>\n\n{part}"
+        if not send_single_telegram_msg(msg, use_html=True):
             return False
         if idx < total:
             time.sleep(1.0)
@@ -261,47 +275,68 @@ def deduplicate_articles(articles):
 
 
 def generate_ai_briefing(articles_1_to_5):
+    """1회차와 5회차 뉴스를 우선 기억·반영해 요약 브리핑을 생성합니다."""
     if not GEMINI_API_KEY or not articles_1_to_5:
         return None
 
-    news_lines = [
-        f"{idx}. [{item['keyword']}] {item['title']} ({item['source']}, {item['pub_time']})"
-        for idx, item in enumerate(articles_1_to_5, 1)
+    round_1_5_items = [
+        a for a in articles_1_to_5 if a.get("round_step") in (1, 5)
     ]
-    news_text_block = "\n".join(news_lines)
+    other_items = [
+        a for a in articles_1_to_5 if a.get("round_step") not in (1, 5)
+    ]
+
+    priority_lines = [
+        f"{idx}. [핵심·{item.get('round_step', '?')}회차][{item['keyword']}] "
+        f"{item['title']} ({item['source']}, {item['pub_time']})"
+        for idx, item in enumerate(round_1_5_items, 1)
+    ]
+    context_lines = [
+        f"{idx}. [참고·{item.get('round_step', '?')}회차][{item['keyword']}] "
+        f"{item['title']} ({item['source']}, {item['pub_time']})"
+        for idx, item in enumerate(other_items, 1)
+    ]
+
+    priority_block = "\n".join(priority_lines) if priority_lines else "(1·5회차 수집 기사 없음)"
+    context_block = "\n".join(context_lines) if context_lines else "(2~4회차 기사 없음)"
 
     prompt = f"""
-다음은 1~5회차 동안 수집된 뉴스 목록입니다.
-이 기사들만 바탕으로 아래 [출력 형식 예시]와 정확히 같은 톤과 구조의 텔레그램 브리핑 본문을 작성해 주세요.
+당신은 실시간 뉴스 요약 에디터입니다.
+1회차와 5회차 뉴스를 우선적으로 기억하고 핵심 축으로 삼아, 아래 [출력 형식 예시]와 같은 스타일로 텔레그램 요약 브리핑을 작성해 주세요.
 
-[1~5회차 기사 목록]
-{news_text_block}
+[1회차 · 5회차 우선 기억 뉴스]
+{priority_block}
+
+[2~4회차 참고 뉴스]
+{context_block}
 
 [출력 형식 예시]
 🤖 <b>[AI 실시간 뉴스 브리핑]</b>
+(실시간 주요 기술, 산업 및 경제 동향 요약)
 
-주요 AI·반도체 및 테크·시장의 핵심 동향을 정리해 드립니다.
+🛡️ <b>1. 첫 번째 핵심 테마 제목</b>
+핵심 내용을 2~3문장으로 매끄럽고 명확하게 요약합니다.
+
+🏙️ <b>2. 두 번째 핵심 테마 제목</b>
+• <b>소항목1:</b> 구체적 내용 요약.
+• <b>소항목2:</b> 구체적 내용 요약.
+
+💻 <b>3. 세 번째 핵심 테마 제목</b>
+• <b>소항목1:</b> 구체적 내용 요약.
+• <b>소항목2:</b> 구체적 내용 요약.
+
+🚗 <b>4. 네 번째 핵심 테마 제목</b>
+핵심 내용을 2~3문장으로 매끄럽고 명확하게 요약합니다.
 
 ---
-
-🔹 <b>1. 첫 번째 핵심 테마 제목</b>
-핵심 내용을 2~3문장으로 매끄럽고 명확하게 요약합니다.
-
-🔹 <b>2. 두 번째 핵심 테마 제목</b>
-핵심 내용을 2~3문장으로 매끄럽고 명확하게 요약합니다.
-
-🔹 <b>3. 세 번째 핵심 테마 제목</b>
-핵심 내용을 2~3문장으로 매끄럽고 명확하게 요약합니다.
-
----
-
-💡 <b>오늘의 인사이트:</b>
-전체 흐름을 관통하는 시사점을 2문장 내외로 정리합니다.
+💡 <b>[Quick Insight]</b>
+1회차와 5회차 흐름을 중심으로 시장·산업 시사점을 2문장 내외로 정리합니다.
 
 [작성 규칙]
-1. 텔레그램 HTML 파싱이 깨지지 않도록 <b>, <i> 태그만 사용하고 본문 안에 <, > 기호는 절대 쓰지 마세요.
-2. 주제는 3~4개 핵심 그룹으로 묶어 🔹 1., 🔹 2., 🔹 3. 형태로 작성하세요.
-3. '📌 관련 기사 링크:' 섹션은 프로그램이 아래에 자동으로 붙이므로 직접 작성하지 마세요.
+1. 1회차와 5회차 뉴스의 핵심 이슈를 반드시 반영하고 강조하세요.
+2. 텔레그램 HTML 파싱이 깨지지 않도록 <b>, <i> 태그만 사용하고 본문 안에 <, > 기호는 절대 쓰지 마세요.
+3. 섹션은 3~4개로 구성하고, 마지막에 --- 구분선 뒤 💡 <b>[Quick Insight]</b>로 마무리하세요.
+4. 기사 링크 목록은 붙이지 말고 요약 브리핑으로만 마무리하세요.
 """
 
     try:
@@ -314,36 +349,6 @@ def generate_ai_briefing(articles_1_to_5):
     except Exception as e:
         print(f"❌ Gemini AI 요약 생성 실패: {e}")
         return None
-
-
-def build_links_section(articles):
-    lines = ["<b>📌 관련 기사 링크:</b>"]
-    for item in articles:
-        safe_title = html.escape(item["title"])
-        safe_link = html.escape(item["link"], quote=True)
-        lines.append(f"• <a href='{safe_link}'>{safe_title}</a>")
-    return "\n".join(lines)
-
-
-def send_briefing_in_2_or_3_parts(ai_briefing, links_block):
-    """브리핑 요약본과 관련 링크를 2~3개 메시지로 나누어 발송합니다."""
-    combined = f"{ai_briefing}\n\n{links_block}"
-    if len(combined) <= MAX_TELEGRAM_LEN:
-        return send_telegram_msg(combined, max_parts=2)
-
-    # 길면 1부(브리핑 본문) + 2~3부(관련 기사 링크)로 자연스럽게 분할
-    briefing_parts = split_into_parts(ai_briefing, max_len=MAX_TELEGRAM_LEN, max_parts=2)
-    link_parts = split_into_parts(links_block, max_len=MAX_TELEGRAM_LEN, max_parts=2)
-    all_parts = (briefing_parts + link_parts)[:MAX_SPLIT_PARTS]
-
-    total = len(all_parts)
-    for idx, part in enumerate(all_parts, 1):
-        labeled = f"<b>({idx}/{total})</b>\n\n{part}" if total > 1 else part
-        if not send_single_telegram_msg(labeled, use_html=True):
-            return False
-        if idx < total:
-            time.sleep(1.0)
-    return True
 
 
 def main():
@@ -375,24 +380,27 @@ def main():
 
     next_step = (state["cycle_step"] % BRIEFING_CYCLE) + 1
 
-    # 1~5회차: 기사 발송 + 6회차 브리핑용 목록에 누적
+    # 1~5회차: 기사 발송 + 회차 태그(round_step)와 함께 6회차 브리핑용 목록에 누적
     if next_step < BRIEFING_CYCLE:
         if not new_articles:
             print(f"ℹ️ {next_step}/{BRIEFING_CYCLE}회차: 신규 뉴스가 없습니다.")
             return
 
         list_msg = format_news_list_msg(new_articles, next_step)
-        if send_telegram_msg(list_msg, max_parts=MAX_SPLIT_PARTS):
+        if send_single_telegram_msg(list_msg, use_html=True):
+            tagged_articles = [
+                {**art, "round_step": next_step} for art in new_articles
+            ]
             for art in new_articles:
                 sent_links.add(art["link"])
             state["cycle_step"] = next_step
-            state["cycle_articles"].extend(new_articles)
+            state["cycle_articles"].extend(tagged_articles)
             save_sent_links(sent_links)
             save_state(state)
             print(f"✅ {next_step}/{BRIEFING_CYCLE}회차 기사 {len(new_articles)}건 발송 및 누적 완료")
         return
 
-    # 6회차: 1~5회차 누적 기사로 AI 브리핑 요약본을 2~3개로 나누어 발송
+    # 6회차: 1~5회차 누적 기사로 요약 브리핑을 2~3개 메시지로 나누어 발송
     articles_1_to_5 = deduplicate_articles(state["cycle_articles"])
     if not articles_1_to_5:
         print(f"ℹ️ {next_step}/{BRIEFING_CYCLE}회차: 1~5회차 누적 기사가 없어 브리핑을 건너뜁니다.")
@@ -402,19 +410,17 @@ def main():
         return
 
     ai_briefing = generate_ai_briefing(articles_1_to_5)
-    links_block = build_links_section(articles_1_to_5)
-
     if ai_briefing:
-        sent_ok = send_briefing_in_2_or_3_parts(ai_briefing, links_block)
+        sent_ok = send_briefing_parts(ai_briefing)
     else:
         fallback_msg = format_news_list_msg(articles_1_to_5, next_step)
-        sent_ok = send_telegram_msg(fallback_msg, max_parts=MAX_SPLIT_PARTS)
+        sent_ok = send_single_telegram_msg(fallback_msg, use_html=True)
 
     if sent_ok:
         state["cycle_step"] = 0
         state["cycle_articles"] = []
         save_state(state)
-        print(f"🎉 {next_step}/{BRIEFING_CYCLE}회차 브리핑 발송 완료 (1~5회차 기사 {len(articles_1_to_5)}건 요약)")
+        print(f"🎉 {next_step}/{BRIEFING_CYCLE}회차 요약 브리핑(2~3분할) 발송 완료 (1~5회차 기사 {len(articles_1_to_5)}건 요약)")
 
 
 if __name__ == "__main__":
