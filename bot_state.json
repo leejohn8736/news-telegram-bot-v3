@@ -1,5 +1,62 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 우선주 소각 유력…생명·화재 10% 규제 때문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4NHhjaXpfd29fOEt4UWNnTy1SM2ZEOF80MU05MGFUZkQzVjE2VWt6Y3hUUzY5ME5sNlQwempLVTg2UHhjU2RnbDA0UmJKcFY2ZUVrSVFiR2R2RUIwSktqZVFCV2V0QTBTVEE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "22:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[글로벌 특징주] \"AI주 롤러코스터 피하자\"…전문가들이 꼽은 대안 투자처 3선",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIcDBTQXpxZzVKSmlFT3ZlUG1PMXByR0pIM2JxS2dyUmlOTURRd1BTVDRCTm12ZFFPclZCeThNVExkVjQ3ZGdHcDRJNFBYcG5HTFR2Tk50UllxM0Ff?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "22:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "中견제 반도체 3법 모두 美국방수권법에… 젠슨 황 추문 여파",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HWFBaZjFhTGxqc2J2NUdjM0pmRWM4UHppWGpwVHdwdU5qTFB3SHoyekQwcGFERFRfQS1fRE1zTlNQTExod1RlajNvbVVDX1I2NHcyeG8ybmMtd01YTHVtSlpaaUx0X1pZR0xIUzN30gFzQVVfeXFMTUFNZDducmN0V0xsMDEzcTJGS1JrTDZiRVZrZmhqbFd6Sm9NSFB6c3NHWmhiMmtlcE5XeklmSk5CWlNMcndDa2dNYS1PZW1KMTR2YmJ0QlVjTUxUYzVadWRlQ3FtOHRJMmRQM2w1MnJKRzVJdw?oc=5",
+      "source": "한국일보",
+      "pub_time": "22:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YQlFHcXlYOWE5ZnF5c29DYzZBU0FVWklSQmxtckd4Ny00WHJNUm15TTVEOFZxd1J1UjdyQTJtLTlONGZmYUdtYXNYLVJta2hjU1F6ckg2UWVDeGVmMXVVZjBIdFQ3TXpVcWR1cXdMazlfUQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "22:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프, 연준 이사들에 이메일…“세계서 가장 낮은 금리 유지해야”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yeHN4ajZQcWEyajZVWFVackxkNE5DTm1iaDFWTVhDZGY2S1pjVUhRUE5YSlhGLWgxR0NiTy14a2cwdF9GZTI5T0c2VjlOT2ZlSVFvOW13?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xVTFOUjVCWFkyV0E1QXczOXNsY2xXV2xfaDdkM29NNUQ5MHZEQ1lGM0s0ak1SYVdUaEs3SE0tTThILUx0WUY0aHRVcEVPY1ZxQmotVE9sOVljS2RITGlYaFZuUERuSTJFQ3c?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "Cango 이사, 주식매수선택권 행사 후 주식 매각…신고 거래액 $0",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XUmkzNXFIemo1UVJ0LUNwbmU4cHNzdDVpZU14M0lnbXNSR2hiZjZBX1NrY0dTZ0p0c0Y3dl9xUHdoVW5ZcExfTk9ncV9GV1NFaE1GMEpoN3ZYbGZIbzNBZlROa29GU1Y0SjEtRGtxN0dtSTl6M3NqdWkwZw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:31",
+      "round_step": 1
+    }
+  ]
 }
