@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -409,6 +409,86 @@
       "source": "M이코노미뉴스",
       "pub_time": "21:15",
       "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "국립공주대, 공간지능 AI로 도시·교통·부동산 난제 푼다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84RGV4UFluTWMxaTJvaGl5WTFnbUFEWlNaLVVTYjdnQnVfNlRLbnF4VWhkREUzRzJmVDJfV0Rha280cnNkVGVSczd5ZXBwejhZSkhOby0zQ0x3X1BJV3VxWXo2dUE?oc=5",
+      "source": "매일일보",
+      "pub_time": "21:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "실리콘밸리 간 의대 졸업 98년생...'AI 병원' 창업 도전기",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRZlNmUDZQRVgzMUFsNnBzUmtYS1ZoWHhsZmFPdEx4eEtRMFYwRWgyUTRMY0FHb25LQ2FpQW13RlFFN3hTM00tcWFBOFkyN1c2THVNME9n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "21:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "\"언론인 93%, '업무에 AI 도움 된다'…71%는 '보도 신뢰 하락' 우려\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1icXczSy10QTVWdTRkdjdFT1BXQzdFOFM3UEo5NFVQcnVBX2dnYzc3NnJ5QzhWRFdNaHc5QzVtOG5GQnlBQ0tOblFoTk9ELXFvWlIyUDJxeGNlY3B1dm0xV004dWEzeHpCYnU2ZUJ3c05TZUlhRWpHRHRCOA?oc=5",
+      "source": "프레시안",
+      "pub_time": "21:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "농촌지도사 곁에 AI 비서…청양군, 전국 AX 아이디어 대상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vUl9kWHc3ekJhYzh6QkdMV1hSNWNscWt3dXB4T1hmOTByOVp2WWxmNHBiLW92Um9pNF8tTDBlelZTcFQzQzc4dHlfbFhqWTVVbkdoODh0ZGdtdW1YcE1yejRPc0Q?oc=5",
+      "source": "매일일보",
+      "pub_time": "21:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "여수시, 호남 반도체 공급망 선점 나선다…소재기업 7곳과 현장 소통",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTW1VcHNJMW9RbWY1SVFUM01YQjZkcFlwcTFwclh3eC1mVm1mSncxd3ZEaGs2X3JHYW9EdmdldWRNSGoxeHRabVdYNEFJMUh5TVJWNnRDX2oySmdxd2FEMUpkMmU?oc=5",
+      "source": "매일일보",
+      "pub_time": "21:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "“제주 수출 10억 달러 시대 눈앞”…제주반도체 4억 불 수출탑, 새로운 경제지평 열다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HMEtyOTJjNFZIN0dOLTBMT3JpakY0clZRMHgxWnNIYlAtalp1TXdMdnJRdGN3ZFNBS0psbjJOU0N5M3o2UFJxT3JpYkRVWFFUazJxOU1yenZYWnNMM3l6Y2lNZTVYVENCVk1aMA?oc=5",
+      "source": "뉴스N제주",
+      "pub_time": "21:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, 지자체 부동산 불법행위 설명회",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zbFRDUEFYVXRGcExOMTJ4RkVidEZRdVpPVWJrNWhOdXpJOHV3VjVqS2xkMVZmR3EyMTZ0TkJJZFNiaTc4ZEJWa3V0a0VQNEFqSFFnSFljRmhxQnlQSXpjUTRONWhZdElNS19YS0VB?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "21:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"아빠 집 물려받으니 어느덧 60대\"…부동산 상속도 늙어간다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ0VEdm44NlZmTV9DUmN1U3JFdmN5Q3c2MG9ONmY0UFFoTDNSLUxzWjRqSG5IVk5NNUkyNzFvUTRBcG5iaHFVRUdkVVZWaXhwR1YxZTAxSHJkaHlkakFKdmR5NjU4VHdGVFHSAW9BVV95cUxNSm9OSFg4dm84cUxLZ0E2bWpBbjBOTXhWN3prYjYxQnVBdG9ZSGJ2eFNhSjZRWDZxWUNnRjQzV3A0MVBDa0U5ZVNJMTZTRjlWdUxvMlpPMWtIaTVpT1h6cV9Ick04Q3FJUDdHd2dVNm8?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "비트코인 선물 베팅 29% 빠질 때…‘AI 주식’ 선물 60% 늘었다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ka0NjMlZ2SzJRZkc0eVZ4LUJZM1JsMTBiSWdYMnhhTGhxZjdTUzk4clNZNUhoSi1GWUptTTZ0N1FmZ1RvTXVmczh3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "Enanta 임원, 세금 납부 위해 주식 2만1,026달러어치 매도",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1ZkZDeF9oa000ZmpnVVFqT3UxSkE1MjJpa1lreG9SQzg1RV9GZjBna3phZW9KRjZYTTdzYzdaYTZHUFpTU3hPZGlZV211T3k1cWRVbTVKTFRRWXBNbG5LdXRrRHRCelJSQnRZNlZMSmVkU3JOY1otMjcxaw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:46",
+      "round_step": 5
     }
   ]
 }
