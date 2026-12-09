@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -57,6 +57,62 @@
       "source": "Investing.com 한국어",
       "pub_time": "22:31",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[글로벌 이슈/김상운]AI 암호 해독 쇼크… 86년 전 ‘암호 전쟁’의 교훈",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Y2Q0WUpmdXQxSmdzWndJWXd6X1FvVkVPSlQ2Mk5RaGFPQVNRdy0xS25RSldZVWdtbmtDZERRWml6cXNsZzVZQU5JMzZKVXJoVzAxWDdtRkNub25jam9DT2JfNE5Ddk5qVlFOZXVMbm41a3I3b3fSAWZBVV95cUxNV21uX2R1MzRBYnZWRFpEUGk2WERub09OcXQ2WmMxX2NraUhkSS1CM2lfNWtTcFVGTjBRdTBaSWpOQnZKYlJJa0poU3BmVTBYRDZ6Q0VmTnE0Qmk1cXU2WDNxOEtVeUE?oc=5",
+      "source": "동아일보",
+      "pub_time": "23:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbFNnUlVWbDc2T1NYbUZwU1FwWS1OZTV3MFNCZk8zUkZSQlJxX1h4LUZ3N3U3LTIzd1FSSTJ3LU5CQ0JkNF9Qb0V1c1Uya1I1TTMydloya1NSZHhGSXc?oc=5",
+      "source": "YTN",
+      "pub_time": "23:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 세계질서①] AI 만드는 나라 vs AI로 강해지는 나라",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9COFdiR3AzeU55c3RpZDllYXVOcFlQbGJlLUJYUlZwSUU3Vm1laU4ydDh2bnhraThIZ1dWb3Z5Z2tZM2FDRGxiTUh6WmV5aU1kbmpqbXI1UEZpOVBENlc5SmEyOWRjNzFldkxXLV9hZjNVdw?oc=5",
+      "source": "미래한국",
+      "pub_time": "23:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "“헤이~제미나이 하면 뚝딱” ‘10일 출시’젠틀몬스터 AI 안경 아시나요?",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sUUV1OFprWnhvMWFURHM5NTlMTTV5eWhRb2JON2RWZUZuUWNIbUE3R0Rwa0tpdHVZZ29oZHVCNlcwLU1nbWlPNDI3RHZ6aGt0?oc=5",
+      "source": "문화일보",
+      "pub_time": "23:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZDdNT2hNd215VEtmaHVtSGc3d0lSWldoT3dGdm1lMVcxZnlubksxNzFTUUVUS3ZvdjQwa0tHMF90TXM4dGJIVllKbjlLcFJaU3YzUzhoazRKUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "23:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "경북대, ‘이차전지 연구유닛’ 출범...차세대 배터리 원천기술 확보나서",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11Q3otaXVvNm54Nno0dU1aV3N0X08tdEs3aWNBd3pZY0tyZnQ1RmtpU0tBVEZsTl9qY0c4a3czQ1B3OG1TYVphLVcybTlaZ1hGcERUdmZfSW8yQm4yQlozQV8xWFVJc3dWc0E?oc=5",
+      "source": "경북구미신문",
+      "pub_time": "23:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "CN, Wabtec 배터리 전기식 입환기관차 인도받아",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRVHg3YndYUTBWNlctYVlyY0w3MTg5cnlhZDQ2djItRmFxNnJkTDNvSDV1Z2lqaDM1c09qWGIyUlJHRzh4aWFYcmhPQ1RzVkdxNkY0dFRYeFFIX2VPMjRqOGdUSE1MSjFBWkJqWWxtT2Y?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "23:05",
+      "round_step": 2
     }
   ]
 }
