@@ -1,5 +1,406 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "AI",
+      "title": "배경훈 “6G가 피지컬 AI 시대 주도…2030년까지 시장점유율 20%에 도전”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vQzFOVzNQNFN1SGlfbG1wVUVHWGRNTHJNbURpeFBaZXJzcUhibnJNRHJMSW45elY3NFBxUnVvUnNIMUJNQzk4TGprQzJBZjVVM3NScTZPc3RncXM?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "16:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "홍범식 LG유플러스 대표 “6G로 누구나 AI 누리는 세상 만들 것”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BbkJrZ2VUN0tnSmJOOTFwNklyam9kTk00WG5zU3RUTmV1cmdRMGtOalhpb0xONlRBYXY4cXhiUXJmZXowV041ZHF2OUZyU1YwcXhZV2REWWZRVGstbTdlc003dHk?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "남양주시 ‘대한민국 AI 수도’ 비전 선포",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MS0YwQ0U3Z1FEbFdKT2JJSUZBdUIwcmdhdkszNG1fUnBEWXFWbTlOM1Z5ZDFUOFVRWHA2c29qUFJ5dTB0M2g5VzMyeTdGRGw0VlZEYnk3a29yZFE?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "16:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HUE5vWGtKSmZ1Zkp4LXhkYkxVaTEtcTFDell0SmhJOFB2TWZOQ0F5SUZJNHlWb3B2aVZYSjQzRlJRanN3UTRTRmdGdk1kMVRzT1VQTndKeHltNXJGX2FNYjZKZy05WGJnQnc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "16:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "KAI, 방산 AI 반도체 사업화 기반 다진다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wbTFkR0lpOFB6bTJ4QzRkTzgyR1VGSkROT2FwU2haUFRjb1lZR2hOVEsxVWdhb2IyZ2FKOVN5UTAxMmtFa0Z1NFU5ckhfa1IxRFd3aVFvdW1TZ2gtZnZMS3VidnU?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yTWd1azdOWUlOUk92TkZBaHNXaDRVdVQ5SUNJalZXVGdSWEJja0l5WWt0dllweThkUlU4MS1jV29aeXF6cDBYUjhqVjdMLUxwaWM3czAyVFg0elpTNDR0U3BLYURjM2M?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "16:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 에이전트 격변기 홈쇼핑도 잰걸음… 현대홈쇼핑, ‘AI 어시스턴트’ 도입",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVjktdXV3M3d3SlRwbjN6LUdwb19MZGZKcGwzVi13akRZakRjTk1lUVJOOGtBX2V6SkdsdjNWdzg2S25rRm93eS12RWpmOWpIX3d4dVJfeTJJeFVxRnctRDkyb3FNbEdnNFJOSll3?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "16:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "서부발전, AI 경영체계 국제표준 인증 획득",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xdUtyc2tockt1bkhrX2pqQ0dVeDBCTXJnYW00WG10LUh1SDNCbXBYUkF3YVF6c3NFaUQyY080LTFvYWdYTGpYTmxHMDFla1B0NzY1WFdDRGxsNFM5X2ZITEt3Y2dSTm5LckRJ?oc=5",
+      "source": "충청뉴스",
+      "pub_time": "16:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[포토] AI 반도체칩 설계 검증",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yNlE1QWlqNlB6cy1LaGc0MVQxZzVOZklyS0JZVllQZG02WTU0dnlZd3VSQjA3SE1NTmxsbGxFaWtral9sXzYxcGVqT3MzUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "16:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "농식품부, 농식품 AI 제품 상용화에 2년간 500억원 투입",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HS1B5R2c2VkdkSEswdWJPZ3B5Zk5nN3NRb3NmSkpjMnZJUkFPWmw2WWdXa3F3Rzh0OTFwUDl4U0NlS1kwUnVkMDJ1QldOcHJMX1pQVHZWZHZCQTRWZDJwRHdwSzQ2cUk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "16:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "JP모건 \"美 증시 AI 불확실성 여전…신중한 태도 유지해야\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Kbi1DNGJ2d09SZi1DZmJGYXJNYU01UnE3aEhoT1BwbGU5WmVFV0ZHSjRDN3dUdjlhek5qdzdta1lfRVpzd2JraWFuTmtQay1tLWhIYWZ3QmR0MTVUeXZOaFkxOFZmM0ZVel83SFVEeUE?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "16:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "충남도, 제조 현장 AI 실증에 국비 24억원 확보...AX 사업 속도",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJTTM1dkUxOHRGajZRQUpHZC1zaF9YUTV6YndvRTRwLWtJcXAyaTRLeVBzaHVTVWNmNDJYN3dwTDMteFZCLUs4THNsXzEtV1kzS0Iydm5vdFhtT3hfYW1rd3VYMzRMWTlTaTVR?oc=5",
+      "source": "충청뉴스",
+      "pub_time": "16:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "나라마다 다른 AI도시 기술…아시아 6개국, 공통 표준 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yYzR3MEFTN3hXbzlobWNoeDYtRzJzRko5SER6OWRSVHNidVhleG9iUWJSVVlocll2eVFKeVlTZElWQ2JrR1piNnlLbWZxR1pRaklISnR4ZlBhNDQyOFZPU2VaS1k?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "16:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "대한항공, 현대로템·HD현대重·NC AI와 ‘무인체계 AI 얼라이언스’ 출범",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWNPcEpLUl9sUk1IdFZOM1BFZXBwSzR2UnRBenBGM3V1TTNmbFZzYlFtbHhMd0htRFBVUHphckZBNm84MjlSRWoxQXFMeExzOU04cGtCNUZLc2Z3eXhhT1JHZ2dIT2pvajB4cnpxejYzN24zcllHc1JYbnZFYXVJR25FVFA?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "16:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "삼성은 19조 베팅·정부는 규제 완화…AI 데이터센터 냉각 시장 커진다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCWGEyTUtpYURYdVNXM0lUMzZtdURDY1lYX1lCYjNaU0lZVlhYcDJUVmpqM0ttUG4zVUpkV0hjYmlEQVBfTjBHbVowUVFsZnluZUdZdER1OGR1TG16VjZ3d1RVR2lzS004RXplM0xvNElhZw?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "16:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUW1JQ25DTmExMlNMekF4QVhhSDJMSUV6aXJZWTJBSnN1em1DX3lfeHpKVzlNWjdrRWpseGRMWTRDaFdreUltNThQOG9ZUGJaYTVlWDR6d1VBc2FiNDE3RGlTWVdNckJsVEE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "16:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "현대로템·대한항공·HD현대중·NC AI, '다영역 무인체계 AI' 얼라이언스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42ZmQzT1VSZ2JicnV2cVRfWVc1UFJLeF9FSDcwa1FOcDV1WGVnNVBfMU1yNXFuRTdpMHN3bGFwYWdSdTM1VENfdTNSd2c0ZjRmVFg5ZEVPbFlKLU5PSzE3V2loYXk?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "천안 군서일반산업단지 조성 본격화…반도체 후공정 소부장 거점",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BdE1vUDA1b2lTbmZpOFZrWWdtbFFGaURWUWNBeF9EWmlKTXNnRUkzQmN1QWI1b29xbTJJbG1qd0tqZU0wMWx0Q2RFSHVja2ZNRlBqLXRWdXh2aU3SAWBBVV95cUxQVjFDR2V6UXd4RVZXNXQzTkNEZEZTUEJvM0lvdDZlQ3lyQkMtSXcyeTdReUYtWHVWYm5Sc095RlM1TmJOYzZTdkFLeERadVhncE5MZGYyZUM3WDJRUjJJRVk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "16:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "미 국방수권법에 전작권 견제 강화·대중 반도체 3법 담겨…삼성·SK 중국 공장은 예외",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42cGQyY2VDV0U5RlJaS2FBRkFEdWZKTHpfZTlxRlpENXNVM1dkWjhRbWNpajFTSTFuS0FMWTRYYzR0M08zRHRtTEg1Q0hyand2QUlzaTZXYm5NQnF6MUIxR1hxVGZfY0k2amJZSG0xMA?oc=5",
+      "source": "한겨레",
+      "pub_time": "16:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "여수시, 여수산단 반도체 연관기업과 현장 소통에 나서",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BdkEwXzdXenFrRnJOdXJ3MFRvNDJBUlNtTkItOHJzbFNDZXA5QVZPTzUyWTNEcmp2ME1EcHJBUi1YNEY1S1I3T09ydlBmUkhTYVpwVC1hN3ZuRFBTRjRWN0V2WEo4UDE4?oc=5",
+      "source": "여수넷통뉴스",
+      "pub_time": "16:18",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "이석주 특별시의원, “수도권 업체에 반도체 소재 다 내줄 판”…여수산단 연계 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1td1kzWHltajQxMEJjWkVwZzd3SGpOR1VuTy1OdnhickdDT3JZelJtZGxGMzBhNEtDa2t6WW1wTkZhVHBZMTFxOHNMZ015NG0wZTgtNkhGWVVLcDl1Yl9jRGRieXl5QWdGb3c?oc=5",
+      "source": "여수넷통뉴스",
+      "pub_time": "16:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "3분기 한국 경제 성적표... 반도체가 끌어올린 1.1% 성장, 민간소비는 뒷걸음",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00b1ZZT2l3bUZybmJtWTlCYlVCOTlfQUxBbmQ1VXlncHVlV3RJRGNJRUNySE55SW1kMTdQczFEWmhGUlRPXzdZZW9EYkxsSUNFbzFMS1cxcmlpY0NwZEpJM2hHN3AzNEUwRkplZkhIb3puTzlQalRZ0gF0QVVfeXFMT0ZPRk5RYjM3VC1xQTVpNWtWUEZ1bXRaQVRMelhXSjRIU2NyZFdQY1NNb1plYVJicWJFV21Lb0JIYld0MDBFc1F2VjlkZVZ2Z1prdzJVM19iN2JQN0F0bjlvZ2FxMHpEdEhMdUFkdVl4ZEpFblk?oc=5",
+      "source": "OhmyNews",
+      "pub_time": "16:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[포토] AI 반도체칩 설계 검증",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GV09IU0E1LWphOFp1N3RDVjBLY1VTbGhwQnpZczFRdnF3d2FEaFNrakJ5TU5PXzlKeXlGNUZORFl0RWY3c3BqbUNnb2c?oc=5",
+      "source": "전자신문",
+      "pub_time": "16:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "韓 반도체 장비 매출 96%↑…대만과 격차 절반 이하",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBWkpTVVpMN211azdMY2NhMGdhSTA4ZmN6QkRsLWhMcWFsMVNPSDg1YTBOM0FKNHZTdGE0MW9MazVfQWVxdW4wS2hkdV9McG12YWJRXy04bEtaQTJPZDY1ODBVZzg?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 2027회계연도 국방수권법안에 '반도체 3법'…삼성·SK 中 기존 공장 예외",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16QjNHakVIa1lQZU82aVJYRlFjU3M4NFF6MHBZNjNqbVQ5eks1VFhhbF96Z0x1V3dGQVJGTENyY2J4TnRJN3YwSktZWnhtMXRxaTRfRmFuLXVmTDZ0?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "16:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "코스피, 반도체 약세에 1%대 하락…5260선 마감",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DOTY4N2tkTVZKZV9RNXFNRUlMWm5FNGlVX0JvYWVCTFU5SnVzeXlIOUNMOEloS3NVWDFJZFkwTXNCLUhEUUx0blB5ajlRSTJYbU1faTRWcXFHSy1GR0FfRzd1aFo?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "16:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "1천℃ 고온에도 광학 기능 유지… 계명대 연구팀, 반도체 나노소재 안정성 입증",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hVFVBRFR3dDZmLWRyOFNjd0RMQ1E2SXlTUXRWZkZDZWlXbGdjZERySTkxZGtYcU9ZRHYyUEpjaWp0T1FtakxERFBPRE11SkFHbGxJX180VkxYanFRcFZTSWdn?oc=5",
+      "source": "매일신문",
+      "pub_time": "16:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "한양대 가치투자학회 ‘스탁워즈’, 한국투자증권과 연합 리서치 학술제(SOKHA) 성료",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BNGwyaFNwMzA0VkprSk5sa2htdWtYWXVRRklOemNqY0Z2Q0JWUUR0NTNJLUxfeXBtTlh1MEhmMnJQT1h0aXZnSDd1UDdNYms0NlhwR3NmX0tDbjRUa1VnbEdDWE83ajlDOEE?oc=5",
+      "source": "뉴스H",
+      "pub_time": "16:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "SK증권, 한국의경영대상 ESG경영 부문 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YNzFEZzhkdTVxYTl5T1YzUjZGTkpfNWpLX3B4TW9IeW1fVU9YTmw3WGRHVlM1LWg2YTlXT2xudHlCWkUwemhOazIzREpaQmFRNE8tVkR4Tl9qMk55NDZoSUJqN3Mxc0lyakxr?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "16:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[더밸류 브리핑] 오늘의 금융계 소식...NH투자증권·삼성자산운용·교보SBI 저축은행",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSURQeHFfWkxoSGtzNW5lMlhkdDNwRG1XcE5DVS13ZGpqb2lwMEpHSl8wb1FkeDkxMndfSko4NUlKc19SdkQ1Y0o2T29XNWpDanB3?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "16:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "집값 담합·허위 매물 대응…부동산원, 지자체 업무 기준 공유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYZ093QXJVb25kNWh2OUhWWjg1WXVaN2JJYUhhRVIyQk5aX3dBLVVUTFV4dHpVdTBQaGJ1dENRR2dqNVJTQ3pQUkQwRHVjY094SkxKaTBad0RyRUZ5bWoxY9IBeEFVX3lxTE5PeDVuQ2RfMmNya3NJVTd2Zm40UWZEM0FfS1ROXzV1NmRHLUpubnJRZnR3SXNWXzhBbVROSGdWY0lIOE94akU3Ty03bVlyaHcwOWt3bWxvdlBJczgxc2dnSXVUSFFLMGVwTTFyNXlHTEZOUVdXbGxkbQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "16:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, '부동산 불법행위 신고 업무 지자체 설명회' 개최",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81RE5ac09jeGxqOHJRVlZyT0xmU3I5V25hbUJlT045OXVlOHBfb3k0LXVyb3RPYjdzMDJEQ3RMdGtNTHVFeTBRUE16Yw?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "16:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "국세청, 1500억원 이상 ‘개발 탈세’ 정조준…수도권 기획부동산 등 집중",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4RVkwa2VsOGp6UkVEVkx3Rlpjcm5oOVVKRm9aSHg0MjVvM2ZhMGJYMVoyVU9XOTM2TDlNVGVFQW1SdVFwb29Zb0lnQlhPNzhTdmJPQ0JB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "16:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "\"아무 건물이나 안 산다\"...금리 뛰자 오피스 투자 '매의 눈'",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xVjBDTkVPa0JIQ3RPVlhPalhWYmZDV1Frcm1uV3ZUajZyc1licXJPWFNYNC0zVmFLakRlQnpZM2gzcVNrQnpwcGZmc3VWaVFyMGFnSVRZX3FKZ3BKTlVlQ2p6UjVNUFJEVkFjTWkyNnVNUQ?oc=5",
+      "source": "마켓인",
+      "pub_time": "16:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "16:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "16:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "내일 새벽 美 금리 결정 '인상' 확실시…日 증시 하락 전환",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9leGtVeHBCbTdfM194YUR3WUQtLU9CcWNFZExrUG4wcHlIOFMxTUx6bUNxREFRVXU0QkoyUjBOWnd6TVZDamV0MlVrSzczWnM1d1VIaUQwNVI5MENBaDFWanVBa1N2NmQ3cWktOVJPQdIBc0FVX3lxTE1KcjVfQl9YcnM2ckREVnRZUFZyMEc3di1OcmhoT2hoOXpUbUtiQlhEVExUSVl0QllubDhkREZuTVZYV0J5MkpiNGwxczdSRzRoZUxHUnVxazZBVTM2TEVWcU5WTXVVd3ZFcjNvU0tyNElkX0E?oc=5",
+      "source": "뉴스웍스",
+      "pub_time": "16:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "KB금융, 조달금리 상승에도 영구채 확대…자본완충력 보강",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZnV4djl6SlpNcmE5aGdKdXJqVm1LcDlrcXRLc2xNb2trVFJfOS1DZlpQRjZHTm5SVlJfY2ZobHctVjROSlcyZ1pycFZxNHR3Y1NOMkJlT3NkamFRMFlqTnVoeW9jZWVx?oc=5",
+      "source": "뉴스포스트",
+      "pub_time": "16:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "공정위, 퇴직연금 금리 담합 의혹에 증권사 6곳 현장조사",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQi1tSmFHNmk2WnhVb19VNEFjd09GQWtrMTVVbzlITTVnTWJQeUhMZE44S0FndlZTTmZqOUQ1MTJsWV9TRlNCdk9KOUxCVG0zV0IzbzBBTE9UcjZ2SzByaEZQaGNJN3lkaTZBSmdSUEtmdE9zUThnZ2stQW4xZkowUnp1VQ?oc=5",
+      "source": "인베스트조선",
+      "pub_time": "16:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "[주식핵심 체크포인트] 잠깐 ! 난 이 게임을 해봤어요 ! (feat, 12월 FOMC)",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWxpbWYxYUtIMnE4MEdSMVFjRzh3NmVpRDJnTm5scVpGOWNPVjg5OFVUekRCVHM0SHRuQnctV0FBaG1CcnA0V180cTB0eVBpQmVsaFBhd3VjblZ4Z2tqcThkXzNsU1hQMG5wNFRSNFBMOHpFRkZrUkVwQnl0SG00dVdXZEFDUQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "16:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "[현장] 주식시장 변동성 확대에도…“증권사들, 적정한 자본력 유지 예상”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JUkFGQlNudDh5dWxtVjhtWjQtSHQzdXRFd2pxOWs0TUJPNF9ZYUpYdWVBOW1WaUFwQnJIZTRKajZlVzh4Y3FEbTNzYUNqdk1CM0o1ZkgtUEV1VEpjRDJyZUpTNXhfVGJOVE1j?oc=5",
+      "source": "더리브스",
+      "pub_time": "16:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "고창군 '지주식 김 양식 재개 활동', 규제합리화 최우수상",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yX1Mya2FMUWRNbk1TTW4wb3lUenpPTmxiVXRhVkM0aGs3a2VOU201elJsbGowcTNuWnR0bUROM1B3NmtlaXVCYXROcHlWUk4tcWVHOUFvcFVIdUkwclpGTdIBeEFVX3lxTE1CajBiOWV1bC1Rb2RzX09PX2pPUEc4bkU3ci0wdllLVWN3NXRVOWdWVTVCaVQxTHctd2RheTF3eVpxT1RJZHZBNWV5OXVIMGU3SU9rN0hIbDZZMTdFaUpMWE5ZdUJxNHg5VGN1Q2N0OEd2aTB6VUNhNQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "16:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "바이낸스, 13일 美 주식 거래 서비스 점검…6시간40분간 주문 중단",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00UFF4QUh3Y0FpckpHX2gwc1VPZ3lkOUpOWWFMUTNqYmNwMzBoTXJ0WDdvbWJFZFBoSW94SFh1eFdrYjJfT1JhS2luejZjb3p4?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "16:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "덱스터 김용화, 주식병합으로 보유주식 2,444,703주…지분율 19.24%",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTWp0R1NXV3BHRDhLVlFsRE5LU1ZUYlVsR2ctMzVSNXJVdTZqNGVVaDJ6TGM4LVNwejFDRU02ZHp5WVExamxHU3lwUS1KTGlLLXZSLUw2ZWZpTURhZ2JDM1ZaSzN2MlB1SjBubg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "16:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 반도체 오·폐수 방류 반발…안성서 700명 시국미사",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50SHR3eVRUTF9nTERORVlUdTVmYnVoZmpTM29BY2hhWUtrZXp5eEhXNjZsVlFiRG42d3JnSVBEWUVhYmZ4S2JVRXFDTVVRc0hXZUFBRmhVY25rT3NLeklkc0pB?oc=5",
+      "source": "경기신문",
+      "pub_time": "16:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "뉴욕증시 기술주 강세에도 삼성전자·SK하이닉스 하락…외국인 매도 집중",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oUXl1WlNVd3Z0Wmh5cndRV0FBQjEtSzZqQ0FvbUIzWEl6UHFyVEZYbEdUU21vV0l4YmZMQVhWX2VJRTlsZFZhMU1kYm5Zd0Y4RDVlUHFnUWhyYWJzbmg4WUIzanBIcm51N3Bz?oc=5",
+      "source": "뉴스인",
+      "pub_time": "16:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스 동반 하락…하루 만에 약세 전환",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qb2RGTnZhWmNHTVBNNFpYczgwb1p0Yml4ckhyYjJUMlJrMVExMDc5LU82ZVJsZkR3MTl1Rm1LZXd5S1FVM2Y4SDZCaGVJQjU4b2VwbTdmUk1YWFFTOUxzZ2RZVDRqMjhlQTRLZXFaYms4am8?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "16:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[거래소 외국인] SK스퀘어·LS ELECTRIC 사고 SK하이닉스 대거 팔았다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53bFJOVUJ5a1pzZE5lZ0R0dVdFSXRaMGF6Y1Jzak1lVjFzc1JOYThRTnY0OWp6bWcxQnJDTVFEM0FTVmhhSEwzOGRqb2ZwS1dwekRISkgwekRfay1vN1pPY2poWEJUbHlITnlfU3laODYxd0XSAXdBVV95cUxPWWxEcU9XWGlPd0lpdEJRRXZZaEw4dXNpSzRSVl81R2YzYlJqRmJQNEx1bzNmLXQzMEQzdVNuSUpCQ1FfZUdEQ1FzaFF4akxvb1BidXZyOUtrcFgwSXNjc2FmVFhVMGZHeHNIOW5mYWFRdU12S19sQQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "16:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "로보택시 늘려야 하는데…테슬라 배터리 생산 수장 퇴사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93TXViMk91R3JSbHB2ZExwX1gzTHJ2T0N0anlVYndseXJfSzRjbFhucDAtZ25sbnFxV2xBRFJHb1daVjBOaHNObEVWelFOc3hSQ3FzeVJR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "16:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "대전시, '배터리 커넥트 2026' 개최…이차전지 성과 공유 및 미래 전략 모색",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFWGczbXhlZWNTeElQVHFWYk03aVZZcGZmSnJpeXdCVXZ4TkZQSE5OYlBlTzktWkI3dkZPOWpEdUFUNjZ6SUVBa0FTeHM1YkR3NWdOVkRiVWlaUU9saWZiM2VobXczTmNQSVE?oc=5",
+      "source": "nbn 시사경제",
+      "pub_time": "16:19",
+      "round_step": 1
+    }
+  ]
 }
