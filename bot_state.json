@@ -1,357 +1,7 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
-    {
-      "keyword": "현대차",
-      "title": "현대차·기아, 코리아 테크 페스티벌서 PBV 핵심 기술 공개 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1F5dmlGVnNib3NxUW0zYnBuTVFKcHhsTzNtemlsdkhqT1BXcTFyU19CN0dQTU81RlFwZ1NVWXl6TWdOOTVIYmR2MVpiSG1uR2JPQnFydE9wUjRNUzZXZ3o4eFZxNmp5MkFYV01WODRMNkpCYXJXQnZXNmFtLXhwSUN4YWc?oc=5",
-      "source": "현대차·기아, 코리아 테크 페스티벌서 PBV 핵심 기술 공개 - 글로벌이코노믹</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "SK하이닉스",
-      "title": "부천시, SK이노베이션·SK하이닉스 대장산단 R&amp;D센터 건축허가 완료 - 뉴스피크",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzN0trQTBNZFRQODJkNDZUZE9LMzA0ZVBnb2Z3VXRzTlFoRTBEeHB5ckxFbkRBUUEtNGpXckNDMTZscDVSMzJvMFZZU1hlZkIwYzJ0bXB1U0hHUmxrTVU0Q2FEaGFPblJV?oc=5",
-      "source": "부천시, SK이노베이션·SK하이닉스 대장산단 R&amp;D센터 건축허가 완료 - 뉴스피크</title",
-      "pub_time": "14:44"
-    },
-    {
-      "keyword": "배터리",
-      "title": "삼성SDI, 전기차용 각형 배터리 기술로 대한민국 기술대상 대통령상 - 시사캐스트",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XT0diRmpuYXpRSG5ORVZRZVdDdzIxTkhkNWJUTEtObzN6WGRBdm9fUHc2dnNCMEE3cXhCYzE3bDJNalh6cVR3VXl2YXc2N2pWQ3hzMHpMQi1nXzhjZlJMZWdiMFJPQ0dp?oc=5",
-      "source": "삼성SDI, 전기차용 각형 배터리 기술로 대한민국 기술대상 대통령상 - 시사캐스트</title",
-      "pub_time": "14:52"
-    },
-    {
-      "keyword": "배터리",
-      "title": "테슬라 ’4680 배터리’ 총괄 수장 돌연 퇴사...셀 증산 전략 ’변수’ 발생 By The Guru - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIcEVxSG5vT2ZkUjZNOVNSNm9XMkxJTjJ3NUk5S2k4SmZxaGtWY3B3cElaekp6bjMzMVJtUWVqVVZTWHh1QTVYODM4U2s4b3ZFU2ZyWjJHOXhWR2g1VTZTNm1MZmhvcWRIZ21rcGYtTWc?oc=5",
-      "source": "테슬라 ’4680 배터리’ 총괄 수장 돌연 퇴사...셀 증산 전략 ’변수’ 발생 By The Guru - Investing.com 한국어</title",
-      "pub_time": "14:41"
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "삼성전자 19조 베팅 '냉각 시장' 경쟁 뜨겁다…\"AI인프라 투자에 새 먹거리로\" - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56YUFKQzNHSmtHRFZmOHpsTW0tUkdTc3pJZnZrRDFkOFR5ZkJDblZmdTZtdURJb2k4eC01WFczMC1CMXNNZTFxOGhBQy1tdG9wZFdXLUNSUVVIMTV5bEtVNtIBeEFVX3lxTFBMNHBiV0R4RGE0TVZScklpUnR4S3hfNTJ3SkFxNl9udXN5M1FoS3VfVWg2RDU5WHAxYXJ6c1cwSHVYRURTVXY0eXdiQU1malVGTDdEQ01VdVZIMWRqNlZKNTlTeGxjTDVIbklZdGl6MEoxTERfYUVZQQ?oc=5",
-      "source": "삼성전자 19조 베팅 '냉각 시장' 경쟁 뜨겁다…\"AI인프라 투자에 새 먹거리로\" - 뉴시스</title",
-      "pub_time": "14:49"
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\" - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
-      "source": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\" - 머니투데이</title",
-      "pub_time": "14:32"
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "삼성전자, 유럽 플랙트그룹 이어 북미 AI 냉각 시장 공략…모덱서스 19조 원 대형 인수 - 한국M&amp;A경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sV1VHeXUxV01LbnRVWncwMXV3ZjVCN3ZuQ0t0LTRKTDVmVllMdmJIMGlvMUhkbEcwYlZTM0hBd2wtUlR3QUZlQmtieGxMZ2VQV3p3d0trMVRmRnZNczh0VzlZdzJJM09pLWc?oc=5",
-      "source": "삼성전자, 유럽 플랙트그룹 이어 북미 AI 냉각 시장 공략…모덱서스 19조 원 대형 인수 - 한국M&amp;A경제신문</title",
-      "pub_time": "14:33"
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "삼성전자, 19조 원 ‘빅딜’…AI 냉각시장 공략나서 - 부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92eU9sMEJSV19uQnlhMXRodVc0cHA2Z2RsaHFkZ1VUNkVaZWNzTTBYeFZJdkFoMUk1LXEyeVhIZVM0aXRuanU0VzA3UHg3aWVxakp6aTVNTVZIMndLSlJsajRVc0loRXpkdVhDYnNjVXpRUmxs?oc=5",
-      "source": "삼성전자, 19조 원 ‘빅딜’…AI 냉각시장 공략나서 - 부산일보</title",
-      "pub_time": "14:50"
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "\"로봇이 노동자 위험 부담 덜어낸다\" 삼성전자, 5G 로봇 실증 - 경기신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94czh3Zl8wUnl0dkVLNGdoZW1lczdYb3E0NWJ2cVU0MXBKVElhSUVUSkxnN3lxN29sSnZBdjhWT1k3Z2dpazJLRmwwNG11TGtieW8xWnJ3Mml1QndjWndhSEl3?oc=5",
-      "source": "\"로봇이 노동자 위험 부담 덜어낸다\" 삼성전자, 5G 로봇 실증 - 경기신문</title",
-      "pub_time": "14:31"
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "삼성전자, 美 모덱서스 인수 ‘대규모 빅딜’...AI 냉각시장 정조준 - 뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VOTRkMHJ6cnZHWTkzYjEzSEVFbE5ObGZwMkFtQTlsRnFKNkpUamQ2TkdPTFFSOTZXWHRWdUVyVzJrRFl2Sk1BVXJ2am80MVJMOUE3QnVOb3doV29TZC1CSENLZmw3ZEUyQU9hNXJDVQ?oc=5",
-      "source": "삼성전자, 美 모덱서스 인수 ‘대규모 빅딜’...AI 냉각시장 정조준 - 뉴스퀘스트</title",
-      "pub_time": "14:40"
-    },
-    {
-      "keyword": "AI",
-      "title": "현대로템, NC AI·HD현대重·대한항공과 국방 AI 동맹 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zMW9ycTZGdW54TlNhVTVscF9fRlhJSktyOVdUNmxVS3g4WW83aXRGbnVVLTBjVU5pNVZJaVBUZkk4OU9XdFBZeDRaSnE2VEJadGpicDdVVWFINUtSZGxFWFpqQmFKWmZiQXdfd9IBckFVX3lxTE1NNnp6bFhNMWZ3MC15RWUySFhYN24wTG5EYmp0VExOODNjUUsySGpqbTFneklGTnZwOEw5eVlNUTk5SnFIRVptQW93a2lkRU1tQmlJdncyd1djd1hfUmd1U3FlWk42QmpIcl9vcHAzbFo4dw?oc=5",
-      "source": "현대로템, NC AI·HD현대重·대한항공과 국방 AI 동맹 - 머니투데이</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "AI",
-      "title": "AI 활용이 언론 신뢰도 높일까…언론인 71.4%는 '회의적' - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMTNJNDNGY1E0a1UzVm9aUzVHZXdYNUt3YmltQ3JaekFUN0FfdHpEdGRvRG9Ua0poNFJFR1hMM2dHWnladXZTOVpwc1RBYXVBM1ZFWkFKR19HUFHSAWBBVV95cUxOWWF0R2hLRG5kSk1MWkkxODhyZTRXOVZEM0dZSWdqNFd5TVV3ZXFPVEhQNXJ3Qmh1TEdaeW9UX3lqUG9hQTdVeVIxaTEwNHRuRW5QcWtfOHRYMERYUHNFR2Y?oc=5",
-      "source": "AI 활용이 언론 신뢰도 높일까…언론인 71.4%는 '회의적' - 연합뉴스</title",
-      "pub_time": "14:47"
-    },
-    {
-      "keyword": "AI",
-      "title": "에릭슨 회장 \"기지국 6만곳에 AI 적용…한국, 6G 혁신 앞설 수 있어\" - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mOWJXV3l6ZGFTZVc1bHlFbmlsLW1YSlFLdzJBZVFkZ0dZLS1FakhidlNINThUUjBJeTk2V3g0b2tVaFotYXVGcWVPTXdQV3A4bkZ1Y2hIRks4dlhOcWhxSnlFMmRJLTjSAWxBVV95cUxNVjNsRjhjcy1vZ2lYTTgtUXBITkNoRTVqSnFLSW5kWGQ4Z3RTang3MTA0MU5QeW14R3dGUUdoc3Uzc2NIUUFBdThxUlNQb2dCTEJ6ZnBLTkN5c2xpU203XzRrUjFaRmpLM1UwMDI?oc=5",
-      "source": "에릭슨 회장 \"기지국 6만곳에 AI 적용…한국, 6G 혁신 앞설 수 있어\" - 머니투데이</title",
-      "pub_time": "14:41"
-    },
-    {
-      "keyword": "AI",
-      "title": "\"2030년 글로벌 시장 점유율 20% 도전\"…민관 합심 'AI 네이티브 6G' 시동 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sdFJOdW4yOEx2c1E1R3VISTNQZE1QN1RvZVpmcldjVzV4aTE1UGZJTGh6ZXN1b0o1czBjYlZQR0ZCcmpPWWtwN2hDT0p0LXd0dkxfckRHWFNvWVQwalpVLdIBeEFVX3lxTE9zQUZGcmZNN240b0tUS3YwYU9VaUFfdnJGRzBpZ2VPQ2t4UHMwTWZqbUJnY015V2RPT1A5N3R3TVZ6b2FTbkkwLW1LY3d5OUY0djNaLTlIVm5QbGUtU3VDU09jVmJNMHhQTzJGTFluSDBMVWY5R2lJMw?oc=5",
-      "source": "\"2030년 글로벌 시장 점유율 20% 도전\"…민관 합심 'AI 네이티브 6G' 시동 - 뉴시스</title",
-      "pub_time": "14:39"
-    },
-    {
-      "keyword": "AI",
-      "title": "[기자회견] AI 데이터센터 특례, 엄격한 기준과 사후관리·투명한 정보공개 필요 - 참여연대",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsWTRja1dlV3hHeGREZF96SkMzUVU2WjVwTFhGZHA0RXI3R0FEZ3hxVDlwMTh5aFN0Nk84bUE2NFU4QUxoc0tTNTBQdk1KSHM5NGY2RVhQWQ?oc=5",
-      "source": "[기자회견] AI 데이터센터 특례, 엄격한 기준과 사후관리·투명한 정보공개 필요 - 참여연대</title",
-      "pub_time": "14:46"
-    },
-    {
-      "keyword": "AI",
-      "title": "오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임 - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82WHY4YVdsVDRPU2tQYWotc09veWVWZlBtclJHTG9DNFBqTlhhZVEwVTRHN3R4Q3RfQTB5amdxZzZlb3lidkpQZUhHb1JEX2NSaHp3Zko3aGFyeFZnOU1XRXVqM28tcEdkS2c?oc=5",
-      "source": "오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임 - AI타임스</title",
-      "pub_time": "14:33"
-    },
-    {
-      "keyword": "AI",
-      "title": "동신대의 특별한 인성교육…'AI 시대 해인인성Ⅱ 성과공유회' 성료 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RODRuUEQ5bE1qUGc4RFFjZmh2d1VqOWdCQ0I2T1I0VDNoS2dvcEx0X25CdjFMT1NUUTRaT3ZDUjluZkZpTklBNHU0dEROZw?oc=5",
-      "source": "동신대의 특별한 인성교육…'AI 시대 해인인성Ⅱ 성과공유회' 성료 - 전자신문</title",
-      "pub_time": "14:45"
-    },
-    {
-      "keyword": "AI",
-      "title": "인텔리콘연구소, 제3회 대한민국 AI 혁신대상 종합대상 수상…교육행정 AI 성과 인정 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDY1NnV2xjcEpRdUtFYk90UmFPRzVxbmZwVTNqUWIwbV82cHhMc2l1QUlGN3pRempQcDNqY01heW9SdGowWWlJTDRKdno4Zw?oc=5",
-      "source": "인텔리콘연구소, 제3회 대한민국 AI 혁신대상 종합대상 수상…교육행정 AI 성과 인정 - 전자신문</title",
-      "pub_time": "14:34"
-    },
-    {
-      "keyword": "AI",
-      "title": "세일포인트 \"AI 위협, 에이전트 탓만 할 수 없다\"…문제는 사람이 부여한 `권한` - 디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44Ym81MTl3eEE3SHFWM1l2MW5ocGM4RnhCM3hsUzZYNENqOWJ3Y29idmlESDNoeUljR3JqUm14a0ZWM210cmRvdzZQNFhtbkJDR2hRbXZTMzRqR3Y5cFBqNENZVDE?oc=5",
-      "source": "세일포인트 \"AI 위협, 에이전트 탓만 할 수 없다\"…문제는 사람이 부여한 `권한` - 디지털데일리</title",
-      "pub_time": "14:35"
-    },
-    {
-      "keyword": "AI",
-      "title": "[기기·라이프] 삼성·구글 AI 안경 395달러부터…아이폰도 연결 - 코인리더스",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VeEJibGxMc3VlXzlMZmxjV3ptc0pZTWQ1REFobGxPYzB4dTM3aDYyMTZTVVZraVZHWnhfeUU4YXpXZ1RuNUdKTUpB?oc=5",
-      "source": "[기기·라이프] 삼성·구글 AI 안경 395달러부터…아이폰도 연결 - 코인리더스</title",
-      "pub_time": "14:31"
-    },
-    {
-      "keyword": "AI",
-      "title": "AI 환각이 유발한 오송금, 누구 책임인가…법적 백지 상태에 놓인 에이전틱 금융 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zNVVSX0R6dFN5Z1ZRejYxZUViYmhKREx0LVhjTEVIZ2kyekN1M2tHdXFmY3Y2VUUyaEhXRW1EUjAtLTBtSXBWZjYzelpMMlNUWWZKTGlR?oc=5",
-      "source": "AI 환각이 유발한 오송금, 누구 책임인가…법적 백지 상태에 놓인 에이전틱 금융 - 지디넷코리아</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "AI",
-      "title": "NC AI, 방산 3사와 맞손…육·해·공 무인체계 AI 플랫폼 구축 - 서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBweGktOGR2RXVBQmJJVUM3QzlSLXU1TEk5QUY3WGkwdnByemdmZUdsZVR1MDlXU2hEMV80TVZ3TkJiUWNjOWJDMGlNcXNxY1c3ZE5QQnBMX3dYSnptdF8tcVVMLTE?oc=5",
-      "source": "NC AI, 방산 3사와 맞손…육·해·공 무인체계 AI 플랫폼 구축 - 서울경제TV</title",
-      "pub_time": "14:35"
-    },
-    {
-      "keyword": "AI",
-      "title": "AI 도입해도 전사 확산은 어렵다…기업들이 성과 측정서 놓친 ‘이것’ - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02M1pUUDl2QVRfc01NajlOaTNqWGhuVlZndHhQd3RpbjNvNFljYnN5dGtUbFdQQ2tGUFE2Y19tUHJlTzIxR0JHX0RPNmJqQzZBTUh1Q1NqaVRtVGpPc2c2OE9zdV9zWEk1X2dJYmxnTkZuN1lleGNFcERRa9IBZkFVX3lxTE0xR1hjNzBjZ1NMMWZmdjVJQWtlUmM1UDJuN2FxMkZUQndxcHJoeFlxd3dPMjh5S19oU1paZEVjeVpPLUlwVmVfaEF5cWJ3S1NKeXZnQVJ6aUk4elE3MGxqU1gtdGd0dw?oc=5",
-      "source": "AI 도입해도 전사 확산은 어렵다…기업들이 성과 측정서 놓친 ‘이것’ - 동아일보</title",
-      "pub_time": "14:37"
-    },
-    {
-      "keyword": "AI",
-      "title": "또 미뤄진 카카오 인적분할...AI 사업 차질빚나 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mdERFamdTUmVNM3VTcTd4MWNtSHA5REVFaXBjc3dORllLMlU0Q1FnY01XNG4ycG82dG5tSUxCdGtUam1PZjVKVklBb2llQVEwcXVsdURkOF93Wndj?oc=5",
-      "source": "또 미뤄진 카카오 인적분할...AI 사업 차질빚나 - 뉴스핌</title",
-      "pub_time": "14:34"
-    },
-    {
-      "keyword": "AI",
-      "title": "AI에 돈 쏟아붓는 기업들…35%는 여전히 '파일럿 단계' - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9id0JtN2pmLTFBMk9aT2V2SnpUaUpQTmtidno3bmRjZ2c5WmREOVFoclBpMHF2Q3FtYnhNeDFnRWxxQkM5a3ZObnBubjlkQ05fd3pJUWhn?oc=5",
-      "source": "AI에 돈 쏟아붓는 기업들…35%는 여전히 '파일럿 단계' - 지디넷코리아</title",
-      "pub_time": "14:58"
-    },
-    {
-      "keyword": "AI",
-      "title": "이해진 네이버 의장, AI 팩토리·사우디 진출 사업 중요성 강조 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2MFBudkxQOWh6REFsU2s3WkFaZ282dnVjMHZ6VkVTOGZZMm1OSndhQnhaNlFZQ2hTeDZfMDVYNU9PWXlxallOaWNfVFo3aW4tRF9CTi01T2g0SDDSAWBBVV95cUxQQzM3MmR6VTd5dzdQbHoyTE9KakYycW42aHNabGpraFRYZGNuNFR2N3hqVFJEbnJGX1BVY2N3ZnVadVQ4MXpub0tKemIwc2FCd3p3a01nT3had21TeWh4Tmo?oc=5",
-      "source": "이해진 네이버 의장, AI 팩토리·사우디 진출 사업 중요성 강조 - 연합뉴스</title",
-      "pub_time": "14:34"
-    },
-    {
-      "keyword": "AI",
-      "title": "[AI 시대, 대구의 길을 묻다⑤] 기술이 바꾼 산업, 인재가 이끄는 미래 - 매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBbVRuQ0pHS2IwLVMxc2pXU1dlTzZ6cmR0cVpxQWRvNm0yTFdYcVNTQTdtNVJ3ZVc2RUdEOFZvRG1ndVFaWDM4M1hDaXk1SzBiVl9BU0RzRktoM2NYRXhXRDhn?oc=5",
-      "source": "[AI 시대, 대구의 길을 묻다⑤] 기술이 바꾼 산업, 인재가 이끄는 미래 - 매일신문</title",
-      "pub_time": "14:33"
-    },
-    {
-      "keyword": "AI",
-      "title": "AWS, ‘그린라이트’ 공개…AI 에이전트 업무 자율성·신뢰성 확보 나서 - 테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VWFkzVjdqYmR4ejNtUnVoT05KN1BHM3Q0dmpzSEN3RmNiNlBKOE05TW01S21MNUR6NUh0UldfdkdBT0Y0cm1vVVVLQmVYenRVVU1oRnhzeDNjWjVhYkEyaVloSm42Q1RS?oc=5",
-      "source": "AWS, ‘그린라이트’ 공개…AI 에이전트 업무 자율성·신뢰성 확보 나서 - 테크월드</title",
-      "pub_time": "14:40"
-    },
-    {
-      "keyword": "AI",
-      "title": "대한항공, AI 기반 무인전력 통합 추진…방산·IT 기업과 협력 - 조세일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TN01GNjV4T0VlS0h6TzZwdUg5VHZGYjFEQWtIaTVPdTV4WmhRSURUWk05bnJYZV9TY2pqV2E1dzdBekhmTDhMY3c3d2N1UV9xQ3B6a3VoaGxZVjA1VGJUTE0wRTlMY0NHc1gtWmZxOGh5M01q?oc=5",
-      "source": "대한항공, AI 기반 무인전력 통합 추진…방산·IT 기업과 협력 - 조세일보</title",
-      "pub_time": "14:58"
-    },
-    {
-      "keyword": "AI",
-      "title": "AI 시대 달라지는 인재상…\"산업 이해하고 문제 해결할 수 있어야\" - 매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bVBMRDJqa2hONmF4ZmRMUHd4RlZIX0VNS05nWDZWNENYbE1xemRGMGU2eDVlVU1PMGxlOHY0cnc3bWxhLS1XbFlOSmtBMmhUV01fNkx3Tnl0eklwU2RwbW5B?oc=5",
-      "source": "AI 시대 달라지는 인재상…\"산업 이해하고 문제 해결할 수 있어야\" - 매일신문</title",
-      "pub_time": "14:36"
-    },
-    {
-      "keyword": "AI",
-      "title": "\"가로수 관리도 AI로\" 부산시, 전국 최초 AI기반 스마트 수목관리시스템 구축 - LG헬로비전",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lLXBxZU44MDEyTUdRNXg2NGhRTzNxV1RqVTNKUF9xQ0VLN2pzREZrSkdSQnh0T185VHhpWXUteGRVWWlLLWFsSkxlODZoZGVzNXRpbVdvYTJ5RjNlbTk3OWFTY0FOcVFoel9scVpWcHJxZ3c?oc=5",
-      "source": "\"가로수 관리도 AI로\" 부산시, 전국 최초 AI기반 스마트 수목관리시스템 구축 - LG헬로비전</title",
-      "pub_time": "14:50"
-    },
-    {
-      "keyword": "반도체",
-      "title": "서강대, 빛으로 반도체-액체 계면 에너지 조절하는 원리 규명 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uYzZjMTV6M2ZuN0M2MDB3R1dHTk5GdzJqTWV4VlRkcEJESmE4U2xOWFRhNUlTZ0MyNXROdU44OVEzVURhQ05xd0lQSUxKTERZY0xNSXB1RGRGQTlRb0dJZ9IBeEFVX3lxTE10UjNFanRJRE9md2lsazdVQUpwOTFudmVhaHZnQmhXbGJIZE9zeWtNTGc2RjI0ajdnci02eTl6bE4xa2VZMUx4d3otVURkeUdQcWNFYjcxcEtTQlNMYVpmdk9vREZuN1JITnA2c0xySlJDMGo2UGpyNA?oc=5",
-      "source": "서강대, 빛으로 반도체-액체 계면 에너지 조절하는 원리 규명 - 뉴시스</title",
-      "pub_time": "14:43"
-    },
-    {
-      "keyword": "반도체",
-      "title": "조인철, 광주 반도체 산업 새 판 짠다…‘기업형첨단도시’ 입법 추진 - 전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iWW9odlE5eVVyc01NQV84TUEySnpxakFOaVdHV0I1WkNSUzZZWkU0ejlVbWN5VEs0UzQ4WnNSLTl3UV9wSS1TSHF3WTl4YWJUdmtiTHBMa1NvSWprY0lKV1VBenBqaEVYYS1TNEpBQQ?oc=5",
-      "source": "조인철, 광주 반도체 산업 새 판 짠다…‘기업형첨단도시’ 입법 추진 - 전남일보|진일보</title",
-      "pub_time": "14:33"
-    },
-    {
-      "keyword": "반도체",
-      "title": "[기획] 내년 건설시장 ‘반도체’가 견인…일감은 늘었는데 사람이 없다 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yOEN1cHQ5TEt3cHZvZTdmWGtHTE1JbjhaeFZ4YkJjRkhXN1ZPUmw4cHpnOVFsWVY2d1ZhSnRHTHh1VUF1encxNllQVEU2c1VTZkQ3amVxVWdsVnJrMVY5VzVkR1U?oc=5",
-      "source": "[기획] 내년 건설시장 ‘반도체’가 견인…일감은 늘었는데 사람이 없다 - 매일일보</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "반도체",
-      "title": "16.4조 기업투자 지원…AIDC·반도체 규제 푼다 - 에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoRllRMHM3ZWtWaWV6a25UWHB6T3RfY2x5NDBMTDNRNEdyQkd6OHNsTDQxcUp2d1lGMXVwcWR4UUl6UW5UWGRDTnZKX01RNU5YdHJyZTE1N204Y1U?oc=5",
-      "source": "16.4조 기업투자 지원…AIDC·반도체 규제 푼다 - 에너지경제신문</title",
-      "pub_time": "14:47"
-    },
-    {
-      "keyword": "반도체",
-      "title": "\"韓 반도체, 선수는 있지만 팀은 없다···성과 단위 '칩'에서 '시스템'으로\" - 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90SUJFek9qR1Nmc2NodHZma2J3WUNScHR2cnlueDcxZkpiZ0V0dEtDUUk2Ny1wdDJGamlWaFBWdXRubWtRVVBfeFZMMVdPRzVuOU0zaUp3bEFKZ2NXM0VLM3pWOFktNE1lN0E?oc=5",
-      "source": "\"韓 반도체, 선수는 있지만 팀은 없다···성과 단위 '칩'에서 '시스템'으로\" - 서울파이낸스</title",
-      "pub_time": "14:41"
-    },
-    {
-      "keyword": "반도체",
-      "title": "서영학 시장, 여수산단 반도체 소재기업 현장 행보…첨단소재 공급망 선점 나서 - 광주in",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54a3dBc3lFdkIzV3VSd3ZJS3dhUk52Uld0VXdVRV82bWhySG4wMUIwMEFWbkpBZFoxcTRza1hkc1F0QkdyckNZNkFpNjVKMGJiUldFY2NUZzNvVDg3eF8wNnc2dFhoN3ZaRWdObQ?oc=5",
-      "source": "서영학 시장, 여수산단 반도체 소재기업 현장 행보…첨단소재 공급망 선점 나서 - 광주in</title",
-      "pub_time": "14:39"
-    },
-    {
-      "keyword": "반도체",
-      "title": "엔비디아, SBTi 탈퇴…AI 반도체 사용단계 탄소배출량은 여전히 비공개 - 임팩트온",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsSnBDLURmN2NpVGhSNG9RSEoxOGxVbVNwcVBlS0JZZUhNOHoyS3pweF8wcVBhendndHJPSV92ZDRqRS1ZQlhSZnZJYVRWc0xYZWRJZXFUOXg4eTRvcklMaXVjMF9SbHB4cmc?oc=5",
-      "source": "엔비디아, SBTi 탈퇴…AI 반도체 사용단계 탄소배출량은 여전히 비공개 - 임팩트온</title",
-      "pub_time": "14:33"
-    },
-    {
-      "keyword": "반도체",
-      "title": "[카드뉴스] 강원 특수반도체 경쟁력 강화의 길을 찾다 - 신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQklwTmdsUURaMEg2Tk5MYjZ1RlhOeDk5OUw1REo0aFQ0UDhMeEJIbm8yaElfZHJHOWhEemthSS1LNE05dl8wOTZxaDN0Zm5qNHhzWEw0aDhacTVjTXdlNjVYeEpvUzNScDRBUkhmcnQ?oc=5",
-      "source": "[카드뉴스] 강원 특수반도체 경쟁력 강화의 길을 찾다 - 신아일보</title",
-      "pub_time": "14:46"
-    },
-    {
-      "keyword": "증권",
-      "title": "삼성증권, 고용부 퇴직연금 평가 2년 연속 우수사업자 선정 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWnpRTmFhUWYxOE1xbTFzUnNaMjdoZGMtemdwTEJ0OE9mZEFLdTZpbVctb1RpWW5tN3dwWnJka3hGbDd3TWY2aDRhWVZmX2hjWVpzdVdKcnUtaGViV0NSQdIBeEFVX3lxTE1yS3NobWV5WVk2T0NNYTFDVzAxZGZhWERiYTFmN0MxNTBUZ1RUYjZVV1RjeE1mUGlVX1Fld3NOeW5iRkxPVDRDa3JhblczMnNvOTlBaUhubVhtWl9KaGxuTmdBRWstNDV5Vk9JRF8wZDdPZDMzckZTMQ?oc=5",
-      "source": "삼성증권, 고용부 퇴직연금 평가 2년 연속 우수사업자 선정 - 뉴시스</title",
-      "pub_time": "14:45"
-    },
-    {
-      "keyword": "증권",
-      "title": "\"M83, 내년 네이버향 매출 630억원 반영 전망\" - 신영증권 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUNKX2hGZ28xVXNBd1ozMEotUkI2X2hqWU4wbHdDa1ZDakFqd0VxSVREb2Q5YWd0OG01RUtLYi11bW9UM2ZIUFlsZmJZT2lXTVI5SEVpUGg0S3pa?oc=5",
-      "source": "\"M83, 내년 네이버향 매출 630억원 반영 전망\" - 신영증권 - 뉴스핌</title",
-      "pub_time": "14:39"
-    },
-    {
-      "keyword": "증권",
-      "title": "SK증권, ESG경영 대상 수상…금융 본업에 지속가능성 접목 - 뉴스포스트",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54TUhROENJUlhVQnFGa3RkeHhlT2NqNWdDTUFwQ3lQTFNSWkhEQ1AwdldDeWxwNHJwQWFxQzMtdTR6UnJNNWtYMUM0dldSRGEzRjVEc1lWT1VreUlYVXpCWkExcG92c19Z?oc=5",
-      "source": "SK증권, ESG경영 대상 수상…금융 본업에 지속가능성 접목 - 뉴스포스트</title",
-      "pub_time": "14:42"
-    },
-    {
-      "keyword": "증권",
-      "title": "“꿈꾸던 평단이 되었나요?“…증권사 패러디에 개미들 ’분통’ - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CSlBBa3lJVEFBOEl3RWs3VEtmN24xS2tFTUdWbFQ5ZWl2UmdkUGxzMEtWNXdSRnJURGhIc0luV2t5aUdUN0cwVGJyYkp2QkxsRjFJNXU4WHFoZUJQVXJnOU12aDhfZms?oc=5",
-      "source": "“꿈꾸던 평단이 되었나요?“…증권사 패러디에 개미들 ’분통’ - 연합뉴스TV</title",
-      "pub_time": "14:36"
-    },
-    {
-      "keyword": "증권",
-      "title": "신한투자증권, ‘2026 GTOUR’ 성료…대상 시상식으로 시즌 마감 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlRBWUE5eHFMbHVMT2U4cmd6QUMyZ3RFUVBBSU9GcEZYbHhubVhSVXIwYWpwbkJWNUR3dVVWc3NqazhUX0hCZG5CcEtoQjBZaEhadFZZNS1aX2JzQnpGVTFRNnpHTFJ0UUVublRzWmhoc2hfTVpsOUdUWGUxMFR5VS1DcFA?oc=5",
-      "source": "신한투자증권, ‘2026 GTOUR’ 성료…대상 시상식으로 시즌 마감 - 글로벌이코노믹</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "부동산",
-      "title": "2027년 부동산 전망은? 실거주 중심 세제 개편 - 톱클래스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JVFZycEljd0dUdWJ1ZXhuQUhMMFB1RkE3cW9pZ0pWRG1lY3BMZllTQ2wzMWJXanhoNjlZVnlYbURkOFJYVU5ad2RZOGlUOTN3UklJaVhlWWxMeWFEQ3hwR0F1SlNSTm9OMFNPZtIBcEFVX3lxTE8xNGw5ejM3eWpXTDFkUHNtWGcyeUhoRTZ1elRRVlpOalZzN2RqT1ZnOF90THJNVkZsUWVBMzVTOWlGTEdSYUhJS1dzYzhnbi15a0p2Si0tTFAybEpfeVZyQ0IyTDFqLXpkT2dlSzlzZDU?oc=5",
-      "source": "2027년 부동산 전망은? 실거주 중심 세제 개편 - 톱클래스</title",
-      "pub_time": "14:49"
-    },
-    {
-      "keyword": "부동산",
-      "title": "대구 부동산 상속인 넷 중 셋 50세 이상…달서구 '최다' - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oVjdiWnBKNFdIblJkbHFzVmFFSzZ2c0xrM3R6UXhsOWN1MV80RUFJZmk0d1g3ZEhPUG9RRnBEMHhDX3k0c1JKd1RubHlWVGVpM0drdlVHWGliX1VLaTdZ?oc=5",
-      "source": "대구 부동산 상속인 넷 중 셋 50세 이상…달서구 '최다' - 뉴스1</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "부동산",
-      "title": "한국부동산원, 3차 '부동산 불법행위 신고 업무 지자체 설명회' 개최… 조사·조치 역량 강화 - 청년투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4WERDc1NybGlXQkwwUDIxWFBQc0tkd2ZWaHcza0diWnp3UnFpQTRHZENVMGNzcE9TU095amNsLS00UVpzSzN1RTB2ZXJHemV1Ri1aelIzRUdEZUFieExlWmtCYXlFWGF0OEE?oc=5",
-      "source": "한국부동산원, 3차 '부동산 불법행위 신고 업무 지자체 설명회' 개최… 조사·조치 역량 강화 - 청년투데이</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "부동산",
-      "title": "유희태 완주군수, 부동산 투기 의혹 혐의 벗어 - SK브로드밴드 회사소개",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tYk56czNiLVVXYldFczBSVzFHLTI1LXF1SlljYlYwYXgtWjdkZzFJZWp5OXNtcS0zWDZjLVQ0ME55MjNYTGhWVDZRVXd4VWRRSldsR2NXeVd0MjhVOXFGZk9pQ3h4eEw2blFvbmJLVks?oc=5",
-      "source": "유희태 완주군수, 부동산 투기 의혹 혐의 벗어 - SK브로드밴드 회사소개</title",
-      "pub_time": "14:34"
-    },
-    {
-      "keyword": "금리",
-      "title": "국민은행, 금리 충격 시 이자이익·자본가치 최대 감소폭 축소...4대 은행 중 유일 - 녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtRFFlNnZDNmZMNHNmU1FhQ1M5SFFMMm9LS3dmTUZhbmptUG96NjFNN2ZibklNblpiZ29ibFB3X0NQV3MxQVVXNjliNWt5aE5lVm4yb1ppTGpnNk1YbE9OZzdqNXFOSTZS?oc=5",
-      "source": "국민은행, 금리 충격 시 이자이익·자본가치 최대 감소폭 축소...4대 은행 중 유일 - 녹색경제신문</title",
-      "pub_time": "14:51"
-    },
-    {
-      "keyword": "금리",
-      "title": "카카오뱅크, 세이프박스 입금한도 폐지…1억원 초과분 금리 2.70% - 라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QUEZtNEJ0d3BNTDUxMVV6WE5vUWlybHVNQUFDTUVBSUVRMUZSRnZWSVYwcjc5SUppc05CUzhyeFZvNjZfLWY1MTVRM3hJNzgtMFhXNDZzZ2ZvZVRMTWFoTHVmVTRaR015SlNv?oc=5",
-      "source": "카카오뱅크, 세이프박스 입금한도 폐지…1억원 초과분 금리 2.70% - 라이센스뉴스</title",
-      "pub_time": "14:37"
-    },
     {
       "keyword": "금리",
       "title": "트럼프, 연준 이사진에 금리 인하 요구 이메일…FOMC 앞두고 통화정책 압박 - 제민일보",
@@ -421,6 +71,356 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIcEVxSG5vT2ZkUjZNOVNSNm9XMkxJTjJ3NUk5S2k4SmZxaGtWY3B3cElaekp6bjMzMVJtUWVqVVZTWHh1QTVYODM4U2s4b3ZFU2ZyWjJHOXhWR2g1VTZTNm1MZmhvcWRIZ21rcGYtTWc?oc=5",
       "source": "테슬라 ’4680 배터리’ 총괄 수장 돌연 퇴사...셀 증산 전략 ’변수’ 발생 By The Guru - Investing.com 한국어</title",
       "pub_time": "14:41"
+    },
+    {
+      "keyword": "AI",
+      "title": "현대로템, NC AI·HD현대重·대한항공과 국방 AI 동맹 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zMW9ycTZGdW54TlNhVTVscF9fRlhJSktyOVdUNmxVS3g4WW83aXRGbnVVLTBjVU5pNVZJaVBUZkk4OU9XdFBZeDRaSnE2VEJadGpicDdVVWFINUtSZGxFWFpqQmFKWmZiQXdfd9IBckFVX3lxTE1NNnp6bFhNMWZ3MC15RWUySFhYN24wTG5EYmp0VExOODNjUUsySGpqbTFneklGTnZwOEw5eVlNUTk5SnFIRVptQW93a2lkRU1tQmlJdncyd1djd1hfUmd1U3FlWk42QmpIcl9vcHAzbFo4dw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 활용이 언론 신뢰도 높일까…언론인 71.4%는 '회의적' - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMTNJNDNGY1E0a1UzVm9aUzVHZXdYNUt3YmltQ3JaekFUN0FfdHpEdGRvRG9Ua0poNFJFR1hMM2dHWnladXZTOVpwc1RBYXVBM1ZFWkFKR19HUFHSAWBBVV95cUxOWWF0R2hLRG5kSk1MWkkxODhyZTRXOVZEM0dZSWdqNFd5TVV3ZXFPVEhQNXJ3Qmh1TEdaeW9UX3lqUG9hQTdVeVIxaTEwNHRuRW5QcWtfOHRYMERYUHNFR2Y?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:47"
+    },
+    {
+      "keyword": "AI",
+      "title": "에릭슨 회장 \"기지국 6만곳에 AI 적용…한국, 6G 혁신 앞설 수 있어\" - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mOWJXV3l6ZGFTZVc1bHlFbmlsLW1YSlFLdzJBZVFkZ0dZLS1FakhidlNINThUUjBJeTk2V3g0b2tVaFotYXVGcWVPTXdQV3A4bkZ1Y2hIRks4dlhOcWhxSnlFMmRJLTjSAWxBVV95cUxNVjNsRjhjcy1vZ2lYTTgtUXBITkNoRTVqSnFLSW5kWGQ4Z3RTang3MTA0MU5QeW14R3dGUUdoc3Uzc2NIUUFBdThxUlNQb2dCTEJ6ZnBLTkN5c2xpU203XzRrUjFaRmpLM1UwMDI?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:41"
+    },
+    {
+      "keyword": "AI",
+      "title": "배경훈 부총리 \"2030년 글로벌 6G AI 네트워크 점유율 20% 도전\" - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xQmZGVWx1U0I3b1NGb3pXWTdvbmg5QUNEVGkwQkdLSjNuMFR1YVczTC1kem0xWmVwNEhZMThuWWdlOTVkRHE3bTdMVXV1U05qT2dVaVdB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "14:59"
+    },
+    {
+      "keyword": "AI",
+      "title": "[기자회견] AI 데이터센터 특례, 엄격한 기준과 사후관리·투명한 정보공개 필요 - 참여연대",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsWTRja1dlV3hHeGREZF96SkMzUVU2WjVwTFhGZHA0RXI3R0FEZ3hxVDlwMTh5aFN0Nk84bUE2NFU4QUxoc0tTNTBQdk1KSHM5NGY2RVhQWQ?oc=5",
+      "source": "참여연대",
+      "pub_time": "14:46"
+    },
+    {
+      "keyword": "AI",
+      "title": "동신대의 특별한 인성교육…'AI 시대 해인인성Ⅱ 성과공유회' 성료 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RODRuUEQ5bE1qUGc4RFFjZmh2d1VqOWdCQ0I2T1I0VDNoS2dvcEx0X25CdjFMT1NUUTRaT3ZDUjluZkZpTklBNHU0dEROZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:45"
+    },
+    {
+      "keyword": "AI",
+      "title": "남양주시 '대한민국 AI 수도' 비전 선포 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRW1wVGxqYjNNWllVWjlSY19YWHFwckRBelNlbU93eUViNDVCbnRFSVB0WWFXSmgwUnRJNlNScTNHb2RDeDNIdEtyWmhkT1oyWngzdFo3NmN1X3fSAWBBVV95cUxNYUhUcllHS3d1QzdqVEJYQUx0el9qaFg3aDdhUXNMOTdyd2poWk1uTjhyU240akpycU5iUVFtSnBmaWM3UjMwYUVOVlN2UGlHLXJ5cmkwSkVhUzVrQ0o0RTA?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:48"
+    },
+    {
+      "keyword": "AI",
+      "title": "AI에 돈 쏟아붓는 기업들…35%는 여전히 '파일럿 단계' - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9id0JtN2pmLTFBMk9aT2V2SnpUaUpQTmtidno3bmRjZ2c5WmREOVFoclBpMHF2Q3FtYnhNeDFnRWxxQkM5a3ZObnBubjlkQ05fd3pJUWhn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "14:58"
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 신약개발, GPU 확보만큼 운영도 중요하다…아크릴이 제시한 연산 인프라 전략 - 약업신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MS3djMzFocE5rQjBjOWNJdXh2b0xWUE9OUlhRT1dHT1VSdnZWUnJTcjRVQ2JNTUNoQzV5d21aV09meUVRLWFBVXJfenFDVWhSTHBvYU81aVB5ZWxpNDY0WFl5SFU0clNoMDBWWlZxcTJaZw?oc=5",
+      "source": "약업신문",
+      "pub_time": "14:46"
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 환각이 유발한 오송금, 누구 책임인가…법적 백지 상태에 놓인 에이전틱 금융 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zNVVSX0R6dFN5Z1ZRejYxZUViYmhKREx0LVhjTEVIZ2kyekN1M2tHdXFmY3Y2VUUyaEhXRW1EUjAtLTBtSXBWZjYzelpMMlNUWWZKTGlR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "AI",
+      "title": "농식품부, 농식품 AI 제품 상용화 지원…내년 판로 개척도(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT0hWUmR3QkdVQzNBTXQta3RqV1pPVlkwMVd6ZF83aXNwLUdpT2lWbGhHcEgzVTBZaVhKMk5tR2ZFV0szbWI0cTRQWVZqTXZieVRTbzBwSm50R03SAWBBVV95cUxOS09rdFZXRlR4UWppSUpYNnRUY0lxc1JrbzkwczNDelRINlNUaDJETTdzRUdJOFNjd0xWWUVKc0lRYlZoSHVMRlBQaUliTVpMcHFwbFpabXg1cnNwZWRfbWU?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:56"
+    },
+    {
+      "keyword": "AI",
+      "title": "배경훈 \"AI시대, 6G로 뒷받침…2030년 시장점유율 20%\" - 비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1odlpid25RcFA1T3htWS1mZURZdjlTVlhLZG9DMTZJVG9WZVM0WjFNaVlKZ2hfRS1xajNVc2tOZE9ncHFFMEpUclIwN1pHTXpZNlV3WnZTMG1TMWlyUVgwT255TFNlM0NSVFE?oc=5",
+      "source": "비즈워치",
+      "pub_time": "15:00"
+    },
+    {
+      "keyword": "AI",
+      "title": "[6G 비전페스트 2026] 이통 3사, 6G 핵심은 '피지컬 AI'…통신망이 로봇 두뇌 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41b1FlQlVBSnkzOS1hQnlZak5wM1VBSEpGb2VUcGdvOTNjNVFnSm1nRmhYclpFRzlhWnExS0Z5MXRHall4c3RGby1Hc2hTZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "15:03"
+    },
+    {
+      "keyword": "AI",
+      "title": "AWS, ‘그린라이트’ 공개…AI 에이전트 업무 자율성·신뢰성 확보 나서 - 테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VWFkzVjdqYmR4ejNtUnVoT05KN1BHM3Q0dmpzSEN3RmNiNlBKOE05TW01S21MNUR6NUh0UldfdkdBT0Y0cm1vVVVLQmVYenRVVU1oRnhzeDNjWjVhYkEyaVloSm42Q1RS?oc=5",
+      "source": "테크월드",
+      "pub_time": "14:40"
+    },
+    {
+      "keyword": "AI",
+      "title": "대한항공, AI 기반 무인전력 통합 추진…방산·IT 기업과 협력 - 조세일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TN01GNjV4T0VlS0h6TzZwdUg5VHZGYjFEQWtIaTVPdTV4WmhRSURUWk05bnJYZV9TY2pqV2E1dzdBekhmTDhMY3c3d2N1UV9xQ3B6a3VoaGxZVjA1VGJUTE0wRTlMY0NHc1gtWmZxOGh5M01q?oc=5",
+      "source": "조세일보",
+      "pub_time": "14:58"
+    },
+    {
+      "keyword": "AI",
+      "title": "\"가로수 관리도 AI로\" 부산시, 전국 최초 AI기반 스마트 수목관리시스템 구축 - LG헬로비전",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lLXBxZU44MDEyTUdRNXg2NGhRTzNxV1RqVTNKUF9xQ0VLN2pzREZrSkdSQnh0T185VHhpWXUteGRVWWlLLWFsSkxlODZoZGVzNXRpbVdvYTJ5RjNlbTk3OWFTY0FOcVFoel9scVpWcHJxZ3c?oc=5",
+      "source": "LG헬로비전",
+      "pub_time": "14:50"
+    },
+    {
+      "keyword": "AI",
+      "title": "토마토시스템, DGIST 대학 정보시스템 전면 재구축…AI 연계 강화 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tZlFIWU1oQmVMMWw3X05TSzNWMEpiMVdZamVrNi1ma3cza3dBOE9oX2U0dzhzQjJBQ2E1NFl0TzF0bGJvRWoxODZZREdqcTBoX09UbHRB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "14:38"
+    },
+    {
+      "keyword": "반도체",
+      "title": "미래산업, 136억 규모 반도체 검사장비 공급계약 체결 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40d0xCMkZhbklPVEZBeWZ5SlBDd0RqSHMwWlNyWHY5OWNYVkJrV3BiUHo1ZkNNUzJIM2dRMlNKbXNZNlQzNG1PWWk4UWd1X285ZHdwSmVDbEtmcFhGMHNVYmN2MUxIVnBn0gFuQVVfeXFMTi1aOGt4aEE4V1FtU1hDY1JVREJaQ0sxcjFkTDZXLUowNTJXU2dQVzJtSGxxaEg4VUFfbmR0VllwUGU0b2hNa1laUFd4NGJEVVJZVUlRWTBpdnlwUmEzTlJvTXNrTEJfT0ZHUnZmaVE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:01"
+    },
+    {
+      "keyword": "반도체",
+      "title": "서강대, 빛으로 반도체-액체 계면 에너지 조절하는 원리 규명 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uYzZjMTV6M2ZuN0M2MDB3R1dHTk5GdzJqTWV4VlRkcEJESmE4U2xOWFRhNUlTZ0MyNXROdU44OVEzVURhQ05xd0lQSUxKTERZY0xNSXB1RGRGQTlRb0dJZ9IBeEFVX3lxTE10UjNFanRJRE9md2lsazdVQUpwOTFudmVhaHZnQmhXbGJIZE9zeWtNTGc2RjI0ajdnci02eTl6bE4xa2VZMUx4d3otVURkeUdQcWNFYjcxcEtTQlNMYVpmdk9vREZuN1JITnA2c0xySlJDMGo2UGpyNA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "14:43"
+    },
+    {
+      "keyword": "반도체",
+      "title": "美국방수권법안에 반도체 3법…삼성·SK 기존 중국내 공장 예외 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FODV0b2dqYjduVk1yb2J6Xzg3eXBidGo2QlhMNmZzUUUxUTBLSkZuYXo3RlAybzhUTnNNbDFjRTMySGNTTHNRNXc0bndGRERUV0l4VTJuWHJsQXfSAWBBVV95cUxPQjlYcG0zeU1kNUtPZ3JkazlidmVEdGZnVzNBSXhGa2VIZ1ZJQ3NkT29lSXNTRHpJcXVxWkM1M3dHdjY2VXRXT2VXYldYNjlrRzJIMnN1WWg1WEtaZzdSOXc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:46"
+    },
+    {
+      "keyword": "반도체",
+      "title": "[기획] 내년 건설시장 ‘반도체’가 견인…일감은 늘었는데 사람이 없다 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yOEN1cHQ5TEt3cHZvZTdmWGtHTE1JbjhaeFZ4YkJjRkhXN1ZPUmw4cHpnOVFsWVY2d1ZhSnRHTHh1VUF1encxNllQVEU2c1VTZkQ3amVxVWdsVnJrMVY5VzVkR1U?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "반도체",
+      "title": "16.4조 기업투자 지원…AIDC·반도체 규제 푼다 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoRllRMHM3ZWtWaWV6a25UWHB6T3RfY2x5NDBMTDNRNEdyQkd6OHNsTDQxcUp2d1lGMXVwcWR4UUl6UW5UWGRDTnZKX01RNU5YdHJyZTE1N204Y1U?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "14:47"
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"韓 반도체, 선수는 있지만 팀은 없다···성과 단위 '칩'에서 '시스템'으로\" - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90SUJFek9qR1Nmc2NodHZma2J3WUNScHR2cnlueDcxZkpiZ0V0dEtDUUk2Ny1wdDJGamlWaFBWdXRubWtRVVBfeFZMMVdPRzVuOU0zaUp3bEFKZ2NXM0VLM3pWOFktNE1lN0E?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "14:41"
+    },
+    {
+      "keyword": "반도체",
+      "title": "서영학 시장, 여수산단 반도체 소재기업 현장 행보…첨단소재 공급망 선점 나서 - 광주in",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54a3dBc3lFdkIzV3VSd3ZJS3dhUk52Uld0VXdVRV82bWhySG4wMUIwMEFWbkpBZFoxcTRza1hkc1F0QkdyckNZNkFpNjVKMGJiUldFY2NUZzNvVDg3eF8wNnc2dFhoN3ZaRWdObQ?oc=5",
+      "source": "광주in",
+      "pub_time": "14:39"
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 기술 유출 가담 혐의 前 로펌 대표, 석방 요청 기각 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzktZjd2YVd6d0dmU0l6eVRQQ1hRQ3owcGk1Y21fOHJHS2thNlRIYTI2bklkUVFlLWg5ZTUtOWVxQU9JYUx0U0R1bWczOUtybFRXSlh5anhhZ2d6VlNoQUVLYmhJMU5Oc2FpRjBTeDRXUHZ1R1ZSbzRzU18zSGY3c3hfNNIBlwFBVV95cUxNQ2pkeThOODhEYWZLSWgyWW5YS0hEekxXZEVGNmRpUm1VeDJWTVg1VEZMZFYwdVF3OTM2ZmtyY21sZWRvSlUtYUNpRmNLNWxiYkhLTTBtNjUtUFMyRU9RXzVaU0JjU0JHQkJZZG43enhVcWJSb1lmdWV5QTQ3RTEyVHg0RE9SUHItWGJnc0pYVFRLeXNaSEFr?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "14:53"
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 벨트지역 ‘알박기’ 100억 챙기고 탈세…국세청, 84명 세무조사 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rcnB0UERaOEVralVJLTRibWtEOTlvWXBvR0wwOGFfVTNnLTE2QmJ4aW12RUI3YnZmZ3pZVjlmZnVKU2hzQl9JWFE2aGZLVWRUWEx0TGZfbi1VUWpZUUN4eWdUbGttNWg3TXNjN1dDbVJIUQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "14:56"
+    },
+    {
+      "keyword": "반도체",
+      "title": "[카드뉴스] 강원 특수반도체 경쟁력 강화의 길을 찾다 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQklwTmdsUURaMEg2Tk5MYjZ1RlhOeDk5OUw1REo0aFQ0UDhMeEJIbm8yaElfZHJHOWhEemthSS1LNE05dl8wOTZxaDN0Zm5qNHhzWEw0aDhacTVjTXdlNjVYeEpvUzNScDRBUkhmcnQ?oc=5",
+      "source": "신아일보",
+      "pub_time": "14:46"
+    },
+    {
+      "keyword": "증권",
+      "title": "[단독] 공정위, ‘퇴직연금 수익률 담합 혐의’ 6개 증권사 현장 조사 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUNaYjBBTGZNMEQ2ZTJzUm5qa05vQXgtZW5LTmpzME9JUkNGOWFSUVJmNDlDel9Ec2x0ZmtFbnZjSm5YS1N5cVdxVE5Fekt4UGJFZGNjc2dBS1NVZkdFbHhmTHZOOTRNdTdEOVh3MXVpazlGQmpIQ0dYSW1EVnNHQnNOWFhpZ9IBmgFBVV95cUxPU3dYdjZfRmVCaEtRT3YtMUtZaWdXYmdUUUNDVDE2NXh5R0Npbi15SkN6Yy1WR0g1bDh2aGx2dTd5WXI1NmVtY013cWVFWDJPLUxMU2tGVEVpRTRSVDV0Y1VNb1dLYzcxR0Fkd3hXdG9RcUF4QXVaMnZsTmFyN2djeFZwdGNWSHFsUGpWRHJCYVRGa2RibHJDekdn?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "14:49"
+    },
+    {
+      "keyword": "증권",
+      "title": "한국투자·NH투자증권, IPO 6건 줄철회...연말 주관 실적 경쟁 변수로 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fdE5BclFzMmQ0X3YxYXlVaWkzSWlWaU1TX2ttSzVIcmlVOUN1WExseV9iemlXTlZxdjJZd1ZWSWliUjlzem1LajJKa3hDQnBjOGN2Q3hRakFFSHdCYk9sazROOWl6VEY0?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "14:53"
+    },
+    {
+      "keyword": "증권",
+      "title": "\"M83, 내년 네이버향 매출 630억원 반영 전망\" - 신영증권 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUNKX2hGZ28xVXNBd1ozMEotUkI2X2hqWU4wbHdDa1ZDakFqd0VxSVREb2Q5YWd0OG01RUtLYi11bW9UM2ZIUFlsZmJZT2lXTVI5SEVpUGg0S3pa?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:39"
+    },
+    {
+      "keyword": "증권",
+      "title": "SK증권, ESG경영 대상 수상…금융 본업에 지속가능성 접목 - 뉴스포스트",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54TUhROENJUlhVQnFGa3RkeHhlT2NqNWdDTUFwQ3lQTFNSWkhEQ1AwdldDeWxwNHJwQWFxQzMtdTR6UnJNNWtYMUM0dldSRGEzRjVEc1lWT1VreUlYVXpCWkExcG92c19Z?oc=5",
+      "source": "뉴스포스트",
+      "pub_time": "14:42"
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 패밀리오피스 고객 초청 세미나 성료 - 중소기업신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6TU9MUnZmblc1YnN3WHZ0SlVoNVNyeHk0NUJNRTljOF9HNWVpWU8yaXJGbHVCTU5TWUY0bS1OUWNfbVo4eHV0Njg0LWhpUlNQTXFRVmpzVmU5YmNCMTVsTTZGMkVsZm55LURsQw?oc=5",
+      "source": "중소기업신문",
+      "pub_time": "14:59"
+    },
+    {
+      "keyword": "부동산",
+      "title": "대구 부동산 상속인 넷 중 셋 50세 이상…달서구 '최다' - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oVjdiWnBKNFdIblJkbHFzVmFFSzZ2c0xrM3R6UXhsOWN1MV80RUFJZmk0d1g3ZEhPUG9RRnBEMHhDX3k0c1JKd1RubHlWVGVpM0drdlVHWGliX1VLaTdZ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "부동산",
+      "title": "2027년 부동산 전망은? 실거주 중심 세제 개편 - 톱클래스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JVFZycEljd0dUdWJ1ZXhuQUhMMFB1RkE3cW9pZ0pWRG1lY3BMZllTQ2wzMWJXanhoNjlZVnlYbURkOFJYVU5ad2RZOGlUOTN3UklJaVhlWWxMeWFEQ3hwR0F1SlNSTm9OMFNPZtIBcEFVX3lxTE8xNGw5ejM3eWpXTDFkUHNtWGcyeUhoRTZ1elRRVlpOalZzN2RqT1ZnOF90THJNVkZsUWVBMzVTOWlGTEdSYUhJS1dzYzhnbi15a0p2Si0tTFAybEpfeVZyQ0IyTDFqLXpkT2dlSzlzZDU?oc=5",
+      "source": "톱클래스",
+      "pub_time": "14:49"
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, 3차 '부동산 불법행위 신고 업무 지자체 설명회' 개최… 조사·조치 역량 강화 - 청년투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4WERDc1NybGlXQkwwUDIxWFBQc0tkd2ZWaHcza0diWnp3UnFpQTRHZENVMGNzcE9TU095amNsLS00UVpzSzN1RTB2ZXJHemV1Ri1aelIzRUdEZUFieExlWmtCYXlFWGF0OEE?oc=5",
+      "source": "청년투데이",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "부동산",
+      "title": "국립 공주대, ‘공간지능(Spatial AI) 시대의 부동산’ 후속세미나 개최 - 충청매일",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNdEc1WlNjdDRVSTlRei1Od3YwcjdaMGswMTZXSzVVbml5bWFvQjM3eURtMG40T3JkQW5BQldxMVQ4S2E1QjQ0d2Uxai1iS0lfT1dmUjFrbno1RDJqcjVXeDZ0ZEtaVWw2aGc?oc=5",
+      "source": "충청매일",
+      "pub_time": "14:40"
+    },
+    {
+      "keyword": "금리",
+      "title": "국민은행, 금리 충격 시 이자이익·자본가치 최대 감소폭 축소...4대 은행 중 유일 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtRFFlNnZDNmZMNHNmU1FhQ1M5SFFMMm9LS3dmTUZhbmptUG96NjFNN2ZibklNblpiZ29ibFB3X0NQV3MxQVVXNjliNWt5aE5lVm4yb1ppTGpnNk1YbE9OZzdqNXFOSTZS?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프, 연준 이사진에 금리 인하 요구 이메일…FOMC 앞두고 통화정책 압박 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0OFN4TXRrdkZfZTdtME5XTlRyalFBVVNtLTJ2bnVTNEVqb3VQa1VweGVqVFJEU2JMdlZYVHVwZXNQNTktSDBiclpEWGhMdlRJdHhaUXVsY1psZHFwVWdLTmJhRTJYQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "14:46"
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 인상기에 거꾸로 대출금리 내린 농협은행…갈아타기로 타행 차주 공략 - 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01bER2X1Z2bHMxekNpeEdfMGszWGx5aHJGcjRSSjZUWG5yazEtVVhNUHlZaGxUUjdaQlFRZ1JBRVM1ZGQ2RlM2cTBQaFJmWjU5Nkl3X0lOYTYxSk5FeHZkSGhOdTFDeUJhZkFFemp1OA?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "14:50"
+    },
+    {
+      "keyword": "주식",
+      "title": "[마켓H] 미국 주식 23시간 거래 시대…서학개미가 챙길 변수는 - 한스경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jT2RZb3ZMWXlIZWZGOF9iUUlYNXdKWThOV0xHNlR0dTQwV1FnWkZXeV83OFU2T0k4VENqamdpYk9GMDBuS1pPVDN0NzJkY0M3ODRCMmpKZGNVNFVOcmlZdTlySjhKZlk1cVJsSdIBb0FVX3lxTE9NN2IxSlc5ZGROTXR1TXp5T29MX2F3V1U1Y1R0VzZuZHVDd0t4U2RLLUNSYVctb3ZnT1BlZnpIU2t3aGM3OTQ4dDQwRE9weEpPWUgtVzFVXzFMbktVQ1FPbDEtZDR3bHVlRkRqdWYyYw?oc=5",
+      "source": "한스경제",
+      "pub_time": "14:57"
+    },
+    {
+      "keyword": "주식",
+      "title": "코오롱 오너 합병주식 보호예수 해제…골프장 토지로 자본 지킨 코오롱글로벌 - 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54T29BVWdGdUV2U2ZHSS1CenprVkJzYmRmdXhKM0tWWWtQZTJTemE0S1BXWkNUV05oejVOYkRqWkwzY1VzM0cyZERzR3lQWE9CME5tVE41VWNhUHktbG9RNmVWcDJiZVBVZzlnNDZBeTA?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "15:01"
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 노사, 14일까지 취약계층 어린이 위한 임직원 성금 활동 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zanhLTTNGN1J3c21LeHEtQmJicFBHdTZZQXZVUk9EV2szLURjcElWQTBMTVV4aXRDYjV2c1puNWNVUVMxdE9lQm1KaklIMEVPOGxjclphZloweWvSAWBBVV95cUxOOWUta0V6b0FPVjBYbVFDZmZtbEo2LWNPNndmUjJGZFNVM3ROcWpZLVdCUzdybDdlUzFiaDM0dXZuM3FhWHI4UXVwdE9kWG1BZ1FPNHkzb19kTjhIUkFsNE4?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:41"
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 일본 법인장 \"넥쏘 '기네스' 세계 기록, 日 고객에게 가치 전달\" - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Ykdqdk9fNjN0R2FvYXB1VTVXelN1bGRfREJUQlJWc3czLVU2cUFoVVRsdGQ3RFVCUXRrbjhtY0dnZTBHbnhicktEM3VjcFVlM0lHZllseFJjbHZNN1JUVGlHSl9zUXBISlZUc9IBckFVX3lxTFBfYTh0MV8ycEI3SmU2WmhBLWlEOGJtZnZYNE9WVGhUWWxQekJ1VjhDaFd1LXFQU0ZZRk1LbGhFRF90eVZCNEJ6TjV4ZDY1MHZKZFA4cmJWTzlpZGV4NXJGUU1MejRLNHJDYzZ5T2Z0UHM3dw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:56"
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 국내 공장 재편 본격화…생산 물량 확보 ‘숙제’ - 뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKa2RwR1BURmd3eFNWOU9zbFh3d1JkRTNqYkdDLVEzcl9IU1haZnk0ejhodmJSTkJjMER2T0QyWTQtTElPeUZZOEJ1TkttOWZMcFZxSHQ2bjhDQzJ4cHE1bA?oc=5",
+      "source": "뉴스토마토",
+      "pub_time": "14:51"
+    },
+    {
+      "keyword": "현대차",
+      "title": "일본 도로 달린 현대차 넥쏘 3대, 모두 미라이 기록 넘었다…최장 1468.950㎞ - 경기신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MRXdlZnh0clVvVzBQRWNqMnI0a0RVc1lCY3o2WDE1TGtUWkpQRWlBY1llTlc0dWRtSE5OVy12RWQxNW1SU3pSbV8xQXhzZXpTT0JUTV9MZWpZRUhXcnIwWXJB?oc=5",
+      "source": "경기신문",
+      "pub_time": "14:54"
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "부천 대장산단, SK이노베이션·SK하이닉스 R&amp;D센터 건립 본궤도 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZHNmMXRWU0VHM2FZaklRUEtEMnRfWE0xVTBVXzFxNGllM0pUOXdfOGxBTUtIeDFZR29sVVpQbE5DcjFpYURhaGhWWG1XMjhMV3JNT0NGdXAzYnIydlI2RTB2T1VDb000?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "14:58"
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "부천시, SK이노베이션·SK하이닉스 대장산단 R&amp;D센터 건축허가 완료 - 뉴스피크",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzN0trQTBNZFRQODJkNDZUZE9LMzA0ZVBnb2Z3VXRzTlFoRTBEeHB5ckxFbkRBUUEtNGpXckNDMTZscDVSMzJvMFZZU1hlZkIwYzJ0bXB1U0hHUmxrTVU0Q2FEaGFPblJV?oc=5",
+      "source": "뉴스피크",
+      "pub_time": "14:44"
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스, CES 2027서 AI 메모리 전시 - 토큰포스트",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vaHFPNnZwU2x1amFCaVRxWUZzT0lYRUdZTFFCY19VYUNZa3otdUYzaTNfbkhzZUNJMkFDVy13a21GdW4taGtLLURwdVpQQXdQRk5r0gFYQVVfeXFMTXNaYnpBczVieUtCNmR2T3NGdnBtVERrTHpsTTVuMlhvdjZSWlN2cmpSVzVpYmwyS2tDTlBDSXFERGVxQXh5NHdWaGdQVlRHV1pSNGtkT3FTOA?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "14:41"
+    },
+    {
+      "keyword": "배터리",
+      "title": "테슬라 ’4680 배터리’ 총괄 수장 돌연 퇴사...셀 증산 전략 ’변수’ 발생 By The Guru - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIcEVxSG5vT2ZkUjZNOVNSNm9XMkxJTjJ3NUk5S2k4SmZxaGtWY3B3cElaekp6bjMzMVJtUWVqVVZTWHh1QTVYODM4U2s4b3ZFU2ZyWjJHOXhWR2g1VTZTNm1MZmhvcWRIZ21rcGYtTWc?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "14:41"
+    },
+    {
+      "keyword": "배터리",
+      "title": "삼성SDI, 전기차용 각형 배터리 기술로 대한민국 기술대상 대통령상 - 시사캐스트",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XT0diRmpuYXpRSG5ORVZRZVdDdzIxTkhkNWJUTEtObzN6WGRBdm9fUHc2dnNCMEE3cXhCYzE3bDJNalh6cVR3VXl2YXc2N2pWQ3hzMHpMQi1nXzhjZlJMZWdiMFJPQ0dp?oc=5",
+      "source": "시사캐스트",
+      "pub_time": "14:52"
     }
   ]
 }
