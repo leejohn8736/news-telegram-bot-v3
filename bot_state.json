@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -257,6 +257,86 @@
       "source": "팝콘뉴스",
       "pub_time": "19:38",
       "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 “SKT·KT와 피지컬 AI 실증”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05YkxRV3RPaGh0cGZWd1o5eGlVdVNSbzR0QnFic2l3NE5DdFRIZDNOMmN3OVlhX3FqUy1qQzBVT1gzRE0tSVk5WkpsSmRyc29SYm1fVjYyMEdHdw?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "20:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "노벨 평화상 수상자들의 경고…AI의 ‘레드라인’ 개발자가 정해야",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sVjZuNFhUc1lLTHNVZS1Xa2VCVEdlZTBlMFZVVUlrMW05Y1pSemNpSEswYi1Yb2NFWVpLTzR0SnlBbS1BRjJmOVNaTEc4UnozcWFZRVNyNlVqQQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI·클라우드 생태계 수익화 가속\"…MS, 목표가 710달러로 상향-티그레스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QQVF3eFVoOGwxZkl5WFQyckRLM28wM0xhMllxVWJoRzVPdGJHLUpiY2Y4eHZKQUpvUURycGdJVzBiTkY5Y01oV0FfMzNhSFJMX0FpM2ExRENxYXRfQWhyNTR3NmJxUXhfZHU3ekJ5WFotTXc?oc=5",
+      "source": "마켓인",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "빅테크들 ‘AI 암호 해독’ 빗장…‘암호권력’ 독점 우려 커진다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MMnNUeVJYeGs0S1ZwTHVTUWt6RjhrVjFfWXVYWmYyUms2bzBhdDJhOUJFNWxRVlNiTHJ2Yk96M3NFNFdZd2t4azNqVzBoeFg5MTVZZkZ5QTlWdw?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 호황에 기업 달러·엔화 예금 ‘역대 최대’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RFBtc1dpZ2hZUlYzbTRxSWxDaW1Qb0w4RDdJVFl4cUM1VFFJUDIxRmwxT0Z5VVdvNkZDQ0kzOVRQdWw3Ymk0dDFnZURnTWNOLVpvMk16RnJkUQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "[단독] \"오랜 지인\"이라더니…'한준호' 이름 주식 5만 주",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmI3SEYyUU12cFM3TjVRaTlmdzNETmxNTDVDSGRUTEFsLW5SdkhnZnA0ZUpBYlBtbkxSMXlYZHZRaVQ5cjg2QnBfRC00MU1kbngxRHVqSW5jSEYyRFYwd0NjX3pvdXJkQzgwWE9VMUtidlhfZWRha2dLZEk0QzY4TkhMcVZrSFJKdm5rYkNoWWc2dw?oc=5",
+      "source": "news.sbs.co.kr",
+      "pub_time": "20:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "미국 주식 ETF, 내년 수익률 변수 '환율'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40OU1oakNOOElVbkk5ZEhBYkh2Qy0wdkliQmpvdkQ1clNydG5zYVhJRXFMR0Vqck55ckZhZW50MmdmY3NJem1iWWlTZjFTbTJTenJrdXpWeE5VQzJKeGFzYzh1Z3c1dU5YMHc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "[단독] \"오랜 지인\"이라더니…'한준호' 이름 주식 5만 주",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnVmZmlfdTJFYkFYbEc5a21fTDdrc0VMWkhKb2tyMzdRbUROeUxiUnVEZ3JOcFk1b1FLVTI0eE5FYi0yRC1UVFdRQ0pjazZqaXZKTTBNWkx2U19fVWo4bkVOMWZ0TUhwTG5WNmw5V1BlNjVCVjZRRU9oZkh2bFZSZFVrS2paUXpwX0pGbXZ6cjd2b3ppdXJwb1BvUnpRZWtLXzJNQjFR?oc=5",
+      "source": "news.sbs.co.kr",
+      "pub_time": "20:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "SEC, 가상자산 수탁 규칙 및 토큰화 주식 개정안 제안",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNc1Nrd1FFeG54M0RYeDhyUkZxeGRWaUs1ejUzUHBGeEl1N19HVDFJTnI1N0VYLUViY0U1TEdpU2N4T013c1lyY3hnMzFYa1o0RWdNRzhibld0Z3BFaHJFR044UlhibVRITDR6Rk81UHVfcUlHZm9rT3RWR2I1d1ZoZjNUYlBYVldLZ0s3MURXUjVUWXpsUmxlN3ljQ1VFbFg3Z2RjRFZlTlZYSk9PYV9hbXN4THlKQ3BBSXVqMXVzRWZTOXhDb3FtYVZMaVJxek9tMndWQjdpaDRsRlV0eE1oN01fZ2Jpa2JOUWptLVJiMFRXcDYwNHJmUFRwXzFIT3A1bW5UZFhyQndKZGtYM3lrM1VtOC1MNEFnQUhMZC1wbEhxZTQzVmpieFU2am9KcGVpZzVYYVhYUVp2NGFQM09RMXlCclZ6S24zamk5ZFJvako3Q0ZVekE?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "20:40",
+      "round_step": 3
     }
   ]
 }
