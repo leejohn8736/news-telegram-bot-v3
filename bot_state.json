@@ -1,5 +1,462 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 美 AI 데이터센터 냉각 기업 인수…'19조 빅딜'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05dTJoMGx5ZGN5SDhRY1NUVXhucUVGSjRSd1NFYXV6MUZuZlJLN3dzb3ZWNE9SeEtvVlp2aExrenhldlV1dVN5VzloUENOSXNwU0lGS2tITEo1Zw?oc=5",
+      "source": "한국경제",
+      "pub_time": "15:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, SKT-KT와 피지컬 AI 실증",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtLWZvQnFiX05XNG1IN2hXTzBiOFUtUHZlU2RCTVpSTi1fdVBaVzZ4QUdJNTFUZEMxeHVjWVVvN1k3OEZCM3ZuaGNtTFI1aFdYOEZMZDQ0SWpMZw?oc=5",
+      "source": "경향신문",
+      "pub_time": "15:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 美 AI데이터센터 냉각 전문 ‘모덱서스’ 19.1조에 인수",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZVkdKaDNYN0ljekZpT1VsYWhtZzNLTWhSWll1NWc4QzdqZVM2LXhwamJrbmZxYlBndnFXSFNZNGl2LXl6eVJYUWdlNGtLSFE?oc=5",
+      "source": "와우테일",
+      "pub_time": "15:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 안경에 불빛·소리 필수로…‘AI 커닝’에 정부 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zdldjUG5keFl1MnFpWkVOdjhDdklHV3J5emlqbzNmUG16NVZkVXNhdlVpT2lSTmVZVUZGamFsOGhrbjRFck1PbnpxVVhJVGNvR0ZpbQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "15:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "MS \"정부에 위험한 AI 출시 중단 권한 부여해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBETzVLUFVGUkwtY3l1SjVqYTh2QUhkZ19mWE1LWU93Y09yS1BqTXZnajJXZUp6QnprV0dFOVo5b25FaGlBMWRZN0xzZWZhZzVmQmRLanlJbXR4cERlLUh3VGlIWm9YS2dUTUE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "15:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "네이버클라우드, “팔란티어와 비슷한 국방AI 개발”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51aDk3NnhBYWhGMHBNYUV2WE1fWWYyem5yN3ozWlJSTHhiYlBETE9HN0RxRnp5N3RaemZaMUNmVUxWanhCLXVKRG1jWkZLTUJHek1RNWhDd3pZRW8?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "15:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "직원 한 명당 비용 월 1350만원…AI 비용, 인건비 맞먹는다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zMG9mNmdTNzQtT1NySVBBcDJjVzFuMkhETW9rV0pOZnhfYnZwREhtVmNLNHVjVWMxX0dpLS1XX0I3SW95OTBkZFJOUnkydVRBdWVJc0FUN1c4c2JrN05aYXoxRk1qZw?oc=5",
+      "source": "디일렉",
+      "pub_time": "15:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "남양주시 ‘대한민국 AI 수도’ 비전 선포",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MS0YwQ0U3Z1FEbFdKT2JJSUZBdUIwcmdhdkszNG1fUnBEWXFWbTlOM1Z5ZDFUOFVRWHA2c29qUFJ5dTB0M2g5VzMyeTdGRGw0VlZEYnk3a29yZFE?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "16:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "SKT, 6G로 로봇·차량 원격 제어…AI 융합 통신 기술 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEQ0hGUkY3c01VT1pEcG4yMmh1RWdRMFUzb3huV3ZsS2hGX25kU09zYm90OTE4V1l6NFlyb0lZQU0wOEF3TE1pZm96LTZPcDl3alpUaE5HTlEzbVVqTDBHLThac1A?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "구글, ‘나노 바나나 3’ 공개…AI 이미지 생성 넘어 정밀 편집까지",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2Vmd3VEVDYlJQdVNpRFhJSmJHcDFKNnFTSDl1eUNURzR0OXc5ZDVBN25tM3cydTBwZ2Iyci1zUmJxSUNRaTZwYlNZakVMdWhEV1lxYVY0MGhlMTlUWmFj?oc=5",
+      "source": "헬로티",
+      "pub_time": "15:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 에이전트 격변기 홈쇼핑도 잰걸음… 현대홈쇼핑, ‘AI 어시스턴트’ 도입",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVjktdXV3M3d3SlRwbjN6LUdwb19MZGZKcGwzVi13akRZakRjTk1lUVJOOGtBX2V6SkdsdjNWdzg2S25rRm93eS12RWpmOWpIX3d4dVJfeTJJeFVxRnctRDkyb3FNbEdnNFJOSll3?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "16:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "박효대 에스넷그룹 회장 \"올해 AI 수주 1600억\"…내년 '풀스택 AI' 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qYllIUUFOWUs0dWdOOVhjM2V5d2duSTU2aEV3MjRCUEdSQWtwck44cGRYMXJEY0IxcEFxa3hNdXM3dTNoMnExSko3MUJVSUtIYTFXdEZ3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "15:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "문혁수 LG이노텍 사장, 카메라 이어 AI 기판·로봇 부품 키운다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2enpieFBBUGFkMFhiQjdwSnlvbzF1S0M3OFlIWDZOV1BnQXF5LXFMQ0JvS3lFWVZXejdMY0JVaU1SSERuc2ViQzQ2ZmVEN3Vkb3pHU0o5RS1RZlc4Z2lsck9VTWo?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[특징주] 현대모비스, CES 앞두고 피지컬AI 기대감에 9%↑(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zamZYRFVndW96RGRiNXBudHlRVHQ1RndJSU5Cbk4td3pidlpreVppRVBlSWExVTZqdXZ0WlRuT0h4VWhFR0ZWRkRVM092dUI1SkNKQ0w1SWNmSkXSAWBBVV95cUxOMHJyOEJPU3o3T3BCS1JMNWY2Y1I3Q0RqYVV0LVFFU0RweUVpYWZmaWFYcTRZS2pZZHFTMUxrMEMwRnJzZkUtZ0t6dFRiUkU4VE00SDI4YVlBcVJsOXVSa3c?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "15:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "KT, 전국 3500개 통신국사 AI 거점으로…6G 네트워크 기술 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2WjFnZW55bEhSS2ZIQ2N4X19ZU1JqVGdpSm5CbUdxcUZtT08ySWZYc1ZaSGZHS1EzejNIMWRvVGpOdWRTUW1BNUxIeEVBaE01dXhONHBXZ2NoekZwVmVJMUJ6T3o?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "칼리버스, 가상 시착 AI 모델 자체 구축…\"10초 만에 옷 입은 모습 구현\"",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR25aS1E1XzYta0pRVHR3UTVDWWFiZWNWS3RCRktwZ01XVkdTeGZ1dFJtSmt0OTBkUU5LVTdpWmlaUTVubm1wVVRyZnYxT1pZbW03QUI5VjNyU24yNVJYd01Nc3R6RUR4NUJIWDF0aURZRHk2MThobnNyZmg5V0NZcy1B?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "16:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 사이클 논란에 메모리 업황 두고 월가에서도 엇갈린 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Bck1xSDd3LUx5WHF2VmZrcjZJSkJXdThZZnJnS3RaR3lpY0xtNFh1b2RJTUUxQzFKdGxFRFFvc1VDLVlyY2d5QXZ0eVE1akt3eV9NbXM2NENkWDVXRUhJeklCbDU?oc=5",
+      "source": "주간동아",
+      "pub_time": "15:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "미 국방수권법에 전작권 견제 강화·대중 반도체 3법 담겨…삼성·SK 중국 공장은 예외",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42cGQyY2VDV0U5RlJaS2FBRkFEdWZKTHpfZTlxRlpENXNVM1dkWjhRbWNpajFTSTFuS0FMWTRYYzR0M08zRHRtTEg1Q0hyand2QUlzaTZXYm5NQnF6MUIxR1hxVGZfY0k2amJZSG0xMA?oc=5",
+      "source": "한겨레",
+      "pub_time": "16:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[ETF 시황] 반도체 레버리지 '급락'…보안·로봇 '강세'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHMUVmdmtGNVlwM0U3MlczSk1QSVVCX0VVTWZGZHRhZHlva1JZQ3UtWlJkOWpoRHNfV01iUHFmQ2ZUeW01TlNIX3lDcUFJdVZrQVdaRzlDS3dwN0xW?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "가온칩스, KAI·수퍼게이트와 항공우주·방산용 AI 반도체 개발 협력",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FbFpLUFVjRUNPTk9nSGt1X0g5elhTcTlZNEZxdGVHdlN2azZNU3lpNGZMR09takRzclN4SzRMQWx5SV9JNEZSMXBmR2VWVGU2MDY3RGpFYnJ6eDc5?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[증시-마감]코스피, 반도체 약세에 1.27% 하락 마감…상승 종목 우위",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBYjVyLVRwMk1Ob0dvUG1CTUF5ZXJ1Ql9MR3Z1eTZjd2wzMFJ2T2JpZzZsbnVqVXZwdFgtNkQ0aWdNdGFDblhKWllmeU9zU0pLMnB5VFRlRGNveG1MaHpZRXZteFRBdm5hbWlZLVRTUlA?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "15:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "뉴스후] 강달러 속 반도체 가격협상과 환율의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVVQ4cmt1MHhKajM1eEpFekdhWjRGRy1zTHFpOEh0Tk5VWE15SzU4c2RRcUVCaUxVd05xTnJCWkZYTEVCbi0weFdFM1dSQ1pwQm9fVHAybGE0aDg?oc=5",
+      "source": "데일리연합",
+      "pub_time": "16:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "1천℃ 고온에도 광학 기능 유지… 계명대 연구팀, 반도체 나노소재 안정성 입증",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hVFVBRFR3dDZmLWRyOFNjd0RMQ1E2SXlTUXRWZkZDZWlXbGdjZERySTkxZGtYcU9ZRHYyUEpjaWp0T1FtakxERFBPRE11SkFHbGxJX180VkxYanFRcFZTSWdn?oc=5",
+      "source": "매일신문",
+      "pub_time": "16:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"한국 증시, 반도체만 정답 아니다\"…JP모간이 찍은 곳은",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zLUJDX2VRZWZIcm5DR0FCTDZydVhjWGk3RU51MWN6M2c3elRnaU5INWt4LUF3QzZNcnEweFZIM3RiV1RVSmpvVmRJWkNwQ3F0aUJScjltcURzQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "15:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "코스피, 반도체 약세에 1%대 하락…5260선 마감",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DOTY4N2tkTVZKZV9RNXFNRUlMWm5FNGlVX0JvYWVCTFU5SnVzeXlIOUNMOEloS3NVWDFJZFkwTXNCLUhEUUx0blB5ajlRSTJYbU1faTRWcXFHSy1GR0FfRzd1aFo?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "16:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 티끌 모아도 티끌, 굴려야 불어나요",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55VWFOMzlxNi1qMUFjb0tlZHM4b0VBMXdkR1h2MmRrdWdDU3k5Y1R6UmNtUUdwaWdEVGdFOXF6QXZfOElLbXl6UERnM09jM2FPWTRmZVF6dkFRZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "15:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...한국투자증권· 한화투자증권",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzT2JOMXNFdUZ5V3R5UDYtcEVSYktUOTQ5NmgyZ0FWTXBnaDVfTzNMVmtHUEJPNmN3WG9DbC1WWFBjRjA5U1FLck5wVHZ0Y0FWS21v?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "15:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...SK증권· 금투협",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NaHRobklhRndWUFQ5VG94bXpla0JfU3FfUmhYdTRpWF9YMVQxajVlMldkMVA1WURab0J4bjJJbVlLbUc0QThKQzZDZ2tCNkhSS2hJ?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "15:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...삼성증권· 키움증권",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oWWJOSWlJQTlpZHNkNS1fejY3cDlkMFlBYjVhNVcxRWNfOHVGWEd0VmNsWHVVUkhoOFNXUVBUbnI5NFBJRV9lSnlLQzc5TjFSYmdV?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "15:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "집값 담합·허위 매물 대응…부동산원, 지자체 업무 기준 공유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYZ093QXJVb25kNWh2OUhWWjg1WXVaN2JJYUhhRVIyQk5aX3dBLVVUTFV4dHpVdTBQaGJ1dENRR2dqNVJTQ3pQUkQwRHVjY094SkxKaTBad0RyRUZ5bWoxY9IBeEFVX3lxTE5PeDVuQ2RfMmNya3NJVTd2Zm40UWZEM0FfS1ROXzV1NmRHLUpubnJRZnR3SXNWXzhBbVROSGdWY0lIOE94akU3Ty03bVlyaHcwOWt3bWxvdlBJczgxc2dnSXVUSFFLMGVwTTFyNXlHTEZOUVdXbGxkbQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "16:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "강원 부동산 상속인 2명 중 1명 ‘60세 이상’⋯상속도 고령화",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41bVhfdDBoSTV4aFBSdzY0Zy1GOUtXS1ZWcVVyd1VuLTE2bkZVQ2IzOHBLSDdhRmgzaFJRTEY3VWVYcDlOMXJuY0hlekZmWjJxZXBDTDhyS0o4RHc?oc=5",
+      "source": "강원일보",
+      "pub_time": "15:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, 불법 부동산 거래 조사 기준 공유",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZbHdyM2x3Q1VtZ0RUU2g0aWt6X0F2c2hfb1R5Y0J5N1l4YzhnX2RQVTIxLXRtcHVaWkN2MWV1TElLam45RnZYeWM3a3hrNmZXV0dMRzdxejNlMVpvOFN4aERLR1pUY2NyM0tLWGQwM3VQaUXSAXdBVV95cUxQU18yQnd5LVBLNE93ZExab1E1U0pxT252YThnMnBYTmlGLXZhOXpPMWtpd2ZJWXc5RVloY1R5R0hoX2ktOTNFUE5MTG5RTEdrZUtNQ3ljRlJUWkFGZUlYR0VLaVJIb1FpVTF5Rzg0WHRiV3dqNUxSUQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "15:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "알박기 대금 숨기고, 골목길은 쪼개 팔고...부동산 불법 탈세자 세무조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NTVA4NmF1T2RvYWJIellxOG9HUEdvSlFmRDlYVXMyUGxaVWlqSTY2UFhIN1FOY2k3LUVPWjdDT3hLUEdSYllsU1gzZHhRYTVvVmhrQ1VmOF81RHFjVS1nVGdB?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "15:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "유통한다더니 알짜 부동산부터 '눈독'....홈플러스 M&A 협상 곳곳 뇌관",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPX3AxUTc4SzIwMFlwNTVCR0o0cmNraVNJa3F6WlVrSFJvY2Z0U3FIOGxESjRVN1lBNVAzSEUyQUtGaENzM25Yd3pIUVpNX1QyUm9BeHI4OG1mYkhtX1ZxdW1ldUZOYlYzWGfSAW9BVV95cUxNbWo3dldEbnZ3cG9FbnRwdXF1Z2NVdEtfX2w2UURGRWM0RUU0Y0pHa3hLTlpDN3kyOENhc2t5TWw3REloeDhQaWQ0ZEhNay1jajNiOUJOeDY5S0ZoZldudUFpU0hwSnQ3Rm9mcVNYck0?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, '부동산 불법행위 신고 업무 지자체 설명회' 개최",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81RE5ac09jeGxqOHJRVlZyT0xmU3I5V25hbUJlT045OXVlOHBfb3k0LXVyb3RPYjdzMDJEQ3RMdGtNTHVFeTBRUE16Yw?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "16:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"아빠 집 물려받으니 어느덧 60대\"…부동산 상속도 늙어간다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ0VEdm44NlZmTV9DUmN1U3JFdmN5Q3c2MG9ONmY0UFFoTDNSLUxzWjRqSG5IVk5NNUkyNzFvUTRBcG5iaHFVRUdkVVZWaXhwR1YxZTAxSHJkaHlkakFKdmR5NjU4VHdGVFHSAW9BVV95cUxNSm9OSFg4dm84cUxLZ0E2bWpBbjBOTXhWN3prYjYxQnVBdG9ZSGJ2eFNhSjZRWDZxWUNnRjQzV3A0MVBDa0U5ZVNJMTZTRjlWdUxvMlpPMWtIaTVpT1h6cV9Ick04Q3FJUDdHd2dVNm8?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[건설비용 현실화]한국부동산원, 2026년 건물신축단가표 개정…공사비 산정 정밀도 높인다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jUFBLQ0JUUEtnRGczSDFXM2JTM0pUOVhBS1VJTU5MdzY3ZTFrdzl3TU5JNC1sQ0huT0lfUFpOMlpzcEZTX2ppd05TQ3ZXSF9BSkh6dVhodW9ZY1p2NU8tSWpmQVBpV1d5OTFZalliV28?oc=5",
+      "source": "전국뉴스",
+      "pub_time": "15:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "주택공급 막는 알박기·기획부동산…국세청, 탈세혐의자 84명 세무조사",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGtrLXJEVFlnZjBubVJTMG5QUTlEUHBqVDVTSlp3SHpHOVRhbmVIZ1E2aVBNdUdhM3V3TTU2QTNfX3BEempuOXltTUU4UlJDWExyekJDUmVVeDdYdFY3Q01tUTZBM0U4Y2c?oc=5",
+      "source": "경북구미신문",
+      "pub_time": "15:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "中 부동산 위기설에도…인민일보 선제적 규제는 모범사례 자찬",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTnlMVzE3WktNbW5uXzByajRsNFE4UWZhTG9qOURYdzJxU1Q2N0dNVTZiUjJ1T1NUd1V3YkxfS2pYajl1eUE4TC1UMW1ZR3NyOU52LXh2amhSQdIBWEFVX3lxTE1CRHV3ZGtYZ3VGT0IzY3EtMVk5R1hVT09BR3YzSVNEMUcycGJYSHFuWU9Ham96S2RpSXdJRUZwUU9BSFppSW1zYXB1c0JiZ2E5dU9tTnFoSWc?oc=5",
+      "source": "아주경제",
+      "pub_time": "16:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[건설부동산 직썰] 견본주택서 집 구경은 옛말…‘갤러리·체험관’으로 브랜드 경험 차별화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96a0h6QmhUc3prRkhXOXJMdGhZZmJXQU1WYzEwOUtqUHYyS1ZNQlVGMVdPbmlQSkR5M000aDJwWEd4bmNEQWFSRy00N0IzOTNOZzltdUNiMHA0azZIcUtpZ0RoeGpXYVNa0gFsQVVfeXFMT0YyOXFVZHhiZFV4SGlBNFZzVXFXcE9fZW9VSGU0LXNxY1p2WEJGdVFWM0hYa21seDhVbEhlQmx5bVZMY1ZKT3lGVmRrR2VVaHdjZHJ1Xy1LRHlmM25LYTBNdENMS3B5TFl5S1pi?oc=5",
+      "source": "직썰",
+      "pub_time": "16:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "16:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "코스피, 美 금리 결정 앞두고 1.27% 하락…삼성전자 2%·SK하이닉스 3%↓",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xRVB4N3Fxb29KSGxrcGdSTTlVeXlCSzRFTU5vMG44WXhHVm93UU5hUngyYXF1Vmp0eXUtdHEyYnVCTTVEbVBseWE5YzdtQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "15:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "10년 고정금리 주담대 ‘불씨’ 지속…실효성 의문",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LeU1haUtZNHNIOWFXQVhwMUE0UlpZV3ZrV1FoU19BVzVoUmN6cHRsb1hJaGx4RUV2VktHRzZ2S21ySXJiT1FodFgwR2pnTG9CRlZDXzNVUFpTRm1XSXNPSHJyeUo?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85WDQwODF5M3ppaGVDYlhuTC1aZk9tM3VSUk9oMnh6RlUxLUpFYXY4V21PYzdZNllkc1dndm5FYVBULTZOWGhGRk5nN1RKQXc3SmtKREZ1cDdJZGFwQUdfWWpNOVI?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "15:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "Dynatrace CTO Bernd Greifeneder, 4,968달러어치 주식 매도 보고",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wei10WTVkMDlaOXZ6LTdaZUs0RDNfdHozaXZlaE5sdmE3UGJPaXI4WmN0MGtVSko0UTJjOFNCQzRRWkZsODlfN2VVNUI5eEZkSGx0cGFaSUdUMWVHNXpRakRyTHVoMTJWLVpERU0xR1M0M25Vck9jcEFKZw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "15:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "[공시 Pick] 헝셩그룹, 올해 세 번째 주식병합 추진⋯8%대 급락",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13cTdxR1Z1WmZZQXM2TThuTXVTRWFjdV83UDR2NENqdUZZbC1wSXREQTZIcGpoOGUzQkhDb21WZTloSUhITmxWZGZjazBUb0V2aTdFZXRkZlBkVm1abEE?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "15:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "바이낸스, 13일 美 주식 거래 서비스 점검…6시간40분간 주문 중단",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00UFF4QUh3Y0FpckpHX2gwc1VPZ3lkOUpOWWFMUTNqYmNwMzBoTXJ0WDdvbWJFZFBoSW94SFh1eFdrYjJfT1JhS2luejZjb3p4?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "16:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "덱스터 김용화, 주식병합으로 보유주식 2,444,703주…지분율 19.24%",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTWp0R1NXV3BHRDhLVlFsRE5LU1ZUYlVsR2ctMzVSNXJVdTZqNGVVaDJ6TGM4LVNwejFDRU02ZHp5WVExamxHU3lwUS1KTGlLLXZSLUw2ZWZpTURhZ2JDM1ZaSzN2MlB1SjBubg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "16:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "'일본 시장 안착' 고민인 현대차… \"부진은 재진출 당시 전략 미스\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tUDZlMTYtTjdNZ09vNWE5UklkTWFPRHFtME04VTRpbmc3bTB5RDdlMzlUb2tLWERzYm4xYVFrcWpzVjlxUUU2endvZXNVOFE4aVBkeU05SkpFV1BTcnNuNnJDYXRpd3B4ZGw0UVB30gFzQVVfeXFMT2pRcFMwc3VJclhxTGJPQkZ5TXd6blByNFBvYVRRRVFZdUdlN0ozY1liRHFHRi1VNkY1N0FHTnBzR2RDUEJpOVFheTQ1TmpuT0NIM1BNcFp3amlMb0lsUTRGdlhYTmpjOWVOUUVPRDU3WEFHYw?oc=5",
+      "source": "한국일보",
+      "pub_time": "15:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[거래소 외국인] SK스퀘어·LS ELECTRIC 사고 SK하이닉스 대거 팔았다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53bFJOVUJ5a1pzZE5lZ0R0dVdFSXRaMGF6Y1Jzak1lVjFzc1JOYThRTnY0OWp6bWcxQnJDTVFEM0FTVmhhSEwzOGRqb2ZwS1dwekRISkgwekRfay1vN1pPY2poWEJUbHlITnlfU3laODYxd0XSAXdBVV95cUxPWWxEcU9XWGlPd0lpdEJRRXZZaEw4dXNpSzRSVl81R2YzYlJqRmJQNEx1bzNmLXQzMEQzdVNuSUpCQ1FfZUdEQ1FzaFF4akxvb1BidXZyOUtrcFgwSXNjc2FmVFhVMGZHeHNIOW5mYWFRdU12S19sQQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "16:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[거래소 기관] 삼성전자·SK하이닉스 팔고 현대모비스·삼성SDS 담았다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KWklXRDVscV9JYVpTQ3ZBOTBuTE1UMFd0Uy1nVE13TFVyZTJObmtmY3BGUEZRWGM2UWoxSTVkT1ZMZHVKTkc4eWxOUkY4SE9TOV9oZzE1ZjF6VDd1eUdEOURBUjQ1OFYxOTQxV2c3emNhTk3SAXdBVV95cUxQWF9PTUhuZXlTVFFRSFBOc0VpYmxjeGxvdkZ3MEhJSjltYXJWRXpaRG5TWW5hX0pTXy1nSTk4TXl2YURGRjN4NHlaQlctSS1nemdxMUdmMjlkMnlSZDJjN2NjaVQ3NHFXa3U2b1BBd1VXb2xBM3Nwbw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "15:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 주가 41,000원 하락 후 장마감",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLUjRYRjA2MWVhVnAzcGxZaXRnNEVKb1JFaGhIM2hhbW5pTlNOeTZUQ3Y3ai1sQlhUdU1sN0NSdzFQVVNFVnc3SURrV3J6cVpuMVRGbGQ3ZWloN3Fi?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "15:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "'FOMC 경계감'에 코스피 5260대로 워시 회견 주목…SK하이닉스 3%↓",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NT3hqZEhVNHAyMmFVeXVvN3k0Yjc4N0JlY0JiZ3BPbUJIRjZJSW1oeXBOOC11b200blJjVExzZGxMTHY4VE9FcGt0Y3BuVTI1UDJzUkQ3QjRwclh5d0xtWk1oNFRsYTVScU9NVQ?oc=5",
+      "source": "중소기업신문",
+      "pub_time": "15:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "로보택시 늘려야 하는데…테슬라 배터리 생산 수장 퇴사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93TXViMk91R3JSbHB2ZExwX1gzTHJ2T0N0anlVYndseXJfSzRjbFhucDAtZ25sbnFxV2xBRFJHb1daVjBOaHNObEVWelFOc3hSQ3FzeVJR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "16:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "태양광 꺾여도 ESS는 ‘역대 최대’…K배터리, 북미 공략 속도",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Cb3QzSjc5QVdPckNYUVM5TnhQSms1dGNKZmlEMWJMTWlvWmNjZVZoNFU1TG5RUkl2M2pvRFhRRTdvdW9hMXNMQmptMmdNVGNMMUJpaA?oc=5",
+      "source": "이투데이",
+      "pub_time": "15:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "정부, 사용후 배터리·에코디자인 등 신산업 육성 지원",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBX2RmTFBCLWJsMGxkYkNJZG1JUU5TcU5pR3VPclBzMktvbFhnbDBUeUEyRFlqSHc5Y0J3cHgwVHNMOTFYeFk2ZDM0U2hyWGdLeWpEUlp4b0pZaUlrZlB2X1NVbE5aN1ZiTzhPQm9VZjZzQQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "15:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "대전시, ‘배터리 커넥트 2026’ 개최…이차전지산업 성과 공유 및 기업 경쟁력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xazJZbDNKX1hXc1c4ZmxaTTZTU2N1akx3VEIzTUFpaHVfTVdMTnpwNEVreXBUclZYTzhFTGJwUS1WNTlubkxPVnhFbmZ2a3UwN0g1SHZB?oc=5",
+      "source": "뉴스21 통신",
+      "pub_time": "15:46",
+      "round_step": 1
+    }
+  ]
 }
