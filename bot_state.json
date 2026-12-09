@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -233,6 +233,86 @@
       "source": "한국경제",
       "pub_time": "05:02",
       "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[이재용 ‘빅딜’ 승부수]① 삼성전자, 美 데이터센터 냉각기업 ‘모덱서스’ 19조에 인수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GeWVoTEo4LUZkTVhMYkRPcVljVE1JSjhoMkdFQ2I0YWlQNGc0am9jMlNGUWt4T01hR1ZJLWU0LUMyMmFuM2FNblpYcU5zTkdTMVAzcF8zRUJ6dkdkNWhSWS1ObG5xWjBOdHY4UnVrSzM1V28?oc=5",
+      "source": "대한경제",
+      "pub_time": "05:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "日 래피더스, 최첨단 반도체 공정 가속 위해 엔비디아와 ‘가상 공장’ 구축",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDdNTmhLS1otM0hkSG1XQjdQeXFHdk1FWkVNYkc4UEZybGZyRjJ2Zm1Ta2hPTTVGSTV4emdDRVdOcVRKMFJlYmhIS21adTFUM3BzQnlFWWQxdEJpSW5XcE5oRnBtRjV3Zmt3TnlkV1BNVFU3V2lpcTkteHV1VnA5UUFB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "한화투자증권, 고교생 120여명 금융 멘토링…임직원이 진로 설계 지원",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51SjN2OXpXWWhMZjZrMU9Od2ZYSTR5Z0RPRkpHMkRueHBBM053ODJhNGJreVp2QVdhcHc3UEhJODFEbm44WERMQzRNMnpKSGhmVGhZWGN5czBhbTk2cnFjcVBUWDFIdzVJQmc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "05:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "'매파 본색' 케빈 워시 \"금리 두 번 올렸지만, 아직 긴축적이지 않아\" [Fed 워치]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52NjVCM3RnSHlCeUEzZG5STjdsckVuSE4wX1VuWk1SY2NpeXJWLVZsTzEyWlU3Ujl6Q29ScnVpX0ZydzgtVUVmVktzRFpKMVZ0RE4xd2tHWEdZZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "05:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "미국 연방준비제도, 기준금리 인상 단행...내년 2차례 인상 전망",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0dHpWQUtfc3c0WDIwTW03Q245OHpRRWw0RFh5MzhUZjU1ZDBmVTRhb3B1eUJPblpRdkdxMXNtY19qQ214Zy13TGQ5amlOTlVqZG5lemhwN2hHV2h3Ync?oc=5",
+      "source": "YTN",
+      "pub_time": "05:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "연준, 금리 올리고 내년 '두번 더' 시사…워시 \"인플레 악화 안돼\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mZnZ4TTdfaDhJajcxOTN3THNRUHpRWFdwOVhFNGUxLVVhT2tLcTZnTjIxUl9wTnhSTWRzb0JRUnZaTnlTSUJaT0h3U3pMSmpfX05IUVI4RHlFV2NLS011VlN1aHhfeGZHeWpsb1JLU3FKUQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "[종합2보] 미 연준, 내년 두 차례 추가 금리 인상 시사",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EQ2dHQmY0MVJSeVE0d0dhTU9qQXBRdVVkbktkUll4Y1FfNzMtUmNJZXdNbDdkWWNMYmwxcUs0bUViLW8wU2VRN1hBR2hQNHpfVURjSXdqWEFndjIy?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프 압박 소용없었다…美 연준, 기준금리 인상 재개 \"내년 최소 2회 추가 인상\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05YVdrZTZqOFdDU1V3MXc0cXZUUjlSYWx2MjVLV2pzOFhCN0RwT1VjdjZ0OFU5VGREVjRxclRoeVQzVF9Xak5iRzBHVThVOVpLb1N0NDVva3dPdzVCWWhuNW4zYW1VUzQ2SXQyMlI5bXdDVU1tWXZsd3NVWQ?oc=5",
+      "source": "프레시안",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "삼성SDI, 각형 배터리로 대한민국 기술대상 대통령상 수상..차별적 기술력은?",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWMGc3QjRWeF9lM3BRRkRXVTh0UDZ1bFlhS25fX1Roa2xubV9kY1pqREJPNlZsODg5LWFORzBETU9ZTXN0enRHWGU5MmFTMUZPMTk5UW9kWC1mSEpEVkktYkhzX0NKSmVMcTJIVC0zdjN2T0kteGc?oc=5",
+      "source": "데일리카",
+      "pub_time": "05:33",
+      "round_step": 3
     }
   ]
 }
