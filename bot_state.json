@@ -1,5 +1,150 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "AI",
+      "title": "[보도자료] 한성숙 국무총리 주재 AI 행정혁신 우수공직자 격려 오찬 간담회",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GWllOamd6SmVKOVotMFUzZVBNQWRQcmF0RHQzZjlWY3hqTFlYQVkwX09WN012UGczX1NSd1B5QlZaMW9RN3NjNzBQWmpSc2ZYb25ubW1va19YaHFQR2o2Qi13?oc=5",
+      "source": "서울Pn",
+      "pub_time": "19:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"자율주행부터 HBM까지\"…연세대, AI 반도체 인재 양성 속도 ↑",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51d2VvTmMzV2E5OFNrWmlqdnE3Y1c0MW9ESzctT0FFcWlQbExlOVVxUnplTGZWT25BMW1JT28wTjdRUFM5cm53aERFQkUzN0xHTGduUTJhNEpoNHFxYVNack9JbmpkdkJEcmfSAW9BVV95cUxOUlpLMGpPVEJpVndId3Q3RHpTRE1Ebm5VNXc1Vmt0eEZFaWJuWEptNklKSkU1M3pJdkpxbWtGNHk5ZmdFcnMwc1hpM25jdnIyU3NyV0JWWGluM2dWSjVYb25lS1N5M1lFbkJzanZET1U?oc=5",
+      "source": "머니투데이",
+      "pub_time": "19:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "美정부는 中 반도체 막고, 월가는 中 AI 키웠다...'AI 규제의 역설'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90cUlvV2F0X2Z6V0dqbUJYU05PT0tXcTl0YjJSRXFfaDJpcnB0dEhUeldNOHhHc1hqX0RnTktSd0NRdExEcWw3ejJHTWpiMXN4b2FSdWVIMTg1c0RCSWpPNUNoYUh1UGs2REhZ?oc=5",
+      "source": "재외동포신문",
+      "pub_time": "19:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "부산항만공사, 드론·AI 활용 발파석 측량기술 개발…정확도 90% 이상",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3OXl1SFYtNngzYkxEcE1rbUhqQmNDZV9lTTlnSFpxZU11UlFBejRrX0hzSFhlaXlWWHNWcEl1ZUFZNWNocFlrc1Z6eUxYeTI4RG1LcFBKUmcyUGVkSHVRdnphZ2RzaUR5d2J3?oc=5",
+      "source": "해사신문",
+      "pub_time": "19:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "'모두의 AI' 14일 베일 벗는다…SKT·KT·카카오 무료 AI 첫선",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dTdKYVFPUmRFUlFLYW5rYmI2aExNRUpHMXM0SjgyMzNJeUZONDMwemlLOHMxYlpSV1RJSTFzaXQxd3FhY2lVY0lPbWFvZjJoRG1HSWp5SUo2SFlk?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "19:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 대전환에 과감한 도전을 권한 최태원 회장",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pamVlZ2VaY1lLXzFzc1hZWDAzOUlxXzVpMTJQOWpmTW9KYUFMTUpUZkNKSU9BQU0tdkZsMGNJczItdE50Q1A4WTlJN0J0QXIwUEZYTkVZd3oyZw?oc=5",
+      "source": "경북매일",
+      "pub_time": "19:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "언론인 71.4% “AI 활용 언론 신뢰도에 회의적”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtaC1IdDdBd1lHM0pPanFTYUg2YXM4R3RQODROX0pvR3NpWU9Ub0ItOW5KdHZkU0xlMXFqa3huRVNIM2R3dGhucE5uN2dVUVF6U3BVNU4xUldfM3laZUtyR0RNUzlrYjVSTDZBMTRINW0?oc=5",
+      "source": "미디어오늘",
+      "pub_time": "19:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oWnAyajhMVmJsNUl6LVBZRWI1YVpGNzNzQlNCQmRTNGN5a0ZHSVhsRzhIQlVTMWFiY2pjWWRUVjA4ZXFqbmpraFV0YkFhd2VjLXc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "19:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "권석준 성균관대 부학장 “구조 전환기 맞은 한국 반도체… ‘메모리 파운드리’로 바꿔야”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84YUMxbkROc0g0bUdUZlo4SmFfTGl4SFNkWWQwRElBaUsyRFI0dFBkSTd2UE05Ym1JdGN0TEhaX2wwX3ZRMng0U29GTDNJZ1BMWGc?oc=5",
+      "source": "경인일보",
+      "pub_time": "19:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기 반도체 용수사업 2년 지연 우려…정부서 인허가 지원",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRzhQY2hmaEJKOUtWUEw1Wk5xS2I0bUh0ZFBCWkU4bzkzRkdGRVBjMmN4S3BleUZhazNDTnMxM1lPajktYVc2TG94UUNENDdLRktpcVlpUG1ncFMtNGdselBOb3NuMERURmJGQnpvcw?oc=5",
+      "source": "기호일보",
+      "pub_time": "19:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "KAI, 수퍼게이트·가온칩스와 ‘방산 AI 반도체 개발 MOU’ 체결",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PbmxfREVPQXRpbWdqd0xjVWdSUU1SbC03UElVM0RhTk5pRE5QaEtvVXNXTUFzUEZlRERiVGJyWkcxaFJZbW1XMzItay10cE5m?oc=5",
+      "source": "문화일보",
+      "pub_time": "19:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "은행.증권 시너지 극대화 이끌 정상혁… 신한證 조직 쇄신.변화 속도 내나",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9leFNncno2bGxvTmozQWJ6Q3MzNm8yXzYyeVRpazBBeVYyWlVsTHR2N1dpWGhodk1YdTE0MFpZUl9ucllzUzRDU1FiUGhKSXFLQ3RybDRBa05sOGhSQXZNTElkRDhORWFQZmdFcXlB?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "19:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "알박기 대가 100억 탈세…개발지역 '부동산 거래' 탈탈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pMGVGNHVkRlFTclh0ZmUxRWdtWGJXZkZIZ0VJR2gyYm9TMnhpNUdrSkhYSXBGMFIxZ3RVYVpLVldaQ01oUmFDX1NTRl8zT3FUUXZRWGk0LTRPSjVnbEo5dlR0cV93enhEc1JmNnR5Z1o?oc=5",
+      "source": "인천일보",
+      "pub_time": "19:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "[종목상담 주식민원처리반] CES 2027, 삼성 휴머노이드 공개 수혜 기대 '레인보우로보틱스'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85M08wWXFKZkdZVWs5aHIyM3lBYVhFdXNnM2tmUFctQmYwVkllMEFmZHRSRlJPTG04eUFRMjJaNkFNVHZ3dnNCOGtBaTlDbkdrWnY0bTVxbk5pVDBfaTNNaU5PdWM4WTZl0gFuQVVfeXFMTlFQc0N1Z1k0aFhxLXp6NDJNRUxaQkp6ZGI2WXVVdlhuS1d5Z3VDNTRZMFhPMUFUVWhvN1lHdk9Ta3NJUkFtMG1HdlItd3BodHJGUmVpZ2ZoS1ZkVUpHWDJlUndHTkY5Z0pBdW91Wnc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "19:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "‘오뚜기사위’ 김재우, 나흘간 12억 주식 매입",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kcjNHZ2VCWmpyU3lMai04TG5EVmJZd2hjX3hCMm1qOE02VzRjNFNuOVF4NWV4RzQxYWg2T2JGMnRYX0ZybDQzVGw4Tk9pcXFX?oc=5",
+      "source": "문화일보",
+      "pub_time": "19:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "주식투자자 1456만명인데, 학교·집안따라 격차...\"국가가 나서야\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVF5MWc4ZmJ1YzlqdHRLRm1FQkdGUHJWcUYyYXIzbl9mazh0THNQRkJmQXBmdlBZUDdvb1paRlMyMkpDRnhPVGVXS2puMkdXMTlZNUFhdnU0MUg0R1oxVTg2RXF6NEtGQzlzMEZDelFMR1NBam9YVDF4UVRBMHYwcQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "19:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "토요타 기록 넘어선 현대차 넥쏘…장재훈 \"고객 경험이 기술 자산\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BOHU2cnpwVVFvTHJzMUtDOW12X2IwTFNsN3MwRGRVZ0NQQko3WGp3LXJzQkh3cXBkNkVYdzdnQk9IbEJOaS0wd3BFYzNaUldNSVV1cHlrS2kxQkFXM0FDTlVn?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "19:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "최용철 소방청장, 판교 데이터센터 배터리 안전관리 실태 점검",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GRVVGblJyTzVFVEJJLWpja0tLQVRpNWlETndWbW5BS2xBOGdKYThELVkwcEI4ZU92M3VPVVp5U2Q2OUtHOEVHZEl5TFU4dDZXR1g3OGtGWHdFcVnSAWBBVV95cUxNZGF2a081TVRaUmF1aXJaZG9LYS0wc0ZHVXFXM0ZKOEpiSVgwdlZmdmJtcV81OFBfMVkwT2lRbXExeWdKNWhsQ1lEV3Yyby1iTTczZmxkaDdSX0xFSDdXU3M?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "19:17",
+      "round_step": 1
+    }
+  ]
 }
