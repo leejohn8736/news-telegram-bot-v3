@@ -1,5 +1,238 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "삼성전자",
+      "title": "KB證 \"삼성전자, 모덱서스 인수로 AI 인프라 주도권 확장… D램 공급난 심화\"",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclAwYS12dGRqWHpIOHZIbldvTWJPT1RNazE3MXlONmZueVVQOHJKYl9vY2NJMjZwcnY1RW5lUWNwMDBrekhjTlVVcXlnNjNHS3BUZ0RxT2dVWVh3MzVhYzZlRmlFRTl1N1JEY25oSVluY1d0a2Z3MnpncnhkcmxSZloydFhmV3F1?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeXdLSENLQnQxbF9uQ3pIbFBGSm1yNWFuLXAzTVB4aHdUTFpuMjlEeEYzWGRmcGw5cXpUVkFrdS1rZEtzTWN1THVLcmxhZXFNRkdQWFd6dG4zdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "트럼프, 금융·에너지 기업 CEO 소집…AI 해킹 대응 논의",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGaFRyOEFLMEFVbm5IWS1IY1pNeFJ3dHRyZ0tpQVZ6OU9VZDFZUVJEVERDbGpDQkJfMWczeGZhMGNBblZFbFNUek1PaTRGZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[배주호 칼럼] '딸깍'의 시대, AI를 막기보다 생각의 주도권을 가르쳐야 한다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UWGFGa083d2h6cXA1YTFGVENaQU1IYkt2T1p3R202VmFBcXB1elFxWDR3OHd0Y0JoYzYwbnVXRVNiaThzcHF2UnJIaGV2b2JDdDRJeldrSjVFZ3pJTkV0azRiMkRNaXhP?oc=5",
+      "source": "에듀프레스",
+      "pub_time": "07:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI MY 뉴스] 10일 중국증시 '연준 추가 금리 인상 부담 속 AI·반도체 선별 매수'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hMm1TUlExV3N4TjRsUUQwamxISFYtalpXSVZnUlI3OG0yRFVBSktkYU8wTGlfb2s4QXYyVnMxSkY2dzlBRGpNZjFfRFhRUlZhTnVxWGdSdm1ld3Y0?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "07:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독]메타, AI 에이전트 ‘뮤즈’ 韓 상륙...AI 비서 시장 쟁탈전 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55VmNhV090ZmdNd0Vla3d6cXAzSlVFTVJjZGs0ZnlTaWtKRTJrZjNvSnhvZ2dodTRfTDFNWHVaeHNDZVBrWkU5VjJ0LWxqZ0dJQUxYbU16T29tdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 투자매칭 ‘브이씨루트’ 운영사 밴처플랫폼, 중진공 ‘AX 스프린트Ⅱ’ 선정",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ldUdhSWVLUHdtV0dOUTNnN3BrOWJVR2hIWF9NRFAxc2x6YVNkQUlyMGk4TFdhQ2k2eXBXQmg2UjJPb0RqQmxJdllQS2cxR3M?oc=5",
+      "source": "와우테일",
+      "pub_time": "07:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[오늘의 글로벌마켓] 뉴욕증시, 매파 연준 속 반도체 강세...보합 마감",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93YWNpMU5RZVVnSWROMVFDeG9xVW1KSTlQd1VDcVVTSWI4Q2xicURZZWk3MXJqSnk5V0RHMjRhU3Q2eXZ0a0hoZlUxSVdYNHp5RGVQa0JaSHF6elRpQlRQWjE2WVVZcEhwWGh6LThNQnhDQQ?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "AI반도체 기판 승부…심텍 3000억 조달 3% 이자 비밀은",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jU0oxRmJXZHhhZjJ4MFk4R0FfZjlyUmI3TFI5dS1HMXpELU41aDNEZXc0UzVRVWJiN1M2ZkxQRmY3VVgwbmxhTHJJZ1FCZXM?oc=5",
+      "source": "딜사이트",
+      "pub_time": "07:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"사람 없어! 급하다, 급해\" 14억에 86억 더…\"반도체 공장 지을 용접·배관공 키웁시다\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mSTBzbTZDRE16MEdfd3pWY0ZUaE94Sl84c3VZZ0FQSkZrM2ljRjFxOW9PeXJYSTlMUjM0VDE5YVctNkNYRFFZY3pNd0lBazQ2bVlVWWp5a1Nyb2pfc3hBUg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체 보안 지침 개정…삼성·SK하이닉스 공급망 관리 '과제'",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMERocTJ0MnVHNG9ndHVpOVVVODhVZVVUeXI1S2VHdDdSdV9XVzk1WVZ1R0VQV2tyMXpXV0JROEV3eE1mY3NxUWExc1hxWjljMjNDbDdhVkp4LXc1bW1peFRUQ1U?oc=5",
+      "source": "뉴스1",
+      "pub_time": "07:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[오늘의 증시]'슈퍼 목요일' 밝았다…美 반도체 훈풍에 코스피 반등 기대",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBacU84RXJDNDV3VndDbWdRejE0d1dtY2tVSFJjV1g1UFVnRWUtMHc4S1VBU0JQTkUwYWtQQmpWbEZXVkNRSXJsc3lBQWtXMThVRHozMk1oRWtRdE1uTTBBQ9IBeEFVX3lxTE1BVjNRTmpZZFR3MzRXN2dUU2VwN2hsLVJGN3dDdGdVWGxNRzE5RnV2MlFTcXJyWlhGOWV6WWNGQ2tNQVI3dGI1TnZZSDN2dFZZcHBzOFdhc0lnVlJxY1piRFlGdFgwYmtlTGNfY2NaWkRiNFRfc3pFZQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[12.10. 한국증권] 정연숙 기자가 읽어주는 뉴스 속 알짜 정보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CLWZVbWJuQnh1SGlnWi0tMUFUbXcxcEtBLUs2WXQ1U3R1YkJJci1ZRHZlczBSRDAtWFVBRVBLSENVWFNsMnJ2dVNMZ1B4WWoweXZSU2M4bWVYU3hsZFhBSkM5LTZOUVI0ckk4?oc=5",
+      "source": "www.ksdaily.co.kr",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "국민 노후자금까지 손댔나⋯신한·KB·NH투자증권 등 6사 퇴직연금 담합 의혹",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ZDFzOEdtdjlPMmU3VnU0ZkJrdXBKTF9wc05EcmZMODVweWJ5RFVTSm96emtqU2NPMm5ZRHpnaEwzVkhTd0V5bEFOVDBUaFAtZzJCdTBuRVV6REx4VFRPa3J1OElqWU4zMmx1Tks4NA?oc=5",
+      "source": "엠투데이",
+      "pub_time": "07:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[아랍의 부호] ⑤ 모하메드 알라바르, 부르즈 칼리파 세운 두바이의 설계자 … 부동산 넘어 글로벌 투자 제국으로 성장",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTbzdNNUMtT0pNZ0lqWURpYVdYc1RGTGJYWEhMcGZVUmprUnlVODN5T1FsRWFXWXlHNlIxSVl0eGlELW9RbHlJZEZmMFM3eGEzd19XMW4wQ0ZxYmRKN0VkMjUyQmI1dnRRN0R1bFZGTQ?oc=5",
+      "source": "비즈니스리포트",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 인상도 시사",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55dTVtc0N5NTVqdHNiQXNfalRibm1feUk4d1JveWxBRWplR0lIZThKYV9WQ2hnLUt6SlpjRkVaZlhkaXhoMjRzcm9ueGlybUo4TlBzRWdZMVJFSzY0UVNHNU9KSlpiam5JOU5wWGs4cHNCV2JW?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "07:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "연준, 금리 올리고 내년 '두번 더' 시사…워시 \"인플레 악화 안돼\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KZlgtT3ExTkhQZzBSSHgtVy1lSUREdHhmU3pCR1lKQUNWVWZWSmpJU3I0QWgzdGN2MHlVazFITFM4VUwzckZwLWZUemxUb0x2QWtIa1Rscm8zbDJMeE14Y2NsMG4yMWZ0eHYxUEw4d1k?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "07:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "미 연준, 0.25%p 금리 인상...내년 두 차례 추가 인상 시사",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wbEF5ZFU3Y1RBeFFXcmp1Q044di1RS09ubzlHcDhVMlU5TFlmbjV0cXg3RFZ2dEFiUlZRZDNhVDVkZ0x4VUpVNGZjNVpHeXB4UlV1Tm9tbXZSSnp2VVBpXy1ucThQcGRyZ0dtN2VFNTlVQQ?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "07:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상 시사",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZjhjZjZ0WlFYMk8yUlJ5SVJGSDJjSEdJT3Q5U1FuUXFwbkpTR3RVNVlKWWNlWnlpcEFBeHhBdXpmN0dnWGRKMktlUVFJZUZRb0E1REVtNDNEeVlDNUNseThuS2QzTzg0SlZr?oc=5",
+      "source": "BBS뉴스",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "美 연준, 기준금리 0.25%p 인상…내년에도 추가 인상 시사",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoUGFneGgxMGdXSXpMV3BUR3VxR1BiQVlXdFRmUVVBUkRLb3lvajhBemhfTDRzcFIyWndydEtWMGFyaGZpVmdhTy1pX0RhSG11OGdEVm1VeWIzRE80Wnc4MEpVaHp0cHRH?oc=5",
+      "source": "한국NGO신문",
+      "pub_time": "07:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "美연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKbnhadXpMNHFOYW1pVWpSNDRYb25HYWFuWnZuZ0NENE8wbHprM014aWV4anNsUnBORFN3cllMODczdFQ5WHl6MWlmdDFFWXJxcTV0YTVBNENhM29HZi1EZHdreXRPVE55dmc?oc=5",
+      "source": "천지일보",
+      "pub_time": "07:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "美 연준, 기준금리 0.25%p 인상...내년에도 두 차례 추가 인상 예고",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWWFWQjZlaERscW5FOEtzc0dWUW1SeVlpa2hRbFJYYTBUeW9fc1V4dDFnR2VKaVlENlFGaWNHblp1cHZXczdNUzZwQ1dGMVJsWFJHNEJ0dHdZVjBxcUl6d29kUFlCXzg?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "07:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "미 금리 또 올리겠다...Fed 0.25%P 인상 후 추가 인상 시사",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcnNqdURLRlpvRjJ0LVBmTEVHYTc3aTFObjFxYi1XUkZPRkdWSDM1SjAxMGh4YWJSbUc5bXpPaVhfNEZwSm1lTVNjWXhjUkZzYjc1UHJtSHEwVm8zaGw4M25YUU9CX0hXdVNHWXB6Q1pVWTJxYXhj?oc=5",
+      "source": "www.thecommoditiesnews.com",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프, 금리 올린 Fed에 격분…\"美 경제 죽이려 한다\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03LUxaMWlSa1BGc18wNnZnZTZTVFdpM0ppMnJ4ZDRMcVA2MzBJRG5mRENWQmpxeFNxNGFBcC1CVUJ1eGJrbzFMLU1ZdW4wU3NidTFQRFZmbmQzQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "엔비디아, 젠슨황 연봉 1달러로 삭감…미확정 주식보상 포기",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ndE5ncHRtWlJJZEk1dTdpYXdCclBCSGtHS2dpdF9mUG5yY0t4ZEl0dHI0S3VFS0pwdWNWdkplVUtaQ3R5N1ZuaFgxZnVlMzJtc19QQ2RqbGVOVFnSAWBBVV95cUxNbkc3WV9kYWN5NkQ1MHZvcnZCcUNCNkpYUWU1VTRzMkh1OENmZjFsNDRpNHVaWmUxX0RXUFp4c1p1c2VQenhlOFg0UFdLbHBXY1l0cGtCckVhRzdaVG9IZF8?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "07:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "'불륜추문' 젠슨황 연봉 1달러…2천500억원 주식보상 포기(종합)",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZYlFYdzFBQlRIWllwaURfS2M2cVN6NUtUN0ZiTE9BaWxiTVpLV1lnVTJuSGdZdjRXako5dXotbU9TUTF5SWQxZGxLYjU4ZVpjZktjRmNzdGdlNWtuX0NXTFgxY1BITzRLbERSRi1EeVgtT3Jj?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "07:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "Sino Lion Ventures, Indaptus Therapeutics 주식 590만 달러어치 매각",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMMXhlMEhISVh4QWpGcmpyWU1vSWdiQ3RGaGE2YnF2OExWMy15M2Y5aFE4UlROQldKWFNmNFdUUGdqWTVWN0hDdngtQkthMnJHRnVKVWpFQXlaU2tuSjlzV3ZMVDVxZTk2djNMUzRuTGM2blU4TzRBYjhHVQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "CEO와 CFO의 개인 주식 매입 계획 속 Canaan, 자사주 매입 확대",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVBYbHQ1Y216TWFkRG5xTnFWaDBYdDdxY1UzaElfTW9aaHJnalpRVlR2ekZ4bkVlS2NBOGtBOTk0X0tuVzNlMjdBRjI3MjFuRzh3d1F5azFxbVFENWZkbTRvRUFFeXRkaEV2VC0zTUFSaVZZQ0JHa2R0NE1USy0zSXNObGUtVGFzMkc4dklhSGU?oc=5",
+      "source": "CoinMarketCap",
+      "pub_time": "07:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "엠플러스, 유럽서 방산용 배터리 장비 100억원 추가 수주",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS1dPZ3JmWnF4YXVQUHhtT0Z1T1l3Zy1fVGlPeFZHRkpZMEZlQ3UyQVVKSmU4QzQtVVVQX0NYTXI1SXNRMmZyY3dZdHhZUDliMU56TUlVUnRWdjVBZ1hWdHdhUTV6UQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "07:43",
+      "round_step": 1
+    }
+  ]
 }
