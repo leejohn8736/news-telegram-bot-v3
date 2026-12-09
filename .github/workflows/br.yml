@@ -1,0 +1,51 @@
+name: BR 브리핑 발송
+
+on:
+  workflow_dispatch:   
+
+permissions:
+  contents: write
+
+# NW와 같은 그룹: NW가 끝난 뒤 순서대로 실행됨
+concurrency:
+  group: news-bot-state
+  cancel-in-progress: false
+
+jobs:
+  br:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install google-genai
+
+      - name: Run BR (브리핑 발송)
+        env:
+          MODE: BR
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python main.py
+
+      - name: Commit state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in sent_links.txt bot_state.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "변경 사항 없음"
+          else
+            git commit -m "update sent_links and bot_state [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
