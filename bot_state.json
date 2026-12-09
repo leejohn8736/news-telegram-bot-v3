@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -337,6 +337,78 @@
       "source": "IDNFinancials",
       "pub_time": "20:40",
       "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "中 팹리스 엠로직 \"삼성전자 TV용 SoC 공급망 진입…4분기 양산 개시\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RNWlhRmpJUHlLN3ZGR1lVT09ub1lVWlI5RUo5Y0ZUUXdCOE95M0pWcTFZaFZsWVFHUEtQTGh3Sk1oNW1RRy1iUFdteWVmZjFHX21kZ2tveWVGQ29XMHhoNQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "농촌진흥청, ‘2026년 AI 이삭이·애즈티스 활용 경진대회’ 개최",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XLTd1QzVVSDl2bDNXbWs5N2kyaU9wcFdQX1dSOW9ucFBnQ3ppSElsQUcwbG8tS3BVaGlNYkNfMEV5d0FBR1lnZFRsaVUxdFhyZnF4X2loTVZ3akNGMDkzcU5EY0QxM1J0Zzk5OQ?oc=5",
+      "source": "푸드아이콘",
+      "pub_time": "21:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "美,반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zOXZuODhZQm4yYV84SFFXSk5DcUtlenA2aG5Bc2tLNkVsbk5KaE00SUlBdGs1YWl3QnMyajFQRklVdlRjZGZnU0dGM1VzR0pVQ09qU2xLUElnUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "21:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "영등포 쪽방촌 찾은 李대통령 “부동산 정책 제1목표, 국민 주거 안정”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qdU9NYUlXbFNsdHFxXy1SdVEtV25DUEVBeG5HcjA3dm1TNEVnTkhnMmpfOVB4dHhOWkVRSnFGV1hXNDhRSGhKcWFxS1dYaVE4UVJWbk0tY0dOekk?oc=5",
+      "source": "경기일보",
+      "pub_time": "21:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSXNsS2V6YjIwQkloemtrSWU3aTFsVGxENDhyRmF4OVdpZGFwOC1YSnJUTVRna1ZYWDhHeWd4Vng4Qnl2b05ldFJvSVgxczJSNzJ1WXpVVnNUVUXSAWBBVV95cUxOc09TU2d5Y0prQ2hrR3pZenpKYkYtOFFNbUpQRTZadWZWWVV6Y0ZsTVg5bGFCZGpzbFZsWTRpXzlPTW05TEV1NzVaUGt2WGotalFETFBLRUl0MVIydXNLZlY?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "캐나다·미국 금리 결정을 앞두고 TSX 선물 하락",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZT3V6SnVCWDdYOENMUGpMNXJpdzdYLTV2MkI2THBCV2tsX21hdDhzdVpsTTdGbjE5M0RHOHA0V0hTeHNTbzhoTkZnWDQ5a0J1RnRMU3hHb3JMOFJkS3JIT3ZENmpOMjBxVGtXTkFFU28?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "Cypherpunk Technologies, 10대 1 주식병합 결정",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91ZzZXd1c3aUlaclROQ2FzSXlmOXFpeDUtR1VRUXhIMzFTc25SRGVpckQ1dld5cEhiY25aZ0kzcXdLSHBLcmZZT3Y3a0VwYnZjSmIwSDZRb2dQVjNHdWZKWjRUelBiRWZzc252OFdHZ18?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZbUNSSHpFeXF6SWFGUEZWRDFZZjByb2tnZGN6Nmg3WXAzU0t5eG02TXdkem9xYXQ0OXBBdkg3RVpuaDhVZjIzUkRHVXdBQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "AI·배터리 규제 완화…정부, 16.4조 기업 투자 길 연다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5b19CZE12YVJWN3dTUzYtZUJSR2hUX2ZmMWx4TkhNTkNnUHpZbXAtNVdNc2RUVDMxRUdjVkVXQ0drQ1JzYmpRVFFiYk9Mb2pnU0xhUzJwM3kwbmJTVEo3OU1paEVOWEU?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "21:15",
+      "round_step": 4
     }
   ]
 }
