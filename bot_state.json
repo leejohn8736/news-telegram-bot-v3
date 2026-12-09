@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -81,6 +81,158 @@
       "source": "조선일보",
       "pub_time": "04:34",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독] 네이버, ‘AI 슬롭’ 검색 노출 줄이는 시스템 개발",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUW0xZmpBSzZFMWo5bXNlOTM2ZWVtYTUxMEdpa1QzcEhXSXo3X2lZRGc1LUw2cnRLTW0zeWRGa2JxU2xqSVdLbTRpd0tEMDRVUHRMRVExeVk0cDJrT3UwcFFvakdTX2pDVUo5ZlNuZ3FfRDJUV1hOOUZReVpiV2RYaUVMUQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "05:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "구글도 AI 비서 서비스…’제미나이 에이전트’ 전세계 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UeFduUFJ2eVA5SlZYOFNPZk5weTNiYlVtNTd1VzJuNzNmUW9RUlRTWU0wbHAzMzZ6aFc5U2xCRXA2ZWFyUXNoRE5KaGRMbUM2dXV4aUZKUlROU3J6UWhXLXFCMXhSX2M?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "제미나이, 0.39초 만에 대답 ‘뚝딱’ … AI 안경 쓰면 해외여행도 ‘돈 워리~’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2RPb0ZKaU8xbkJMcGJSMEtKaXFZb3ZTQUxnUXB3eU42ekpqMUIySkZpR2RraDYtSzN4SXlYbjVVRXBmdmN3MzJJaXNpU1dXV0E?oc=5",
+      "source": "매일경제",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IOXcydXRoWjhfMm1mQTJhZklEZ3RyZWE2SU5BYUJ0STNyX0FSTklUYjZ6MmtaWE13S2lNT0FLWHNQaEtsOEpnZXlsYWsxalVpZkVkN2hsM2drcUYtNHlSSy1xNXh6WHBNekotNXFWcVoxSEU?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWZUI2Y1JLcG5JU3FubHNmcnZJWjNtcnI4S0FoNHBTTWpRUWVRTjFwbUg3MDdrUTFiYnJWV1dFVnRjZDJpSUNIQktNdURkNlJ1dm5PNXd2TjNGUnMxa2VrTHVOTFZ6eGNZWkswVjZQRzVCTms?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 덕에 꿈꾸던 어른이 된다면 [뉴스룸에서]",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTmRMTUE3RTNieE82VmIxQS11cU15ckNPRi00ai1wTzZibnRfMGtjd3dzOF84NDEyNkZzc1JCWmhSeFB3SUVhMVVZZ3IxeG5uMjBTQ01Mam1RNzlMTFdBeV9neHhSdw?oc=5",
+      "source": "한겨레",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sOC1SeVFOYm8wVmJXTU1fRnRlVWxmendFdGVubmZObzUyN2I5U2JROVZSemV6Q0tZVWtCVkdSVmE0TEtiX1VnMmpRYm5GdEF6YVhBQ2g3Q1dhZ0dOdmtpUXJQQ1M3Vk9JdDZlc0dlVFpVSjQ?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "車 넘어 반도체·로봇까지…경계 허문 BYD, 토요타도 핵심부품 사간다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jcW1ycEZ0XzB2T0gtZXRKTWZsRVh0eGxRQURLd01iekFwc3JDQ3hTMHVJUjRqckNrVGFrVG00OFZWNEpiVFFKSlkxQTFaM0FkSVpCZmxZcERuNDI2SFo5WWJVUXRzRDNXdFJJdWUyLVBYaVE?oc=5",
+      "source": "마켓인",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "미국 국무장관 \"반도체 밀반출, 완전·철저 조사할 사안\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TX010VmRzSGZRQlhMVEhMNGNrMWNwcXlHOW91N2dQbl9tRlNqYW95bjU1NUs5ZklhRExmTGpYWlhlbW1GMHN3NE9LbFVtR2c0QXF0SXQtVVJlUWx0ZXd5OTVkeU5hQVk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "저온서 전기저항 500만 배 반도체 박막…구조 전이율 98%",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOXVTZkp5MGdGUUpoLW1od2toVHpqQndxOHJnOVV3Ry05RXVtTWN2eEV6WXM4ZGRhbUpneU9yWXctbVo1SU9kR0ZxbFBqX3ppR3gtNW41WUVnZ3FuSDNPVEh0U2U4a2Y5bUJVSXhIWnl0ZllRaTNybXhwYjJPVmU5dUhn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "서울 부동산, 올해 30대는 더 사고 60대 이상은 더 팔았다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KVkVoaWxnVzRvQ2xIbFMyNE1KTkhpSlU3ajkzOU5keG5MZ0JmSlBRNnJnbHFtWERxYWt1MW41a1hKWkdzcXVaamF4NThNUGVGcUd0a2QyN01vSGtRazljRDhmRk4wZzItaUVEWm5xSGJ6c3M?oc=5",
+      "source": "마켓인",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "서울 부동산, 올해 30대는 더 사고 60대 이상은 더 팔았다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUl0MEFsVGhGR1VlTjBOaWVUcmR1YUlaV0c5RFhVQXBsOGphMGFyUXNCdEtaeE5WenZPTnViTjFZRVdCUnRGVmJXRHpqNEN4cUI0aU9wY0hZaTQ4UXAxLXdzNzAwVXh1RDVyOXBib0ZXVmhxcThuOFhGNTl4MEVZTw?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "미 연준, 금리 0.25%p 인상…추가 인상도 시사",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Xb185WEhaOG50TnhhejctSDNxeGxNM2RTUHkxdjhmZVVkM1JtaURGbHBVSUx6bVQ2dEN4VWplbDN1SWVDdERrVDA4TjFwalJXVVpJODltcFdkMmstbGRiRHYyT2tva3c?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[월가 레이더] 美 연준 금리 4.25%로 인상…내년 두 차례 추가 긴축 예고",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwWjJxZDQ4QklFbjRaeWZITEgwZ3lqT2JNak1XQThTMUJ2ZmJJeWxPdmEwTEFIWnRKZ3lvYU1UNDlZc3JNSTJKN2VSejhzLXktelVha0xhNEpIaXZZbjdn?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41OVBQNHNUbWthX1NBOENRdXFpZXFqU2R2d1lRNE5WNmpfXzlmcmhaV1E3T3lzUTZiSjBqWmpLaEQzOU16anRwMWNoVDhnTWtyeDV1bnpsd3VJdXNPSzFsazJ3dWRmYTdmd202cGJPbw?oc=5",
+      "source": "한겨레",
+      "pub_time": "05:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美 국채 10년물 금리 5% 하회…연준 추가 긴축에 인플레 우려 완화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TXVYVGhLdHo3WjREY05SYzc1SFF5dUpUaWRLNVRyNnFCX0w2QXMzLU9sQjdPTnd2Tm04TkFUNUpvWGdEYWNoZXhQNlM2dG1OYm9zamJPeW5ISkxzcTlCSllHSWF0UTg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "워시 \"트럼프 금리인하 메일, 연준 누구도 심각하게 안받아들여\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJUHFhVlhqQjNualhSWFVJeDhCTnZwcmhwTjJIT0xncE9KY2tYcmRycUk0Qm15Y0RZWEtaZEs5cnh1XzlDZU8tZzkzWFFVM1pLaS16bGdPQlJBZ03SAWBBVV95cUxOTS14VkV6eVFpeHlMNEo0U3NyRDZmMVhEMTlVOE5uU1NhODY0YVdLd21ZSG9fck1KZEF4S3d0LXRXajJJamJoellaMlFsbzIwNXZPMklOUTZOeW84N2RiNlE?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "[속보] 케빈 워시, 주가 하락에 \"주식 시장 자체에 특별히 집중하지 않는다\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VS21uRnpSbElSd1FJOHJXeEFQZl9XcU0wSmR4OUxSazB2T0NWMldJY2s3dWh1QWh5WUVPY3NWU3JsTU1oX3FDR2tJa1lJVl9XVzhHVGVLSkR3Zw?oc=5",
+      "source": "한국경제",
+      "pub_time": "05:02",
+      "round_step": 2
     }
   ]
 }
