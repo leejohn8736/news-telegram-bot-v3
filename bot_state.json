@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "주식",
@@ -137,6 +137,118 @@
       "source": "한국경제",
       "pub_time": "04:50",
       "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "“‘정밀기술 스위스’-‘디지털 강국 한국’, 바이오 혁신 최적 파트너” [건강한겨레]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lX0NHcTk3enVzd0dEUTl0M1NEU25fX1FIWUtrN2U4M2kzVE1HOFg4ZEtDOUtlQ21QQldDbUVrRUo1V2lJRVB6enBkbWlBSFg1S0MwTWw3NVJHVmR0VkVyODZCRF93Q1hq?oc=5",
+      "source": "한겨레",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[기자수첩] 통합 대한항공 시대…'보이는 손'의 다음 과제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZTNaUmlTeDlRaWljdUZmVk5RNWE5cW4xUThFSlJfS0NqazFTSFB2VUM3eXI5WEpCcUJqRkZ4dkZzUUhpWUg0UU5OSGVTRVVUX0NMQTNXaXBEM2tBUldVNHBOc1ZTQWR5U21neU9CeHQ?oc=5",
+      "source": "신아일보",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVhic1c4U2dxTGhkUXVZc3FHVlFnWnM3eHZjWE1XVVRiWFBieHRtLUVwMEJ6d3ZwWHJ5OFZyWjNfamFvVUFYWXN6Q1F3S3E5WlpzRmpfNG5JQlFyVmJBLVpaZ3Nnc0laTUp4blZxZFBGVmlMQzZNTkpGVDhZbVVYSHJQZnZCNmF1TlVmSENKWQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"빼돌려져서 유감\"…엔비디아, 칩 밀수 막으려 '소유권' 쥔다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3Y1pYMFAwQUhEYXFPSVVuT0VQQW01MEhDcFJtVU9sSWw2Y1pyeWl0aGJaMWdyUEtlZGRpenlidENycmNkYnkwVEdfNXp3a3UtNlg2bWhHSzF1ZnVRZXZwellPdW9hMTNYYTVLNGYwZ2otaE0?oc=5",
+      "source": "마켓인",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[핌in현장] \"내년 K콘텐츠 산업 핵심 AI…인간의 선택·관점이 더 중요해질 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52S0lZZ3BxYlhYWWZON3l6YjZZTjJrdkhJdHZKNXZXcDZoaUIxQ0Q3YlJtWllQSDJvMXJfYUVmaVlFTVhwdUxIMklXcFY0NTd4em9oMTR3bWNDYlBr?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "이 대통령, G20 참석·페루 공식 방문…핵심광물·방산 협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5weTIwdGRuSGZjRk0tUkl4Y0drUnMyUzdpUVBiUHVxR1hSb29xbl9YUTl2dzdPZG9lcjJxNUhfdmFwUWRxZW1JQ3BKVTEyaXZ4MlRqZk9ZOHhBTVRVMUlCZHZBXzRxRmZ0a1BkcA?oc=5",
+      "source": "정책브리핑",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "젠슨 황, AI 칩 중국 유입 논란에 사과…하원서 보안 강화 약속",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UZGVTMVRKSFVYb0RsUzRwSnEySVNHZGFvZkdKYUFWeXhhdUEtU3J1bktVVlNETEZtMzJJRlBVSjlNS29UVFU3b3hVT04wQV85?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "72년생 수장 맞은 KB그룹…CIB·증권에 인사 태풍 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSHdQdVNabk5xRk9wRGxESFczSEdQMGtMVm5ra0xiX09oam90Q2lidWhlRVRtMm9HTktESGtLYmNnZllISEE2dG1EQ2tBeXdLN1lYVGFhR0N1QmkwU214X1ZJbmpLdkVMY2paWWVJbThwNG9admprakFUY3FOT1VRMUhoclBoT3VTSTZlVmRKRQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "정부, LG엔솔·CNS·전자 해킹사고 민관 합동조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FVUpXU1F1QzZNLU1KY1c0ZGJkR01DVF9sSVZWT0RFbXFkMmVFZkw4NVM0X3NrS2cxM1lZdWZkcHF4d0dMVll6Ym85VWRPdW5UY1BWVDVWalNQYXdvT05DQ21PbTZtR2_SAWxBVV95cUxPSGM2aFRzVWMyRkU0ekExMW1yNHBaOHVaRUJSWHdFMERqNDVjVTZmV0FwVnpITTRxM3pGMVhxTGk4dVd0bzNUY1pTZXlsT0prTlhZVzN1NWVEUDlYeTYzV0hVbUUxam9QZDhmR0k?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "장모가 준 돌반지 팔아 '현질'…\"금값 올라 잘한 것, 아들 게임 40만원 결제\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xcFE3N0pTUE1JNjZNNGc2VGxRUloyQ2FveE03NWVHOVpJaEJrWWoxM2tQaUk4bUR3aG5Tb1lIay13S2JPLTRVeUp1elFiNXphQi1XSHhDZVpFZzVUdUxmZ0JB?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "갤럭시 Z 폴드9, 더 얇아지는데 배터리는 100~250mAh 커진다…통념 뒤집는 유출",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrcENLcXRjTi1JY1dVYkh4eHRESGNCaG1mLWlScXlqMnp4TmhKS21WOV95MDFHQjNKLTNHMHBqRHlpa05KOUNtVHI5cGozNWN0RlQzRnJ3?oc=5",
+      "source": "위키트리",
+      "pub_time": "05:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "2026.12.11.(금) Signal Digest",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzNJaC1ueUQxRjJNVFJKTllheDB0TnRhQmh1ZTY0dEtCM21Oa2t3N0NZUnZnZlJGQzg3bXJFdVN4Vk1SMGM4b2RlTEVGYzAzNXBlajlNV0pmdGl4X04zREpVekFVa3cyak9DMmZPdUNZM19HOVRIcTQweTNCMlhONUVB?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrX0lPUVdCWEFodU56Qm9Ga2dnbFFIRVNQZUpYWlo4VTF4LS1OREdxc1p2UDB1S09UdGR3R1FWVnJVdlhkVU9yRnpwNUNaYjhkdnkxcVFSbjFRek1ZUmFvZ05GSUltaml5d1E?oc=5",
+      "source": "AI타임스",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "한 열성 팬이 공포 게임에서 NVIDIA DLSS 5를 시연했습니다. Dead Space 2",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS20yZW5DWWxvQVpSeThFU2tBR0RFSWU2aGZDbXJ3TzBNeWljYXZnamdpUTJocm11MDR6bFZjWXRlT3YwZDhPQUxQcDVqVVpqc0ZGSTZpXy0tWjdLaVk2N0lxNFo3eF8ySWdNNUx4UUR1SkZpSmpTeU1JQVJaT3FJOUk3OHZyNEVfdC1GV05ObTRvM1ExRDU4c2xkRmtyTmVjYlRuaERrUUM?oc=5",
+      "source": "GameGPU",
+      "pub_time": "05:01",
+      "round_step": 2
     }
   ]
 }
