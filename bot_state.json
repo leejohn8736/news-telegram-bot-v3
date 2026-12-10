@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -385,6 +385,150 @@
       "source": "천지일보",
       "pub_time": "22:35",
       "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "김정관 장관 \"용납할 수 없는 일\"…배터리협회, 14억원대 비위 의혹 적발(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12U1BuNy03TXZLZnpPN1pLWUI3VFltNlJDaURfemk5NExsTmxwMVk5RE5PMVR3TDJGUkoxeHZZQ2hZd1VWc25Jb2kxSko2NjVrLXQ2MGo2Z0xWM2xndUVaOA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "23:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "김선희 경기도의원 “교육청 조직개편, 남북부 여건 반영하고 인사 투명성 확보해야”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xX0R0bmFaYS1IM0xaWGNRLUd2QW9TMnlfYjc5a2NqUWhEM2VzQXF4dUVJcXpoWGw1QnlmcS01Qm5CaEhvX2hjYk9xT2hORnZFWnJRbHJrdVpwU2c?oc=5",
+      "source": "경기일보",
+      "pub_time": "23:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "[카카오모빌리티 지배력 재편] 카카오의 셈법…연결 대신 지분법",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Namw4Z0pWVlRlalZMNjJ0VnVzLUItSnJ4ZlZPMEdkWldCd3RDbnY3alFNLW5mczZLSk9Cby1MRXJ0N3pTZmRScFpzODdEaEdQOGdCbDNVRklUc0NiVVRlcXpfdWk2ZUNB0gFsQVVfeXFMTk9yT1llcE0zM2dMUjNVVlluV2t6QW1WYThTYWprLTMxMUFkT21MNUhQRUpneDI4WGt0UU5MUkRnUmlIQ0dqLTBDLXZWNTh4cmc5YUQ0OW1Tc01RcGl1ZzVfX2pzaDJmLUtselFi?oc=5",
+      "source": "블로터",
+      "pub_time": "23:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "삼성·구글 합작 ‘AI 안경’ 출시 첫날 장사진",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wN29laUdoRnY2WFZXemVsNkZ3dDZaWlNhSTFkbjF5UjVfdlh6Z1luNUJZTzVSY1ZVdG53aHM4VThhUTRCdDEzNmp5RVpuUEdWOTl1VkkzU3FEQjFqandjNWV1b2pOajZpZVZ2bjdFOGZmdFIzRXBZaWFOcw?oc=5",
+      "source": "서울신문",
+      "pub_time": "23:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[미국 특징주] 中 암시장 엔비디아 칩 가격 30% 폭등...美 수출 규제 역풍",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40cUNRV2hWS1RPbGRrUmdOdHd0ZVhYUjNwdkVnUHRaRExkOUxNMzhrUDVYUWpwY1BQWkd3Qm1sQ3BvT0hLV1VJWEZNLV9NMm5hVXdhSllZdUdhcnhR?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "23:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[분석] 미국은 HBM·말레이시아는 범용 메모리…SK하이닉스 공급망 재편",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jNmp3WE8tM0lOWkd0MTcxSmR1YjZUU1ZxbjNpU1BSRG5BYXFtSjBBQkdyRjRsR2tBdXZPeXlCckdmX3E4dkJZNTB1QWFtZFBXQzkxcG5Dem9vNXYxYkI1dEwyQjdBT0RaUUFlZ1YxY1VmRXZk?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "23:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원, 체코 두코바니 원전 협력 확대 … 시공사 선정 절차 착수",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWjVRaEdqSGpwelRrY3hiRGpqT2pvVzJFcFdPMzlUVmozTW10Wm1ZNGNBS2pDLXEtNS1mX01QMFJJRGtTaTY3c21JTEJfYWJCMEl4dnd2eGFiZllpQV91Vk9XZWozUVJCQm5CZw?oc=5",
+      "source": "워크투데이",
+      "pub_time": "23:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 물가 3.7% 상승…기름값 내려도 고물가, 추가 금리 인상에 무게",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFdFBCRm9PdlB4SnJjVUhneWliZW5ocE92YmUxOHEyc3F6a2Y1Ni0tTE5KVWQ0MTl1MTg4SktJOUZ4OURHWGhNRmsyRkFuNGJQQVJzdE9n?oc=5",
+      "source": "중앙일보",
+      "pub_time": "23:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "‘새 단장’ 금나래아트홀 “2027년 상반기 정기대관 접수합니다~”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsWjh3ampWZW5iTlhtUWsxa3lwY19WWk45ZFlWaGg4UDRmbkRBUWowTWV3Z1lodnd6NTlnY2FmOWx5MnUwZU80RFVTRHdvYlRXS1JJazdmdUV0eGhhczlwcEYxZEh1c29XQjJ6OUdB?oc=5",
+      "source": "G밸리타임스",
+      "pub_time": "23:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "여수산단 석유화학 사업 재편안 본격화…롯데·한화·DL·여천NCC 통합법인 설립",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmUWdQel9feDNRTU9TeDd2UHJUbDFIaDBDb20yYXp4b0tzTy1nSGZqa1pmZjcwdFJNMGstOW54VW0tcTM4MTVTMEtnQ3Zvak91UjFQQ0RUbDA1RHR2SnJOdklRZTU3YlhjaUljdXRIZllQamcwejZvUG51RQ?oc=5",
+      "source": "서울신문",
+      "pub_time": "23:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "캠코, 온비드 부동산 정보서비스 확대…5년치 실거래가 한눈에",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02Ym5ZaTlRZzRFYU9yc1N4Vjh1NGl2aDN0SlpHVTAwOEhVZlFCLTIwY0Q5Ylh1a2VQMXo2Z012RUxkUDh0cG5lRU9vaVZvV0ZBUjgxVlhfY0twdnBoNkdhdFdVVTlPRG93YkE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "23:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 가치지표 저점권인데 17% 더 빠졌다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XSTluN08tVUhqR1owSWdyZzBVYU5DMjQya3NHcy1aZEw1Unh0bWtVd2lIZ0dZVVpvblR4aDIzNmZUYWRROWh1Wm9R?oc=5",
+      "source": "코인리더스",
+      "pub_time": "23:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "해군사관학교, 첨단기술 시대 미래 해양안보 전략 모색",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0xIdzZMU3A3VGMyc1lkVG9VOUtUZFBpMV91bkcwRThXRW8za2YySnY0eUstZXNFOThDSFBDV3NRUjBwVU5iVHBKZ1NzU3pjZkl3ag?oc=5",
+      "source": "시사의창",
+      "pub_time": "23:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "중국 주하이 여행 명소 헝친 창룽 오션킹덤, 해양 테마파크로 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYZnU5cmJIWlE0WF9wX2p2dWNqZXltYW43NU1VRlgwekJzYzJFcEN1cU1xRFRYcS1HU0hjY0hvZWNSTlcxRlJGVWo1bUl5Vjd6ekFaQ3VGZ0l3dDQzNnVIdWJBd2Fadw?oc=5",
+      "source": "파이트타임즈",
+      "pub_time": "23:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "영천시, 경북 에너지 평가 최우수…4천만 원 사업비 확보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82Ympic3ZjSTlNcWZWelN2dFBoRUNjSHJzYjk5YThoNERmc2FLMmtydzc0cnNMai1HMV9hVzI4Qlh2T0FzQ1BaRTk2TXRfWlZvRFRyek9sd0lBanVzTlJBcURLRFk?oc=5",
+      "source": "경북TV",
+      "pub_time": "23:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 열풍에도 싸늘한 美 여론…52% \"인류에 해롭다\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XSGt4UVFoSS1kLXRwcHhVMF81QUJKajhPVHZxeHVsdktJNHhQNXR0NTZHYzRDQW83RzhWc3dHQnZ1TWUyd0xCam9rWnN5WVFZdFdSZnRB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "23:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 기지 짓는다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xRnFuaEpnczJucVZPZHd4TGppbk93Y3JBSUZ4MEZUVjRVTEgzZV9rbjdhMnZPbjVvWEt0bkF4Q05JelZqV1FXODZFTXU5WEFiaVFOLXdudDFuNmd2eUpIekhKSTk?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "23:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "가스공사, ‘2026 공공기관 재난관리평가’ 에너지 분야 최우수...대통령상 영예",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRkNuZkJPNWZGaEZWanRtaDJBRDh1NUhWRWJCa2J1ay0wTkZ3RGJybEJOUDhLNkhVSml1ckFMMjVRSTBDbDhyVmdudkRRNnlkRDVNelNmSkZ1eWIwQUotTnZsakQ1NU0?oc=5",
+      "source": "산경e뉴스",
+      "pub_time": "23:17",
+      "round_step": 3
     }
   ]
 }
