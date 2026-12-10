@@ -1,5 +1,150 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "삼성전자",
+      "title": "브로드컴 실적·마이크론 테크놀로지 급등에 삼성전자·SK하이닉스 강세",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ReGlpTzRBNVM0ZDMxekN6WGhDWGNvV2RZeGE2UUlKWm5OczdrYXpSdmt4T1czb3BRMXFLdWNGZThWMHl0ckxKYm9CcmU3YWsxNE5GY2cwYWpPZ2k2dFJ5S0gxcDZpRW94VlNqRzRZUi0?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "13:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "서학 초고수들, 반도체 지수 양방향 베팅…SK하닉 ADR 담고 MS 매도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UU0F2YzVzQnJLS0ozODBwcmxFeVk1VGRxN3o5WVN0ZUNocWJhNEdPN0VCTmNRcjZTTTFVVFYxWjlaTlNxc0o5dHZkN2tOQTJ5YUUxTlNZcW1GQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "13:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "정부, 반도체·전기차 등 국내생산세액공제 기준 내달 발표",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jMDg4eWpOU055LUw2Y0tYOVdEUzF0WDFhQzZYUzhLMEZpN2tKNWtqaUNYd2FWLUtkMmV4U05mUU15MWZlSHZIU2xkWWVKdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "13:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "에이직랜드, 디노티시아와 1650만달러 AI 반도체 개발 계약",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HdFpxc3Y2WWt2dU9wZkVqWlR3NVBlM0VxdnFBd2J0Sm5PM1h3d1lUTGZPTE1pWDRpYVlIWDRpZUFHTVBnNFpndTFsOWhxMHRaUDQ0ejZaVUtrdXFPc2YyU3RLN3RpUQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "13:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[특징주] 브로드컴 호실적에 반도체 기판株 '강세'…LG이노텍 7%↑",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wcTUzbHd4d0JpME9tZnlBMFJ5eFVlWVAxMElCcTNwSUdESlpHMzNSWkczdHhydWNoaFV5MXFqUmF3TFVuSXA4QlhUX3RYcUsxRWo4R2tLVGUxQWF1LXB0UE9lVWZHX1ZMb1E4X2NjMNIBc0FVX3lxTE1HVmJnaTREb19GTG5ZWjRyanhLSzRMWEFPUFluMnQ4V3o3R2RBalI2QmtnN2dNNnVhVHRHQUdXREpiSjFRLUtRSWlTSE01QjdzbE9nRmZ5VG9WR0FteWg3QnotVUlJQ3pkanVhUnRscnN0bkk?oc=5",
+      "source": "뉴스웍스",
+      "pub_time": "13:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "제이케이시냅스 “반도체용 특수 세정 소재 양산 체제 구축 완료”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01ZVE2XzVrTFQxVEo3UllNaC1neVM3NlVQQ0t1ckk1RUcwVXd6VndTR01OcThFVTNiaE9hVWp2WXVzRzJqWmphOEE4ZzdQSjZhQUQ1ZUdPOEFucmlKNC1ZQTlmVUM?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "13:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "업황 부침 속 원매자 찾은 SK인천석화…몸값 떠받치는 '부동산 가치'",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNmJOdHVmRjB3TEJHNWE1dWhpbEVFU3VMVHFabGVhbnFDLWpqT29UTXV2VnhrNFBMSjRNUkpxa0tQbVlYaWExSkEzLWQtbDNhdUN0Ujl0N2xkYzh5THAwRVNsOTM3RG9nNTQ0NFk1Y0NVQUxNQUM1WXNXYU9Kck1iUWtrOA?oc=5",
+      "source": "인베스트조선",
+      "pub_time": "13:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "[기획] 금리 인하 1년 만에 긴축 전환...빨라진 긴축 시계",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MdDBRSFN1ZkFUNVJSVXZHOFRhSWdmTmNQRm5xRVdxUUNaWF9DWXl2Uzl3am1FbnJKNmNfTHEtUEtZaFBqZHBVaHJzSXVpT0Rpa2JqU0FkdUw3Um44WDRuUndLNnk?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "베트남 민영銀 3곳, 올해 이익목표 대폭 하향…금리인하 여파",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MQXpQQVVrVDlYUEZJV09jcm9hRF80VVdxLVpJNVBvcHVRdEUydjFORFg2dTZ1WnpnODA3OEhxS0ZGSUJxdHNsdnFab2dCSTJWdXRsR01HcFlQbVRPYXlsUzNRWWx1ZmlBLTBoXw?oc=5",
+      "source": "인사이드비나",
+      "pub_time": "13:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "美 금리인상 재개, 내년 또 올린다…글로벌 긴축 '경고등'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sMTJueU90T3g2X2JDUUE5YVJpY2p0eTd5dG92QkdnTnZmR0Njc0tMTGVfb0oxVnczR0xBY3RQdkVDTHR6TVZCS0RibTI0NXRGYXhHc3pBMzRCZ2dtX3RncmlZQ2tZdVNG0gFuQVVfeXFMTmhHZWI4VGJpelVGNUVEbFJoUk5yRUNCLXIzWHh6bVRFYVVEVlVxQmEwSEMxbVhPNmhMeThwVnBpSG04NHVTTjZrc2FxTW9uTTAzSHBKeVhoVm5EblFMbVJVYnY4c0ZYRWlZV3k4OUE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "13:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "슈퍼 목요일에…삼전 ‘사자’ 하닉 ‘팔자’ [주식 초고수는 지금]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XVU9GRVczeDlRVlVqQ3RfTXlPb1VpRkFfM20tOXNCRTZnTXA4X0ktSTQ3NFhIbjY1M0poNVpCSjRuampjckVFZGdrQ0JwcC1QLVE?oc=5",
+      "source": "매일경제",
+      "pub_time": "13:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 인도에 신규 R&D센터 착공…약 7억달러 투자",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsR3l5dU5LZmVwRG45SXBfOGM0Z3ZzSEk1MXF3NzNvREZMQUFRNDd0cDl6dld1ZW05bTI3XzFWTUd1QzVHWFdobGdINmxvUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "13:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "[포토] 현대차·기아, 모듈형 설계부터 회생제동까지…미래 PBV 입증",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yTG1YQWNSb2ZCSmFweGJxYUxzUmM3RXh4M2FQQ3ZyS3R3Mm1Sc1ZWSTZiZ3djdmE5ajZjZmZTZF83STZFRGNYZUwyLUR4TThmeTJndGQ5TUtmNGVvZFFKc25HWGFrNzZhR1hUeVNkbGFzb3R2?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "13:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 차체 모듈화로 맞춤형 자동차 구현···PBV 기술 경쟁력 확대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JZGItaXRDWm5yVzZHMUFjc0JlRVVuQUxfbjc4UHNZVF9pVl9WZDFMTkhpQUllTEJ2WTFoNjZjaEp0VUp6UmFxQUNBMHpIamNWSnVZVjVFdEJuc0EzZm9DQlRNd1RrQnpiZ05FOVFB?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "pub_time": "13:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "[현대차·기아 포커스] 기아·현대차·제네시스, 브랜드 접점 확대…상생 표창·전시 연장·G90 공개",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vaFdWWjVDTkdXeXFZR1VXRUR1RURvdnB2SzItenpYM0lNRng2ZUg4cTduTGlXRXhnZTVzazg1U0VnQjVOZWNkYTFURnNuRlNPLWNHNw?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "13:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 日도쿄대서 첫 기술 세미나…일본 학계와 교류 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoS0ZwNnVLWlhLeExiTTRQcDdYaG9wWjAzR0hVdFVwVHVndmR2SlA3YlVQbXVTYTNQWV9qeUFfWWh6cVVOOFNzc2x4dWhZclFISDBfVEwyWllxWlo3S1RqaDlVeGRwSWM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "13:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "삼성SDI, 전기차 각형 배터리 기술로 대통령상...저항 30% 이상 낮춰",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qOThsREpfVVdaM0otb0dIQndqZXhVMlRVVGdIU3RvVUpIaWRZRjZXT05VV0txbEJ5Qzd0UEtTazl3SDYzV1A4c2thMVZib0xVZ3p1QXU4eU1nanI3eW9fdlRreW1EQlFOOU1kZUc1cXQ?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "13:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "포스코퓨처엠, 배터리 소재 공급망 재편···중국 의존 낮추고 북미 공략",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdkZGRXVJd3Bva2lWRy1VeVpGZzloeE5iLV8tbmR1Q2F4dHNfZV85S3VLVjRWcDFWWXdMOW1ZTzlGMXRoaWpDYjRoYzFkQWhLMzlkeWxBbnpkQkVnME1oV3kzY0FoWlVKMmZ3Qy13?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "pub_time": "13:45",
+      "round_step": 1
+    }
+  ]
 }
