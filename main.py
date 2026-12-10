@@ -431,7 +431,7 @@ def generate_ai_briefing(articles):
 
         client = genai.Client(api_key=GEMINI_API_KEY)
         response = client.models.generate_content(
-            model="gemini-3.6-flash",
+            model="gemini-3.8-flash",
             contents=prompt,
         )
         raw = (response.text or "").strip()
