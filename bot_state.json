@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -145,6 +145,374 @@
       "source": "폴리뉴스 Polinews",
       "pub_time": "13:45",
       "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZzRPREtrUFNnSWpqY3RVaUdBQXNzcTZhMklfUnZlQkptUVVneUVRMFBjT2F5blZmOENrb01qTzU4NXd1aFRRRUxMRkg5Z2Q3TmRBTnlIRVhia1ZOTkdKRHd5NjlkQ3dWTlp3Y01ycTY?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "14:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "국회 AI 미래전환, 국가AI전략위와 협력 논의…'모두의 AI' 출시 준비 점검",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGLUdrVUl2bUN1NVd1MXMwaTRuaEQzSkhnRVlaRVdKSV9vM1BZX1BwVlFlc25tSVdtRmRpWlFWYkhWN3NfdDVWTVRFeEd6NmlrX0cxTGNhWnJ2dDJX?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "'경남이노베이션아카데미' 개소…주력산업 AI 전환 인재 양성",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42MkhlRVJTalF6UkN4ODFUN2ItWHJNa1Rabk9fbEd4dk5reFJHamF4QTk4WTdjNHkzN2pIZHk5R1hnN25aLVZlaE00dm1Del85U1RSSTlQSi1OUXPSAWBBVV95cUxNUzFXQTA1d0lXTmE0SmN6ckZMOGNVYTBrZHIyN3A4UVpYRG9IR0FYT3JUaElKcVNVbndXUEJ3cHJ5WEZoR291dXVYcmUxbnhhYVVDTzJqUl9QXzJROVJxeU8?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "국민성장펀드, 내년 40조로 확대…피지컬 AI·핵심광물 우선 투자",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4eUgzUHhuZUNCQ1dBTFNnVldUMHJPMjJ3QU9aZjR6MVRnN3BVVFZ1MU03TTl6M3FsaEdyVTdMaktVU28yazU4Rl9kTEp5bE5wZmJSQXVKeWw4ejcwSTZiVENJRVdwekY0eEE?oc=5",
+      "source": "비즈워치",
+      "pub_time": "14:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "G마켓·11번가, 메타와 손잡고 AI 쇼핑 확대…고객 유입 경로 다변화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yYWxRZjI0WjNlU05NaHB0MU45WFRGbHhST1ZqM2x2Q0ZPeTBXRE9lZlAzT08wRHVwejNSZWMzVXhzX3JERjBqQkRuS0d6eHhfUi16VGcwNURtVnZ5XzRrUC1MM3I?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "경남교육청, 내년 AI교육 선도학교 최대 156곳 지정…사례공유회",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53WjltQnhxd0hQRmIza0diZHBVN1VDYnJwQ2N0ZDROR3JybHc2aEJOSi1OUnBBbWhFTFJlZ0FpVTUzaW10aHpGa1QzbmxTNXZoTTdBdk5jQU16LUXSAWBBVV95cUxPSGJWSFppLTZJMlBqYloxOTJFeHVCeXd3aUJLbUFfRE5OYXpfaTNlOUZPeVpfUVU5YjlYTXJqWTRRNG95a2wtSjZONjIxNDZiaTJhX2I4UUlLd2ZVNmlTWWU?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "슈어소프트테크, 한국형 AI 위험관리체계 'K-AI-RMF' 개발",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QWmZYWXFQLVJGNnF2SnVHeVUyWmJ0YXdoZzh2aC1zM1FsQmxLOE9QVHdfc085VE5rMmMxcVBoZjkxUEoxemxpSXQ4WENOQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "PFCT·웹케시, 은행 여신업무 AI 공동 공급…내년 1분기 첫 계약 목표",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qSXh5bUk0ZTlBTzh4X0ZySzdLSVJ2M1plX3VJdnZSem5IOC0yc3NSYkJUaG8zV0JVd1lVMUdjSlg2c3J4cUlBOEw4akRnZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "학습한 AI 성능 유지하면서 더 가볍고 효율적인 모델로 전환…MIT, 새로운 딥러닝 학습 기술 개발",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kZUxOdjl1ZXo3dHBlaWhXMng1Q1A1WVFUektYaDdLbWFhR3dfTzRYZ3E5bnFlcnMtY2tRVC04dFNZS3BrNE1SV3ZPV1pCcWY4RW93QWpzQkxEVDZNZ0VNRTUxZTJaVXM?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "쿠팡은 직접 배송, 네이버는 AI로 물류 지휘…1조원 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82T1lqZUJ4dThPZ25ZWDZ5c3F5eUNUVEdJYlN0RHNIbVBZM3BaZ0ZjUEJlRUcyQW5UNjFvQndXM1cyUFdxTEZibS1HaXZhYU45V3ZpOUZWalNYOEZ1?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "의료기기도 AI 가짜 전문가 추천 광고 금지!",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHBySzR4WlZ3bEhDVXF5WERzcWZMemxkN3RaYXZCc2x6MUlCS3JNMjJhTU5UazJpR0JmUXdmTUFXUWhlTzRCS0x4VGNKeUFnYWdzWGQzenVrLWxHc2t0SkYzaEdOZlFtS04wUzN1VlRMWDR1STJjMDlhLWo1NVQwLXVR?oc=5",
+      "source": "정책브리핑",
+      "pub_time": "14:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "에이직랜드, 디노티시아와 218억원 규모 AI 반도체 개발 계약",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xajBqMkhHeGlGbDAtcWU3Wjl1UzVMNkNMSWUxR3AzLWlzQ3hHbUc3SFBmWXd5dG10NTN1OEoweHZuZ1ZFR2xyMzNBMDlTajVMRVp0YzF0Z2lGMVBH?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "아크릴, 美 넷앱·크레도와 기술 협력…\"AI 데이터센터 시장 공략\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QUDZwZ3dvTHh6Z3J0QVFJMlpYMHJnaVp5b0FNVEE2VUJ5N2xQY3FHbGVfNXVITEJFYnJNNkNCSU5Ra0VIWWtNOHRoY3I1b2Z2UzNBV011OUJJaFNv?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "코윈로보틱스, 반도체 웨이퍼 이송 로봇 사업 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FZDFhUGU3aHBXUnJkYjRSbEM0V2lCeldNOFRDSmRYYXRXaGFKQi11UG9TMVAxR09CLUh0RS1KREFsZy1IeWdWNUxtTEtqdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "맥셀, 반도체 공정용 테이프 생산능력 두 배로 확대 추진",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYXNVNWlrWGJXRVhzQWs5aGUxQ1dvdWRlTW1lWjZ3M2FqRjk3VHN6UC03V1AwT05FcEwzUzQwQ283VXEzWjU0ZTNkOUNhOTdpLXA1Q3J5d0xSMGlrOFVBUlFoT0dFMTc2RU5Mb2Nn?oc=5",
+      "source": "elec4",
+      "pub_time": "14:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "산업부, 日서 한일 반도체 투자 포럼…소부장 협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZU40dFowVkxPQVZoYjkzOUNFTUF5Y2Nhc3JmbmQ1bXlrbElfNEFTX0pLT09tSzVpcWh4WVVlVzV2a3hPVDFORU1PcEtLOHAtMXR0ckI2bXBKSGdBcE9hWUwtLXBfdzdyU3hXYw?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "14:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "키움증권, 미국주식 배당금 토요일 지급 서비스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ25sdnM4ZC1tdXpmRkRuZm8wSUNZakN0YnhkVXRnTHhFYm83OFN3WXhHTGt5Ri1iTjJONVhuaHNadWFHYk5NQnl0YjluNko2aS1OMU5VVmhpdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "키움증권, 영웅문 활용서 '트레이딩의 정석' 출간",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfR0pvQU1nXzB2X3BMTF9MS2Q2TEtGRFk2Si1EQy1iY3FuZlE2cEMzVU9nOV9PZWV3S29JdkJJY20zdTVqSzZaUnFReUY4UQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "“금융사기 피해 막는다”…장원재 메리츠증권 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52bTV0dWVCMnlLbGpHVjk3NGo0R3BhMFdheTZYS2g5YTJfOFFwZTNKNEZmQzI2dld4NmZWUjdsd3Y1WE90WEtUS3dkSmRSOFJoeUE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "14:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "금융 현장에서 출발한 AI 연구…미래에셋증권, 국제대회서 통했다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Qek5NenpfSWNFSFhreXU3RTVQT3hfYVFQX1FYTmd6VjFIUHNOV2RVbVpmdVlMdHlrSDZFV3I0V2dFQ0dXaDVQeG5wdjNDVjJNUHdKRm0zNUxBUnk0MHhvbVNDdTVEWnI2VVE?oc=5",
+      "source": "비즈워치",
+      "pub_time": "14:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "KB금융, 계열사 CEO 3곳 교체…KB증권 단독대표 체제로",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGM1JpMVRqZUhkQkJnSmF5RnQ4Y0tWWWdtYUNCTVVYd3hCWkxja2QtRnd0QWlaRUxEN1Vlb3lqSndfWFpnbU9LM0N0V2R1TGFaMHYxZ0M2b0UtTFdR?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "한양증권, 안산프리미어센터 이전…고객 중심 자산관리 공간 조성",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxd3B5bDVZU3ZMbkE2WnFLWjd1RXdDWVZKbFZxN3NGMFdvZUxlaFUtekFFaEVNWjh1Z2Z0XzUzWDVZTHIxc0xVbjRhNF8zUVM1czY1ZGw3Q2pvTnBqVVpxdFZVc3dwY2l2R09v?oc=5",
+      "source": "BBS",
+      "pub_time": "14:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 강진두 1인 체제로 재편",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qbExBZk1oR01OQ2RCVFlRTzN1dTZSandRUzFSVnlvaGpnVWh5ek5Jb1BMNklxSkJ3czYxMGctcUZxd0l3OFhlWU5ZdlJoQUlxQVcwY0ZhT3VlMWhJS2hIOA?oc=5",
+      "source": "뉴스토마토",
+      "pub_time": "14:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 10년 만에 각자대표 체제 종료···강진두 단독대표 전환",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xeW5YdkxRMGJSMUtnYnJpQ2ZROE5RSUl3cDNIMmVxUDV0VmRMX2p1dzI1Q3VxSmE1RmpzeXlJNXpkclNwNmQtdjV6dXdqWTQ4dGJXWm5sTjBmMFM0c3pyTzdpTjNkZEpVY0E?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "14:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "‘투톱 경영’ 대세 속 역발상…KB증권, 10년 만에 단독대표 체제로",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94VzdTOGdFYU81OHhxd19sb09Mc3FUMFpvQmNLSndyWGZnZUpOcE9pUDNjUHRaemFNdC15QldCSGl6VEhXQjJsV0VjR2E5eHppazFLdXgzZ3BRYkxsSUE?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "14:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 투자상품 출시 협약",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHYXFZUGFFdjhqMFRjcHB4QmxCNVVwclNKdFUxSmFNQXJpaF9neXRmUTJUX3N2MVphWE50Z1I2NkRieFpZdGdpVUNSQ29HRlpXYkc0Nw?oc=5",
+      "source": "이투데이",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "[카드] 키움증권, 12일부터 美 주식 배당금 지급 절차 개선…토요일 입금 개시",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wcWxVYVlWeWw2RXJSSFVyZFVpOVJwSUVPMGh1eG05eUMzd21kN3pENm5xeXRTMkJtUmpJa29VOXRHX1ZOVjQySVIyN3k1SURsRndVLWtYazZoUG5wUjZjMg?oc=5",
+      "source": "프라임경제",
+      "pub_time": "14:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "캠코, 온비드에 부동산 실거래가 종합서비스 도입",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90bXRycE41TTBodnhxZTZOYnNMZlNxbUVxYmlGelRlZ2VNTE1VUlRRcnFfZk5KR0pVVzBId3ZYaE9zWENnMm11Q2hFYVQ0cWZmeG1hZVhXUFJwUzjSAWBBVV95cUxPWXRpTGxFaVJLRDZYR1hIb1E2STdkU3JoZnRpdFY3dnBJUWhtX28xdnpaSWdZZUhOZWkyeW5fS0xfYUJnUENxLXhPWU4tSXZUYnZ0T1hXeml3WWNLdWtRb1o?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "포천시, 안전전세관리단과 '경기 안심 부동산' 현장 홍보 캠페인",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoN0tZREt4WjhCVlAtbjZ1bEptZ3hYMl9ET0tJNzhaMG9rSHVvWFR1VXNyakRaRGJGSVNYSE1VMWpuTDgyc1ltekdUMExyTGVuOEJld21zRnVKQzV0MnhSVVpKeTY?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[포토] 부동산시장은요?",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzY1FpWnZsX1gyS0ZZWFJycDEtTFNvZ2JaQVhTVnIxRmdZX1l4WGlocTF2OGx3b1k3RTV1RTNGNHpsbVVLU1NBUWd2SERNY2JPbnIxeGg0cnkyZjdVMTR4Tw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "14:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZT0h0aVMwMHRNeGI4Z0RIQjY4RmRpUHN3am13VExoQlA3WWRhVkVqMGxLZkNfMEpnRVhoLU9uM0d1OTN1aWlmaWl2ZlFvN20yTm1BWFdZRkUtODBDYmM1OW5FOVpTeW55Umc?oc=5",
+      "source": "한국생활체육뉴스",
+      "pub_time": "14:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "케이피항공산업, 김해 부동산 79억 낙찰…방산시설 통합",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96NlNYQzd1RjlHNG9VV3d4dWp5RGxPVDNOZU10NTU4dklXSTVhR3AtRTF4MzNjNTdkelltNzRONTR6djdES0VrVVRabnBQUjRrdzBaQjg0WnpVX0JZTXhtZlhQWVFPaExH0gFsQVVfeXFMTlhkeFM1SW1VeHhQZE10U2Y2ZWhKcXJPaWlLWjdiS3V2dTlaVnhfOGFWckEzZlZWYWY5MFRaR19zWlJGOWtkNjVKcE5CazJoczlhLTZGY2VVelh5OTVuSmZzLXoyQVJHOXNMeEFp?oc=5",
+      "source": "블로터",
+      "pub_time": "14:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[아유경제_부동산] 2026년 12월 1주 아파트 가격 동향… 매매가격 0.02% 상승ㆍ전세가격 0.07% 상승",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QVVtekoyOVI2cU5oQmV1UmRueVJmOEhsMm15RFNrRzBHVWViUl9iX0JnRElLSFpIUFJGcVJDTC1KUkRHTzRoQi1semRQWHV5X292NlNKWTJFZ1B1YW5Fd2MwTkNJNy1xaENF?oc=5",
+      "source": "www.areyou.co.kr",
+      "pub_time": "14:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산원 감사 \"적발보다 예방\"…경북대서 청렴 특강",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqRnFKcG5VU1VQUVp3VjNVV2FBY2FSWmVYUDYxUmdlaGM4NkctUEtXVU5TU203RHRvN09GQnZFVzhNaDA1WXk4OWV6ckEyeUhVOG9lTzNjandHZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "14:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "3년 만에 돌아온 '우대조건 없는' 4% 금리…우리은행, 정기예금 특판",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDVS1YMnBtbjB4YXNMRmktcms0U2tXUjJJS1diLWNkYU51M21Hc3NvZjNVR0tvbWxuSHowYlV4ZkxUc2x3X3cyaUJDbG1Nd2NqQ0NRYkNxb1I1RUp2X1pJRFV6cHRVQy0xdTVR0gFwQVVfeXFMUFlaOG83MDBsWUxISy10OV9OXzRsajM2M3A2MzRkWUV6R1FlM3FRbWwtLXp3OWRtWU03MEJZRkN2LU5oQXZYRTJpclRUY2stVWhsMFI1ODRMWS1DcnViUGRZMGMxZjhxeUtDQjJXOW9pcA?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美 연준, 트럼프 인하 압박에도 금리 0.25%p 인상...내년 두 차례 더 올릴 듯",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xdnJZaEk2bWlaZlM4SzlYclhSSklBQkdsQmNNLTgzRzRzMnVvSVlTSV92ZmxWUVNLbEFfWU9pd05QcE1EWlJHZ3c3a29iaWNsd1JpbHo4b05BWHlyLVd6dW1uOHZJVWlG?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "이마트, 삼성생명 주식 활용해 1조 조달…동서울터미널·센터필드 지분 인수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16UGZsU2dvSzdISDRya01xc2ZNbkJoT0lSR3JBVnZPTHdzN0NkbTZpMHZfUF9SRGFCRTRlSmhvOHVWaXVNT0RZMmxJc29tb2RPU3Zsc0wzU3RYOGlGSk1NYkMwVmFxNzRRcmliOGo5R1A?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "14:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "주식 보유하면 할인 혜택…대신증권, 주주우대서비스 출시",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GRVZWWG0yNExXQTBTc250TWNwdktfa2ZRYUVkWDZvYzI3MjVIaVdIUF9oS1FZUHhaRnMtR3NHdVdoamd2R1FZdjZlemlyWVctUEl2YkhsUFM3QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 인도에 7억달러 투자해 신규 R&D센터 착공",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qMXVfVDdDLVNsdm5KbGthdGoyODM2Z0RodU5LR0NYVFdfNncxa2lOVzkxM3BTa2hicG55a1hUTkpmZzRIRmdHZ2VUckI0SHJvbjQ3MlM4WURaZ9IBWEFVX3lxTE52TFlxTHRGaXFiUmI4X2VxelJXYXIwaXpycjl0akoxS3Zma2xxMFZBTkgxV201MTV3LWRqTkt6d0o2QWdUYmNjWHhOSWpCRlhCNkd5Z3ZsdnY?oc=5",
+      "source": "아주경제",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아 동커볼케 전시, 2027년 1월 29일까지 연장",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scUZpRjYtLUlEUGVCY3ZqNzBHUTdnUExGWjhaVi13eEctRU0yaS1hUC03VmdfT3kwRlBCbVZwSUVGemkzYVp0d0ViSDZjdzFRQ2R4cXBCamxmZjc2UUxiR29sVlVSMkg4?oc=5",
+      "source": "모터피디",
+      "pub_time": "14:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "‘SK하이닉스 오·폐수 방류 반대’ 안성서 시국미사",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2djZ3dlFhcm0tRzQtN2J2TGJBTzctaFFGWTBfUFZwRVhxNVgxUnpJY25qWFQtU1NXbjhqZVRMTE9hSUd1MVZGbDZfT0QwQlR3VHc?oc=5",
+      "source": "경인일보",
+      "pub_time": "14:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "中매체 \"美압박에도 SK하이닉스·ASML 中시장 외면 못해\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5VVN3VTkzbm94MXphaWgtdVlUeVFXQWhPUUIzNFotTFMzQjlxbW5oeC0tcGxubGN1cjVPWmFkVHNSbTA4cl9CWGdMaTFEYWJDQjg0bURRbUFLNGRwTW9kZdIBeEFVX3lxTE5CLVhIN2Jma2NCbHhwbW5zdHNFOElVYkN5WXhyLXVHSDEtUy0zSlhpNzItUlRzZU8tall1M2FONW1PZ2FnRXA0N1BKVDVuN1E1QVdhQWRGdlNHeWphREdwbFFqOTBkUVJkTDlLdDh2OW1MX2lyOThTbA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "14:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "충북시민재단, SK하이닉스(주) 후원으로 장애인 105명에게 따뜻한 겨울 선물",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wX0JSTUJnYVhndklXeGlCam00RFh3WDhybWE4MndUaElOdDhKUEFra0tnMDA1dHpiTUhfV0tfbEpiaXc4d0lnYV9WLUswMFRwMTZ1ZC11RUlTcVRBY1RSVGpod0dyMm43cDBR?oc=5",
+      "source": "청주일보",
+      "pub_time": "14:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "STX엔진, 군용 배터리 첫 수주…'천무' 타고 노르웨이로",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZ01ENlJleFlPM3FnWWhKaTBaSmczVE8xdmVsREVCQUlRQ2V2SkxMOWsxZUVLbmhvTS1TcGZGNFZsdHJIek51Y3FXNWRqcU1CSzRXS2lLcGVXS3dvZllza2gtb291LWgxa2ozOdIBckFVX3lxTE9ZY2piWUVpdEJYaC1wVWhpUHRCRzU2STdIYVpHeTI2UXItRUszR3hCS25NNTZOd2FrR1RyNTY5NEpoeWdQSnZFaFlhNFE3dlRlaDdDNHJRWmgtU2hmeGFUQkNtZzJIeU5WWDQ4YVFwZDRzUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "‘KIA 배터리 코치 출신’ 이해창, 키움 잔류군 코치로 간다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80V2t0ck1qRlhLUDJkNnUycjVkYUxqdm5zSHE2aVVXdkVfd0g2R0E5Vlp5dU13RElGT0hlakdqNktPR2tfbkZoZ1VlS1NJalRIczRqMUx4cndmTEw2ZkHSAWNBVV95cUxOSjVmNWNVQlBLSWJwdW5GUzd6TlpYOWI1Zi02NTVOVHRYUjA5cmRZNnplYkJiWVdKX2NNY0Y2aDhLeFRqNTRYTjdHMl9MdmJ5OU1yMk9leDJtTExMLWRZcmdlbzA?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "스탠리, 브러쉬리스 대패와 탭리스 배터리 2종 출시",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52UzVfQVpwQkdOYWg1XzVNdFJxdXFSelhTcDBBYmFOejNtVDE1M0JQcndvajhBNWItYWtjVnNxUmhHNUZ1aURmNkFPVWo4NHRSa05BTFlLR0d4QUw1NHhoQWJjblFndEh1R1VDNGJlNDZjUQ?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "14:24",
+      "round_step": 2
     }
   ]
 }
