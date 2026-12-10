@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "주식",
@@ -249,6 +249,206 @@
       "source": "GameGPU",
       "pub_time": "05:01",
       "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "마크롱 \"AI가 전쟁의 새 시대 열어\"…군 체계 대대적 개편 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WTG01b3ZZVk1oYjJyQlA5bGFTY2c0d1ZQREdMMUNKaE5iNkRPWE5HN3k1WTVjQXgyYnJDdHhIZWpyUzVvNE56NTdJODBHTlV5Q3dVWDhTRGhNTVdqVUZwVg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "나스닥, 내년 2분기 토큰화 주식 거래 추진…CBOE도 가세",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02WWwwRWlfQ0c0X2I1MFlSVVVvZGxhVEZ2dnEwNEppTHFYcEt0bkdaVVFFRmJmU0gtcWgxOTJyemdnZUxFRTlvYjhMa2g3SDNt?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[금/유가] 연준 추가 인상 전망에 금값 3% 급락…유가는 혼조",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SR3NvSTBvTEpESnk2WGhmUmxVQldoQ092MHZOSjVSRFRpZVFhU3EtVWRRZHlsQ281TTlKaUpnVWN2RVE3LXFKQnBNLWZtZ0E5cFA2ZHIyYzBMQXVP?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "충북교육청, 지방계약 실무매뉴얼 제작 · 보급 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGszNWNpckxXM0diMFBTOTg5TmNYWi1lV3hkcGtpaXdYNzljeGhqNjRxdzg0bl9VelRxMGZvTVBXOGZjME0zVHpUd181UU1PN0tnT0l1Yk1xZFBoWHgtZEZtV0RVbF96QkhvMC1PZUVOc3I4WWdvX2FHRUpEeVVtT1VRUEgwWVFwZ3dibXBGMA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "[기고]원전의 경제성, 세계 시장을 여는 힘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZFlVdW5qejBBV2RRVzV0ZDZHRkxEM3BhZkpIVWdFeU5nNlZaOWs0OXVVemc5Y1VpWTdDNkNsaVdFcUlQb1h3UFJCTllVcjE1UlVscUhBWF9ELWdlXzhucGtNMElMZWl5UHFhatIBckFVX3lxTE1HRDV2UzkwUnRhQXA2ZnBxaDZKVzNWWWs0ZnB3bmIzUHdBcHc2N3ZuSDliLWVVa2xEMkVlMm9JYllwQmU1bHZIMmdldEF5d05valRRaW9NVERxRlZZN2JYd1NYWG1UMDNKclp0UjhWRlp6QQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "엔비디아, AI 반도체 위치·사용자 추적한다…사업모델 대전환",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZaG83b2ItN2pTVlE1N29mVll3ckt3c2s1bWRIM2dqRGkyNzdLTUg0M05LT3pZa1A5bzJLd29GbzcyZzhnY1EyLUhJaVNZRFZrWDdwYUhqT0ZqS3Q3cFZRWHowYkQ?oc=5",
+      "source": "포쓰저널",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "한·중 하늘길 ‘관광 특수’ 폭발… 12월 항공 좌석 30% 급증, 증가율 1위",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSE5DMHFlM3BWd2xSRy1rbkFuLW5PS0dsM2kxN3lBbS1YeGxBeVJqWUhYcC0yR3VEYVprUkZSTEdsWjA3YlF5R1JER2dsMkFkS0FaZ0pKdjJHWGt6NXV6VENxeGkzQ0g0SXNVNldEQkl5TVpGVVRNdnh5U19YOTlLZldR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "‘영덕대게축제 D-100’…‘덕이대장’ 카카오톡 이모티콘 3만명 무료 배포",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TbkQzaWRvbVJhODdCT05EcGViQ2lsdkhjOV84Q0NGTk9uR19JUE1EaDZ1QkRaSEd3WXRILW9GV21oMUdwcE5rTUUwSlg0MUVzcVZIaFdIbw?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "05:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "‘세계 3위’ 도약한 K-뷰티, 외형 성장 넘어 ‘현지 안착’이 관건",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSYjFob3ZLMHk3R25oel9tVVRMNERGLUJjNTRRQ2dNT3FaZ2c3NmVmWE15UG9SX2xJTk42UzJJMzZVaHpDSTZlVmNEV01VQW9ac3FGM25XVEUtV05OTmczVlB1VVNrQnVlY2c?oc=5",
+      "source": "의학신문",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순 외교장관 후보자 \"자강·동맹·연대 선순환으로 글로벌 외교 강국 도약\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrOEt1M0padTVBR0ctczBWOXFEY3FXenc4TlJGNEFZZ2JUMGdwcVhJZ3BzQkdYYmNiMzU2NnVtVko3YldQZC02OTY0S05RQzA2VHhRSmRiTk9FdEkzSzBWUW1iZjRTRmtoV3EySU93?oc=5",
+      "source": "에브리뉴스 EveryNews",
+      "pub_time": "05:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "망막 사진부터 흉부 CT까지…기회 검진 확장하는 심혈관 AI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkSXRHZGstZDB6VGJtbFZhc0c2YjliS0xVUGhYWFBDRnZJZk5lTWFNLXNobm0yb2Y0bXlmc0Z4WFFIQmwyYVFfYlpVT0NNSFFIdlVzTVd2Y2xSVHI4c1ZvZ1pUMzhORlI1UmtB?oc=5",
+      "source": "메디칼업저버",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "올리브영 히트상품 우뚝…제약사 '기미·피부 리페어' 화장품 존재감↑",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zcm0wY1dCNTNjVDh4dEVVVnp2ZEFMcmFTY0hhQUp6YUs4ZTdYQkFYbmxnSVNXVk9lNnRxMno4YnJUY0VoT3IxRE1ydnhGekNpUHVCaTVxXzdSc0Q3TjVFZGFobHBnRm9i?oc=5",
+      "source": "메디팜스투데이",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 국채 10년물 금리 4.93%로 하락…증시 약세에 안전자산 선호",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zcjNkeE5JaGFGSl92MHhfSjd1UHM4azBqcmhBS1JqSGRNNmNQMjFMdVVSeFNneFp1aWVBcEtPbjl5cEwybG5QbjlhYzVJU05vLUxBSU1DS1E?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "소버린월렛, 메인넷 양자보안으로 중기부 장관상 수상",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzWkgyUjc4S0RncUhPUnNVVTdwcDVaWkJoYnJTaThSZk05cWVHUU9YWUV6NERoOTh2aUNRYV9POGJwOHJUSU1Tekx0WmQyTnlmeW9FWlNESGRzNjQ1R0FydUt4U2NmOFVBU1RQZEdR?oc=5",
+      "source": "elec4",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "창업 3년 아이바이오, MSD에 4조원대 매각...인제니아 기술의 힘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ub3djS3N2eVN2N3dSMDd1VkpReXEwU0xaeUZMbXpoYXZ4Vk5aZXpqMjBlMWswVzl2VVJndjFib294Mk9aR2F0SHRtUHo3RllZRDVDcThzN25HdVJwV2xyUUU4RkZIbURQdkFvYg?oc=5",
+      "source": "팜뉴스",
+      "pub_time": "05:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "LA시, 주택개발 신청 전 절차 19개로 피소…부동산협회 지원 단체 소송",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ta0dQdng5ME1oYUlEQ1ZRS1hCN1A1Zm5yT3RNZC1qa1VNRkN0NW5yQ0FpS0lBbzRDWWR5Z1RiTW9vakJ3YXFXU2Z6RjM2elVnY2hZZUtFeUs5SDNDUGR5Qi16WF93ZEhqNElIM0NzMHlleDVqWWc?oc=5",
+      "source": "라디오코리아",
+      "pub_time": "05:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "‘세미콘 재팬 2026’ 계기 한일 반도체 투자 협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZEFPaXZDdEtRNWpoX19Ka1ZVWlZBUzhPRW4wVVNRTnRmNzdnXzktTTUzQ2Y0Z0xlZ1huazhiRzMyMU00THhkS0hXYmV3U2pPeEV4Z2p6aVBfTmY1UHFlV0VvT2lnMHY5Mmt3UnJ3?oc=5",
+      "source": "elec4",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "\"치킨도 먹었어요\" 순백 여신 이서, 배그 헤드셋 끼고 치명적 게임 매력 폭발",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpeVZQSzlManNLUHUwcmJLS2NfUEhZR1pyTHFQUHVTcFByVlBMdlU4NXNBSGxlZ293clVpa0JmZnVNS2JJRWtQaWpyMkRacEx5emtBQmdVcXktOGlXQjAybg?oc=5",
+      "source": "마이데일리",
+      "pub_time": "05:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "비트텐서 서브넷, 11월 토큰 매입·결제 41억원",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WYllsNzZHZ2dxZWRWLW5wdUtZQVBvaDczdG04QWZzdWYyejF6WlZycmxOM3ZMR3pYdEdGWXZid2tYbTdCemNWQVdIVVpzNHZQX2lDbVFQTEZYVDN5MXdxa9IBZkFVX3lxTE91dzkwQlRtODZNUTZpWERpNVZMbkRmeVR3Z1NtSDV5RkdKU2h0dHphYkJrNkZGVU1nazVDNWFxYjlrMk1yNDZNNTlJYjhYb0w2cFZBUFN5emhfUHRncVRfWGpTR1phZw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이스라엘 '아이젠코트호' 출범…전쟁출구 찾기 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFbkJPMlU4NlZINDcyYVZyTGZUd183T2JmdzZHdEptcjNtWmxwdGJvYTJnS2RxRDRoNFhFdFdyNENMZTRFSFBEZTJrMVRhMDAxSTBhU3l2TU1CZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 공론화위, 다음 주 정부에 권고안 제출",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50ZVlOTi1IWFoyZHN5S0loZzdhMl8xSUtaV2xLVkt2VUhCX3N5azZ2T1hrZGVJcjN2WlhfUjRBSjh5ODN4SnRlMGhoV053akpmckNFWnV5cTdWblI5b0tqYWdaSF93c0k?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "K-뷰티 200억 달러 수출 시대 성큼",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc1o5N1NmVmk4TkdyVlVudmw3VXowaFdxcUlQZDVTaVliZGZkODVENnkyNnpQVlZaalNzZDJQYmlwVWhTWW4yaWNSMEE4LVlPLVl1enJYRUJMRHJyRUtfTUJHWThiX0o3RGJCS2N1Tk1ralZpdVdKaTBndXlnQzcya0FtUHFVX0NzS0FNcjZuTQ?oc=5",
+      "source": "약업신문",
+      "pub_time": "05:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "이 대통령 \"10대 전략기술시설 보안점검…사이버공격 철통방어\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90MGZnMktxWkMyeUhEcXJlcGFVeEh0UnFkalkxbkF1S21xVnNTZlNDa1pnUGQ5bC05bnpTdzhmZ042V2VIbllfdXdMT1ZLU1BYUEFIc3JpUzBpUVctOENLSnQ0UkpqLW8?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "'선투자'에 '선검증' 더했다...제약바이오 신약 협업 다각화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMkx0ckhUUTFLcnZCdG5rMHhhZjROdG9wVndlVnJocmtIc3NhMHpZMEFUNWpOdXNxMmo3NkUyOV9ZLUdtM19QTzhaUWdWc2FjaWR6X2lRaTJscHNwZlBwTllmb1RoeWxNUkRITA?oc=5",
+      "source": "팜뉴스",
+      "pub_time": "05:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "앤스로픽 사장 \"젠슨 황 추문보다 대중국 반도체 수출 통제가 중요\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIZXE4bmJfV1FQNFMtSkUtTGdaWFppSTNZb1BTNWNrWW5oZlJtUHdZLVAydTZIdm5CenBaSDFqVGszU3NOLVJqSE96eGR5WThVTEJUeEsxYXVrcndSQjhUbw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "05:39",
+      "round_step": 3
     }
   ]
 }
