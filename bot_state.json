@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "반도체",
@@ -665,6 +665,134 @@
       "source": "에너지타임즈",
       "pub_time": "20:04",
       "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 '미정' | 엠블록",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43aF9OelpWNkl2NWx4TlRvbVdoYzFfOEdDcHdKRDI0WXZFUHZla0pmV1dBNWRWaC0tZXJGRHJVck5RX3F5ekJmWjA4VGh0RWxmZ09z?oc=5",
+      "source": "매일경제",
+      "pub_time": "20:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "“美의존 줄이고 유럽-中과 협력”…캐나다, ‘북극성’ 외교정책 발표",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55UnVNdkdacnVwUENQRzNSU1dRcElfcjVtVm15ZVdXQjZmWGs2c2VHQUhOa3hlQVdZVmdIYmVQMXlDalFPQmlVTFltR3dzYWFwTUJlLXdvZ0hYakRrb0NjbTBSY0x2WXNtTnVHd19hdGd0WmvSAWZBVV95cUxNV1dja1l0TlVDLWVWRkl1TkRfWHNUVmpSUUtQYm04bVEtcV96anlEQlltaTdRUmk0SGwxSWtFbGpqWWJkbF9HTHMyLXhKT1BFVFlCRG5FUk0wLVcxTUJlLUFjSldIUlE?oc=5",
+      "source": "동아일보",
+      "pub_time": "20:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "李 대통령 청주 먹자골목 깜짝 방문…SK하이닉스 직원들과 소통",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmV3FMR0F1NTNwUHhDX3d1Wldod0FkZnBiZFJRdnpjbVdFM0x3UkZydm82Nk5BekhCS09CT2ZzbTlEdXUwdGZTcTVqX1hlOFVqZFJNNUotTEFOM3VKTGc4S3N2TXRwakd6MV94OGdnc9IBc0FVX3lxTE9YZ3QyX3p1UmtzM2VtdnI4MW9tTFJXTVBqQUk0RzhOUnlzOVNscVJnY1VTQWh6Nm1PaE5GWHNOanl5My1uZlBuZzhnbUIxQ0ZOY0FpeTYxZS1SNVhtOERWcmMxN0NxbHcyZlNub05GRlBQalk?oc=5",
+      "source": "대전일보",
+      "pub_time": "20:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "李대통령 \"주식시장 너무 급격하게 올라…여전히 저평가\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53QjRadUtqYXhGTjJXQmJrdnNheXRqanBwaVhENkRGMWxzWFlCQkp3Z3hCc3VjSmdyNHJ2ZUliX1dnc0RZb3dPWU9JN2NudHFNUV8wbEZTWU00OVZz?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "K-방산, 유럽 수출 넘어 표준·기술 협력 넓힌다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yVE1IbU5uSFBPR0wzUnhDWmQwbWJJWlB2NWt4RUZ3Znk5THB1QkFoVnVIU09hR2dXbklyWVMwaEZ6QU1HbTlpZXlJUkREWUw4dFZyeHZUTmdwOG5QUzREWEVJLTk?oc=5",
+      "source": "매일일보",
+      "pub_time": "20:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "로킷헬스케어, NMN 원료 순도·완제품 함량 외부 시험으로 검증",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fT0RXZWRLdzgyTHA0RW50UHlocUY1YXhfUzN2a2FEWTZmZTdtdmFnSVc4S2hvbEJ6NEZ1WlJRY2N6T1RHSVg4Uno1Xy1ST21TXzNDcG5xVVNvMVNINkhlWER5QWUxZjdseGZhTjlkZDRoU1pqbU5LRURB?oc=5",
+      "source": "로이슈",
+      "pub_time": "20:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "‘인공지능 수도 충남’ 3력 통(通)하는 균형성장",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yZG1LamN6Q2lraHBZSXdPbHFIMnNkNG5lbnY1Mng5WnptSGx3OTJwQlNsMWVBNWxTOEpocU00VTlRQk1xQko2Tzlsc2xzYkpEZ19fSTJGOEdOYk5BSDBQbg?oc=5",
+      "source": "충남도민일보",
+      "pub_time": "20:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "2022년 바이오산업 생산 23조4천억원…9.7% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83bFFIQTN1aEpKUUxnanFLWGtKaUVWOEZJa2hLOWpzTHl6ZzVhOXpsM0w3VndNRXg2Z2J3OVVrakRiQXljc0dLSHpFQmhSdDZD?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "20:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "정지석 공백 메운 임재영…대한항공, 우리카드 꺾고 2연패 탈출",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tYW00SGNmMGFlLVpDbzBFeDRpSjhDUkZxSzFEbVNBMjlqMVpScThfN0NGYUMtTUpuMy1NT19mdUd3TURqXzV3UjFhdFBqSWtPemJmMGxiLWpVeTjSAWBBVV95cUxPMktkc3RUNXB6SktobDhabWRnWU1FM2xhMGRQTmh4RXo4RkxMQVNEem5wZzhEZnpldUphcjBZV3lJZzV0WHZRZW9YRzNWM3NKc1RMTWZnVk9NMTV2RVBEVFA?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "재난관리 역량 인정…석유공사, 국무총리 표창 수상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HOFdnV25RTXd1S2dhTlFhWnV2dEl5RE1WeXJyaTA1WjIxNXNTSG5NTjliRXBMQ1BuM1R5WGFNVXVvYU1BLUs5Mll2LWVIalFxUS1DQzNxNGhIVFFQRTNaNFVyTmhHRkxvdzJSQw?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "20:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "미국 금리 또 인상‥증시는 선방, 이자 부담은 가계로",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZVd1V3ZEeG5neWt4X0Z5NnFPa0JfV1Y5NFgxSm1LNHc3Ym9TVmdPY0U0U2RPbkMtSmhuZng4dlU4SERTWWRmemEtWGNOcnNrOFN4c0pscXdoUno2TkRlVFczaDBZdy1xM2hqQ2dHLXJSRVF1NDVhcNIBeEFVX3lxTE94amJwTVl0LW9kZTN2UFBOSkFxVExfcHhsQlF1Znd0NE4zQzJHYjcycHhhTGNCb2wzNHZOU2J0T2JBNkRoZThUSnJ3VlZOSGM1YUpWR3VaME9Ya3ZndzZhYmNtZEtwbDdxVGRKVWM0cF9ITkF2VTlieg?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "20:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "푸틴 우크라 전쟁 전략적 주도권 우리 손에…유럽 공격 계획 없어",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GOUlQUXp0bmtjdUxaMUJLSV85azhtWEVzMmQ2SVBRaEVWZXoyZW1STWs2MlFTU3RIUXZnVVRDcm5zRm9TNGdFVExqalJFNFpRVjQ0anFQZy1VQdIBWEFVX3lxTE8zWWROOEFNaW5Bd1pPck5XckNDZnZWLWMtNTgtVE52dFVHRUVqWVNTemkzQjFkWlJCSnI4dW1hQlEwVklqTjVaVWtiWXVpT1l6LXVEdUpLZUQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "20:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "영천시, 경북 에너지대상 공공부문 ‘최우수’… 에너지 복지 성과 인정",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1MXNtZWtYaElHc2ZMXzViRVRtRm1DNnl2dlVwbXJTcFZ6RWV3VEsxWHBIdmhudnN3WGEzTnl2Z2dXOUtvdmxTTXdpdzB1NTBOLWRVdEduX3l4U0dlRVdj?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "20:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "전국 최초 경기도 지방외교 기본조례안 상임위 통과…김미숙 의원 대표 발의",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSXUyb2U3OXRad2lCMlFueFluNW5ORnFpSzViM3lacGR3NThGTmMwWnRCRHhOaVd0bFoxSzhBaGotaExJVWxCYnpoZDBHb25INnEybTJ4bVBDQUNILVdrSXlnbE5qZmky?oc=5",
+      "source": "매일타임즈",
+      "pub_time": "20:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 日 예비 반도체 인재에 개발 노하우 전한다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmeTRRWW0tNXVxN2hPVWJWUm11Q2xwYTd6S3gtOVFHMGVIMnpoZXlfUy1scVl6QldqWVFsUjhfOU5LdkFRNUtGM0U0YnpCb09WNkplNXR3ZWVMRFRGTkxTcWphakY?oc=5",
+      "source": "매일일보",
+      "pub_time": "20:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "DN솔루션즈, 방산전시회 K-DEX 참가… 우주항공·방산 제조혁신 솔루션 선봬",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ENWhqLURYQkNjUmR5eFJ1NmZxMHdZak03WEJaSXhNMEVER21JNGlCLW9tS0JZVjhaYVpfdWZ2bVBrWFprNjRFWmd0d2llaGFJa2VKbUxLbXhKRXZ6THZ2S0xkMGlORk91dkp4TFotOS1CSkR5?oc=5",
+      "source": "한국뉴스투데이",
+      "pub_time": "20:35",
+      "round_step": 4
     }
   ]
 }
