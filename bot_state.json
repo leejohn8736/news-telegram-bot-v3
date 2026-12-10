@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "주식",
@@ -137,38 +137,6 @@
       "source": "한국경제",
       "pub_time": "04:50",
       "round_step": 1
-    },
-    {
-      "keyword": "바이오",
-      "title": "“‘정밀기술 스위스’-‘디지털 강국 한국’, 바이오 혁신 최적 파트너” [건강한겨레]",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lX0NHcTk3enVzd0dEUTl0M1NEU25fX1FIWUtrN2U4M2kzVE1HOFg4ZEtDOUtlQ21QQldDbUVrRUo1V2lJRVB6enBkbWlBSFg1S0MwTWw3NVJHVmR0VkVyODZCRF93Q1hq?oc=5",
-      "source": "한겨레",
-      "pub_time": "05:02",
-      "round_step": 2
-    },
-    {
-      "keyword": "항공",
-      "title": "[기자수첩] 통합 대한항공 시대…'보이는 손'의 다음 과제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZTNaUmlTeDlRaWljdUZmVk5RNWE5cW4xUThFSlJfS0NqazFTSFB2VUM3eXI5WEpCcUJqRkZ4dkZzUUhpWUg0UU5OSGVTRVVUX0NMQTNXaXBEM2tBUldVNHBOc1ZTQWR5U21neU9CeHQ?oc=5",
-      "source": "신아일보",
-      "pub_time": "05:20",
-      "round_step": 2
-    },
-    {
-      "keyword": "금리",
-      "title": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게 : 네이버 블로그",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVhic1c4U2dxTGhkUXVZc3FHVlFnWnM3eHZjWE1XVVRiWFBieHRtLUVwMEJ6d3ZwWHJ5OFZyWjNfamFvVUFYWXN6Q1F3S3E5WlpzRmpfNG5JQlFyVmJBLVpaZ3Nnc0laTUp4blZxZFBGVmlMQzZNTkpGVDhZbVVYSHJQZnZCNmF1TlVmSENKWQ?oc=5",
-      "source": "Naver Blog",
-      "pub_time": "05:06",
-      "round_step": 2
-    },
-    {
-      "keyword": "엔비디아",
-      "title": "\"빼돌려져서 유감\"…엔비디아, 칩 밀수 막으려 '소유권' 쥔다",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3Y1pYMFAwQUhEYXFPSVVuT0VQQW01MEhDcFJtVU9sSWw2Y1pyeWl0aGJaMWdyUEtlZGRpenlidENycmNkYnkwVEdfNXp3a3UtNlg2bWhHSzF1ZnVRZXZwellPdW9hMTNYYTVLNGYwZ2otaE0?oc=5",
-      "source": "마켓인",
-      "pub_time": "05:18",
-      "round_step": 2
     },
     {
       "keyword": "AI",
@@ -673,6 +641,166 @@
       "source": "KBC광주방송",
       "pub_time": "06:24",
       "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 증시 급락·강달러 영향 속 혼조…WTI 0.12%↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNalYycXlablFjeFQ2WkQ5TlN6VkR5Q2VHVTdpQzFtRE01UlJST3NUdjgzTFladkxyQ3NoVVM5UWhKelU2Nk55SFRBUDl6cmEzcmdpcE9Hb3lPS2EzLWlWQUdEVEd5eVJ5YU83YWRTUFM?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "美 하원, 대통령·의원 주식 거래 금지법 통과… 中 개미들도 “관료 거래 금지하라”",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaHgybnNrQmhDcmxLcTJ5Q1lJdGZVRXVqUVlCcGxLb1U2bWxwb080X2FrX0FFQmw1UkZrX0VMdk94WTVjSExBWGtreG5fTG56V3lNVVpKNEMxVzJ3OFFZZjNYNjkwZmNsV25INmVlQ2JFU3NacktfQnN4WF82YXFhNHpn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "Columbus McKinnon, 사이버 보안 사고 보고…사업 운영에는 영향 없어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YWTg2QW00UkxEc3h0N2RhY3VHLTU4SnZKWVJ6NXhwU3lGTV8yNE9fTlJ0eUJJcktnMHVFWHdxaTNDTFl2RU02cnBCWXY3cHN6bmNkR2R6eXRIdm9xdURXaUFYZlpIX2ZNQmhIUTV5Yw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 강진두 단독대표 체제로…통합 10년 만에 '원톱' 전환",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sdkVRUEh6bGlRbXd5ZmFoMnlCWFM3d003X2Ztd01hRmVneXVZeExRQUdtS1pGQUFZaTRSaUFLd3pibnc0SlZxZlQ0NGR5czkwcURtTWlYZDZMSHk2TDBQb9IBeEFVX3lxTE9uczItd1BjYllsUWE1dFdVdTQ1bFdjc1hMRm4zU1ZLNUNLMk44T3ROUW9ldEh6ak5KTG5GNVZ5SXI4czZrbUlYaDRORlZPQ3dBaUVETVRXZFRxdnhKY2ZtcUhsc1ZReVNPeERiaDZUU2oycndSeDQweg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "네이버 손잡은 한화, NC와 뭉친 육해공…방산업계 AI 합종연횡",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44eEdKTElyMldXalFLWkd3VVE1Z0JuWUM1RUJONF9xSDAyWEpreHp4TzJ5U1JrNG9sQkY5Z2NkTXFzNW9vMnk0R1NBNUtBM0JkMzRHRjRHTXdZX1g5cnpmeW5hY0YzVk1pQ3YxXw?oc=5",
+      "source": "비즈워치",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "크래프톤, 게임 상장사 브랜드평판 1위… NC·넷마블 제쳤다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DLUJNS1R5YXc0a09hYmh3dDQ0cFhIMTk1WDMxMmhiTmxPZlJLTUFLVmlwTUVLOVpfT214bkdfcjVhMzVUT19pNHZfQUpGaFViRVMxejhNdXdVZWIwS0wwUDRxVEozcFlVeWJVaFhmTXJHSUXSAXdBVV95cUxPZG16cXBrdEo1SE50RUpVUzFFQVdhVmlyS2lIeG04d1BzQ2FOd1NMTmgxMEVFQXdhV05DaXNDM2JoQjJJbXJQeGIwLW0xdUU1ZmRBazJLckhOS01Ib1lmU0Y1aWdQX054WmdKY0FCdURNTFlneklZWQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "푸틴 “서방 지원 중단하면 전쟁 끝나”…젤렌스키 “러, 계속 싸우길 원해”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yUWdiM0NBdWVfRUxscG9mRDNYM1E3M1N1Ry12SEFUSXJ4RlVIU3pFWEIzc0NvenNFMlQ0WUdCYjVoTUI3QlRqYXpiRVR6V0VLRFBsVjExT2lYZXozbFZUazR1LWpwUQ?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "06:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "베라 루빈부터 달라진다…SK하이닉스·이수페타시스 눈여겨 보자",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aTEVGTGtVSHphYjFpOHRJVkFXYURzUWwyQi1ndWltVUN0c21RYkktRkJ5X3F5aGJfNTYzbjBzZVhoMnBrZ08zSlZMYjR6MWlFOGpNVVFGLVd3VkZGZzM1c29xQVpEbl9WMlNQTnpOUWpFV1HSAXdBVV95cUxQb21ONUNSU1ZYUHNodTExWFlQVEw0X3R2cFM3aUdSWXlIVEFacThxVGZ0ZmVlNmxTSzNwS2lMYk05NEd1U0pKMmJQOHMwOGFXMndJUkg5M21hWnR0WVFkNlVrZ0RpOWE4WGdNd3ZHTThHV3V0U3dJYw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "SMR·사이버보안으로 바뀐 원자력 규제…원전 수출 새 기준은?",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOEtfWjRoY2ZERnloTzhfSFRvU2dfM0lfYk92dXgtYkZ5OWhfQUFMWjN1LUtoQXFGUXRUYkZnNGVaNkVpUFRqYll5UkhiQWZOdGw5RjFDWkN6ZFhOVExnYy15d1k?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "06:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "뉴욕증시, AI 투자 불안·금리인상 공포에 급락…다우 3.13%↓·나스닥 3.03%↓",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96UGJmNmVjSV9udWd6aGVsQ05NSnNrai12MFNreC1tdzV4WW5aWXY5UEkyeDhTT0xBTDlubmU3M1hZVFhUS3B5d1pWUXNRdl85ODFHcDRRcFdUVDVCRVhIUi1NU1NQeGthSTZwcw?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "3번째 청문회 나온 젠슨황 “불륜은 안보상 심각한 판단 착오”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fUGdVRjFzVDZVUzFNelRLcEpzdEx1ZVVKcDVYY3lDQ1JqNlpfR1duOUtRWlNtWW1vM1cxRmt0RXRoMlNWU0FGaXdqOWNvZ2VHTXhuWHZn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "06:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "정보공유 풀리자 핵잠 협의 재가동…한미 안보 '정상 궤도' 복귀",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYX1VJbnB2Ny11LW9YM01LRkgzM0diVDl6Y2VJWEN2RXlobVRMaUdoaWNqRl9DUE1hUTROLV9ROGp0TEVuV1Vhb3lINFdibXM2d00yb1VzTzc?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "남북",
+      "title": "【C1통일론】 ④ 남북은 왜 서로를 믿지 못하는가",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yX1ZLZ1pKODFFTW51S1A0MV9PeF9ubmc4MW00OTc1R3JOdnBMbEppSVFRMG4xMjhJU1FYMVhFSEdKRVA0NGRBMVRKd3kydlVxcWRXejhSOUVzWG5UQ1RiYmRTOWZqclU?oc=5",
+      "source": "씨원뉴스",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "RFHIC, 통신장비 브랜드평판 1위…케이엠더블유·쏠리드 추격",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tU3FHQTlkM01mbVkyaTc1YUxPTEt4SFRTS0JhZ3JXd1JIdk5lZ0lsNXYydVdSMFJaTEVXbl9XMUp6TmdlX1cwYWNtNk9oOGxUanBiNW9iLXZsdmpYMElISGVORV9BODRLazJmTExCSkttVjTSAXdBVV95cUxNdjhfcjlQbjFVTEZRTUlDZ1RfOW1SUHVXSGVEM0FfVE1EMndUVy00X3lRMzRjNUxoZkNpUDB1MVJZVm42MmVqSGN4QWhKX3Z4SHNqdk9oY2UzZk5QNUlLRTNGNmo0eGxBbjJOOURyMjZUTDRmUXp2aw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "반도체 다음은 로봇주?…전문가가 내다본 내년 투자 기회",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbXJucjlfLUhPZGFlNl9KN2R0Q2RIYTBDeUh3ZnJUTnhQY1hzRGJpR2lGSFU1RGROcjRtajRUTWVSVS1IM0tXV1E2RzZWcHIxNnZHVjlpTFRCdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "용인특례시, 용인중앙시장에서 ‘인공지능 전자 광고판’ 운영",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMEs3TlZCU0hZNUhmQ1RHS1ZLZHYtTmJUOWxtLU15NXM5eGZFcDkyMlVUbDM2dGEwSERsTGlTNkxVRjhvaGJzaThWZGpnd3VIMEdDM0xqTlZvNElKUWk5WUtfQ1dLMm4x?oc=5",
+      "source": "매일타임즈",
+      "pub_time": "06:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가, 유조선 공격 우려와 공급 과잉 우려 섞이며 혼조 마감",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ULWU5QVBMbWtrUEJHem0waHBnTTA3bFdvQ3FsTVR6WF9uWEJUM2dObGlnVUhYd3dpUTNLZmhvR2lMSzh2WDVVZlQ5N0VUUjVsR0U0QnByUDB6QQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "06:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "[뉴욕마켓워치] CPI가 촉발한 위험자산 투매…주식↓달러·채권↑",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aQXA1VU9ZM29KR0VUcnZoUVMtZm9ZM0p1eEVDV0xkdE04dEU4aUxiQzJSbkRlX0p3eFRCbUgwQXFtU1ZyXzdvN2dpbDZyTmctN2ZqdW1hb2lYaDVRc3I2UzBNTC1iY3B6WUM1eW82NTVRdw?oc=5",
+      "source": "KB Think",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "Bayview Acquisition Corp 증권, 주주총회 표결 후 Nasdaq 상장폐지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14Z3Z0VlJKa3R3R0YxM3dQM0hkeVM1RW9OQnktT2NtUXMzWlBwUU84dGVBM19QdFhSeUNRU3UyVk05UlpLRFB3SGp1eEstbFNuc0dFOXY5N2w2dmQyWEVka016Q09yaGsySHJuOUMwMA?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "한국 특파원들과 인터뷰하는 위성락 국가안보실장",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yMXcyZEpnVGdLYUNBM3ZlSThWa2UzMExNOGswYVlZRWJ4aklESmRqUmN3ckE3azNwdlctUDJOLUNnZWxUMDFqZ0hUYzU1bXZvZ2xuYzRXRi11OXpna3EwV3UyZS10c3hwV0NDSEhZcldIQ2NK?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "06:39",
+      "round_step": 5
     }
   ]
 }
