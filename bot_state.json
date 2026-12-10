@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -561,6 +561,246 @@
       "source": "전자신문",
       "pub_time": "10:51",
       "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "李 \"정년연장, 청년 목소리 충분히 반영하라…부동산 급격한 변동 유의해야\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zWHVDblVXTW16ZU45VXR0aUxqdnpVb0xwS2lDRjNnVTZfRnJnMk1SZTNpUEZBVjdYRVZZMWtBZWZSMmFCS19aV1dPVTlRNG4xXzlyX0s4VWRRcGQtcDZ1U9IBeEFVX3lxTFBYTFl1c3ptcTZaejdtV3JxLVRZVjBlb2hIbmlBUnVDaDNCNEVQVDJnNmppbGZFX05xR3g1TV9jSnJuSUl0eW4zcG80UGl5Z29KZFFTVmd1RXFRNGxUUG8xblNOblQ0YzU5T3NRVFJNcVJYNW85UE1SNQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "캠코 온비드, 부동산 실거래가 조회 1개월서 5년으로",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92TG5RLXp4NnA0ZXZ6eFZOU0NCeF9YV0d5bEtoUE9IOWRuUzB5M3JkUzJWT2pOQVUtU09yOWp3cy1aMmMyTUZOM0xfTm04Z3B4VDVWOWFDS1BlMU5fSmVNT0RMdm4?oc=5",
+      "source": "중도일보",
+      "pub_time": "11:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "이형일 \"금리 상승에 취약차주 부담 우려…채무조정 확대할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0weGh0T3BmM3lnVHZmTFNuLVdtN0ZSc1ZSTTdNaUhyUkZTdUpJaFRQR24xU09iVW1BX1lncERhTWI4XzB6aGx2MExGR2xoRDhGSEo2S3NpVkc0ZUU?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "11:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[뉴스줌인] 한미 금리차 다시 1.00%p…한은 금리 인상 압박·내수 위축 우려 커진다",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VT1MycDNPM3h4SWpzMXVtRFZZNV9qRXFYcXFvbGd3cTkyTmVUY3BMaklGWXhNaFFUakRLWTNhRVZPQ2ZlbzY1SFM2Nng4dw?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "11월 국고채 장기금리 하락…한은 금리 인상에도 안전자산 선호",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTbWpYcXRmMm52QXd1V2N6NTBIREFtM19CNVVHN251Z01zYW9BZk53TFA4V1NzYmZXRk5peWZNTWhIWWxaNW5QOXdrWGkyaENXTERyWGNJSVlwRVHSAWBBVV95cUxNbTVNWktGazlmN1RjZHRaRDU3aVZ5a212VGRfR1EtWHcwT3BGTzc0YWMwaFdMRVBOSVZaT21lY2FNdGxzUkpRd080XzM0QlVGQTcweXpqRTF3SEpqVFVWeWo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "11:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美 금리 인상에 취약기업 신용위험 점검...정부, 증안펀드 가동 준비",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSjA5czV3YVJTWHZ0WXlaMjdCT0ttWGJKYkxwcl9aN1VRa1Y4am9UelpmZDd5V0xWS2xGQVJqamJXTDlKOWlVd1B0R1NGaFF3YWZubWlqR3BhemM0?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "11:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프 금리 인하 주장에 월가 \"새로운 묘수 있을 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1RUJONC0tRUk3RUNvUTFCY1FjVXV1X1BiTGs2QXN2NnZkZ0hEaUpKSHpGYk1GYTQxazZPNGdZTVpsandILTdfdGFNaHl6dk1idEk5ZG01NXgybkpwYnN6Uldza0d3blM4MWVad0ZHWTI?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "11:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美 연준, 기준금리 0.25%p 인상…내년에도 두 차례 추가 인상 전망",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcHdKYl9laVlYQ3ZrUWkzalprNWhDUWw2VnJDSDJqZ1N2TC1SdERfRWZONmtzWUF5bzN1c19DQ3k1WHFFOXVwOWs0UE4xaTB1YUdUazFn?oc=5",
+      "source": "뉴스21 통신",
+      "pub_time": "11:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "다시 켜진 글로벌 긴축 시계…韓·美· 日·歐 금리 인상 도미노",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCby1sRVVQZ0VCVkRnVVJ0RElKTS1jRHQ3eXIxenVveDhzUVJfZ1QyS2tud255TGJTNkdmUHhPR1RHMl9GamdTckNpald5ZEZYSUZFRVhIOFRYRkU2aWg3Z3FwbG0?oc=5",
+      "source": "매일일보",
+      "pub_time": "11:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "미국 금리 또 인상, 고금리 장기화… 한국, 금리·환율·증시 삼중 부담",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aa0l4akhfT21oc0MwRXFieEppUkRlYXRNS3RPQ3p1cE01ekRlTm9RWVpBWXdtazVCa3VRVUNvQ1dMc3U2OWl6QXZSLWZGWElFX3hIODYyUktQYjViLUxTS2FZcF94VFBHQ2VR?oc=5",
+      "source": "대한데일리",
+      "pub_time": "11:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "우리은행, 최고 연 4% 금리 제공하는 '우리VIP 정기예금'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ODhqdmFJMGVzYUZsd0pTY0tMeTBnZ1U4QVRaQnJVYXVvZjhKMU5CQmJXV205eGpTYWFBWW9sSU1yM0RLbUZ5MlBDZHZaSkVyNW9RRkVSaFlxbUnSAWBBVV95cUxQdm9EZVdCN2dzdmxOMkNudWVBdVo5UlM4YjY2ZGNYVWRiS2RqMDRhOEFjWmlDUHlOR0Y5MUV3Z0t0b1BnaXVFbWtvMmNqdFBhbmtVUDFCZ1FPT25PMTlHSGI?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "11:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "트럼프 겨냥?…美하원, 고위직 주식 매수 금지법 통과",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tMVJIa3hKb3hpYlRJbG1QeHE5bTNaSjZHZDRsUy1lVzZ5dVJORnJUeE4yMUVMWnF0azVBVU5UWEN0LTB6eDRTSVZfUU1ody1XaGpVck1xNl84dTFaVEplaFpuMEYwVHl2ckE2UGwzY0pFUFU?oc=5",
+      "source": "마켓인",
+      "pub_time": "11:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FREFydmtzWFFkUmpxUHNMcVNPNUtJSk95LUlKRXlfeXJGWDJScEZLZnhkNTdKRzh2UlhkMDg2dC1tUmxjQW5sUjZDRjYxYWRRMkMzUQ?oc=5",
+      "source": "매일경제",
+      "pub_time": "11:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "원화 강세 속 130억달러 해외주식 유입",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfNVhhS0lBYXBmMEpBNngwdkhwOUYzTWNDM0FjNzQ4a2lFQzFxeVoxWms5TFN6OFM2SDQyemJNMFVpU0ktbEpteE5PVDFTbkVZdVQ2bHlHcTFxbHM?oc=5",
+      "source": "데일리연합",
+      "pub_time": "11:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "주식시장의 도(道)와 보이지 않는 손",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjY1RUUGR4QnZlY0FWYW9kUjlINkpVZldzQWZNTlJaNDhaaTZoSEQ3TnBNQ3RzaW1uWk4yUWI0WkM1cHVTOVMxQ1YySVRCN2N4VENDYUxSZVY5SVM2NmJNVWIyUFl2Zw?oc=5",
+      "source": "시사주간",
+      "pub_time": "11:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "‘반성해’…젠슨황 연봉 “1달러만 책정”, 2500억 주식보상 포기",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xaTlIYVZsTTBkRXpLcGNVcFZOUzZyRm1MN3Z6bjY5dGhhWW1kdmw0Zm5TMjNnUnNCZ1pwc21CTUVKWjl3R2dZYmFmb1E0T1c5?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "젠슨 황 연봉 1달러로 삭감…2550억원 주식 보상도 포기",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NWnp5ejNfVjlPMms2RFpya3JjTzB4VjFMZWVneXVIRmFtaG1FLXNVbzZuazZiNC1ieWIxVkRlel9BbjRhZGhPaFVPZGJjY29EWmlTRVZybEtnZS02aHhkQ1g1QWNXTkNiOWtZaEM4WU1PVEnSAWZBVV95cUxPeUgxbldSSkpJSG12SFB2RWR3TnlBYTFRTFc1aGkyS0lEb0xfVmVyWEtsTmpKMXBGT1NyQVFHUGpVSGVjWDJxbXZIYmVzTFh3S3RreFdhbENhX21YaE1hMC1hSENmREE?oc=5",
+      "source": "동아일보",
+      "pub_time": "11:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "\"금요일 배당금, 월요일까지 안 기다린다\" 키움증권, 미국주식 배당금 토요일 지급 서비스 시작",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oa1FGdUJqTEhiNzZ6NHRpT3FMZGpiMGhIVC1rTUJVOW1FeGdzVnR2RE44UGRibFloRXNFUVk5NWpDZHJYX2Q3TWpQcTRESWc1Z2syTWdEMWZiOEV5YnJDdXE2by16Y2M?oc=5",
+      "source": "경기매일",
+      "pub_time": "11:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "키움증권 \"美주식 금요일 배당금, 토요일 입금\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fLXJ3UEUtc1NUWk9YQ0RheXJ5SHN3MlBnT1lubGVsamVIX0V4ZXJRaWw4ZkdkM1BhS3pnQXVfMDhxdTZ6QnRGQ2UwVkpTQVQyWllEaWM0bHhYeGRrclo1VGNYTGN3NGoxZmVweVhQRQ?oc=5",
+      "source": "팝콘뉴스",
+      "pub_time": "11:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "트럼프 겨냥?…美하원, 고위직 주식 매수 금지법 통과",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMjFFQXpTMXJib0xYZUhGY2NfaVVoVllqaFJPaHYxZ291c2Z2OEVkT2NKYnp3Z0ZNRElCUjl5eHJKVlY0cTFUM280Y1BNQXRHN2RIRURveXo3enZ6VmdyeHZOdWFzLURyOTVXZWx4Zm9YTG8xeDBiNzRDUC1oVy1HcA?oc=5",
+      "source": "이데일리",
+      "pub_time": "11:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 인도에 7억 달러 투자… 글로벌 연구개발 거점 구축",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd00tN3lBX2NqRE8xakVmeXEwaDdhUjlFWGRhOFVvc1FTNThMUzFySDVMZjJaZVJEcE1rZTQ2eDV2TEVaYTZSdVRHYUVvNzc5WWZIOEpsMTQwRkxrZ0V2VmlDRFU5VzNxVWFmc2Juc2dyQmFwS3BUNm1rOTFLTEHSAZMBQVVfeXFMTWJRM003cUpHaW5nYTJTUGttR0IyQ29WNWlxeXhoSERhZUZTc3RDZTJoallfcGdlR3BoRmdFWXY2UG1YdEFRei1VcFVqVklWNjl2NzFqVTQxVHVldVcwajhxMU15ZFdZbTBjY0NtbVVocEZlUWRrTDVkd2F6S2hheFVHVUF3X015aXlrc0NKbnJLMXFj?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "11:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "'1조원 투입' 현대차그룹, 인도 자히라바드에 초대형 주행시험장·R&D 거점 구축",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BRFNEYU1tT093blVRVkFpaHR3R1M1eW9LanRaMWJzanVLQndReC1NbVoyOW5LZWR4dG1saGtIaU9kQ3d0V2stTTBDUDhkamlFY0ZJSDhFVzBhV25LY2l2UA?oc=5",
+      "source": "더구루",
+      "pub_time": "11:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 루크 동커볼케 디자인 전시 내년 1월까지 연장",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sRzZQTG01TWotRm5JdzgtNTZhMlFCVnk3d1hyYU84TEFFLWZWVEJTS2dtMVpyVnVoU3pIOEppcERQX2oyQ1FXVjNEZF9yVS1zcndTMzVMcWM2enpqSHZDZEpvQWU?oc=5",
+      "source": "매일일보",
+      "pub_time": "11:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 인도에 9200억 R&D센터 착공…글로벌 거점 키운다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtWjg5QnMtYm11N0h3YldKZFZ5ZWFUb1l0WWxRYm5EQlFSMVVPdlFlMVJZVXd0d3ZxQ3d6OExUSVFCS2wwR1dmR3pGVnpMZFBvaEtKdlJuNWFxaE5MOHc?oc=5",
+      "source": "뉴스톱",
+      "pub_time": "11:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 인도에 글로벌 R&D 거점 구축…2028년 말 가동 목표",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPNnZfVkpxcFBIaWU3ZXQ3S0dBNWllVkNmZzdSYk95S1ljRlFMUlF2X3Ewdy0xa1RDWHlEekUzR2hLUWU2VXFKNVpfcXBPaTBjenp3MjBWRGRvTXBWTl9SanEtTHY?oc=5",
+      "source": "PRESS9",
+      "pub_time": "11:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 인도서 제네시스 생산 시동 [H-EXCLUSIVE]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Uel96cnpSWW1vUzl6N2ZMU3RIMVd1WjRmY2pLSW02YjlNWFJNa0hQVVhYNDk5N08wTkduZzhrbGc5emdRUU5DODlzN1Y3OVdteFlfd2lR?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "11:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 싼타페 부분변경 디자인 공개…넥쏘 수소차 주행거리 기네스 세계기록 인증",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNDAwWnFpbEFxckptZm92cnd4UFFyVERRdmJxNFNNOG11bmdaZHNTektfdF9YM0VZeFJzaWZJTWFOakRKWDBEQjF6bjhMZmxyd0VhMldWYWhDSXZ5M3R6QlA4TUJZcW9h?oc=5",
+      "source": "데일리팝",
+      "pub_time": "11:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 \"46조 피지컬 AI 시대, 승부처는 '메모리 조합'\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80SE40cWMxTUNYRXNhYllvUEZyM1FFcVQzSzdQLVExdWl1ckNxdDJyakJDbG1tZUVZOC1DWlVtOVlEMU9sMktWX1YzWXd4aUxtbERZM0JNZDN3SnI3RlVxMzlLUW1XUDRrb0Z1WWJid050UQ?oc=5",
+      "source": "인더스트리뉴스",
+      "pub_time": "11:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "\"7분내 배터리 교체\"…中, 대형 전기트럭 시대 연다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMWVGampMZkh2QjZqaFpFdWZydlREVDc5QVNHWHdBdzZrZi04NHFlakRFNWRaTnBTMmVYc2FabnZ4bHE1ZTJXMzJTYk5VVmIyY1E?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "11:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "시높시스, 삼성SDI와 맞손…가상환경서 배터리 공정 검증",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xb0haZ1UxNXZKUFhyVGY4V05nRnZiY0hmREp1SmlCREhzM2tEcm1aMlZ6dDBhaEtKNnA1Qjcwb3ZDU3lZWW9FZnNRcjhLQmRLaGdIdHVZT1lYUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "11:21",
+      "round_step": 2
     }
   ]
 }
