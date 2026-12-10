@@ -15,6 +15,7 @@ import random
 import html
 import urllib.request
 import urllib.parse
+import urllib.error
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
@@ -62,6 +63,10 @@ MAX_STORED_LINKS = 3000
 MAX_KEEP_ARTICLES = 100    # 브리핑용으로 보관할 최대 기사 수
 LOOKBACK_SECONDS = 1800    # 최근 30분 이내 기사 수집
 MAX_PER_KEYWORD = 2        # 한 회차에 키워드 하나당 최대 기사 수 (키워드 쏠림 방지)
+REQUEST_DELAY = 1.0        # 키워드 요청 사이 대기(초) - 구글 429 차단 방지
+MAX_RETRIES = 3            # 429/일시 오류 시 재시도 횟수
+RETRY_WAIT = 5             # 재시도 기본 대기(초): 5초, 10초, 15초 순으로 늘어남
+FAILED_PASS_COOLDOWN = 10  # 실패한 키워드를 마지막에 다시 수집하기 전 대기(초)
 
 TELEGRAM_LIMIT = 4096
 SAFE_LIMIT = 3800
@@ -232,78 +237,109 @@ def pack_blocks(header, blocks, limit=SAFE_LIMIT):
 
 # ───────────────────────── 뉴스 수집 ─────────────────────────
 
+def fetch_rss_xml(keyword, rss_url):
+    """RSS를 가져옵니다. 429/일시 오류면 대기 후 재시도하고, 끝내 실패하면 None."""
+    req = urllib.request.Request(rss_url, headers={"User-Agent": "Mozilla/5.0"})
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=10) as response:
+                return response.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < MAX_RETRIES:
+                wait = RETRY_WAIT * attempt
+                retry_after = e.headers.get("Retry-After") if e.headers else None
+                if retry_after and retry_after.isdigit():
+                    wait = max(wait, min(int(retry_after), 30))
+                print(f"⏳ [{keyword}] HTTP {e.code} → {wait}초 후 재시도 ({attempt}/{MAX_RETRIES - 1})")
+                time.sleep(wait)
+                continue
+            print(f"❌ [{keyword}] 뉴스 수집 실패: HTTP Error {e.code}")
+            return None
+        except Exception as e:
+            if attempt < MAX_RETRIES:
+                time.sleep(2)
+                continue
+            print(f"❌ [{keyword}] 뉴스 수집 실패: {e}")
+            return None
+    return None
+
+
 def fetch_rss_news(keyword, now_kst):
+    """키워드 하나의 최근 기사를 가져옵니다. (기사 목록, 수집 성공 여부)를 돌려줍니다."""
     encoded_keyword = urllib.parse.quote(keyword)
     rss_url = f"https://news.google.com/rss/search?q={encoded_keyword}&hl=ko&gl=KR&ceid=KR:ko"
 
-    req = urllib.request.Request(rss_url, headers={"User-Agent": "Mozilla/5.0"})
+    xml_data = fetch_rss_xml(keyword, rss_url)
+    if xml_data is None:
+        return [], False
+
     articles = []
-
     try:
-        with urllib.request.urlopen(req, timeout=10) as response:
-            xml_data = response.read().decode("utf-8")
-            items = xml_data.split("<item>")
+        items = xml_data.split("<item>")
 
-            for item in items[1:]:
-                pub_date_str = ""
-                if "<pubDate>" in item and "</pubDate>" in item:
-                    pub_date_str = item.split("<pubDate>", 1)[1].split("</pubDate>", 1)[0].strip()
+        for item in items[1:]:
+            pub_date_str = ""
+            if "<pubDate>" in item and "</pubDate>" in item:
+                pub_date_str = item.split("<pubDate>", 1)[1].split("</pubDate>", 1)[0].strip()
 
-                is_recent = False
-                pub_formatted = ""
+            is_recent = False
+            pub_formatted = ""
 
-                if pub_date_str:
-                    try:
-                        dt = parsedate_to_datetime(pub_date_str).astimezone(KST)
-                        pub_formatted = dt.strftime("%H:%M")
-                        time_diff_seconds = (now_kst - dt).total_seconds()
-                        if 0 <= time_diff_seconds <= LOOKBACK_SECONDS:
-                            is_recent = True
-                    except Exception:
-                        pass
+            if pub_date_str:
+                try:
+                    dt = parsedate_to_datetime(pub_date_str).astimezone(KST)
+                    pub_formatted = dt.strftime("%H:%M")
+                    time_diff_seconds = (now_kst - dt).total_seconds()
+                    if 0 <= time_diff_seconds <= LOOKBACK_SECONDS:
+                        is_recent = True
+                except Exception:
+                    pass
 
-                if not is_recent:
-                    continue
+            if not is_recent:
+                continue
 
-                title = ""
-                if "<title>" in item and "</title>" in item:
-                    raw_title = item.split("<title>", 1)[1].split("</title>", 1)[0]
-                    title = clean_text(raw_title)
+            title = ""
+            if "<title>" in item and "</title>" in item:
+                raw_title = item.split("<title>", 1)[1].split("</title>", 1)[0]
+                title = clean_text(raw_title)
 
-                link = ""
-                if "<link>" in item and "</link>" in item:
-                    link = clean_text(item.split("<link>", 1)[1].split("</link>", 1)[0])
+            link = ""
+            if "<link>" in item and "</link>" in item:
+                link = clean_text(item.split("<link>", 1)[1].split("</link>", 1)[0])
 
-                source = "언론사 미상"
-                if "<source" in item and "</source>" in item:
-                    source_part = item.split("<source", 1)[1].split("</source>", 1)[0]
-                    if ">" in source_part:
-                        parsed_src = clean_text(source_part.split(">", 1)[1])
-                        if parsed_src:
-                            source = parsed_src
+            source = "언론사 미상"
+            if "<source" in item and "</source>" in item:
+                source_part = item.split("<source", 1)[1].split("</source>", 1)[0]
+                if ">" in source_part:
+                    parsed_src = clean_text(source_part.split(">", 1)[1])
+                    if parsed_src:
+                        source = parsed_src
 
-                # 구글 뉴스 제목 끝의 " - 언론사"는 따로 표시하므로 제거
-                suffix = f" - {source}"
-                if title.endswith(suffix):
-                    title = title[:-len(suffix)].strip()
+            # 구글 뉴스 제목 끝의 " - 언론사"는 따로 표시하므로 제거
+            suffix = f" - {source}"
+            if title.endswith(suffix):
+                title = title[:-len(suffix)].strip()
 
-                if keyword in title and link:
-                    articles.append({
-                        "keyword": keyword,
-                        "title": title,
-                        "link": link,
-                        "source": source,
-                        "pub_time": pub_formatted,
-                    })
+            if keyword in title and link:
+                articles.append({
+                    "keyword": keyword,
+                    "title": title,
+                    "link": link,
+                    "source": source,
+                    "pub_time": pub_formatted,
+                })
     except Exception as e:
-        print(f"❌ [{keyword}] 뉴스 수집 실패: {e}")
+        print(f"❌ [{keyword}] 뉴스 해석 실패: {e}")
+        return [], False
 
-    return articles
+    return articles, True
 
 
 def collect_new_articles(now_kst, sent_links):
     """
     키워드별로 신규 기사를 모으되, 한 키워드에 쏠리지 않게 합니다.
+    - 키워드 사이에 REQUEST_DELAY초 간격을 두어 구글 429 차단을 피함
+    - 실패한 키워드는 마지막에 한 번 더 수집
     - 키워드 순서를 매번 섞어서 앞쪽 키워드가 중복 기사를 독점하지 않게 함
     - 키워드당 최신 기사 MAX_PER_KEYWORD건까지만 선택
     - 선택된 기사를 키워드 번갈아가며(라운드로빈) 배열
@@ -311,11 +347,38 @@ def collect_new_articles(now_kst, sent_links):
     keywords = KEYWORDS[:]
     random.shuffle(keywords)
 
+    fetched = {}
+    failed = []
+    for idx, keyword in enumerate(keywords):
+        if idx > 0:
+            time.sleep(REQUEST_DELAY)
+        articles, ok = fetch_rss_news(keyword, now_kst)
+        if ok:
+            fetched[keyword] = articles
+        else:
+            failed.append(keyword)
+
+    # 실패한 키워드 재수집 (1회)
+    if failed:
+        print(f"🔁 수집 실패 {len(failed)}개 키워드를 {FAILED_PASS_COOLDOWN}초 후 다시 시도합니다: {', '.join(failed)}")
+        time.sleep(FAILED_PASS_COOLDOWN)
+        still_failed = []
+        for idx, keyword in enumerate(failed):
+            if idx > 0:
+                time.sleep(REQUEST_DELAY * 2)
+            articles, ok = fetch_rss_news(keyword, now_kst)
+            if ok:
+                fetched[keyword] = articles
+            else:
+                still_failed.append(keyword)
+        if still_failed:
+            print(f"⚠️ 끝내 수집하지 못한 키워드 {len(still_failed)}개: {', '.join(still_failed)}")
+
     per_keyword = {}
     seen_in_run = set()
     for keyword in keywords:
         candidates = sorted(
-            fetch_rss_news(keyword, now_kst),
+            fetched.get(keyword, []),
             key=lambda a: a["pub_time"],
             reverse=True,
         )
