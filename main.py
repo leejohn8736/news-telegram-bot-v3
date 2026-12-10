@@ -11,6 +11,7 @@ import os
 import re
 import json
 import time
+import random
 import html
 import urllib.request
 import urllib.parse
@@ -24,8 +25,13 @@ TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
 KEYWORDS = [
-    "삼성전자", "AI", "반도체", "증권", "부동산",
-    "금리", "주식", "현대차", "SK하이닉스", "배터리"
+    "삼성전자", "증권", "금", "전쟁", "항공", "AI", "부동산", "구리", "에너지", "유가",
+    "생성형 AI", "금리", "통신", "화학", "석유", "AI 반도체", "주식", "보안", "뷰티", "수혜",
+    "인공지능", "현대차", "해킹", "화장품", "로봇", "반도체", "SK하이닉스", "제약주",
+    "트럼프 대통령", "게임", "배터리", "한국항공우주", "바이오", "젠슨황", "2차전지", "방산",
+    "데이터 센터", "엔비디아", "원전", "조선", "철강", "외교", "안보", "사이버보안", "FOMC",
+    "남북", "카카오", "네이버", "헬스케어", "여행", "자율주행", "피지컬 AI", "비트코인",
+    "토큰", "의료", "기아자동차", "기아차",
 ]
 
 # 키워드별 아이콘
@@ -55,6 +61,7 @@ BRIEFING_CYCLE = 6         # 6회차: 브리핑 발송
 MAX_STORED_LINKS = 3000
 MAX_KEEP_ARTICLES = 100    # 브리핑용으로 보관할 최대 기사 수
 LOOKBACK_SECONDS = 1800    # 최근 30분 이내 기사 수집
+MAX_PER_KEYWORD = 2        # 한 회차에 키워드 하나당 최대 기사 수 (키워드 쏠림 방지)
 
 TELEGRAM_LIMIT = 4096
 SAFE_LIMIT = 3800
@@ -295,16 +302,40 @@ def fetch_rss_news(keyword, now_kst):
 
 
 def collect_new_articles(now_kst, sent_links):
-    """키워드별로 신규 기사만 모읍니다."""
-    new_articles = []
+    """
+    키워드별로 신규 기사를 모으되, 한 키워드에 쏠리지 않게 합니다.
+    - 키워드 순서를 매번 섞어서 앞쪽 키워드가 중복 기사를 독점하지 않게 함
+    - 키워드당 최신 기사 MAX_PER_KEYWORD건까지만 선택
+    - 선택된 기사를 키워드 번갈아가며(라운드로빈) 배열
+    """
+    keywords = KEYWORDS[:]
+    random.shuffle(keywords)
+
+    per_keyword = {}
     seen_in_run = set()
-    for keyword in KEYWORDS:
-        for article in fetch_rss_news(keyword, now_kst):
+    for keyword in keywords:
+        candidates = sorted(
+            fetch_rss_news(keyword, now_kst),
+            key=lambda a: a["pub_time"],
+            reverse=True,
+        )
+        picked = []
+        for article in candidates:
+            if len(picked) >= MAX_PER_KEYWORD:
+                break
             link = article["link"]
-            if link not in sent_links and link not in seen_in_run:
-                seen_in_run.add(link)
-                new_articles.append(article)
-    return new_articles
+            if link in sent_links or link in seen_in_run:
+                continue
+            seen_in_run.add(link)
+            picked.append(article)
+        per_keyword[keyword] = picked
+
+    mixed = []
+    for i in range(MAX_PER_KEYWORD):
+        for keyword in keywords:
+            if i < len(per_keyword[keyword]):
+                mixed.append(per_keyword[keyword][i])
+    return deduplicate_articles(mixed)
 
 
 def deduplicate_articles(articles):
