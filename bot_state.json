@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "게임",
@@ -641,6 +641,134 @@
       "source": "블루밍비트",
       "pub_time": "22:23",
       "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "대선 4개월 앞둔 프랑스…유권자 42% \"선택에 AI 활용\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zYXlaTDRrRVJFTl85a0Fqd1I5Z1l4cjhTeTVoV0lUaUtYUHF3cTMwQXNCaF9ZamhaV1pUUi1uODE3d1dDVzU2TGg5dnAyZ2poUkV6ei1DYTVPTm_SAWBBVV95cUxNRmc1anN5cXJyTDBIT29TaFdYNkc1ZTZGeWU2a3dnOVJLSFJXZWtkazFTYnpHeEFCV282N2s0NnhjcHZVcERGdnpHVUxPOWFiUUNYX2JIbVAtaFczZ0ZyZEM?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "22:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "Clear Secure 주가, CEO의 2,520만 달러 규모 주식 매각에 하락",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fVFR4dTU3ZlltNUI1eENnNVpjQzg1NHR2clRUZVVTb3o0eURRUlpmUlVMTDVUVXZsN0xkeF9RUmdIMFFDWl9ISDhvbm5GTUtiekpBVHJmOFJ4QkV1MzJTZlNzOWZBa2xsTDdldHg1aDM?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "엔키화이트햇 상장 첫날 239% 급등, 12월 말부터 풀릴 물량 계산해보니",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkxjNEhYTE05c0l1Z0tHWUtTTUtkWldiTHBvT2c1cEtsS0R6NUZONGRXbEtIUFRZNnZXUnVfQUZZdGE3OUcxLWFlaUtUMXB5UlpJWXRlS08xanl6cGR0WDVHSkt0VUkxS2EtYlFYQ3VXN3RaQThmUnJ0TEo4Q3NpT3ZGVQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "22:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "의료윤리연구회 “생명보호 입법·안전관리 체계 없는 낙태약 허가 보류해야”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAteVV3TTJsaXJFTHBfczRIT0l1TUU4QU9mLWhpSDlIQXROdTlxZUZQUWp3XzlUR190R3Nhbk1Ma2ZJUTV0NXdobXRiTTRYV1RXVkJMVnZ0ZnlXYmIxSkxaZnZoeEZlaC16THc?oc=5",
+      "source": "경기메디뉴스",
+      "pub_time": "22:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "(재)군포산업진흥원, ‘웨어러블 로봇 실증센터’ 1단계 성과공유회 개최 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FbjFtSFBuVkFvOGRUVE5XZ040OHBOdnRwenFNX2FCaGxjeWZBUHQ5VEVFWVBWZkljSkdFQ2dEYkJPdTUw?oc=5",
+      "source": "더코리아",
+      "pub_time": "22:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "폭스바겐, 독일 드레스덴에 차량용 반도체 연구개발 허브 설립 추진",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRHlhVzZZRGZTSU5EbU1FazJrUEhyQ01HcFNyR3ZxUzJpXzZnT3BUZk5UbnFwUnlNNWdOTW8xbnNpZnVPQjhfN19HNV9RdzFicl84RmpnRkx1bUw3Q1RSb1QxNVVkUEp5MmVhLW1xTHB6a21iR0xJc3BCYUZXMEh4NGF3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "22:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "빚 200조원인데 현찰 고작 80만원…中 헝다부동산 파산 수순",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5OHV4bkphTU1NeEVaMzZ6ZmZjYWtKTDBlbU0xNEFIUU9sTGRRNlRvcm9LY3FwR0k5QlprdXdBVF9URng5N3RaSGJ6eF9ub01ITDEyZGNpTlJ4YlpERG5zTjc5amZnb0900gFuQVVfeXFMTm1GYWxwZV8xZXVyQkREZUVvOEM0SWV4bEItUlBUN1pqX0l5dkVWZU0zd3AzNzFBN05JQkVOaWdyUTBzb0c0UlVMREc5X3loRFJUYUFDRElEQVBmc2hFZzJ3SmpBb29vR0E1bTRmZVE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "22:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "화성특례시, 우주항공산업 클러스터 허브 조성 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ILUtvRzBPb0lON2xlZVlBSjNnejRqb2dteVdPX3c2Uy1sUjkzQUFqbTIySGFMc1ZJbEtnUlJJb1hUSmk5LUJoQVphTFBrbVdEVUIwMkdQQXhQckVqeHZuaXd3?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "22:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "점퍼, 초기 이용자 7748명에 토큰 5000만개 에어드롭",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jVVljTVlKaEI3NW9sc1NWdzdNS0s5ZXFra3JPdFRZLXdEampuZ0ZndVFpM1ZoYnozVFpybGw3eXdhOTIwN0Q5bmpnbkkwdzNa?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "미 국채가, 유가 급락·유럽 동향 반영하며 단기물 중심 강세",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93NUdwVEtlOWpIWnlRbDlsUWttd2JzaENsNUo5U29Nd3FlQmgtRkpIdVhEdE9vMGNqR0w4eUxHTXhkWUsxaVktR2J0a2NqWC1XampjeXpNVWlzR1NQdkRKOTd5Q3FYbGhPOE92YWFYMlJDUQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "22:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "[In&Out] 벤처캐피탈협회 산증인 김종술…태화 VC 앤디스 고문 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3ZZc3BxTlZDYmc5aW9YeTYxblloOWRMRld6TU1LN3NtSTBCOG5fQUdjUkJ6c3k0SE12bDQyc0Z6bVJIUXZYT0JNMEtrVFl6dVN5QVBITXBZUGdwU2RBazlRbGh5RU03dGVKbnVOYkZ5cmxWOGUwLXR2eHlSczkzUy1tNm1kaHdLenh2Y3NONA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "22:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSGplV3hESWI0NWJSbVhRcjZDb0ZpYUE5ZjVRLXVWU3ZEWVFKYXVkYkF0NEhwYjloLUlTS2txV2JwbkQ1U2FfaDRuRW5GZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "22:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "AI 주식 매도세, 2027년 중반까지 이어질 수 있는 이유",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wNW5ER2M4ZEpIT1JYR1JqbmdKOW4yenpKQmswdFZrMXNod1FFYUpvNk5PSlNiS0ZvdTVNdDQ0VmNQNS1CZkdISFA0R3Mta0k0V1hFaEFEU0VpdFlLOTFkdUIySXhfek1jU0hvajJTajY?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "[태백시] 상장중앙교회, 태백시에 동절기 이웃돕기 성금 200만 원 기탁",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XdGRmSE5RSzd1bWFJeTFtbm5KWTB3aEl6NU13dUhONjVZMWZkZV8wR3E0VENMMmNjcWM1MnQzNnNwVVp1RXJmN1ZqM0JYLW1BY1NWNmpvbnZXY1NNeVZEWnZwNUc2aUFr?oc=5",
+      "source": "연리지TV",
+      "pub_time": "22:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공 미군 전투기 고친다…2조5000억 성능개량 수주",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fenBzRUI5Q1c3cW9pc0ZKb0RsaVNYVHRFN2NpMEd5bjJYaGtYZkFqcEtUUVd4WG10bjcxRzc0ZkdBb2VWalhUUUpmd0NJa3c2RDFtbnhVUHZjY2RMNEtaUlNtQVBkT00?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "22:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "이해진 \"네이버 쇼핑도 1등해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBObFltUUdSQklTVUctQmhTdzM3UlltWWdpUVdnNmhGcjlFVG1BZEJTZ2gyQ1NCcE1XZm83dXdTWTlZY0MwMUk5am5fYkVZTG5YVmI5VWNQZ2VEQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "22:41",
+      "round_step": 5
     }
   ]
 }
