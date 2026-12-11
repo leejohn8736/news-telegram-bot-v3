@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "해킹",
@@ -201,6 +201,158 @@
       "source": "파이낸셜뉴스",
       "pub_time": "19:45",
       "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인 반도체 두고 외부에서 나오는 재검토 요구",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01ZGtyZG1BRnRkb0loNDZCNDkyYUFnS003ckhxbDV6eVBvRzB6aGNOOFVicjFwdEJlZmhkOEswVzlSYUhLZkFjWElCeFlkQnRDdVhyMXNjdDdkNFRyNGphdkRlYzVFd0xQY1V5Ug?oc=5",
+      "source": "용인시민신문",
+      "pub_time": "19:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 5개월 만에 내렸다…휘발유·경유·등유 60원씩 인하",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCNFJVRHBhNlJuaXBodTJFOWdHWGZZM1hTbWFraDR1d0xheVhTVFpMaFlwVjlMS01WNW9MbXBzM1pEXzY0VUQ3Qy0zdHd5UVhmN0FDNmt0bEtQLUI3WU1ibnB2Mk5zQlBhQkVLQw?oc=5",
+      "source": "뉴시안",
+      "pub_time": "19:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[인도증시] 유가 하락·'AI 피난처' 부각에 나 홀로 상승...이터널·스위기 ↑",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xcERzZTdYZm4ySmZHZmFKWGFkNEJxcFpyU0swdlNSemtzN0pBVGdtSUEtUnUzN2l4b3BKSHMzT0tHaHZiMWEtVXZpb0tuT1FBaHR5WjZnRHVERHl3?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "19:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[AI 트렌드] ’챗봇’ 넘어 ’거래 완결권’ 전쟁…피클·뮤즈 맞불 놓는 네이버 ’버드’ By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuSTR4aDd0NDF1aHZKZ0hHWFlPaWQ2VWxham1CaWcza1Zvcy1zU0RwMXVlcjNGQTJabFFNeVBZZ0tUNFZNVXBtYjZ0RU1ESVVkb2I2bUxsSndKaHFBTTJwcUJSekxsT3g0ZFlSM0Q3QlQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "19:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "영진약품, 5대 1 주식병합 임시주총서 가결",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5samxONzdKaHZUazU2ekJKeWxfaWY5WHB4QkhHQkpQSUwwbUVQblpUR0pldWNOTmJFWXg3Q3FTSzhhMDR4amowYUhHcHl4dmEyWTVKRllzaVE3OGdlMUVfVHFwLUw?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "19:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "태광산업, 케이조선 인수 철회…한국카본과 조건 이견",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BLXBiV3R6ODVlSGZIMGFVQ0QxaGFfblVIOWpnblhpZk5LN056WGFTX2ZUWjF6LVlwSklCaWdfZTFKYXBOU0NJaTlLekYxcVJBUnR5Q045Tkc4MkVGWW5nY3hYazl4SzNF?oc=5",
+      "source": "www.ebn.co.kr",
+      "pub_time": "19:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "“화장품 만드는 회사 맞아?”…전 직원이 AI ‘열공’ 중인 뷰티셀렉션",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZ0otMHltV3pXd3dHaF9hZFlFYzNxc1dWNUIyaWl2eWExOGxHQ2FvYlVaN1ZXOVB2YVpmMmphWk1nd0d1bDdrT0ZncnE0TWdJVFJZVFRR?oc=5",
+      "source": "매일경제",
+      "pub_time": "19:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "OKX, 비트코인 양자내성 업그레이드 지원 추진…블록스트림과 논의",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GU0pwM0RieDIzLUtkbV81dW5JZFJ5bmpKcWlvYzB5emEyMG0yMWNXSnhrTmltQ050ODJIVU5BMm5sXzZUSkVnaVdUQjB5eHZI?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "19:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "[더나은미래 경제브리핑] 최태원 “앞으로도 AI 반도체 수요 이상 없을 것”, 신현송과 첫 대담...민·관 합동 신종 기술유출 대응책 가동, AI 악용·스마트기기 위협 차단",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbUgtaGxSdXp2Y0xxVXpkalRPUXF2YWtFX0RubGxqUEF2SjZkZm5tZTk2YVZOVmhVcTNWUTlqN3FQRS1FMWNfUXVRR29zTFVXZXc?oc=5",
+      "source": "더나은미래",
+      "pub_time": "19:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI의 일자리 침탈…게임사에 먼저 온 미래",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tZUZtYm91OGlSZ1FRUXZYcUJYRnA5X01xMzJQdklHSlFfWk05OHZGMXNwUjFWLWYwUTRCcUtTZlowdHYtNWxvN256bXNWVUh5YUFMVXNETEVZQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 AI 에이전트 '버드', 이르면 내주 출시…추천부터 구매·예약까지",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjY25PbW02MS1ucEp0b2FIX3BNVUlXaDhSMkFQSy0tWXpjcnotU2laaGUwc3hZZlZBR0UySFotXzFadlZpZ0NmSUdjZHI1N01tS0hNanl3ZVVNaTc1NmpmaFh3d2F4WjU0?oc=5",
+      "source": "www.ebn.co.kr",
+      "pub_time": "19:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "AI 해킹에 AI 안경까지…첨단기술 유출 위협에 범정부 대응",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yWXJWSEdCZHZJcDVlc2MzeU9odFhmM3BaR21LcTJGbDd6SVF1S3VmdHItSXk5NjdvdlozeUlxam9uWEZMQU5ETTI1UHhCSkl0ZVo1NXhVVTJrbEM5V1BfRFNwY1lPV3FXMUMwUjI0NA?oc=5",
+      "source": "서울신문",
+      "pub_time": "19:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "빚 200조원인데 현찰 고작 80만원…中 헝다부동산 파산 수순",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5OHV4bkphTU1NeEVaMzZ6ZmZjYWtKTDBlbU0xNEFIUU9sTGRRNlRvcm9LY3FwR0k5QlprdXdBVF9URng5N3RaSGJ6eF9ub01ITDEyZGNpTlJ4YlpERG5zTjc5amZnb0900gFuQVVfeXFMTm1GYWxwZV8xZXVyQkREZUVvOEM0SWV4bEItUlBUN1pqX0l5dkVWZU0zd3AzNzFBN05JQkVOaWdyUTBzb0c0UlVMREc5X3loRFJUYUFDRElEQVBmc2hFZzJ3SmpBb29vR0E1bTRmZVE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "19:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "바이낸스, 양자내성 보안 허브 출범",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzZHhIMEpxazNWLUFvMzRIaDJjTEFoQm1kQUZPV0ZsYWFfdlFsREp1dFhEdURlUFdNYUdHQlhkYkpCMzRRMlo5N2JzaHBjTUpZ?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "19:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "최태원 \"주요국 금리 따라가나\" 질문에…신현송 \"기계적 대응 안 해\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lMGl5b0NfX045U25ScXJrNE10MWoyTG52bGVFWTdDYzB3QTdBUjhBMjZpRmFtZV9Uc1dnZXJvWUdjMUpYaE9YSkFpNlBNZ2NqU1JnSWRray14NXVJUFQ5d3VMeHdhMS1CZE5LbkpIZkEtYWMw?oc=5",
+      "source": "조세일보",
+      "pub_time": "20:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnJPTGZ3dy0xcXh3SndBU08zR3J4U3QzMWcyczVQVzFvYkRncjhuYXB6ck14ckNCYlhONk9iTzBNZHJjeGlrQkdWdVhVZVlFckIzbzYtbHVXeGFzSVJGS3FtX0dlM0pFR2RYeS1NMmNDQV9hR0VlUWMybnVscnpCeUh1RDlVc213Z0E?oc=5",
+      "source": "대한민국 정책브리핑",
+      "pub_time": "19:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[단독] 패션·뷰티 다음은 '사우나'…4년간 2.8조 몰려",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yWG5fVWF6VDNUazFCbWljbmRJVW5mWXlWUUpkRElYZ3AyUVlnSjRLUmRpM3o4TW1zUHJhT3ZOb0J1M1ROcmlFaDlTWnFnNXNTNVZIejYydy1QZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "업비트·빗썸, 비트코인 새 콜드월렛으로 옮긴다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0X2ZHN2pTOEFVbGV4dFE1OUxnZUtUbWtHQVBGZzlDWjFCZmt3aktmdG1ScUd2bU90S0VNdHNrdVdheEhsSEJSRjh5WklGUnpBS0N5RUNYN0FJQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "19:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "검색 시대는 갔다…이해진이 꺼낸 '물류·AI팩토리' 카드",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QLS1NSVBEdEotbGt4S2pTMU1mSS1zNWpKZkdnTU5YS3d0WEtVSTVOWWNoTFpCZTU1Qk5vZnlwUlY3VjNZYi1QMmFSR3JXSFptbGFqNUJnMTBYUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:41",
+      "round_step": 2
     }
   ]
 }
