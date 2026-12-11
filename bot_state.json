@@ -1,5 +1,78 @@
 {
   "date": "2026-12-11",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "게임",
+      "title": "엔씨, ‘더 게임 어워즈 2026’서 ‘신더시티’ 전투 트레일러 공개",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrQ1VQYzZ3b0I3M3lfNXBvb2J2Qkc5cTFoQWZvZE92YVFfMHctTlluck1yYUNfWXpfUHJ0cnBBTThQTmJ4MzNnZnJ6V2VETHpYYXN4enRvQ1RJSjZzbmU1blU1QWl1TUJIWVRR?oc=5",
+      "source": "퍼블릭뉴스통신",
+      "pub_time": "20:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "금호석유화학, 공급망·지배구조 개선 성과… 국내외 ESG 평가 선전",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OU210bExjUHpSUjFTZnBUNldhX1BtR3FYRUliZFFTY2tuRXpkSmF2emJTZVdtU1ZmZnJYVHNRTTFHVU8tRDdmN1M0dGRoQTl5RjltSzFJN3NEZXpxNURzclg2NVcydHdCTXF0Q09yZlo?oc=5",
+      "source": "비즈트리뷴",
+      "pub_time": "20:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 ‘버드’ 출격…AI 비서 '피클-뮤즈'와 격돌",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RMGpqQXI3Y2ZpTlEzbFYyQjFPd2dJWndldFIwbm1xQWhNVXZXU0hwQmRpbW55U0hUY1B3bW84LUd3QnVTTlJVcFUzX0NSTlFldmV0Yms2X2NpaU1BYVVQYVZQUDhYVzE5elE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "20:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "코인셰어스 \"비트코인 향한 양자컴 우려 과도…주요 지표 과거 저점 수준\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mMHNLTzdpTkxLaF9sUnh1aWZ2RWR6Z2duVVc0VGJjdnpEMUhFaWlfbFNXVUV1TlhXaUtRSUxmQlZTR2c1YlN6WGs2QUR0Vld3?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 울산공장서 기계에 가슴 끼인 50대 관리자 의식불명",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0t6VFNxdVI1OS14R0kyb1lQdzVmMDBtWEg4azVZVDlwN182dnJyYmdGcU1GVTRSZml6SGc1bjJYNkZYQm55NFQyQ29YWTlSMU9KX1VUR25rLTJROHhudEVodEo2eDRJV0xVc3Jrc0oyWGJDU0pkWmFnOUthcGNlb1NuYkNFQQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "20:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "이탈리아는 2026년 베트남 국제 방산전시회에 참가하여 방산산업 협력을 강화하고자 합니다.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHRtTWhpUE1vQl9SVS1wWEFGU0FEVHVPUmx1VnZyZE5Weno3UktIODJBQmlDemJjSjI2WGVKZWVLclhQYS0xSmFaZmgwXzhacmNmb3JjT1c4UFBtQlJXMFZjS3l0T3JNQnBsU29wZkxjMGdKU0F2VXNSSTlUU3BXMmVFaWNickt3cFFZdy1CamJsaVVXQW4yaDMzNTVYVTlUUUplV2FNMGhSM0VSbkNKNHNfeXRYd2ljaHVOUFB2SWNXV1RoWmhKLXZzWQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "윤정두의 주식투시경 시즌 10",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYV2J4aENGU2NjLUpCODNEeGxLM1lMcW9qRW9PTkR3TnNic0lsRDZnN2FiWlVFSkdaVWZRN3V1ZEZjVGxjRkI2LWM1NzdkamRiZlNEb2tOM2RvZw?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "20:18",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "영천시, 2026 경상북도 에너지대상 공공부문 ‘최우수상’ 수상",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCVlAwcmltNGJ1Y0YwNGZZUFg3YksxR0xMZnFDMDFuNXgtMUVHd3lJYktPRVQ4U19JS1pWa3BMUGVDT0poUWtYUzhwQWl5LTJhTUZ0dFJDeFU?oc=5",
+      "source": "신경북뉴스",
+      "pub_time": "20:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"LG CNS, 해킹이 IT작업 수요 깨워…목표가↑\"-대신",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMUNhSEFhY2ZDdXFFTTFfcVUzNkFOUEIzbDNGT1hYa1BBeGxXQUdZSXFVTWpPU1JOUlg5S1FnbW12aUF0dXRjSkR2V09JVk1QX0FORzNpbWhuZERxYkVHUDNPNVhPRmRG0gFuQVVfeXFMTk1oWW13UkJNdHNhUWx1dV9xS09nSFpONDFobG16VXdNclBrc1lBdlZDbFZKTFV4dkFlamhrVHEwVEwyckE5NjZmN3FmUFQ1NkREaUZyel9SZ3ZIbmdUQTRSM1M3RUhnVmV2SnVmVkE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "20:17",
+      "round_step": 1
+    }
+  ]
 }
