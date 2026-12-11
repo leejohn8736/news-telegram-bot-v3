@@ -1,5 +1,118 @@
 {
-  "date": "2026-12-11",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "date": "2026-12-12",
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "금리",
+      "title": "日 금리 인상 전망에도 엔화 161엔대…커지는 재개입 가능성｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcHlYTDJQSHVYRU5XNnJjOUhLY243dFNWVFBUT25VckNMZTVoSmFjMkVBMGlBcWNBYWl3VTVtc2tzcnhQVHN1QmpkdGNCVVBzOXdoYThCcTZPaGc?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "게임사, 12월 토요일 뜨겁다…'대형 오프라인 행사' 러쉬",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWkxweG1uZ1BGdVc4UnQ1ZVBhQktQbGplX0Z5U2dOcVFrSkdRaUtvanFBdGx2QkIxQ29SZ3Z3bkZ6SWt2bzlJT1FkSTFkNkxMVFE3cVdpUThqbm0tTXk2YUN1RlpDd0V5U29JVG41dE8?oc=5",
+      "source": "신아일보",
+      "pub_time": "05:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "19금 성인코미디 연극, ‘수상한 PT샵’ 광주 상륙",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xVHY4TDc5OUZlVHUwV0hCT195bUYxX3lWcUJpN0Y5cGVncDA1QzNkWUQtVnFvQ2c1c1prdlhjVDc0cFQ4cDNydlJzak5TYzhsaENB?oc=5",
+      "source": "패트론타임스",
+      "pub_time": "05:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "금호석유화학, KCGS 통합 A등급·서스틴베스트 A등급 획득…ESG 평가 성과",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DY0VMUW04bG9QNExmZkZ0d2ZxSHZLVnI5c2pHNUtiQ0NYMFotSkFvck9WZk9ISkt6aGxIUXRObTZrQ0ZORDRmTXNXUERMZnpnN0NpOXVXWmtTb0VNUF9uMXlB?oc=5",
+      "source": "livesnews.com",
+      "pub_time": "05:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[국제유가] 6% 급락하며 넉 달 만에 최저…브렌트유, 84.77달러",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OXJ2UHF5bDJiZ1NqcW10dFk0ak1KWWp1emRhRkQ0V3VZQ0dIeTZXbkRaNUlaNlJHZlc2dHYwd3BGQVZOS0dRNG1BUjV4Z281NC1VOFR6UnoyQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "수혜",
+      "title": "[美특징주]포티넷·시스코, 차세대 암호체계 전환 수혜 기대…주가 강세",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHlaVDhSeDhIV2N1bUU0cWRNbnBKR1pZdkRFc29mRnpKaEVpbmgxNDV6TW9BYWxIRmVydDg1TE5QRWowODdVSVN0bE5uaVByTVNCVmtRQWpIX1E0cEJCSDBaUVF0VkdBXzcwZHpVeF9Hd05Ca2ZoUC1KS1JhR1Atdw?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "G20 앞두고 안보 협의 재가동...'톱다운' 조율 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3aWpReFE3b0dMWm4wYkRmUVF0dzYweE9jeXIxSG9BeERKT3lnMGFsbDhYUy1CSVQwWXo3OUFvUUNZdHc4Q1hRTGpGUTJXWkR0N043SHpFcUoyR0dUX2c?oc=5",
+      "source": "YTN",
+      "pub_time": "05:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "사우디아라비아, K-DEX 2026서 방산 협약 체결… 2030년 현지화 50% 재확인",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGpNaVBaWUV6c19zY0NMWnFidnZteXc4cU14c1ZGaTdNTGx0RkQ3cVROQjJlalA0bC1oNjY1cDZtQW1fQWZvbzVURUEyY1VUajdicnpqMWMtX19QVVNEMk02dzdwNXhGYkhZcm5RRXdvQWF4ODN5dWVuSU0xZ2o5bzZ3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "명지대 화학·생명과학대학, 여름 연구연계 공모전 시상식 개최… 학부생 19개 팀 연구 성과 발표",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZjI0LUFJWmNPSHlpNGs1VlV0UVMzdXpvZnp3aFN0bDZmeVhoZDEzbUQ4bTNFLXd5SkZQRmhfSXJNWjVHVy1JaEpoN3BTNHI5Sy1XZW9ZZmlaa0hJcWtHaGpoXzkxSmNKTGlaSjhmQkJzZUppX2g5SVR6OWhPVS1RZEJzTm5kdGRiYW1Oc05xNF9nOWJpTGo2Qy1aR0NtZUFSdnl2NXNsOTF2ak15dGZNV1RrMld1cTZnSXFoQmhNYjY3RllDNmJNcEtBME1pVFotc1pwb3ZXNy1tby0wZDhvQ1puaXEyZWM1eWNXa0wweXY5ZjZobHh3Sno5OVRTdTlyYnBIMEU5MG0wVWhQc3cybUt4eF9kbzM3LW55NG13SHdvNTVIcWIwQ2NZajhpZWRBZzlNeVowbjlaTTY4QXdlbWg4UQ?oc=5",
+      "source": "스포트라이트유",
+      "pub_time": "05:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "실시간 업데이트…금리·암호 기술 우려 커지며 비트코인 하방 압력 지속",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzBDZTZUdXRfNTNZX3dNTFNDQWJNd1JaZEMzbEZ5U2dXNC1Ea3hNRFdDc19fM1E5M2ZENHk5SlI0WFhVSjJ5cWFmZXZ1NENMOEppYXphZ0Fzanl4eWloWDZvR2ZDTjFmbFUtRkhfeEVyUHFXVzNGbXN6dmhiaHBHOHJ4V1Bub2x4Nm5lTGZKSjYyNGdXeWZMTW1SNEphNzhWdmM3M0N1cw?oc=5",
+      "source": "CoinDesk",
+      "pub_time": "05:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "호남대 항공서비스학과 학생들, 국제학술대회서 연구논문 2편 영어 발표",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPXzFtRzhHUlR1ZjhBRWZtS25FNDNWSVRGT2l4UDY4WE0wcmRPZUltNjVTbDFsSlA1NC0xVWhSZmtCbEJYa2plTG9zbjB6THFrTm9peV9qNFpSX3liWklwMXdEM3Z0aVBKbDgxdGEyYzJXZkxvb0xCVG1QUkhQVkEwOUFWRTN3R25MakdoaVYteEhlTEFnRFN6VkVCNEl1MkZIMU1uLVZMSGRNU01GWFVOanh1a2tBbHUteDFOeHFRQkdQTm5vem9VMU92OHpSVTlyWG1QMU5Tci1zWDlud1pGTml2dTBjX0pvTXlieGVqRHFfSkxVLWotTWVDM2FGTFVBbHlmQU9KN2I3NFpOMzNyTGZuZVhKc2ZSQjFXelZfSUZRdTdiVVNTb01wYU9LdHVCWDJEWVNiNDQ1UmRwMDBoZ3U3SE9YVGs?oc=5",
+      "source": "스포트라이트유",
+      "pub_time": "05:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 네타냐후 실각에 WTI 5.8% 급락…4개월來 최저",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41SnFpQXVGbXRjOWlFcXVRaTZSSlNaXzVHc3B0VVhyQXcwVVVzXzV0dmFIRVY2MjYtWlRKTy1qb3JIWmJORmNOd2VLUHlDUmcweHVoc2FiZHJzVnhZX0NMc0ZjTnZkYURWd3VGeFFJTm9CZw?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 5만 달러 붕괴…고점서 반토막 넘게 빠졌다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QMi03ajV6a3Q0Q1h5aUZiV081YUpfc09sdVBNOUpiY2F5NzM1cktueU5CLVRzc0FRWHRCUHplSDE4OGY5cENPc29R?oc=5",
+      "source": "코인리더스",
+      "pub_time": "05:14",
+      "round_step": 1
+    }
+  ]
 }
