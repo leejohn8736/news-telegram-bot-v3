@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -361,6 +361,118 @@
       "source": "뉴스21 통신",
       "pub_time": "06:12",
       "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUFFwRGFkQnh1a1hMTVlhb3BMQVpaUDItbGI0X0o2LVF3SFN6Q0lObHhrWDlEQkJCd1F1Wk9GQWpJa0Q1d2pxRmpIUVhEVEh3NW40QzU3ZTVjVDB0X014ems1M2NJVG8xc1E?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "06:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "北 \"남흥청년화학연합기업소, 연간 비료 생산 계획 달성\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NSlAzTjl0NFQwTlRpN2RFdVIzcTlJTFA1cHM0ZVFEM28yeXNjbGN2TWZNMC1odHAxdkZuX0lXOHpCeVBCRnFSM0xvaWpuRWZJeWhvZFRuMU9HWU41THF4XzNoUE91WXdGdno4?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "06:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "신약 개발 속도 높이는 AI 에이전트 발카이, 2.5억 달러 투자유치",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xN19Ka0tjTVZNWVNkODdTWWNtU2ZQTlowc2lpdGw0WVhURG5KWFZtaUhjT0ZHeXRranNCYjAySGhSVEdrSEQ3ZmF0ZDZkc0k?oc=5",
+      "source": "와우테일",
+      "pub_time": "06:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "마이크론, 피지컬 AI용 D램 샘플 출하…주가 6.6%↑",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zVEpGS1ltWnpreUEzMkZxRlZZR1ltYkwzc05TYm9ncFgtZ09vX1VDbzVNWS1oYV96d0JfSzJfd3VaT0lLTHdHNUhJWU1fRUFlYnROLTlrWTlQZlHSAWBBVV95cUxOMS1vdFM2TUJJS1hwYkZWSjZUQ2k4SDdKMUJmTUFxMG03MGNDU0puVzVuajBvTVByWjFvMldacGRZa0J5YkowTC1PYW5fYzNuTThNYkdkNG1rZjRGb0FhU24?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[오전 브리핑] 비트코인 6,339만원…달러 강세·금리 인상 우려 부담",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPQ1dXVUQydDRZTzJYd2dHTHNqOHFRZG91Vk9WdjJoRUI1Vm9xZ0dKeVRkdEVlX3BNNy1zX0hLRDVpeE84cXRkZHlR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전쟁서 아들 잃은 아이젠코트, 취임 직후 통곡의벽 찾은 까닭(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnaXcyVlBGN3BhcUszUmUxVXdVbVdGOVRqNzU1VzhyTS1td1c0QnNqSl9keTNZa09femhaMC1hVFNyblVqZ0lySWd2VHE3LXVjRGVnM0RzZGRwR0nSAWBBVV95cUxQSWVhd1FCdmdySm9wLTVSd3JMVTlPUWdHQVNkZW9kblNTWDBFOFAxdHZOdjJrczRkS1JxQk5XMXZ0ZGhKRFUzYmd0NmVNLXJ6T0pCOTl1elBBTDBMcmZYMDE?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "Ambiq Micro 이사 Joseph A. Tautges, 주식 4만5,084달러어치 매도",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VemlHb2JvOUVWTXF1d2xONFFVcGVnMlNZQjd4OF9sOURtQTB1VjRqN3dEeVJnd3U2SnBfWkYyU0R4eGVaU2ktXzR2bldfbXZWYlVxcFFlcjJrRXQ0X1BMeWFaN2xibHhNd1RLMndTNDJkVzhlYXg4a2VhSQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "“연말 해외여행 떠나볼까”…항공업계, 특가 항공권 경쟁 ‘후끈’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RcmI0UG1sWFQ2bGh4OWxJbnZOQ2dOcDVxZzJZYVBGcHItSmZKamJWRWE4djR1b2dKOC1KUXlFaUhCQkx3clNhMzZIVzNhUG9EOGpCYw?oc=5",
+      "source": "이투데이",
+      "pub_time": "07:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "뉴욕증시, 반도체 반등·유가 급락에 혼조…나스닥 1.09% 상승",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11dlNZUGhCTjd6TlZNQ1lIWXpTU2JuTWlibHZPTDByYWN2Szlwb01KeXN2WmpXTWx6MElOZUNmNGNzYWFWczkyMmhfZXVFWTJWV3pjSXV1V2JLaXhyd2xuMWFoeXhsZXZMRXdNMQ?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "日 종합상사 韓 '풀스택 자율주행'에 투자…밸류체인 공략 포석",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84OENUa2RjSkozdXVITkd3alFVUkU4STZLcThpSWMwNjIxSjh6aWZmVkk2LXkxT3k4d1BwREQ5b3VrdlFpY3ZTZjB5dWxfWjhpZG5aY0dYaU1VNVJlUUdzd1Q0R1Fha2xSOGfSAW9BVV95cUxORWNxbURYSzNIR2hrTWRzYkx6OTM0b204N0pkLUZwOEUzNjM0TVpkd1NSQUNoSEJiNTBYYmVBand4bVF6NC1EZmNQZjF4ZTNzblBpOGEwT1pwbUFLMVcybzVNdnNSTWJkUXhTbU1RUTg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "07:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[시세] 엔비디아 1.4%·AMD 3.2% 올라",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ibm9Nc3Z6S0VqVUdRb2xWSlVENnRveXI2d1ljVWJwaGtIbXpZTDd0bnZ2dTA1REtzNjFhZmhnMUJ0cEhOd0JiQXl3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "정밀 농업 화학제 시장 2035년 전망: 가변율 기술 도입이 성장 견인 - 뉴스 및 통계",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOWJWWFZ4QmlOa19GZ2lzSlk2M25yOVhaZG83eDNZWElBb3UyejM4MjJXVkU0a181WElYQkx2OHNlR2lVRlRlUTBBbzJkNjBMclFwNDdrNzFRalgxWWUxb0haQ2dXOXUtSkxlYlhKVERlM0M5OGgtLTROcFY4MG5UQ1BGTHVaSlhrV2R1dmRSdkNueE40ZW0xUkNSaUt2LVZ4RTFjaE1mS3BTVmZuSjJDYmNzQ0pYV2pfaWRaaHB0VEhPZnJzQ2pTb3BwTDc?oc=5",
+      "source": "IndexBox",
+      "pub_time": "06:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "미 메릴랜드주, 실업급여시스템 AI 공격에 첫 '비상사태' 선포",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jVHd0dGpxWDNfSnhUaFlLSEtfUUlXR1FtRGNkYjBhVmpXdUFURzI4SVVVeDgzdlhSNm1OLUFCU0YzTlppUVVWT29GampPZjd1VzRBMm9fcl9heFRtb0xHc2ZTSmhTNXd1TXF0T0NNT1RGQ3E3QVHSAXZBVV95cUxNNG91WEZRVjVMRENYWFFRZUczMmZJbVJrT0FmeklMU0xkQUx6UGlIY2phVmxWU0g3dU5BUDZrUzZ3bmNfUmphTzd2eFpNc2xKYmpXMW5Dd3hDUUd1UVB6OURkTXNsalNQdTQtOG1idkljcnJPRU5B?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "06:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "국제 유가 8월 이후 최저 수준 하락",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50emM5YzJUREVoTEUyODgyRXBmY1RVa2ZYZHFDU0hrU3JvU0hRWlZDdW00T1I4a1JfdGhhNFhkQXZnb05KdC1lVDBLd1BLcEh2Znlyd2pRNGpnME95YWxtWNIBeEFVX3lxTE03YnFGNDJLYkZpdDE0TFRwVy1zZGk5SWw4dXVxaVFJZ3I0VmxEaUkzODRreFB4OF9vN0dlYnIyNFhNd2VoS2UzNmRZbzNRRllqSE5lcW4zRVd4SzNnVVEydXhnZzVkc0xIWmt6RzB5S2lnU3ZuMWxVMA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "06:43",
+      "round_step": 4
     }
   ]
 }
