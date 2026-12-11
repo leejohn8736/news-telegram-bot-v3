@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -217,6 +217,150 @@
       "source": "elec4",
       "pub_time": "05:40",
       "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "튀김 부스러기가 에너지 자원? 팜유 전현무 놀랐다 (스파크업)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbHMyMjNLNy1DWUFoVFRRN1hZVTVTengxVHgzdnlPWFNaX0FqaVRjZnllOXZ1UDFwbGJ0Wjg1bmlhVWxSRHVOVFZjSDlRRUNpV3dBTG9wUy02TGFMZmgwc0U2NzdyTEZBYllqemRn?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "06:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "오픈AI·MSAI 대표 출격, 내달 JP모건헬스케어 달군다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jV2kxdWdmb0YtS3VkNDZuc25jTkFSUUJEWlowVS03clhPZ1BqejNaaFpUSGgwLWc1SjMzYmx0TnQ1ZGJuUkR3THdxYk1ROU1hZ0cxamdmUnplcWRLVUI5WThwLU5zRW5uZ2gw?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 주춤해도 지주사는 달려…정책 수혜 기대감[김근희의 증시랩업]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbm1VLW14NzNVS2loREJUcWRCQVZmWm9QQTIwcGFSUXlNc0xsc0loTGVBZGEtTmQteC00OS1wODdwYjRKSXd3WHFFUFEzU3FXWE9pQ1gwUWhvcUFNMDYya1pkZmtUWHVm0gFuQVVfeXFMTmtEdXZSSDFma1pOak5jVm5kVE13NEIxaVpBMkwyNXVLOTZmNGhkU1htakg1ci10ZVBwTFNENXFENmxlUnlTNWRmUUtpbW5HdVFPZmdqekRERENYVXNpR0MzN3N3bkhDZUhYeGVhNnc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUlpRZ2ZuN0hFQ3R0SXVEY085SUhzUGY4ZW1PeHRUZUxkbFdndlMwTWlzakV6NU9ZTVlic3VvZ1MyMnFWSXZOTHpKYjdTQzE1UkZ5ZktxVldvNlJmalVHVEtwejJIQQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "06:26",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "2027년 유행색은 청록색…K뷰티 '컬러마케팅'에 빠지다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SYjNfT1JNa2stXzU2VmJqVGUzUVlzdWIzYXdpTWZQbjJYUlN3T2FCRnZzMjFaSWxxRkxkWkJRSTlBM05ydG44SWdpaFpsRmc5WHVYS2lXMkZpa09ZZHVHSTRDTTU?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "네타냐후 시대 끝났지만...이란전쟁 출구 찾을까?",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oamlkT0RBSmI2RDMyXzhKVi1aRks1NVQ2RERtLUxwd3oyRnYzdDc1UVA1cUMtTW9EcUJiOUs3UFAxMG1Md2hjNG4zQ09pRFFzRmNZdHo2VWNSUTV4NlE?oc=5",
+      "source": "YTN",
+      "pub_time": "06:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[속보] 국제유가, 급락⋯브렌트유 6%↓",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lbnV4Q0dnYWYzemVhYlctYmtmaEQzSlFMRkdyYW1tMEJ4SnI1OHVsRV9QVUx6YUt3by01LTBSbnE2R0RzUFdVMEphbFhtbk9Ka1dubDYyUWhHbW1NNWJ5eGJRU3RzYXdESWE1bVNn?oc=5",
+      "source": "이투데이",
+      "pub_time": "06:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "【C1 관광보고서】 2026년 12월 12일 대한민국 의료관광의 미래를 묻다 ② 예뻐지러 비행기를 탄다고?",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtazE5aG12ZHdHNTB4czdzRmJGbjVsLUU0MFZUdW9NcFRISkxYaXdIRUhieDJhVklLbkpFQVB0Z0NrUVliWlBJQldkeDN3RU1WUjNoNkFMTmhFZVEzZl83SThBbTFsWGs?oc=5",
+      "source": "씨원뉴스",
+      "pub_time": "06:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "[증권 Pick] 이번주 상장 소식 모아보기",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zeGtFNzFBWkJDUy1xZWlDTElWUzFPRGw1Z25MV0MwWFg5bnI2ZEtGMHJHMWlpRWZ2SkNHZzl2NmlFa1lwUDlCWHB5SGZTdkR4MERibGQ3VlJyejZYMjJvX3lYV0cxbU8yTFFB?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "06:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[인공지능 줌인] 미, AI발 대졸 신입 채용 한파로 경제 타격…지역 상권과 GDP까지 흔드는 청년 일자리 감소",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jNW9yVzNmcFN5QWkwZmdTQ0JRVjlWREJDV0tTZVExZ0o3bmdFQ2RFd3B3elU2Z1VUYmE3UHp0QkxRTXRsbFF1Z0hORzJVLUY3ZXpoelU2cVNpSzdCSFVzQ1M5NFZ3aVprU1U0MGV0Vng?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "06:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NQ0NoY1FtLS1BaWcwZmlFUXpkLVl5VS1fMk9FbTVOeHpEeWUzdVRiVFZsQV9LNDlwZ3Ayb2laYlBQXzJmY0xQSVVtb1BGQUxjc0E?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "위고비 맞기 전 유전자 '체크'… 엔젠바이오, 비만 시장 '노크'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90YmlnZXZTZmNrWlJCdm9HaWZPUTNGOGVqd0gxbXpiSHF1b2M4bWY5eUJOVmFZMG91NFp3ODdkUzN0bm9TZG4wYjF1UnZLZnl1ZEJSaTZDM2J6Sk5BTm8tYUppVUE1R19iSTVR?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "[뉴욕채권] 유가 급락에 5일째 플랫…'10년-2년' 금리차 10bp 초반대로",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KdDJ1NEg0R003NUktUHJLQjcxZ2x1eFdYcFNyLXNvLXpzdGFNOUFpUzFLSG85a0pGQUJxdDNMek9DVmREUTZlOXFpX3lkWWlvR2VxUjlZUk0zRWJtRk1sRnBYUFJGSTBNSlBiVlR4clExZw?oc=5",
+      "source": "KB Think",
+      "pub_time": "06:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "美메릴랜드주, 실업급여시스템 AI 공격에 첫 '비상사태' 선포",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HV2JaZEtXOHZGcnNpM1BUdzBhdm1ncmVJWmpPQjh6M2NqOGFCTVY3dlh5RGNOTjJacGNJTkVrYlh6T0VXbWJMZEthd3NXM21hRnQ0WkxFbC1uMVHSAWBBVV95cUxNZEhwYUMxZnpXZENxMUZIQ3hNUW8wdDNwNk9xSjlCcnc4WXphLU1URUs3Z2czLWZfZlB1UVpldWt6MmJNcjkxTWNRam1JNjhXQ0NyY0xDTVlDRmRZeFpwcFo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:17",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[뉴욕증시-1보] 유가 급락 속 반도체株 반발 매수…필리 4% 급등 마감",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vRW01cjl1RU84SDQ4d2lIc29hbG5UQ3V5RW15TUxPWW0yeTRJWGllV2hiOEZuaC1ueHMxVEZTQkpFaUJXcnlPcm5MZlFJYUE0SkFBcHRhZ0Z2dTFpWVdIUzYtQ0hfaHRFTmZlTnhQTW8?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "06:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "위기의 러트닉, 엔비디아 청문회 앞두고 '라이벌' 베선트에 역공",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpU3NHbm9LMkxwN1lDUlY0a3g0NnNfbTZmc0I2c1BLbnVEYXp0OGwyTFJYeGU0Y3Z5VUZtS0NLSkUxVnE5TmJGaXJzbHZnbjFYZ3ZjYURtYnplT0g2T2NtNkxJcndhc1NwVXFnVzRWVF8yTGZs?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "06:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "중동 긴장 완화에 수요 둔화 우려까지…국제유가 6%↓",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHlhMEc4aVhycUtHVEhEWDlEYlZFQUVYUlU2LTY3cmlQTEc1OEZkblZhX2poOXNhR1VVbkMzQnhpNGN2QTFCc3BibHFTS0dlYTE3SUt0d1F4eUxCY0lHQmpaU1Q1dGtwd1hzZk1FZUtxZFVRWWgtX0pNSGRMY2t3OG9UNFUycElLa3RoLTB1S3Y2WW5Lb2dmbGJPQTZDd9IBsgFBVV95cUxOX3d6MlZjQW5FVEZNbGJJWEpnMWFVNWtSTVdIN0txV05BbEhnZWd1eGd5VGxYSGlVMm93SzN2LVJGbkFYM2JCeE5hMHFQSXRHWFgtWF9wU0Z5a3FBUGxvZzVqMEZ4c2lpYllKclFteHJoVlJxTXp6WjlFRElqNlZZR0xXRDVRQldWR2VqbS1za2NoYTRVSkxvZnlsX1FoeFZ3T1JiaElHOTlPNHdkbU5iUVJB?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "06:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI주 '퍼펙트 스톰' 강타에도…댄 아이브스 \"강자가 더 강해질 것\" 7대 유망주 제시",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GY2Z6Q1ZzYV9rZWdpXzZLNV9mSlJzeVlzSDN5cE5mOVJjd2F1UFFnNlA0ME9xdS14bC1JVnlRZGlZQTJNYjhHazB0cWFoa1lQRlM0aUt3?oc=5",
+      "source": "뉴스21 통신",
+      "pub_time": "06:12",
+      "round_step": 3
     }
   ]
 }
