@@ -24,6 +24,10 @@ MODE = os.environ.get("MODE", "NW").strip().upper()
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash"]  # 앞 모델이 실패하면 다음 모델로 시도
+GEMINI_RETRIES = 3         # 모델별 시도 횟수 (503 과부하 대비)
+GEMINI_RETRY_WAIT = 10     # 재시도 대기(초): 10초, 20초 순으로 늘어남
+AI_FAIL_REASON = ""        # 브리핑 실패 사유 (대체 발송 시 메시지에 표시)
 
 KEYWORDS = [
     "삼성전자", "증권", "금", "전쟁", "항공", "AI", "부동산", "구리", "에너지", "유가",
@@ -61,10 +65,10 @@ ACTIVE_END_HOUR = 23       # 23시까지 운영 (23:59까지)
 NW_ROUNDS = 5              # 1~5회차: 기사 발송
 BRIEFING_CYCLE = 6         # 6회차: 브리핑 발송
 MAX_STORED_LINKS = 3000
-MAX_KEEP_ARTICLES = 300    # 브리핑용으로 보관할 최대 기사 수
+MAX_KEEP_ARTICLES = 200    # 브리핑용으로 보관할 최대 기사 수 (30건 x 5회차 + 6회차 구간 분)
 LOOKBACK_SECONDS = 1800    # 최근 30분 이내 기사 수집
 MAX_PER_KEYWORD = 2        # 한 회차에 키워드 하나당 최대 기사 수 (키워드 쏠림 방지)
-MAX_PER_ROUND = 40         # 한 회차에 발송·누적할 최대 기사 수 (브리핑 누락 방지)
+MAX_PER_ROUND = 30         # 한 회차에 발송·누적할 최대 기사 수 (브리핑 누락 방지)
 REQUEST_DELAY = 1.0        # 키워드 요청 사이 대기(초) - 구글 429 차단 방지
 MAX_RETRIES = 3            # 429/일시 오류 시 재시도 횟수
 RETRY_WAIT = 5             # 재시도 기본 대기(초): 5초, 10초, 15초 순으로 늘어남
@@ -439,7 +443,13 @@ def format_news_list_msgs(articles_list, label):
 
 def generate_ai_briefing(articles):
     """1회차와 5회차 뉴스를 우선 반영해, 5개 블록(@@@로 구분)으로 짧게 브리핑을 생성합니다."""
-    if not GEMINI_API_KEY or not articles:
+    global AI_FAIL_REASON
+    if not GEMINI_API_KEY:
+        AI_FAIL_REASON = "GEMINI_API_KEY가 비어 있음"
+        print(f"❌ {AI_FAIL_REASON}")
+        return None
+    if not articles:
+        AI_FAIL_REASON = "누적 기사 없음"
         return None
 
     round_1_5_items = [a for a in articles if a.get("round_step") in (1, 5)]
@@ -494,19 +504,30 @@ def generate_ai_briefing(articles):
 
     try:
         from google import genai  # NW 모드에서는 패키지가 없어도 동작하도록 지연 import
-
-        client = genai.Client(api_key=GEMINI_API_KEY)
-        response = client.models.generate_content(
-            model="gemini-3.8-flash",
-            contents=prompt,
-        )
-        raw = (response.text or "").strip()
-        if not raw:
-            return None
-        return html.unescape(raw)
     except Exception as e:
-        print(f"❌ Gemini AI 요약 생성 실패: {e}")
+        AI_FAIL_REASON = f"google-genai 불러오기 실패: {e}"[:200]
+        print(f"❌ {AI_FAIL_REASON}")
         return None
+
+    client = genai.Client(api_key=GEMINI_API_KEY)
+    for model_name in GEMINI_MODELS:
+        for attempt in range(1, GEMINI_RETRIES + 1):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                )
+                raw = (response.text or "").strip()
+                if raw:
+                    return html.unescape(raw)
+                AI_FAIL_REASON = f"{model_name} 빈 응답"
+                print(f"❌ Gemini 빈 응답 ({model_name}, {attempt}/{GEMINI_RETRIES})")
+            except Exception as e:
+                AI_FAIL_REASON = f"{model_name} {type(e).__name__}: {str(e)[:150]}"
+                print(f"❌ Gemini AI 요약 생성 실패 ({model_name}, {attempt}/{GEMINI_RETRIES}): {e}")
+            if attempt < GEMINI_RETRIES:
+                time.sleep(GEMINI_RETRY_WAIT * attempt)
+    return None
 
 
 def format_inline(text):
@@ -694,9 +715,16 @@ def run_br(today_str):
     ai_briefing = generate_ai_briefing(articles)
     messages = build_briefing_messages(ai_briefing, articles) if ai_briefing else None
 
+    reason = AI_FAIL_REASON
+    if ai_briefing and not messages:
+        reason = "AI 응답 형식 불일치 (@@@ 블록 3개 미만)"
+        print(f"❌ {reason}\n--- AI 응답 앞부분 ---\n{ai_briefing[:500]}")
+
     if not messages:
-        # AI 실패 시: 클릭 가능한 기사 목록으로 대체 발송
+        # AI 실패 시: 클릭 가능한 기사 목록으로 대체 발송 (실패 사유를 첫 메시지에 표시)
         messages = format_news_list_msgs(articles, f"{BRIEFING_CYCLE}/{BRIEFING_CYCLE}회차 (브리핑 대체)")
+        if reason:
+            messages[0] = f"⚠️ 브리핑 생성 실패 사유: {esc(reason)}\n\n{messages[0]}"
 
     if not send_messages(messages):
         print("❌ BR 발송 실패 (누적 기사는 유지되어 다음 호출 때 다시 시도합니다)")
