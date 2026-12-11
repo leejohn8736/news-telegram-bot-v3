@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -113,6 +113,110 @@
       "source": "코인리더스",
       "pub_time": "05:14",
       "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가 5.8% 급락…장중 4개월 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teEhLOGZJRWtIb0xHQmxQUU1oc2VOb1BVR0hyNnZ6dzZ1bktsWFpWQ2NVRTh6UTNZUDlQVHZuQy0yRmRDY3pxWUYtamwzTV9sUG1WWjNvRzFidw?oc=5",
+      "source": "경북매일",
+      "pub_time": "05:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "'수요예측 부진' 다비오 상장⋯피지티·제논 일반청약 [IPO 돋보기]",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OVU53Y2lsbXMzam93MDlMcm01dUhWc095UUJCOGFOdFNaUlFzc0F6akIwaG4yNk1KdWRBeUVZdUdNWjdfUFlOY09xV3g?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "[2026 핫이슈! 방산 분야 ①] 한화 폭발사고 6개월, 책임지는 사람이 없다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wLXk4NFpkRUZkaUtrM3k4a3A4bE1tTDZkQ1pjUlFzd1ZZSFNmSElnLThEYlpMamRQSjJhcS12YXJRZVlXUjZ3TnBKZXljdVRWYUJtSEpoYmhnOWk0RFBMdnA3TXh0cmxYbkJNUDZWdUIzZw?oc=5",
+      "source": "굿모닝충청",
+      "pub_time": "05:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "JDC·녹지 투자협약…제주 헬스케어타운 '2027년 재착공' 시동",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95c0JreWVIM2h2VnA3WkY2TDhxZ05uMWNIcWNsQmVlYkY1ME9velg2VEdrTm9wVUlFS280MjVNLWRlcmRRQnl2akNZNzFGbDBPM0NkMTNTa0tvRzhPMmk1VVBGR25jRWgxdDlB?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "05:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "[경력채용] 삼진제약, 종근당건강, 메디톡스, 이니바이오, 영진약품",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zRkp0cm1iUUVoUUpjazU1NUZCV1NUNF9MN0I4Q0F0NjdXdF82ZjFsVXl1SFVpbzl5di1tUl9PUlhhUTFWY18yWW5hTl9tZFk5STJremJyQkdCTzk0c1BiaGZ5SWVuUW9fUkRn?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "'AI, 모두의 일상으로' 오늘부터 사흘간 축제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YczRlYk9OTDFON3FOZHhsbDNmalBKeU9xTnRZbDRkLTNPd0Vqb0oyMEJ2VWtvYjlJUXNwZW91Vk5JMGplcDN0N0J5SGdqYU9ZMjRnUWM5TmFzUzdWT0hkTTNuS05SRHZYaV9nTFhmUkpXMm1GTUdJVG9hVQ?oc=5",
+      "source": "EBS",
+      "pub_time": "05:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 日 지분 전량 인수…33년 만에 아르헨티나 '직영' 승부수",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYk9XbHZRSk8zbHcwMzB5QWlIX0JaS1NZTG1VU1NJRnJMSklBWGVtcXd0dG5tRnFSRDFpd0poSUFwZWhmc0I2SXYyQlpybVM2Qk5oUnNSa2FZTGFIQ3ZUYjROX1BWeVpGMHFB?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "05:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이 임직원 100명, 취약계층 아동에 성탄 선물 285세트 전달",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzR0E4Y1JHUTQxX0M4LW5XcXBzLU5OQkxOOGpsMDJ0SEJwemt5aDlHZXprR2w2d2Z6VVJkZ2RMcURUcWZrTmxBMDBuUEZIeDlCRUY1UTRkeGZ5MTZCaXZRdWw4VzY5RU1Ea3RJ?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "06:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "[현장] 오목 고수에 경찰에 ‘취직’까지…코엑스서 만난 별별 로봇",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYSmYtemVMMGYzSDZxMDBvSE5xTDdFYmdLX3lmNHBiN0hFRFA3TnI2bThJNFdURERkTGdXQXAzdVBOaEdtWVJobF9NSXR3TXpTWExLTy1IQVhNdl9oWHg0bGl3?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "06:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "AI 경쟁력 우려 속 내부자 주식 매도 급증…주가 약세",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EYmk4ZXl4RmpIQmVycEVqMDRZNmx3QXhzT2Fsb0FwbUYzY3FiMUZDZ1V5bi1mV00wVldHc0pPdmR1eVVfWFZSN3lkNVR4WEJWeFRTeHctM3VYSnFXdEFabTljcWtKT3NpU3RYUS1zRzZYRms?oc=5",
+      "source": "마켓인",
+      "pub_time": "05:35",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[황제펭귄] 국제유가 급락 몰고 온 이스라엘 신임총리 가디 아이젠코트는 누구?",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pQlQtZkxuYnFXdW05TWJ3YTBRQl9fZE5jaDd0M2NwR1Rrd3VrZDc1N0V4OUhQNDdSaU5vRm5CZEtNRHQzNW5sc0c2UE1Za2pST1BuMXpycUV1aDRYcGZ3?oc=5",
+      "source": "저스트 이코노믹스",
+      "pub_time": "05:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, GPT-6.3 공개…24시간 넘게 자율 작업",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53RUk5TXpXbFNyaHM4emRwR0V0SVFLbXc4QURidUJIMTdua2xieTBJNmJvbWtSNDREaW9LUFFUb0tOWEpVeFVEWkc2VElFaFhLdzVSeUVKQjhaUQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "05:44",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "산업부·중기부, 현대차그룹과 8.5조 원 규모 미래차 전환·상생협력 추진",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTm5IdWVHZ3VmUG5tZEFhbk5JN3N3T1hHZDRoS0dZVHVSa2xKTXNTUHRfWS13SDM0ZTZpdGNMRDB6ZnVaeWRJZmktUVhZanBIb3N0TnF0RWRHU2Q4SE1tX0dvcU1tekI2VkxuSDFR?oc=5",
+      "source": "elec4",
+      "pub_time": "05:40",
+      "round_step": 2
     }
   ]
 }
