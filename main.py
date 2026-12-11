@@ -33,6 +33,7 @@ KEYWORDS = [
     "데이터 센터", "엔비디아", "원전", "조선", "철강", "외교", "안보", "사이버보안", "FOMC",
     "남북", "카카오", "네이버", "헬스케어", "여행", "자율주행", "피지컬 AI", "비트코인",
     "토큰", "의료", "기아자동차", "기아차",
+    "상장주", "IPO", "상장일", "상장",
 ]
 
 # 키워드별 아이콘
@@ -63,6 +64,7 @@ MAX_STORED_LINKS = 3000
 MAX_KEEP_ARTICLES = 300    # 브리핑용으로 보관할 최대 기사 수
 LOOKBACK_SECONDS = 1800    # 최근 30분 이내 기사 수집
 MAX_PER_KEYWORD = 2        # 한 회차에 키워드 하나당 최대 기사 수 (키워드 쏠림 방지)
+MAX_PER_ROUND = 40         # 한 회차에 발송·누적할 최대 기사 수 (브리핑 누락 방지)
 REQUEST_DELAY = 1.0        # 키워드 요청 사이 대기(초) - 구글 429 차단 방지
 MAX_RETRIES = 3            # 429/일시 오류 시 재시도 횟수
 RETRY_WAIT = 5             # 재시도 기본 대기(초): 5초, 10초, 15초 순으로 늘어남
@@ -343,6 +345,7 @@ def collect_new_articles(now_kst, sent_links):
     - 키워드 순서를 매번 섞어서 앞쪽 키워드가 중복 기사를 독점하지 않게 함
     - 키워드당 최신 기사 MAX_PER_KEYWORD건까지만 선택
     - 선택된 기사를 키워드 번갈아가며(라운드로빈) 배열
+    - 한 회차 최대 MAX_PER_ROUND건까지만 사용 (앞에서부터)
     """
     keywords = KEYWORDS[:]
     random.shuffle(keywords)
@@ -398,7 +401,7 @@ def collect_new_articles(now_kst, sent_links):
         for keyword in keywords:
             if i < len(per_keyword[keyword]):
                 mixed.append(per_keyword[keyword][i])
-    return deduplicate_articles(mixed)
+    return deduplicate_articles(mixed)[:MAX_PER_ROUND]
 
 
 def deduplicate_articles(articles):
