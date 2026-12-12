@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "항공",
@@ -257,6 +257,102 @@
       "source": "컨슈머타임스",
       "pub_time": "18:04",
       "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "렛저 \"보안 결함 조사 완료…이용자 지원 나설 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPcUlWYjYyRzVsa2dtZkVOS29FVDVuNWFGemZuU2JHVldaTlMtQy0xZ2U5dG1PZFpOREVjeXRGQUpLWTktbHppSkpqZU4tUXd3?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "[포토] 무안공항 한편에 놓인 제주항공 참사 희생자 유류품",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHODVkYXR0ZmdFVzRURWpCTnJJbG84cTlZd0lQQzc2SmsyUWMwbTdzT0pyUktYN3BYX0VBX1IteFZjOEU0T3JYUGF4Ulo0dXRHa19idVJLYlZLblVMenUwckR3?oc=5",
+      "source": "일요시사",
+      "pub_time": "18:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "월요일 국장 비상?…삼성전자·SK하이닉스, 주말 직후 주가 향방은",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pcVB3Y1ZKTmI4NVZ1dUgyTE1MX242OE5PNm94ZU9CYjc3NzlxaHRJRzVGWjNXV29SOUY4X1Y4UWJKaU8zMlZtaU9yMkJ0YWNPeWJ1blExVGJqd9IBWEFVX3lxTE5VU3p3YjJncWh5a24zOVoxRXhqZENsZkVZSjE3NVlaQUxla0d3Yk5LSDFiTmZxVTFRR1RnaGFYM3FTU3MzLWlFZ1E3MnVxeU5LQWtrZk5LOWI?oc=5",
+      "source": "아주경제",
+      "pub_time": "18:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "양자컴·AI·긴축 ’삼중고’…비트코인 반등 안갯속",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JXzhraGxNejF3Zk9QWkhjb0c1aUdSdXI5OFRrUFdZcGhzbXlRM0hsanpRaTcxdU54aFlCMFhCQVlvMFh0bnB6ZmpLU1VGbzhPWmhBTUNXcHNxNTNhcE9SYVpkb0hBR3c?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "18:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "베트남은 미국의 고등학교 인공지능 교육 방식에서 어떤 교훈을 얻을 수 있을까?",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTh4NzF2MXE5UTVsMUZyaFFoWEw3TnZ6TDd2REIwR2JpVTVaZUhtbkJqQ05uN01NV3BBWkpzTWdQZHYwYTdBdXdwa0xQTnp6eG83Z2RWZEV2enR6c0pEYVBxeFNSdmRwY1RtSERER2J4SFhaN0dPR0h6eTd0SWUtdkFQZHNQV05ndEdJVUxzdVREWXFM?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "[중화학 ON] 두산, 태국 CCL 공장 착공 外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXdBdUs4RU5YYkh6V1MzbjY1ZlN1b0VISlF1TjhqeUZUWk1ZWmJNNWRlQjRIRUxoaDRnM0VscG9kVV9nRkxHbmE3V2RfQ0pjMWtrUjVJQ2FBeUQ4elRsTXNxMndfRG1ibXlhQk5rYl96cTFkSG1QMWs0dWlWWmVGaWkxMVFFMUdXZ0FyLVkxUQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "18:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "野 \"한준호 외교성과 中합작사, 美서 안보 위험 지적\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CRWc4XzJoVUFzaEJ2Q1d1aGVFa0tvTERUU0VNMjFPc3VjaTRlZEpfSFVncTJ5c0FxTlljY1dWZEZTSDN3bWp4N0pkM3FvTE9GZnhUT3ZPQ1ZpTTZnS2dMQjVRTDkyYkU?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "18:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "미국이 반도체 빗장 걸면 중국에서 웃는 기업이 있다는데[주末머니]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aOHAyMEJLWnNFZTdOdjlNbTZUeUpMb2IwNDNxOV9qX0lnekFzZUZHVkE3cjJhNF80NVdrQWU1UGVxX2NCQ3RIaVBsZXhsaWN1c1JCRXBMY2RIQno2NzhDMw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oMTBpRFlkTFlBWkJWUFRRSmpFTTBpTkc2V1FsdXRMSXJnYW9Nd24tRjE0SmVKQjYxWG5ncXJubEM1OTBmSUpPbXFSeXBPNm1FNnVZY09ieXF2c2JaSWhzZ1NNVHJvY1ZoNXc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"젠슨 황·트럼프 친분에 美 상무부, 엔비디아 칩 中 밀수조사 지연\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0Ny1COG5EQmhobHprUzJoSnlJY3VZSU41T0NZd3BuVmtfQ3ZUOUF0Z0tDZ1cyVlQzamNEenpTd1RBa0ozZFpLTGt1M3lCS05RRVlhX2RyQk5EbWI4YmJ5bdIBeEFVX3lxTFA1ZXVVVHRZclJSemE2R2tjbG5GdUVmV2hIaVF2M3dwSllhNmdxVDJfLTQzNHZXYjRVaXlLeUF2Vkc2cWVhbmRTMlJ5NXJWc0pCaHdDa1h4Y3g5Q0pNRHA1QUlWdXgzVEhZRjJWR1dMdHpybm5HVnZqOA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "[포토] 2주기 앞둔 제주항공 여객기 참사...‘유해 수습 끝났지만 진실은 아직’",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QOGhLblJjd29NYXlsWEd1eHRKdkM1aFoxajh5cWJIaW9XaGg4Yy1KYm1QbWJ4N0V0cVZnVUg2WUExaEw3OWdIS1pZUFBjZ0t0a2dQLTlLb2FJY0hQWUJtQXVn?oc=5",
+      "source": "일요시사",
+      "pub_time": "18:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "中 왕이, 英 안보보좌관과 회동…외교·안보 협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zaW82UE5TN2NIZXItMlZXVi1IX2FGYml0NlFqN3MwSjFnSWwta1d3aEpCNUNKNjJHcnpOdGdGLS1pZDJvRGFvcjJJTnEya3pUa1RNaHc0RDc1M1BHMkxrUERkMWRuTXlqa09wR1VB?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "18:34",
+      "round_step": 3
     }
   ]
 }
