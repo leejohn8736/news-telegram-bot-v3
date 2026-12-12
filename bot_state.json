@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "여행",
@@ -665,6 +665,246 @@
       "source": "한국경제",
       "pub_time": "09:14",
       "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "컴투스, 'AI 게임' 부문 신설···글로벌 게임개발 공모전 연다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYcl9CQ3JONG42N0lXamNBVWp4d1QyZlZtaHExRDVTWGFKaE90Uy1maV9mWVBZcVpteS1IVS1DSHYtS2g0RWlVZ0NwRXJaU2RCUUdPdU1mMWNROVBtUkRlZ0g4UVlCd0NTU3RV0gFvQVVfeXFMTlVSMFFHV2RGQjFWRzJCV3JKdkYzbkQyeDRqM1VfVkZ3STYwc092UDI4RUNkOGFIMXNRbkMwbjkyRXRYNVZpZ3FhVlpGWEwzVW9XbXV2ZmZxVkZLZW5DcUVwMm1IckxBeTUzX1g5V3g0?oc=5",
+      "source": "글로벌E",
+      "pub_time": "09:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 8조5000억원 상생안…납품대금 조기 지급에 대출 보증까지",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iY1B2N25Ya2FuSnpxOW52aWxrZnl3RkI0MmRIcmZRRmVmb3F1bGF1bUM3dGJsc0t3TThnVlJTQjBkU2JfTFFZcXlVVDA3WkZQSU5sZy1EYmQ1YUtiSkxQWmZMVmlVOVJT?oc=5",
+      "source": "데일리팝",
+      "pub_time": "09:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "강원도, 지역완결형 응급의료체계 구축에 머리 맞댔다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xZEkxYjNlOENnZHF3RVZSQzdFRkFZNmprSWJpb2VPTG1wWXFMek9vakVqdFZubmx5ZEx1eTJHdUxyRWhyQnVSQmpKNnRnaHNoY2hjX0NxNHlDbndra1dKb2h4aUFHRGZaTm1PaWI0U0pwOVk?oc=5",
+      "source": "동방일보",
+      "pub_time": "09:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "보이저 1호 통신 재개, 우주선 재부팅으로 복구",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxNVVUVkFiOGxhX2h5bTdmY1BzVWkxYkpkVHhtQ0NFZFhDOTZCN184UDFRdnVPdFlEQk9sSjFyX0ppTV9QVzVLSXViQlBrdUFzR0dxSW5Lb0hhYzZJUGpLM0JlNmFuWVdVeTgxOXYzOEw?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "09:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "화성시, AI 기반 '도로·하천 점용허가 신청 플랫폼' 내년 도입",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VeFJTaDlic2xIbWpVU09VejY4bXBYendzZVVvaTh2bENyR0wxaWU2T3NfMDJKV0J5dnkxbzVVSjdCYW9JZjBKMDJtb1V0VklTU3JEMlMtWFE?oc=5",
+      "source": "TV서울",
+      "pub_time": "09:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "빌 게이츠 “엔비디아에 ‘이래라저래라‘ 안 돼”… 트럼프 비판",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VZExKb1hLTEJkamM1Vko5Mmh2N2M5X3kwWl8xc3FhTUJFeDM1aENGU2MzRXBJRDhaSXJVN1dVVDdOWkZQUkVhb2tVQXRzdXNBUW9xRXppMC1sMVMzTWfSAWNBVV95cUxQZkd2LW1sZjFjYWxNcXZNeTQ2QzJhbmo3eEpVM1oyWVRRSlFoZkZsaWV1TlZ2WFRzakpqTjBGR0ZFek80MGdNVzZnWVV4dXM5dllVX09kN1BTaW5iQ1NhMmQxWGM?oc=5",
+      "source": "채널A",
+      "pub_time": "09:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[영상] 디제잉도 춤도 로봇이 한다…中 휴머노이드 로봇 '칼군무' 화제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WSDc3VGRidVJLbXRpSW1XLS10QkI0TF9rUVVzczRuN0FBN0lmLUIzdm9HTkEtRWNRV0NvSDhYY3VfamV6cnIyX2o5QzhpYVlwemt6TlBn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "野 \"강금실, 안보 역량 바닥…국정원장 즉각 사퇴해야\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV08welRvc0pqaC1RU3pvVUUza3VROTVsQXcxRDhtVlVoa0NVU00zWllaQWxkZnJEcDJla0JyR3VlNG9hREo5SzBGMGZiQ1FKTWJIN2NwU0xXT3hjd0ZsX1NISmtWbGlRa3ZsTDFrREdyRVNPMDQ4OUJsZkFBbkxORw?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후에너지환경부, 전력망 건설이 지역주민의 소득으로··· 고창·장성에서 상생기반 전력망 추진",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BVlZzVXRjbWYtcE5uMnl6WlJWQkhqdjF3ejN3akt3dVZ2QnQ1TVR2a0xaaHhvU25wRDNZSER3WmZZN3pubG9CR25SQUF2X3c3U0d1Z19UYVpKbzBsN1k4bDVKNA?oc=5",
+      "source": "국악타임즈",
+      "pub_time": "09:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "해킹에 정부 전산망까지 멈춘 美…트럼프 “보안 강화”",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaTBlNnhQdmxsa1NVYTBGVFBtQ0F6ZTVCVVBUbHNMWWE4WFkzUlRMZjhLUlF6WDYyb0tqNFRZX0FFSU5kV2hIeHlmb1I3by1jcDBiSFVrZ2t4dklxQWoxSVFsd3loN0dUZHAyYUhmV1Z4M25sS2M3Ym1vbDQzWGdvM2wwRUp3dzlrencwYW5iNXhWQ19ZNmd6WHl3YUQtd9IBsgFBVV95cUxQbzVqbU9mbWlrZFNiR1dOTEN4OXJvSnpDakVqRTdtMG4xRi1Pczh3Smdtc2Z0b3hCOFZMRmlEQTFrbXlNYlZadFNsVHl4X0FwSG9pSFYyTUI3SFNiWkdPNlQxeE5KSXJnUExwQjNVTlkyVUlhazZ1a2Via2tOOWVjZTJISE9PR2VsbkZPaHFPb05nd2xKYkZBLXEwRWpsSGx6QzROX0JSakVsYkl1bmhjQzJn?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "09:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "기름값 30주째 내림세…13차 석유최고가격 L당 60원 인하",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBManNuNDRfZUxLNWREYjh2SGp6RmljWktzdzgtYmtUSkpuaFp5LWlPQkZtQmdMMXBtdlI5Smc2dVlScmx0YjF2TnFXajhlQ2Q1clpoYVhpWE15Q1UxM2ZIMUt3NEYzNVU?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "09:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[주간코인뉴스] 비트코인 투매…'양자 공포'에 기업도 매도",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iWFFvOUpMeUh1eWloMUt6a3MzdjczcHk5MWVHNUFWeElaaWZiajRsd0FkRmxxcTN2VlZ5ZGN6MjdoM1FBVDNPRTkwX3JyNXkxVHVEQVFQdTNCTVlLRDRNdnFUYnVXR2c?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "09:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "베트남항공은 비용과 배출량이라는 두 가지 문제를 해결합니다.",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnZCM2ppWTVOTmxnQjRlQWtVc00yOGNCSE5jRG53TFFFMFFLUTdxekNsUlBfUVh3MnpQT0ZtYUVIQ2NPbGJfVnZ0ZmRNN3c1cDlzRVd6UDJlTWd1V0lrWk00STNsNDBhTUdJUl9wSk1NUkM4QXYzSUJGUUFsSkRIVk5CRmlLYUNrb2xtNA?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "12/12 부동산 뉴스 브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Kc25HRVFjdC1OUE13RG1hRTBWelZpQ1hOcS1zMmp6eE5EZmFjWTlUb3dvcThsMW5qUDdiM0RZTGk1VFdqR1lKc1hSUlk?oc=5",
+      "source": "브런치",
+      "pub_time": "09:58",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "젤렌스키, 美 중재 연말연초 휴전 제안 수용…전쟁 포로 3040명 교환",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uVllweWttRTJMLTgtQTE4cDNJVEtYMF81WFJscld1MHUtdDVrOUdNOF8xVkhodGhLVzY5U25PSGJlcmpCbl9zVTBzaUZnRUFGRzhYQkJZdkVUQXBY?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "09:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "충주시, 문화예술교육‘취가도 프로젝트’결과전시 성료 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEVzTGhkUWhJRFFZWlJmYnNrZzVTVEI0QmZhZjlOaVV5U0k5ZjF5Q2drNVdzYVBJdi1nVC1FWDVGZWVRWkxSX043eExBSUxKNHJsLWU1bGY4TTNTcE55clQwRVpwS0dEOHZpUTFlckgzaFNNajVUYncyTk1sVHAwcEN6OTlueW1FYXlqSg?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "09:57",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "오픈라우터 \"AI 에이전트 토큰 사용량 사람의 10배…입력의 93%는 캐시 활용\"",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlXzh3ekVPZTE4N2hWVS0xcV8zbTBiVENvWnppVTFndWRMZnZrYnhfd0k1YUt2VlU2c01DQlB6T0F4M1ZHREJxMnIwdWlXV0FRSWlXeTQ0RdIBXEFVX3lxTFByOG9rMkY2S1EyZkxZRzBxeFFHdW9rcVJqajZJZXZ5b2x3VEstNk9meGxyd1daRFkzQWV6TmIwU0t0eEhKRm5UeERaaHMtVjVTcXlCREhMd094SDZz?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "09:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 연말 맞아 ‘산타원정대’ 봉사활동…취약계층 아동 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xeFp6UWRFM0h0RDdPZkVhNXZjaEdpcnBoaktBR2RuTTZNTGNNTmJOOENZYlhQbUk0RUl1VUE5d1hBcG5JVzRtUFU2ZE96ZFRqc0Q5REpBNXRwd3ZwZzVidG5fcjBCcWNGcWpr0gFvQVVfeXFMTUtRczVCZTM4TEFESVpMV0tzd1JTTnlPMUI0MmVpSk5sTTB3eWtYR0FjS0NpOGgwazBlTWlKSjg5d2tjelFqb3o0QlE1M3gwaXFLY3UtVERXWXpkQVI5d0JyWTlTcmktelZucWp4dW1R?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "09:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(12월 12일) 금 가격: 충격적인 폭락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rSU9DUmdVOVlXaHNLZV9rNllLazZGamo4TUVWb3p5eEdTc3huVzVwVEl1eDdQa1hidC1RRzZDRWwzaVM1MklveHhYc1g3aW9YYkZtUnNsN1VJaUY4YnlEU0Y4SzJHMmFO?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[김대호 진단] 국제유가 돌연 급락...왜?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYV9TQ2xjUVBWb1p2eFhZYWM5S2o3Rlc2X2owNUQxS2xvbTY4WWlycVZkazNsakRyS0o0SC1Xd05nZ2Y2Wm5Jd1A3OXJ6QUxMZnNiZWppczRIQmdXVHk5V2RHaG1jVmdoZERYY1BCLW9YY1BuTlh6Mk5iY2dxOGt0dGw2QWg?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "09:43",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "서울호비가 7박 8일 쓰촨 여행을 마치며 정리한 ESG 여행 코스와 단체 여행 체크포인트",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13WlVtN0pXWmV2SEhnQVlZT1BDSEpNdjhOZUhzRnowM2VHUC1tVm1wQXNsaHhxTmNHOWFmQ2FLbTZKRm5ycWhpZmVPaXBfS0h1WkU3WXB0Q3Ruc1dZUjF1cDlkUXRLQWs?oc=5",
+      "source": "이로운뉴스",
+      "pub_time": "09:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "오라클·마이크론 실적 주간, AI 반도체 바닥을 가를 숫자 4개… 하이닉스 −59% 자리에서 제가 먼저 볼 것",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclJfTHFYU2lHOEVZWUJuS1ExMXE3TG5uY0hIUUJhejlTUDFJNmxodkd5WG5lZW8tdXBxNTBtdmpJMlo0TmlFdS14TXhUUklsOTNmZThDX3hjQkc2NGlPVElqd3pjb1dYMUVvTDAxX2R2Z3NlVE9WN3pPVXZSR3ZLOThONzZRYkxsS3NCencwQkNpUFZM?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "09:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "오늘 오전 9시부터 방산전시회가 무료로 일반에 공개됩니다.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ1Y2SFh0NHlvNU9oeGJwU1pudm9WNWg5VnVURFF6XzNxNDJGSURMTExjVDNMQzgwMkkzZ1BCcklZbnFsQU9sZ1pya0xqQ0liQ05qZGh0LVhnQWMzNlpkenBPYWNQelBXdVpOODZOSTU3d05Mei14X3dDTS1aVi1xLUlZS1c4Q2FqX1Z5M2xLYmRoODRS?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "앤트로픽 톰 브라운, 美 아동 2000만명에 3조원 규모 주식 기부",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBydEhsU3NDT3VNU0IyU2ZaWlJzLW94MF9Fc3VVdFUxN3AwaHBaMUQ5MFpZYktiaFJpbGVTbFVLbFU3bmxISmlNeXhBc09VSmdMbzQ3Vk5Qcy1qQzUxYlFpSU1nRmg?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "유학비자로 차린 ‘안방 뷰티숍’…보톡스까지 놓다 덜미",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HbUJ4cmxMRjctNVdjUDRubllSVk9FTU1TUEpDRlJJZmNnY3ZEZFZqcUlkdXZVRE00WWJVcjZUMUwxN2M2T3ZINVFlc0VBQnh5N3VpV1dB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "09:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUNXRDN1g5MlZSdzZvUVBRT2dfbE5jNkl1Y3ZSVFBfd3ZQTUhGYk8yQTA4ODBkbjl5bmFRVDZuWFN5T3MtUnBJajRFem1YWVU2UzdWZ095SWRtVkZDR1HSAWNBVV95cUxPUDAwRHZMbm1JeThISTJNcjY2OTcxcGxJRE1kSkFsZUtxS25fcTN6MUtOcnZpMDhBYmsxMDNOcWVId3RjMGZYbnN2Z01WN3pJT2RBM3U0d0ZYdEFnNHREU0hGLUE?oc=5",
+      "source": "BBC",
+      "pub_time": "09:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 23시간 거래 첫주 53조원 몰려, 반도체 3배 레버리지 ETF 'SOXL' 1위",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vdmJFZFE3dkxjV3ZMMXVEV1hnSXJBNFNUajFISTZGTkxaTGJMZ19RSy1GWHM0R0JER0I5amgxalpBbDJLczJXLWJrdFE5b25VN3ZFRDdDcUotN3pSemIxTDVNYkQ?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "NC AI, ‘K-뉴딜 아카데미 VARCO 프로젝트 공모전’ 개최…AI 게임 인재 육성",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNXRsVmdLRnhFTlMtQXJKQlkyU0l3elVqazl3Ylo1d1JmQV9vOWY0WW50UTNkZERSbERkWTJzLTNxZC1nX2VsOVVCc1dQUk02cjZSZERDWjZjMkNFaE5Eb0dqdEROOC1HZlVN0gFvQVVfeXFMT1NBQnJ4QzJKQm1tTE1aRXV0a3BzR0JSSTFkdjRQSW85QzIzSWxocWhhaHdrVVBfejVDRjNGRDRRc0kxQlAtbEQzZ05aOVpHMkM1SVlleFJna1RtUWc3RVhOZkxjNWtHV210aXc4UURN?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "09:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 비서 잇단 상륙…’모두의 AI’도 곧 출격",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MGZpU0tEOEFIcUNjaWQ3NDgwV0xkTEgzaTRNN0xSSlhJcWo2djRma1FlOWZ1eHRWT204ZURfNFRYdk14cVIxZUJ5MVVfY1p4Y1Zram84eTFoMnhxVEV5UG5RYlh1TEk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "09:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 GPU 임대 전환 예고에…AI 인프라株 이틀째 급락",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wQU84dnZOY1dJdEF3OVgtMnJwWVNDbmFUSkRsV3h1eE1KYjZ1Z2RMWHlIbi1LdVh3MEhwcEpjTHBZcTNNaHBzcDlzQkpFbXZmVjI0bUVIM2hSVTM3VzV5aQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "09:41",
+      "round_step": 4
     }
   ]
 }
