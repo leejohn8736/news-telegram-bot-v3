@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -665,6 +665,190 @@
       "source": "한겨레",
       "pub_time": "12:11",
       "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "중국 반도체 원로 \"5년 뒤 AI칩 스타트업 두세 곳만 생존\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JQ0g0R1pZTUtidWVfdjRBbG9pUlRFNEx3VkpSSk9PbjlXYnp5bmt2c0pBRThXbGNwdXZBQk0wZzZEdVlqUnNOSDJqVVVCaUI2Y0RfdTJOR2xNUlRmZmQ0cg?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "IonQ 이사 존 W. 레이먼드, 주식 약 7만5,000달러어치 매도",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81NmhDSGZEOExMUWcwNlV3VlRuR0p4ZFUwTTVUYWVmNFp1OExzSy1Lck0xSklOX1IyaWVmWEdDV3A2SUtvMGttSHdzV3BRanlFbE9vNE13Tkk3QjRHbWVrNHJIcVg1eUJXbEpQTEdzdUJwa1JnWjB3YlNyTQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "12:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "무신사 vs 올리브영, K뷰티 유통 주도권 '충돌'",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ibUhZX2cteTVqSXhrcl8xTHMyWFlLTFdmMzVDVjh3c1pRSHRjbjFlbHRQcUJ5OTY3aDFqWlNqREhURExCbklXeWlnUGhIUzZlSXAzdHVzYVNZR2tsS21TZXlwcVdLQQ?oc=5",
+      "source": "데일리메이커",
+      "pub_time": "12:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "광명통신안전, AI 통합관제 결합한 산악형 수직 발전 스마트 폴 개발 추진",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLS25xZUtLcFdkSzdJV2dORzBxREhqdGY4MnN2RzBzUXJHbjlfY05SdUtGVU1kNlp0alNIR081SzRDSzM2ZE11Z0Vobl9YQXNEM1g2UHFmQml0aTliMzMyb2JOcVZHa1UzUW5nOWpB?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "12:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(12월 12일) 금 가격: 추세를 반전시켜 글로벌 금 가격과 함께 회복세를 보이고 있습니다.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjNvLWcyV0x3eVBtMlBBT3FIUDRCMGpIVkRnd1JhTGlHWUVFYWtneWpVVnZqbVdZMnRqRFFIVGRyeGNfQzZ4Q3JZdTFiNTJtSWMydkdrUlFiUXhxeVhjX1RybzdERThmZDhBdXBCQUtaejRuYnN5a1hSRlRpeHBPci1xME1MMUdQLTRsR2ZfUQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "BNK금융, 자회사 CEO 후보 5명 확정…증권·운용·벤처 외부 수혈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LdjlPSXVEMmJrejFCdHBGX3pmTXc1VkhJLXVua29UMDRXUjcxbmF3LS1nTnVNUnNFMy1NcDRFNmVVQnRJUElDanJJR1RGaXdJWElZMklCMUU1cGY2TElrNTlXUFpKalB3WlJRaTFCZ1U?oc=5",
+      "source": "신아일보",
+      "pub_time": "12:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TWwzYnlZN3lENWJWdFZwNnhjN0s0bkVoS1R6UGwzbVpTRVk0Qkw1QUk1NGpaYlJ4SU00VVEzZldQMlMxV08tOE1pU3NJUGt0Z1E?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "12:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "진도군, 제47회 진도신비의바닷길축제 인공지능(AI) 창작 노래 영상 공모전 개최",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MemQ0S0lOcFg2RWY4MkFPa1JaZkdDOWp5a0t0OUlHaXhjazVOdFNJOXpEdFpjWHcwOEw1NlB0UzdtLVJCR0FYUHV3dUpYV2pXUzREM0F5QzZQQkhDWWZQRGFTUzNTRmtUUU9Bdw?oc=5",
+      "source": "호남타임즈",
+      "pub_time": "12:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "FOMC",
+      "title": "[전문] 연준의 2026년 마지막 FOMC 회의 기자회견 내용은?",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXBuSm5ZeUdYSG13OWFVUUsyazRldGJaeTFSbzE4aFRQemZHZUtUSDBFVnZtWm9wcTF4XzQ1VFF1bUxQUVMzb3I4QXFxTUZYM2NLSktLOEJYR3RtV0EzVWhwa2hncG1lR1BRdHVpUkVFQUtnSTMtbi15NGJRanlpd0ZKSnhib25O?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "12:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "\"내가 뭘 좋아하는지 너는 알잖아\"…'개인 비서' 자처, 취향까지 챙겨준다는 네이버 AI",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lRUgxeW9PSWlIcE15X19SaE9uNE9ZbE1ueUdiVU5iVHluek15VWJhVFdmd2pvd3NRajVpbVlRdlNBd2xzY2tIM2NyS1g4SHJWdDM5M0VFZDRnUWtYSUlXag?oc=5",
+      "source": "아시아경제",
+      "pub_time": "12:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "구리 수택A, 전국 첫 민간 도심복합개발 입안제안 수용⋯ 3,923세대 조성 추진",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sMmJPMUM0cEpkNmM5WnlkcnNaNnc1d0VxVG91czdxWXRQdlJaQjdaVUN2RTV0SWhYdzVFejNpS2JJYklGUGlTX0VIV2J4aHJuSE5ydzJxZjFEdw?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "12:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "'아프리카 작게 그린 세계지도 바꾼다'…반크, 아프리카 외교공관과 '연대' 확대",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oVXhYRGlFUktjWmF2M2h2MUdkQmU4bzdRdGlnUzUtOXBTYWVNYzh4MWNwVEJKZlY0NktIRklNOXNRV09RQlM1NUEyR0dpbF9Vd2cyYVFqeFY1VUVaeV9weWZvVjdDZHZM?oc=5",
+      "source": "한국NGO신문",
+      "pub_time": "12:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "\"주식·부동산 다음은 국채?\"…일본이 그리는 토큰화 금융시장은",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcTZFZFNTZG5reHdfYXRDT29fMEdGbkpyRWF4REpCRWp4aFZZV1UwbUZMS29HMGpJUUtvRmtZRFJZU3k5NHd2RlJZRVFZTzlNVkg3VkJMV0U0azl6MFNBb2daMm1JMmJvTHBjWXB1MTFCZzc1VFNGeXEtOUd5bkZlN0ZVMHBkX0ZqWWg1aXNMSDFFa29hSXBHYVltSmVRU0Ffa2Rzam4xckVmaDYwRmIyeS1DWl80S3ljOFltVHVkczVmOW9HWGtIUU1xdUpWVWYxdDVkUHdvbzRJaWxscnNSal9NVFZkYnkzWFZ5UUotRm9NX1gyOE5lN3RYMlVmVGNlOWlWb2xTcDE3bzFnQVUwYm5IUXp4YkFYUTMxQTNFUTRaaDg?oc=5",
+      "source": "데일리안",
+      "pub_time": "13:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtWTlVdDYwd0M5OTB3MTFPMS1jSXA2Y2ZhM2h0c1FBQmFjU09tRXN2STR4NGVqVlJCTnVPSkFUQ3h5QkFBb0FHMXVTejlLYjFwQlBOQk1Rd3cyY25wR1I2NjVJQ0I0MnM?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "12:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "2027 부동산 전망",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwa1M1MXFQT3Q3VTk4U1NHOV9lcnAxTGtVTFMtSDRmU1pSeGQ0bkdNc21pdjg3cGh2SlNOVlh1Mi1fOEVjRUxYbGtyR09EeWtDMG8yTWZYcDV6ZExSMjFZM1pBVXluOEhtTXk3aVJNaUNoQQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "제25회 한미참의료인상에 이지선 서울재활병원장·대한결핵협회",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yUjFwZ1FRYVF4QmZWZWRaNXF1T3F4UUJKdFhyQkZURnRtRkk0MWdmVm9pV1ZibnlWN2NpTm1KNlAwYkJLX0NlU3p3c1Vqd0l5Nm9mWlZfdmIyN2JoTkozZUI4QmVYOWVHR2c?oc=5",
+      "source": "비즈월드",
+      "pub_time": "12:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지 전환 과정에서의 환경 위험 관리",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGJvSWJCVWQ0SDctS2ZpSXg4ekpsS2cwdEpGcUNSNFlXMWhIRDZTVnJlYkZrTmNDekw5d2V1TU40eXg2Vy1xNjFuQm4wM1FQU19iX1FzRkFNbk1Pd3hFa3JyRkh5VENfbkpxV1BLT2l1ZElDRjZ5VUMzcVBrY1pkTU9YWF9FQWJMd0E?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 반년만에 인하…2주후 추가 조정 검토",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13cVZ3TTNDUGdhdWVIZzVkTThlTV84Ul9va1YxOE9xZmY3T193eWp0cGx4MDJVeXRQR3ljbi14MldsU3hGN1VGSlJ5QklDLWRvcG5BeE9BQ0NTalpzZ0R3YWdJYjI?oc=5",
+      "source": "매일일보",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "2026년 12월 12일 오늘 금 가격: 글로벌 시장 회복세, SJC는 새로운 가격표 발표를 기다리고 있습니다.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZG1mZUdfbXRvb2hOLWFEb28wQ0xVVTlLR202VE85Vi1tX1JJZzdydVl2LUt4Z0hqa2lsc2Y5bEhjUTRFM3B0TnpFYkdEVXFaNnBYeXVXR19PRVktVXh1MmtFVFV1Tk1scVBSZzNkQVFKSS1GSG96OF83NUExMlhCeUdnQ3hIQ2JZZmdUV2kxQTNkNnR6WWFN?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "주간 해킹·개인정보 유출 일지",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RWU5mWnBGWVQwenZfQzV6ckhEQ0tRVDZ3bGJ3Rl9idy1iM3NBb0N6OXRVeUhxZXhHQ0pHU29XVFBGX1NSV1ZSYzRNUTJ6YXY5NHpwQ2g5OG9kWkRxd1lOZTRqMEJ1M0s3QXc?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "12:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "교실 속으로 들어온 인공지능 세상, 가천대-와우초‘A.I Festival 찾아ON 디지털 새싹’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LNkFqUlJTcnNTZ2s0RER3MUIzUTlGc3MteDVPYm9KbGJwT2hjeVlJam1MZDR5Y05VOGVzYWRUSnhvYlVtSGlObnBHeUFoRll0a05FbjdETVpnTXl6VDBXV3piRlhpQQ?oc=5",
+      "source": "화성저널",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "G20 앞 외교장관 청문보고서 공방…與 \"국익 볼모\" 野 \"후안무치\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BVWpaTmQwc1dyRlRPRFFac2xOZ0NLUzNSV2dXeXpOZFU1V01EelRyNHRMU2R2TmtpMGVNTi0zbU9QQy02RXE5am5WOEpVQWR6LTB0WjBPbUI0UQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "12:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 시대, 세계의 학교는 평가 방식을 어떻게 바꾸고 있는가?",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pWHo1SlRxLU1NT1EtUjZ2WXlBY250aURXaS12YmtrVWJEemN0V2JPUU02RVdtYzdUSHRzRjUtLXZibktScFRYaFpOTXZ6TUR3ZnY1UF9ZVHBHVXk3dDBNcmNYQQ?oc=5",
+      "source": "대한민국교육신문",
+      "pub_time": "12:38",
+      "round_step": 4
     }
   ]
 }
