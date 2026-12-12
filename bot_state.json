@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -393,6 +393,78 @@
       "source": "단비뉴스",
       "pub_time": "21:46",
       "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "[美, 'AI 국유화' 논의 본격화…\"최고 연구자들 보안 인가 못 받아\" 딜레마] 최고 연구자들 중 다수는 중국이나 다른 외국에서 태어났다. 일반적으로 대부분의 비미국 국가 출신 시민들은 표준 보안 허가를 받을 수 없다.",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84dUNqR2pTaFNnNm45LVEtTzlPTHNQX01fZjBrRC1RSWE5RGZTUlVtZFc2YjNKNHNpQU9qWnU4eXc?oc=5",
+      "source": "AI넷",
+      "pub_time": "22:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nRi04YUVUbnlTV2xUNEJjZVBXcGFwRmJSWUhFb0ZVb0hiVmNYMTNnNTZqSjdzcGpHRGhnbkVqSTkwek5RVTNJVGU4QXIyYW5FQnFPVE1n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"비트코인 투자자, 오송금으로 15억원어치 비트코인 잃어\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBja2toS0kyYncwT0JnZmtMZEhNVEZrN09JU21CNlhMalREanhhZ3owcTZHSVdEUkVlQlN1Z1hxQnllTDRCODFteTk5dzZrNVU2?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "효린, 김연경과 해외 여행 다니는 사이 \"날 위해 무대도 만들어 줘\"('아는 형님')",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZFJXLUtzdTJfcm5BZ1dCaEF6eWxUUk1KbWVRcXRxaXJwNW1Dc09FUmtoamw3dFpBT3dmOThyQ3BEaVU5bmNERWNqb2s5cTJVbm1N?oc=5",
+      "source": "OSEN",
+      "pub_time": "22:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[Zoox 공동 창립자 팀 켄틀리-클레이, '변신 배달 로봇' 루봇 공개…\"배달비 0원\" 파격 승부수] 프로그램이 시작되면 하이프랩스는 초기 테스트에서 얻은 피드백을 활용해 '빠른 반복(rapid iteration)' 방식을 설계할 예정",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9IQVU0UUpXNzAzZEJCRnNMczhWSW1FUXdpYmRPN0E2NVhXZFlxTjZUQW1lT0hveTVKeHA1QVZWRkw?oc=5",
+      "source": "AI넷",
+      "pub_time": "22:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "\"진실 밝혀져야 온전한 추모\"…제주항공 참사 2주기 천도재",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uRzV6YmpkV1Q2al9lQVZ5SEo1eGFJamZhVTFGem1VUmdJckQ0RzJ2YWZHYjJnRXRhdVdRZVdlOUt5cGhKNU5sa1p2TlI2ejdLbk01NE9rODh3c0ZDdWRfcmFHaFNCVDR0ZzgzeFk3QQ?oc=5",
+      "source": "현대불교",
+      "pub_time": "22:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "베트남이 방산 전시회에서 선보인 다양한 종류의 자폭 드론들.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR05kYzJvRlNZdk45YjRzZmRZQnNUUWV0RjlfN1NHZWs0N1JNSTZ1TjdDMExPclNXXzQzZmJtYXFFOVB0R3VvaE5zRlFXdzNaZW10ZTFWdFFoTVo1RVdsYm9BWEJ4aFNoMk8tN2Fxak1MS0ZnVWdDMnhUbktNbC1mODFCMXJVMmVFYzVWN1QxRjZyTW1CSmVPdjhSQ1FLVWtrUGJ5MWZrMFg?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "22:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "에버그란데의 자회사인 헝다 부동산은 1,798억 달러 규모의 채권 추심 통지서를 받고 자산 청산에 착수했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkxWUlA1RHY1bldTTkM5UnJFWmNHYXRxUWZ5c2pHME9aUTk4UDh3b1lqM0NIZm9RalQtUWtJVHlFNnJSUVFlcHREemRQd21sNFN2ZlAzS3piNXhqSFRBSVQwcnlqekhWdDNmUHNmbk1vZC1heG1nc0p0c2REYmdWcHpSTHZsWmpoeXIyWkd4TEFBQ0ltelU5WVNQYW5oVHAxWFhNLTNtN0FmSy1PbjQwYWs4bDZmVnFvWFFB?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "22:27",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "'AI 공격'에 실업급여망 마비…美 메릴랜드주 '비상사태' 선포",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BcXpGRWxLNlg0aG16bENjWmh6azFEOVlVdFlvckhTemNYclNqUk9kdHM2VzZPb04zR010NmJXX0FrcldfSWpzcnItZ1U3aXEyWExubGszT01zR2R1ODlxTndpd0VhWF9H0gFuQVVfeXFMTl9zNko0MkJCWVljV01LdUlyekZTVUFUNEVRdktUUGJMNGJwcExDWFFmSS1zUEliOUs3ejNXekVWYk9NWGs0VjZ4U1pPQV9YcXRnT25iQzBjb1ZyUFg4ZjlzN0JMakFKYjZ3V1k0Z2c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "22:21",
+      "round_step": 4
     }
   ]
 }
