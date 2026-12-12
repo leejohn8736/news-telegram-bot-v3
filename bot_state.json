@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "구리",
@@ -73,6 +73,150 @@
       "source": "글로벌이코노믹",
       "pub_time": "05:26",
       "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZN2xpR0N3Q3ZQNUNtdm9XYXRtRW5OSHhZcDNkRVBrUC1QakdPbjNPMEJ5NnI0dkpDVWFCX0Eta3RuRnJSMlhqckhwMEw5M0NqTFVneEhn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "05:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "반도체 특구 짓는데 원전은 멈춘다…호남·부산·경북 '2030년 포화' 역설",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44M21QZUY2M0pra1FhNHF5SmpmVF9LeGtEUHJ2aUNWYjM5N21wbTZ4ZUw4LVIyWjU5SzJnVUtPYmNJcDdlWmdQVzlaMm9xSzBKRGZna2stb3Nmc0RDY0J5WDdDU2xjaENndFpj0gFwQVVfeXFMTmUtc0R6ZndNZTJRQzlYRDlfa241QkxHRWZOX0diSFlCVTZSWV9sWlN6dXhOYjRkR081UGNuVmdRYkp3cHA4VjlGRFdMcU5oOE9qZG1BWEM3VnNRWWE2ZWU1MTNWQ0RLMWZiQldCZjBxNQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "중동 지정학 위기가 바꾼 에너지 셈법: 전기차·태양광·배터리가 안보 설비가 된 이유",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1SWFplNlpZSDkxNno0T1lZS0xrWHltc0FZb1ZBanJBMW1rWkExWFp4NlZYSl92S1FNM2dkMnNPTXQ2Rkc1NnNHenZn?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[인공지능 줌인] AI가 허문 해킹의 문턱…기업 넘어 고액 자산가 노린다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3VTJRbklXMjdTLWVrLThsbzVIV3ZCdDU0dU1OOFZNMFJrbVVkN05ENkZpaVlKVURRTGFVVWpHNUFqMTlDWUJfNVVGZ1RRS2VncXdtSEtzUmNPQnhZZFJLM1NJaDJWUFBkQUhrcVRhbUo?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "05:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "Fidelity D & D Bancorp 의장 Brian J. Cali, 주식 1만4,963달러어치 매수",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vbUNzblk2NjVRbjFvWnZnZnBqZXJLeEVLX2MtZUJMWmtLQzJNMUx5cllacFZVRkx2R1NKZEtQX2dMYmhvbnpvdFlhcjBKUUdnYk4wNDJOWGtLM0l0QlVfREZxbGNtSmN0cmxKTEhOTEwwMmRYS3J1cXgyaw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uenNCWE56VHNPUnZrank1NS1xVk9qNFJDcTRrdE9BUnIydS0zOGk0cXJQMjE4VmVMUXFBdXJnYUJJSjJHMGVhbXhyQjJmcG9IX0NoWGZjM0k1T2FuSmwzM0lZVkI1OUpXT3JMd3pYcDFqVHZV?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "05:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "FOMC",
+      "title": "톰 리 “미 기술주 저평가, 내년 반등”…1월 CPI·FOMC가 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oWjhiZFU5azYtTEEzbDN0WThhSlJmZFdCU0gybTEwTm1xVThxOEMtWFFQWGFTck02VjEzQW10MGV6WVg3M2xKNHdUNUN2dlV5dGVLZXpoU0Y?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "[통합 대한항공 D-4] ⑤ 아시아나 매각부터 합병까지 주요 일지",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWWXB2RHZyMEI4dE1UV2kyUG5VakxaeXFKTzlQMG85UmFIbExRV3B2cmc4WEFQeFI5ckd0WklOWGlrZDB3RjdHeE10eDZHa21aQXJZQVgtSzVGUUpuZ2FkSExNU05QYnhFOE9OMnRNZWI3Wlgw?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "CATL, 세계 최초 나트륨이온 배터리 ESS 출하… 리튬이온 둔화 돌파 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlpqeVFjSEI3YlhMUElHM3ZINzcwQU8xaWlISVhvX1U3WU1nMDZJVURDcldLQ3p1QTRSNHA1UFp3V25uQ2pHanJVbGpMZGNlVXJoanljY1Nrb1lLVHVoOUhzTXM0b2NSODdjdm1HSVg1NDhURDVBSm11TzVuTUltQXRn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "외식부터 스키장·해외여행까지…통신 3사, 12월 멤버십 혜택 총출동",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CR0kwSl81MXZRZnllZlVhQjEwY1QxdEUtdkJ6RGVKbE5mTDVNTEpmWVM4bVFfVkNsZEJzdEtTdlVYU0FoYVBrd1lvM19La094QlcyZUl0TQ?oc=5",
+      "source": "데일리안",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "채굴자들이 생존을 위해 고군분투하는 가운데 비트코인 채굴 난이도가 7.18% 하락했다",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWxzUnVSbHFzVkpteXAwYVhTS2Z3aHdYUmo0akFYWkE4UzVQVjRFaVZtM1dxRGd0QXZyWXNNZUVwWTNwdUtMNTB1dGpuVTNNZlhxZzZwdUNneEF1YUFkb05XMW0tT09tVUx4MGZwUmV0bTZ5a0pGaTl2QzRXZElFTDlLOHJkTFJUQTQ1eTdYTlRHajhZUmJ0cEdlSEZEVXJJQi1GSTF4ajFhNTBNZjZVU1Bla3A1Xy1lUF9CNmRzdGJ3MzdVS1dFWW5teVVCcXM?oc=5",
+      "source": "Bitcoin News",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "내주 출시하는 ‘모두의 AI’…에이전트 범람 속 무사 안착할까",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DYkM5SEZ5c2MyamUtdkg1a3hadkM0cjR3NTBTRUdxWWg1blc2dUJUZlpTOENsdnZJcUtPYTZOQ3NtT25SelF2UXRaUDRSWS1UbDlJSW00LURXd1hCTUtKdDhJaw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acUFTUXRoNzNYWWdVc2IxUmJsSXpsZFJ4aGJ6WVpxVU9odjBqSDFkeDhaSlFGYVl6SElBWmVMeWp4RmtCRDFlU0RzMXllS2RXNk14WGNxZjh4OWM?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축은행 적금금리-12월 2주]",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zM2ozSkdHZEFKSnNsVk4weWxkOGNUOThNdl9ueThyR3BfVVRNaG5sTmlWQllxWUk2eEF2OWlsam81Zi10ODQ3bGZRYUNVcUtILVF4SnF2dGwtR2RKaXBIT0xSSXNMakZkeDktWWFWOHRyRGtub2ZBZ3JPdG0?oc=5",
+      "source": "한국금융신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "같은 연봉인데 성과급 14억 vs 8억…삼성전자 ‘고과 전쟁’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcjFoa2gwRDV4cHB1eFdpZWx5M3BuUktXY2xwS3RlZzVMRzJkc1FmVk5XQnFnb3V3Vi1ld2FJcC1iUkxYWlF0LTBLZnp3aUd4NVNnQUQzU0UzNlo4OHR3cVlYTQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "[르포]원자로는 멈췄지만 주제어실은 24시간 가동…한빛원전의 기다림",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tLUgwb29uTmhCNTFiZHBZbXMyREw2clpBS25jbFJOaVhkaFM4dWtrcHFVQlFleVppZG1jYzFicXlHZ0IwU1FHZlU0WFgzTXNINDNzU2prdDMwRDd3UWRxMmpNbVRXM3NUVzlj0gFwQVVfeXFMUEp1N0M1cXc3T3luWW9DblZqUVMwUkhqTy00MUMxUDhQV21LZ1dhb2tnaGFuYk1nemt5OFBla19ZR0dMbnZvbWZFUEx5aFFyV19DNFF3Q3E4M1hLenRDWkZVWDQ0MHZGUVNRblFuSjF5Ng?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산이 가른 자산 격차…경기 84% 뛸 때 대구는 3%↑",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jNXctTWdkX09Fb0NyMnZuWUpRMFc4dGNyTGZOZEdSRDEwNUZudUJwLTN1a1dHSUpwTzEwRkhJWjlMSlJoS3lTdXM1LXFiTWdYR1pxcG5jakstbVY4VEdzR19yTTJkMFhDNjdrQ0ZjV2h2aGhp?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "05:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 고르고, 사람이 결제한다⋯AWS, 쇼핑 에이전트 기능 선보여",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SVVBqQTJ3S0U2TUtKZzRocWg5TVctb29pMHdTOVZ1YzJieXZKTk02aGNyTGpEWEZ0OVFobUxJeHlZY2lZbUdxVw?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:00",
+      "round_step": 3
     }
   ]
 }
