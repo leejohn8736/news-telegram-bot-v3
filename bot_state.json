@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "구리",
@@ -417,6 +417,94 @@
       "source": "글로벌이코노믹",
       "pub_time": "06:15",
       "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "기아, EV3 앞세워 미국 전기차 판매 62% 늘며 현대차 역전",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZW41UWd4dExnN1pzTTBZenBvTHo2c2ZYOFVBa0V6Z0gzS1lzVVFOQVhiMDBYazVNNERXYzNoSGI4aWh1bTVrSzdSdFZiakY1WFhWWmczN3lRdVNfekVkVnk0eEtZb0lYSVpISE8wWVFlVzRKM2hXczZRN2lJSkltbUhB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1LTdSVXRUZWk5Tl8xUWZ4dzAwY2ZIWTQ1N3VpODExR1JVNk92bG5Cd2tvQVNwUHhnbEN5S3Q0MTdYRjNzNUFqZmQ2UXBTcXRWeFJPT0phNmxRQktBRDdCVA?oc=5",
+      "source": "https://www.theconnectmoney.com/",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "아이폰 메모에서 여행 일정과 맛집 목록 연결하기",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LXzBzbVBxcTl2bm9FRlUzZzNQSjRhY1pZSTUyZ0xNN1JoNVFmaUhLUndSRF9TTE9RTWplLVBSOFdkOG9FOEFXamdabGl6MGNycFpnQkpBRU9uZjJ6cXE5NmVWQmNHdw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "06:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…벼랑 끝 30대·자영업자",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PQUk0aVNrNWNOUElQT0drejFBRjB0di1wZkZxWkNrNGFYQkFuZlF6bjF3ZXJwZVlBSlZabFpJU3ZRSENLMkdZRHR0eGkyVEw3eldrNQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "조선신보 \"고려약재로 만든 '정향흡연봉', 호흡기 질환 등에 효과\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UVTVjb2lIYTBEWlFXN3ZlSk5jbk5ZLUpwRThmY2NqY1NtZ3RyS1BISGJFODhmY3hLSDJpQi1zTGstQ01ZeWRwUS04RXItUWtsbTloWFQwSlQ4MVpaRTVZSUJFSXZISXRnQkZn?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "06:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "메타 뮤즈 \"안녕, 코리아\"…한국도 ‘AI비서’ 전쟁 시작",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdkdaREl4UVg4Q3BueDZjY0g4bFdOYUZZQUVyeHQ4QVY3WmRxaHpqX3FmNXdBQk0tSzljdElrMnpjOVBPZGcxenhrNDU3ZGplWjdR?oc=5",
+      "source": "JTBC",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "우주·방산에 힘주는 대한항공…정비·개조 이어 무인기도 키운다",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLUkxac1BXWmNTa090ZXpIa3B1TnZrTkdKVWZic2did2RqWG1lU2JnREZXRzMxWmZUdzJZVTlnMlBCOEx1b2I5blhhbDA?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "지방의료원 적자, 어디까지 국가가 책임지나",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92NU5HNUFMVlYtTjJ4SmMzRllqbklBWTd6T3BPQjVyTWxETHpwSHc2N1ZYZTlaRHdOdnVDRGtycjlpTW1Nc05Dc0thOVNkejNyejAxc0k3Mm5XR3BHR2VhLXFYMUI1cUc0djF1WHpfbnByMHpX?oc=5",
+      "source": "데일리메디",
+      "pub_time": "06:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "공장 멈추고 개인정보 털리고...'클라우드' 보안 비상",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Fd0NkWE9va3hyVmxHRXdkczJnR1JlZVNCVkhrZWQzVHlGTjQ4QnMxcDZPYlpXNFRrVWJaRUtfU2p4SGM5M3ZlMXlwM1BzSFBTWkJacnBOUi14UXVXR0E?oc=5",
+      "source": "YTN",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "구글 AI 판별기, 사진·영상 편집 이력까지 읽는다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZanR2U2pidS1SZWJETHNuTlJHNUVydUpJTXdVd2VqdzdocEk1NnkzdExfNlNWVm5vVHdLN2pOY0t3MUx4NlAtT0NDLVFhRzBqcVdsYXhB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "06:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "[포토] 용인특례시, 2026 TV조선 경영대상 3년 연속 수상 쾌거",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04MWE3VkY5eC1TSUt0SW0tUV9QWGFYcEtCSmhiRDRab0lETTlleTlVaDY0Y0lvVlhYRXRtQnFSZDlKcFNqUG1CeWRDaFZMaWRuQWFfRHFLUUlwNFVDekdmako5dXo5MDJY?oc=5",
+      "source": "수도권지역뉴스",
+      "pub_time": "06:33",
+      "round_step": 5
     }
   ]
 }
