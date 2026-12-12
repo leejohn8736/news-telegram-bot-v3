@@ -1,5 +1,174 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "로봇",
+      "title": "[재계 인사이드] 2027 CES의 삼성전자 로봇 얼굴은 여성일까",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hVGowX25ZaVZqVEZpM0o3azVSU2NGemdFeW53TUhlUkFvN1BBMm9yT044cmlyQXdtVTdBRjlORzF5SkRCbVNkMnA0RWNpU3JXVTJJMEhLR1J4STBLZ1E?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "14:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "“전세 사기 막고 내 집 지킨다”…용인 수지구, 부동산 안전망 구축",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdk5sT25BMUNKMTRXM2U1OGIwa3B4ZnBMak1tNVhfSDBINm13enkzMm1rRE5fenM1YUtMUzBScEJQQzNDNnk1OUFnU0xycnpnVU9MWTlWT2lFNFFIVkVpLUZoYU4?oc=5",
+      "source": "용인신문",
+      "pub_time": "14:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "‘해양제국’ 영국도 K-조선에 SOS…세종대왕함 6척 도입 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMWRQdUkzWm9VM05CSVpQeFlaTmxscVVrbTY2TTV4aWxIWXZYWW9QR18xWjhQVTJOWnYyLUFrd3h3cVVRdXI2cldmQ05BbVhOMjZaUmtKd1V0X1pDZEFlaUw2YVo?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "14:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "[의료법률] 전자의무기록 접속기록, 진료기록 원본과 무엇이 다른가",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93Z1pCYXQtTEdOdXhPZ2NLNTNyTTluWkNrX1c4NFJfZlg5WENDR0VYeTZCTjZLWUFTRlVSa3l6cnIxSDJXU2FLT3Z1NFlnV1UyUFZYQWFSSkQ4bGhqeXhaOTdqRG0?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "14:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "산업부·중기부, 현대차그룹과 8.5조 원 규모 미래차 전환·상생협력 추진",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTm5IdWVHZ3VmUG5tZEFhbk5JN3N3T1hHZDRoS0dZVHVSa2xKTXNTUHRfWS13SDM0ZTZpdGNMRDB6ZnVaeWRJZmktUVhZanBIb3N0TnF0RWRHU2Q4SE1tX0dvcU1tekI2VkxuSDFR?oc=5",
+      "source": "elec4",
+      "pub_time": "14:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "“중국 겨냥?”…수입 배터리 등 美 상무부 ‘국가안보 조사’ 착수",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MNVMwVV9DNmJXTlN2bGlBdGdCVjBTX0tyMEVjR0tJVnhOSEtCR1BDdFl3VWFKdkRMVGlUZUl0SDhIX1NBN19HRkJyaGFPQ3ByR1E?oc=5",
+      "source": "매일경제",
+      "pub_time": "14:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "11월 티몰 뷰티 트렌드 리포트② 선케어, 프랑스·태국 브랜드 강세…K-뷰티 감소세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYjkwazVpYi16eDhxTlhpVHZTaERMT2w0U0JaQkFFem9MaDFoZnhqblZ3eTZ2MFllUER0OVBqNlRFVEtUdTRrZ3VHblQ1QXI1MENTVkJFV0pwTENoQWNCRkZrYUxlR3I4VWc?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "14:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "\"한준호 '외교경력 거론' 中합작사 모회사, 美서 보안우려 제기\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Mll2cldEYWp1UXVEUWFGX3Z5bjEtVFhiZ3g0dnFNZlBCWlFMOWFublFsa1hMREwyc3JIcUNiYm9PVG1fUjZMaFBQRm9YUDd6amVaTE9GT09pRTjSAWBBVV95cUxOOWZTUzBZc3l1MU92bS1yeS1jU0ZiMEU2aVZpYWpPbFFqQnBjZWJyOHNOaTVKdFpxc0xaZnFaYUVqUFJwNXN5WTlrZjlSdkdORUJ5bG9OR0xjQldhVWc2dng?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "주식시장 변동성에 따뜻한 겨울까지…소비도 위축[얼어붙은 유통가②]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05eHlMZkJHa0ZGRnVWdVJ6OWhkQWhWWjZVbmJBT05sQjlocFNwNHlVRzNVSk9hTWwzd0lETlEtSV9oZ0dwbmVwZjJ1bVRfdEhNaXd0blhiZklUTVZ2VVNMdtIBeEFVX3lxTE10YmZGaHZMX2wyVUZ3OTNVZjg4N19ZNDJmVXVOUkprTzBMYzhnNFh1SjIyM1VuQU45Slo3eUhCT2tqdjJreHZtQWhkZ01GbFBKeEthdXhsZ0Q1QktmeGgzTjFJVGN0elVYdV9TYmdRMjhjUzFUWmQxMg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "14:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "정부, 석유 최고가격 리터당 60원 인하…수출 제한도 완화",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oYXp6czNyLUpidjlwYk0tc3lEa0JRU2J1eTI2SjFEWHVlam1kck55RlN1YjZwRGkyWmlROG9mS3JmckNZaTBvcW1JZW8?oc=5",
+      "source": "한국IT산업뉴스",
+      "pub_time": "14:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美 비트코인 현물 ETF, 1억9719만달러 순유출",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVOElWRnRxb3V3MHllUmc3WFVjR1VfTndRaUxucWRvd1htVEFKVjBxN2JBQmpFem13dHZvRElZVWotMFFtZzZDcWxIUTVXMUV5?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "14:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 봉제 자동화 공동개발",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpdlBLY2NNZTNGYkpTbFpBb1p3bUZPOGVKd2dvQ1Y1QldmVDFoYkpFYm9mazZyVXJHTFFDTWk1ZjJ2RkMtLTJQb09zTU16cjd1?oc=5",
+      "source": "패션비즈",
+      "pub_time": "14:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "“1박3일 해외 ‘총알여행’ 피곤하지 않냐고요?”…요즘 트렌드 살펴보니",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SbzlGaUZCazc4LUhLMUtwY3R4aHp5TEZhMjlDdUptYXpVWVJYaDhKcnU0T0JBOHJBdFV5aXEzbEJMbXF2NGI0cWlTSzRJN2JfZ0tKRQ?oc=5",
+      "source": "매일경제",
+      "pub_time": "14:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "비트고, AI로 코드·인프라 점검하는 보안 서비스 출시",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhT0ZaOTA2NDhmWEs0c1h6bG9CTmY5QVhFSVJXRlJoOGROa2F0TEltM0NZemtZTzUwX2FUWGFrR0kyclBBX281ZDR1QjlkMDkxRjFycVowN2dYWW1id2lxSkNFQVhIaS1lMWdLaG53?oc=5",
+      "source": "elec4",
+      "pub_time": "14:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 도시가 보여주는 희망과 절망",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSTVGekZPS0w0b3ZwTmVPWGxEWFZoSVFjY2wzMDVIS2FUU2pqNWd4SDM2d0s3NWZKZXBjenpUYUhZaXhJY3pkbWJjSkhrcjdZWVhWeVNSRWVUVVhfZTE0NGJEaVdjWXV3MjEtclV5QTdvcWVIT3ZJ0gF0QVVfeXFMTVJNM1JTTlgzbGNMMnFrRU4wM1BGaS1FdHN4VlNuRzFqQXpiQ1dGdk5zRVZFZkx4MUdvR1Z6bzNqT2xhSlktUWItMElCdmplbWQzLUZ5bWl6a0wwNDRlMi1maEswTnpkcXBiakQ2SHU4SlRhaTE?oc=5",
+      "source": "OhmyNews",
+      "pub_time": "14:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vRzdZeVYwUEhTc09KWjNqOUhxalpZSm1yMHRyN1ZxNWRaekhxOWdLVkRnbFBKTmxJVHR2bDJqbzJia1FFTGlwaTNCdG8?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "14:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "Cryoport 이사 Ramkumar Mandalam, 주식 24만8,003달러어치 매도",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9laGE2RzRGQ0gyRnc3YzY4T2g0eEhpTTE5N0pyay04VFhCZWNDSW16WUIzaEttVWdBMHN6N3dDbWp6WGFScGZyb3VOVUtXYzl2RGZkYlMwaUF4OTVqcHNlZGdwQnFhYURPblRCX0NOZHlwNVVPVmtRcFMzVQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "14:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "반토막 난 비트코인, 바닥 아직 멀었나…\"3만달러대까지 밀릴수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yY25UYWE5NVFWclpSVGJudm90Vk9iNWp3aTZ2MG9CaWtwTGduRWI3ci0ycGFXMVVtNW1lMHljVkU4a04zdU9YQ1EzNkZiMEdVM215Rk0xYUhzcWc4eUViUmRKWmY0Mk1u0gFuQVVfeXFMTWZNNTdsSC1yQXFNd0pjZktMN1NaeEdHYlMwSnNZclRVbVh1WG84NWhpR3NseWp0UTJWbThPcTlHWHRwM195LWJvOHBidGJ0UUpUcGhDT05ReHhEMElRTzg2Y21zQWJaM2FOSkd4U3c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "경북 ‘하룻밤 농촌’ 치유여행…참가자 스트레스 41.1% 감소",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3Tk5GWkJkZlo4N1lVdWdwTERDN3pJdFFuOE1hYW5DcVMwR3d6THAyVzdNMGdNRldmcTJNV2NNTVgtakZRRjNWSHRHQ0Uta2xvWUpsRkJhWmp6RFRNM3ZiRUd5dWQ?oc=5",
+      "source": "OMATE 시니어",
+      "pub_time": "14:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "웅진씽크빅 해킹 피해 확대…12일 공지서 개인정보 5,441건·교사 및 임직원 인사정보 유출 확인",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pZk9naFBlVHQ5SUJ3bnlvTWgxeFJLcm1FWXN6RnpPV1BXZmhodkZfaGVKR01FNDZzS2Nmc2dwR2JVRU5GWEdMZE05cnVqX0ZyelR3bzZlM25TOWhkZGZsdkJaVDkwcldfWlk1NQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "14:03",
+      "round_step": 1
+    }
+  ]
 }
