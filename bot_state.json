@@ -1,5 +1,118 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "로봇",
+      "title": "기저귀 대신 케어로봇…서구 어르신 일상에 첨단기술 접목",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbktZZ2EtQTBVbk8xXzRSZ2NPcTBpQ3B2R0k5Y3gwalNkOWEwcENVNEx1ZTFWd2RfRVR3T25lQTJrdjF4VmIzYWZUSVZoVHVFMmNKSlFiUU14aUQyVzN3WmJxRjV3RkxJX3dJZ09qcVU?oc=5",
+      "source": "충청일보",
+      "pub_time": "07:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽, 상장 한 달 만에 나스닥100 편입...코어위브 제외",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiWVZ2Qjg3WmlVZGNmY1NPdUtaWnc1VXhVQTdMWkNIb2NpOWJNRTlEbXJmM2FCalBmVUo2VEFwNkJmd0JBOU1XcTUxSUE0akxTc1Qtcl9n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "07:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전쟁과 제재에 얼어붙은 이란, 에너지 20% 아끼려 학교·관공서 문 닫았다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTHZJLUF4eFhzR01OVmRBcWhwbjl6cHNiRGtTYTJFZE53aWU4R1puUk9YWWozTWNycmNWQndJRy0yYnZleHVEUDFud2hBb2RJTGs0aFI2OTVjNXRYWThDRWFSVHFCNy1SckhQTG5EUXJ3U3pmUFZoXzNXTkZNRXVMYmZB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "경상북도교육청 인공지능교육관, 초등 AI 교과융합교육 교수요원 양성",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcG8xQVM0NmZ3VDcwTnROVV9FdTBuRVAyNEdydGZ6eHpFMi1DanIxT3BZYnNkWHBHSFNqV3k5TFZCcGJETlBRNUVwbWdrYmpQTjFOMHZhejdwbmd5MTg1NGN0M1V6a2xtSFVRMTFzV2VITHJPMlNTMDNJME9fMGZ2WQ?oc=5",
+      "source": "CBN뉴스",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "\"주식으로 6개월치 월급 잃었다면 병원 가라\"…3억 날린 정신과 의사의 경고",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tYlZrMllDWWtpQkxjTWJlaVVJb3NaZ0RfY3VnTDZhXzhNdVJQdTd4QlBsTkJTdWViS1czRnlwQk5SODdxWm9oMG4wUlk0WC1qTG0wSFdQWlB1aXpobFFFa3p2Z01hRExaTnFj0gFwQVVfeXFMTUdhYmNkV3EwOE9fdm54YzNJVGdMYjJPZ0VaOGVTazRqeTE1SDFGdndBVktlM2ZzYy1JQkExM0YwdlFoR0lrSm1Ydndpc0NBNWxtZGFxamRWN25ITHZ2UVprdUFSR2VOSVZtQWpuRzVtdg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "[초점] 현대차 정의선, 6년 시행착오 딛고 자율주행 반격한다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wc0hLUUV3Vy1fakNmUTJKQzhQZ2ZMRkVMLUo1dTJ1a3B6RThlaDEtN1pORS1OcE42RXFJS0ZiUWlaQ2FicUJHUkRNb1JFNWRSc1RWMXB0SHBqWGs3RjZwY2drcWh3Umli?oc=5",
+      "source": "뉴스워치",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "아마존, 삼성·SK하이닉스와 차세대 AI 칩용 HBM 공급 협상",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EeUJfNFVpdlk4MXE3TFlWbElaMWhkeWVLSjY1T01VNFBoNURYWURXLXpDeEdNWDREUGctUHM0ZDFnandNNTBMQmdKektTNlptdE55MC1yejVNc3IwWFRjN0FIbDdhRV9SWlQwd0hfcw?oc=5",
+      "source": "엠투데이",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"건물주라고 핑크빛 미래 아냐\"…연예인 부동산에 무슨 일 [집코노미-핫!부동산]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jbmd0Q1Y1X3BvdTBqbWs5TXRNejgzeWMwcWVaaFM2TEFnVjhWYnd5YWgzYk9sMU5XTHZmeDY2RERHWGNnQm1vb3JSWkdHVVNTcFBZMDdseW1QQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "경상북도교육청 인공지능교육관 ˝2026 AI CHRISTMAS FESTA˝ 개최",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NjZyeFpTTDltUWpHMThSTmZZSnJxYXF4anROb2tTMC03ZVFxOWNzUV96ZV9hbHFVby1JX3oxMEVvOWg4UFVvZzh2VldoXzc3OWhn?oc=5",
+      "source": "CBN뉴스",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 해킹 위협에 '보안투자' 확대...IT·방산株 '주목'",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OSU1ETlJjYmJJNTdfNVdFbS1tSWJvSWRKRFA2Qm1GQmk0eXd0UldYOHdlLU1EdWNLWXdGSUo4RjJIaGhFSUZvWXF4aVVOd0YwM3FKZVlDcUk?oc=5",
+      "source": "뷰어스",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버·카카오, 플랫폼에 유통망 더한다…쿠팡 견제 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkJvaWdoV2pEbUsyQUdZTWZTWEJtWkRXeFIzY0VVZVRvRndIc3IxbEx3Nlo5R3FLOHlzLUtoQUplZUFsZ3MzZkIyNzZ3dHd3WTI0ZC1KQ3d2TlhoakN4SzZNbm9TY3ZTUi0xOHFEN21fUjB5aFdRM3VfR1ZuOGhsdUI3WU9DNTNr?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 인도서 새 역사⋯SUV 타고 90만대 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FYm4xUC10LW1rYmZ0WjlQTW9yaHEtQVh4WDQ2eW5CY2NWbVdxZThxc29LWGJMWEgyV3BhT05YUkFUVHdnbElCOHNfTFkzbEFiVUd6dw?oc=5",
+      "source": "이투데이",
+      "pub_time": "07:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSS1qbXlNcXhwQ0FELUg5YXpFZ1Zra0NLOGlBX0FQOWVjODJLM1gwa3pudlRnMjItV1Z6Mk1WcXhCOW9WY1p5TmRFN1Z0a25hbjNPdktB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "명품 직매입 카드 꺼낸 네이버 포시마크…직접 소싱으로 수익성 확대 박차",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11RENBUXJYRjR4MHdWaEljQUNGTy11djVMMXQwcTFLT19hUFMwRjl1TVhNT0lYRl9jbmRjUGtacVZHZkhQclZSS3BkQlRXMlBlLTlhczJVRS1Ib0FtRkFraFlEVQ?oc=5",
+      "source": "더구루",
+      "pub_time": "07:40",
+      "round_step": 1
+    }
+  ]
 }
