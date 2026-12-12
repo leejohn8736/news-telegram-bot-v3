@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -465,6 +465,134 @@
       "source": "머니투데이",
       "pub_time": "22:21",
       "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "비트코인 47% 날아갔다…양자·AI 보안 공포에 외면",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14TWFNSG9ncGduSUhTUElweGl1Wjk5Tm1wRXM5bDRsRmFZSlFqRy1vRHV0bFNPaDFMSi04X0N2TkdEY0ZmcXlEaG9B?oc=5",
+      "source": "코인리더스",
+      "pub_time": "22:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "화성특례시, 반도체산업발전협의회 개최... 반도체 산업 미래 발전 전략 모색 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5janl6cHBsdFcwZWNfdkFpZjZTajBhV01GUXN2SUptbTc2dktmZWlYSDdoTkI5Tl9BNjN1OTd5cXphb2NCeGgxSXRJaw?oc=5",
+      "source": "더코리아",
+      "pub_time": "22:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fRFRlaGJ0cUR5NmhsUXZUNmNseno5bmF0UkRmN2JUZHNSUmRTZFFNTkN2TVlVeEoyWHNqOUlpU2RQOVhHX3lfamtFY1MxTmdXM1QxZ0VsVzN1MVpwazFHVzVfSkJUQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "비트겟, 베스티스·뉴퍼시픽메탈스 주식 토큰 2종 현물 복제 매매에 추가",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd25rSEJ5TkRwS0ZDcnNaQ3pfby11c1V6ZFJkVzE1RFUxWV9kRm54YTZUVng1N2RTTlRtenNPMll3WE16LVNXLVl2LXRpTDctWGtrWVpZNy1EYnlaeDZnTFJDMUNhQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "미국 기준금리 4.25% 상단 진입…로봇주, 성장 기대 넘어 실적이 관건",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SckktSFVBZzd5T194OFE2Rm9IWm5OY05tVkVCRHB3Vk1KRnpPSnk2Nm0yZnM5UGU3QkV3dmx5V0h0MXhmNXRybDNZc3N6N0swcnpzQ0QtbWF4MHg3NWdpWjJWTmZyUUZy?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "22:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 4만8000달러 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TNlQ0Q0Nwdm05b25hZXNLaVA1M09sa3JIWTFoOTlTdl85Q1UyeHR2RXRSai1HaUJ1bFZxNjRxMlJGemxRVzd1Rjlaam9faXJY?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "[패트롤] 구리시-남양주시-양평군-의정부시-하남시",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwNG9hanFrYS1qN2R3Rm1CQkRFTGl2RlNTYjBQQXRpV1cwS2dVYVlUcGtIajJZTzFIYUQwdjFfS2NhR2lmMDVYQ1pldmRLRk5EdkpDdGRwcEVidGc?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "22:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[컬처인사이드] 기자가 인공지능으로 '딸깍' 만든 노래…주인은 누구?",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VmNfWk55V2pRdV9EbDZSTDZPdjlWMXZoOTFFQ1dGMXJMbG41MWpIeEFrMkhCRXJmQXZBamdYdGZpN1VGR2M2SHgyZ3kzeVZoYzluTGNGSkt2LWlzLVYyNDdGMWRXSUlrWlZSUjVhX1A3YVF1LVBr?oc=5",
+      "source": "YTN",
+      "pub_time": "22:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "겨울철 박쥐 동굴 출입 제한, 깨어날 때 쓰는 큰 에너지",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DcjhhaVpJejVadVpTdFJUSWdnRy03SlBndkdrRHdYWlRiM2xqN09uQURGTUw4WWZGZk9OSEtOUzVOc0stS1FIU1RxLUJzM0JCaWFxTHg5MFUtdFVlLXJDZHVFdmhiQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "22:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "충남 국방 AI 데이터 거점 전략 발표",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13X1FOUlk2SkZNNGNOOVFwdl9LRUUwS3NjTzJtbUZ0R1NzZ19sMTYyemxZX2pvRUJZNHY3SkwtelZCY2NnMDJhUGpwcEFMWHFOamVCOWtSblFXSlNyYTFzVUxXZm9KZlRJMURnM193?oc=5",
+      "source": "충남내포뉴스",
+      "pub_time": "22:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 주차장 불길 감지하면 차가 스스로 피하는 무인 대피 특허 출원",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3BJSkhKRkY5UTdiSjNvYVlXT25hZFdpeEtSSjkxeUthbGR0N0tJN3lOX3lsQ3Y5R3F2UXlselRPM3lOcm5uNTA1N0Z4bnBKbWY3ZlR0Y1JIenhPbm9pd2VSTFRMQk95X0xMbnZ5YXgxVS1ydE52VWkwdmg3WkdkRnpB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "22:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "주식 손실에 잠 못 이루나요…3억 잃어본 정신과 의사의 조언",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tR3Z6VURiQnZDWEE1c2Q5ZTN5VFFkQ01mcmYzUWxlOTd6Smd6d0EySGJHXzY5U2VxSngzQnlzdXVxY3VOZUI3ZzF2MjZtN29xMW1TU3BKcDBqUTFIdHZtdHprRHJFX1NLUEl3?oc=5",
+      "source": "주간조선",
+      "pub_time": "22:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "강원특별자치도, 지역완결형 응급의료체계 논의…포럼에 80여 명 참석",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYzRfa05xcmtlX2dOc1RZTkoxUnIzUUVjYThWTldfb3lwdlM3bklOa2F1MmUtWVExN2hRSHI0SGt0bkFZQjB6Q0dmaEljWks0R1JUQlFfSHJtZi1nUDFNUHhyOHRlNnRrak9RQVJR?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "22:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "평창군 '지역사랑 철도여행' 운영…열차운임 50% 환급",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YXhpMWZwb3Z2RVZKSVNaZzNyQ010ZkVQWkRvZU44LTJ2UzY4N1FmRkw3OXprMEZZclNtbTUxQnBWSTlLdkhRM0EyTmR2TFd0aEZVVGtiaXRQNjF1RlRIZnpVTzYyWWVxSUhHSVdB?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "22:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, 토평2지구 ‘공공임대 최소화·정당한 보상’ 정부에 공식 요구",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qVWpZN2lqU0toYjNlQ0VvTVlCeDAtSnlUSHl4VXQzNnhHYVhOWEN6SUpEcHZMRmtUV0YzWlJTVnNZTnA1eXB5NGVBOV9WN1BwbUljNmdnQTB3SXhqaF9aMUtJeFByX3hlTVhr?oc=5",
+      "source": "팔당유역신문",
+      "pub_time": "22:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "Ellsworth Growth & Income Fund 사장, 자사 주식 1만250달러 매수",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03R1FCek5BQUZ4eWI5bDc0ZDNsQUdBUG5QNHZRYzJxbmVBU2ttUnRpSmdKanVuOE5fbTZyaUhQUkhZcm4yTXEwWmd3MkxNeUpZSFR6SFp5bThvT0VJa2dqdW4taWNoT0MwcUVJR1dvZ2tqRng3RDFGWHJaUQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:31",
+      "round_step": 5
     }
   ]
 }
