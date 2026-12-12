@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -337,6 +337,134 @@
       "source": "경북신문",
       "pub_time": "14:34",
       "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "트럼프, 사이버보안 강화 서명...\"연방정부 민간 부처 전반 점검\" 지시",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWUdrZXBld3psNlBQMG9nWVoxQ29iTGpVbWNiU1hJSGVVQTZHZ08xdElUbklIdm1fSk1TZUVOX3JFbWRGSTNNZDUzbThEcXZsZzgxalZB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "15:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "TS, 전기차 배터리 화재 조기감지·진압 기술 실차 시험",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DWmg2Nk1FcFdrZTV5T3pxTlVodElHclYyUDhqcVcweHFPcHV1MS10ZmtIRmJ2UVBrWjYxRVNGUTdVcHFHa0pUeDNWb05tZllwcC1NNkNIcU40RUV0cnhrUGVpVE56UHExUkc3dWQ4bldLVjjSAXdBVV95cUxOWl9MWlJSWE4xMEJCeVkzclhKQ3g5dGl5YXRHUmo5RDBwbzFaYWFTQm9rc241VlVuODhpbnV4S002bnI0dlJTUVk3SmRYVl9ON1NaMXJ2RzdweEREdERVT2owMFhVWU5sMlNHNkxRV09ONjVHb29zWQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "15:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 2027년 국제선 얼리버드… 다낭 14% 할인·최대 4만원 쿠폰",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXFzanRlZzZNYTFuYUtfUmNSZkdneGEtMFNEZkMtNXVuejJ4ZGZWY3RIWXRQRjlqaHpDS1RjRVc1OFhGZDNLY3ptTkhEQ1k3NlFOYTluc0FhWXpYeDVlTjdYN21keW1Wa0dXSlREcXBOT0RPbFUtRlBXQzUzUnY4TTEwYURxd19aemc?oc=5",
+      "source": "여행레저신문",
+      "pub_time": "15:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "3,000억 몸값 타이드스퀘어의 30억 매각, 한국 여행업계와 온라인 여행사 시장에 닥친 냉혹한 현실",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdVlWUEdibVFzS0oyaVJOVWd0WnZpMXFnZGdvMHZTZ1BkUDNiS0F6ZjV4TG42SDliV1J6c2JJVTdSZm5mYTRlZVZEaVJfR2pUT05XSVNSREMtdGl1MmNKSmpkakhEcW8?oc=5",
+      "source": "이로운뉴스",
+      "pub_time": "15:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버, AI 에이전트 '버드' 연내 출시…'피클·뮤즈'와 맞대결",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdWR6QU9TRU9QTnNtUDZhV3JjSjBfUlh4eXU3bkpOMzg5YTFfbUIyeFp3RkpyVVZZUkQ3ZDNRTU1aNUhhb0dyNjc0ZTN6RnN0cV9selRLX2I5czVtOGdDcmpSMUpNZDhH?oc=5",
+      "source": "공감신문",
+      "pub_time": "15:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "용인시, 공공인공지능진단 인프라 부문 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1peUtxcFY0eFptWUY1R1JUM1FLNEp3WnlUVDdwTFlsRlFaU2RaVVZBRXRnc3N5a1JUZU1nbUIzZnlhX1BnS3Q1TjVuUE9KeVB1NGVUZnJKZXFZVkQzSm9hekQ4T0dkOGt6YWdmNm1XS2JCUQ?oc=5",
+      "source": "디스커버리뉴스(DISCOVERYNEWS)",
+      "pub_time": "15:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "Teladoc Health CEO Charles Divita III, 주식 13만5,636달러어치 매각",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNkdTcElCYjZZanhPNTkyVTJkaEtFWU1fVVotMzZ1eGN3eFlmQ1pGdE5kTEdTNGJ5QW9qN1BqbEcyRk9sXzVjUnJ3MFgtRHJRTmhyQXIxczNZWVVIYjhrTHhOSHdXaktLa0U3THQzbDhOYmNuMERxMUlJbw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "15:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "흔들리는 가상자산, 비트코인 하락 배경 5대 요인 분석",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEUXpFUWNsbVNiSFpnUWptSjFSVnAtaVRkZHhfc1JDVF9yWU0xc05fcWFLemFQR2E1VTlDYloyOEVRaUxQM1FDVGlZTVdWVjlzWG9wM1RndzFvaHRkb1NKSkpvbGNiaEFrRHNz0gFvQVVfeXFMTmVLVTJnNmVqNjVFT3hmaHhZNTlybVB6MWF2YzdTcUZhNjN0UmJCaXc4VXM2eFhxUnEwa2M5ekUwUlhKMS02ckN2YVdnV2dwX3pZcENQWXBOakVoNlR5TzQ0MldFbGkxX1FZcEdaWUFn?oc=5",
+      "source": "글로벌E",
+      "pub_time": "15:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OQmNySFhfNlRvTFJWV1VybzVGbmxtMTZUVnMtUTQzelBmMUxfOG5IUXVCbnFwQ1VuR09MaGJkTWt3TGx2SDIyM0NSV0Ytd25jZnljenJnLWxPdk1raDdFclB0NFN4bDVESGc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "15:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "[12월 2주 화장품 주가] 화장품, 아마존 블프·사이버먼데이 실적 호조... ‘검은 금요일’ 상승 반납",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YcmNWbE8tbEk4TkdqTWNEWWQ4UXA0M1dDQVB0U0EwYmgyaWcxTWJ4RHJLWFQ3MVlJM3lLbVZidVZoYWdtYjQ2SHk2T3lDbzNCRXB5X3VpeVlNUlRYaDFkN0ZwUQ?oc=5",
+      "source": "코스인코리아닷컴",
+      "pub_time": "15:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "13차 석유 최고가격 리터당 60원 인하… 수출 허용한도도 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sMVlkNmw4QUFQeWRyOTNGZHMzeWk1djJVbzNHeXZEOHY1alB4WWxNMm9DekdMMUJUWkwzY0xwZWJYT1lXQjdMYmhzS1cyamZrRXZNWjlZeEJKbTJLbXhwQlhqWS1QUQ?oc=5",
+      "source": "기계신문",
+      "pub_time": "15:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "칩 밀반출 인정한 젠슨 황, 판매 방식 전면 개편…엔비디아, 복귀 랠리 거의 다 반납",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QcENZMWpZTUJTeHNGX2NFMmZpVUh1UVlsWFJBYTd4bjZDWEp6UkhPdjVDM2V5Q2RBT0F2YVlXV0JCcGJXclNHSmlpVTZ6UEQwNmxNZGtSMFlOT25ycnU2WnQ5dG93WTFMbXRmeXNLTQ?oc=5",
+      "source": "마켓잉크",
+      "pub_time": "15:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "풀무원 온라인몰, 해킹으로 57만명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwOW02Qk1VVkd4amg1eElMeWpxMnFjbXk3eU0zdDB6WHdqS1hYZzhqeE9DMVN3b1Z2Uk9fSjdmSXl4dw?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "15:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행업계 이모저모] 여행업계, AI 서비스·교육관광·산림치유로 겨울 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qaGpZWmxpOGhPbDNsTFI3Vld4WU1BUUs1OG5iNGNua1R1aEZwSDNTZFI5eXVScjNmTnRWblYxSWlrOFFkaGpialN0ZXkxZk9odDY5dXJRWUZHQ3JfY3dFUXhYcXNxS2ZSSWc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "15:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "아산시, 드론·인공지능 활용한 스마트 행정서비스 실증 완료",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ub2FuV0JmQjg2ZGdrRTdjdExJVHVjMWhVcExTWnJ5eU1NMWsyNlJlSTFWVjBENHQxZ210Y1lxWkM5TGdxQTFuNC15WDRFUldlODVSaFVLNE9kNFBCd2xQaQ?oc=5",
+      "source": "충남도민일보",
+      "pub_time": "15:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "서초구, 생명보험사회공헌재단과 'AI 마음건강 상담서비스' 구축 협약",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51bzM1VUpuYWR6NFM0WkFMTUx0eFNncDhmTy1NSE8wR0dGWHBOSG9TcWlKQ2VVbFBYM0RiY2VjeC03LVBhaVFvZUJnNV9qc0hEaTRtSXRCZjlCenFYbVRvckplSGFrZHA4ZWZN?oc=5",
+      "source": "시정일보",
+      "pub_time": "15:36",
+      "round_step": 3
     }
   ]
 }
