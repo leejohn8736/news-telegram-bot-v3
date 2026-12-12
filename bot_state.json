@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -113,6 +113,174 @@
       "source": "더구루",
       "pub_time": "07:40",
       "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "美 전산 장애에 생필품 판매 늘고 항공 예약 줄어",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXVCZXRBbThWS1FLNHlESGJXVDZmbGJnazEyd2VCZ1hxNWlVV0JDcnFsQ2xHbWMzR3NXZW84cFJvRnI3dk9jRFlHMW1Ta0FlVjZ4U3pyMFNBZy1rcnd3X1NDLWdZcTh5UTB5OXNWQWlXTkpMWW1VN2JmbnNQV2V4cEtB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오뱅크 AI 이모지·OX 퀴즈, 12월 13일 정답은?",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZNGlhcUNyNnAyeFJGUl92M0NIeUwzeFRId2xzQ09lejdhcU53QzRBWXpkcUVCbzdDcG1vNzRHeFJaR0ctOUtTQV9NVXZmc1NLSGMwWkxES3JxZ9IBWEFVX3lxTE1MT0VvZURuZ0ZtQTJmSldqekxDYmppcFB2OUdoRHZyV29ELXhiWmZTNTJsU3h1UGNEeGM5MV83MW40TW93MGs2d1FFSVR3NTVtSEowTlJZSFQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "08:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "로또 1등 수동 5게임 '대박'…동일인이면 73억 손에 쥔다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54bThINVY0dzh2RFZNMHdYV3k2MUNTdHpXUjlhMnp2R2VMYWQxQ3JodHBnWUpDU1lOS2hzSkxMY3Eyd2w3VlBkaFdBXy1GVkM2aDR0bkxwQ1d2QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "루나, 일본 뷰티 어워즈서 컨실러 부문 수상…현지 매출 28% 성장",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKQWFKdjExVmhETVhENkNxMms4X1JUZ0NqSm1pMFVGUXF4d1VqOGR4ZFVNNm5wNEdRSzI0SXozekVkaDZGejZLazhlZ3RtNVBjNTRNMXlhem4wRXFyWDdnRGpmX1RZUG5PeVNSTVVHNVVRRERYcWZ0N3Jn?oc=5",
+      "source": "로이슈",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "BNK금융, 비은행 계열사 CEO 대거 교체…투자증권·운용·벤처투자 외부 수혈",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IWmJkR3lVWUYxcHFkNzd1ckVZbzRNSDJHeHNibkNWMUtObFZZSFpncnE4cnFOQ2tLZUZzalZrXzJteWoxX0NNbUFqek5rSElvNkZrTGFYSEg3aEM2cGw5OHd5REVRR01MdVlId25n?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "08:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "오픈AI, 내년 상반기 IPO 추진…매출 목표 미달이 변수",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15YXI4bDFvdTh3MHR3Njc1ZzJHOG8wU01DWVRIUENrYjR3WXE1dnVfTWZsSDFXQWo1VC1MT2hqWms0aHBrZmVoaWpiQ2NLckY5TUhPdmJ0V1BRMHhIX0RLMjd4OVlJR1FJX3lXdkRjRXhxX3U4VEIxS2pn?oc=5",
+      "source": "로이슈",
+      "pub_time": "08:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 4만 5,000달러 재하락 확률 65%, 하루 새 15%p 내렸다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWYkh1YzNCU0xoTl83YnhmNDI5bUI4Qlg2RVktVG4wcWZ4UEN6TlhTQlE2S296dlVZNGJ6YnF6aEpVblVHc0FSd29R?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "영주적십자병원, 2026년「공공보건의료 협력체계 구축 사업」 「중증응급 이송·전원 및 진료협력사업」 제2차 원외 실무협의체 회의 개최",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvaXBoTTVyVzJyX0d1cjBHak1SdV9jbWVMRGdMbDBMOGpWNXN2LWV5bmFCUEdZQkwtZXJqdUplanIxbGdvcFFSX2V6cnNKOW0xbHlFaGpsZ2xWcFJpRnFtd1RGRQ?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "08:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후부, 재생에너지 100GW 위해 지자체 평가 개편…지방공기업에 보급 목표",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wYVBCeGVOOUJmUUVsZklyMl96R1d0Y2dER1hscDdFUi1CQnU2VTFkRy15eGp4MUJvX2hZVG5rMnQ2Q0U4VzlxSFVYRDRMYUhRUFU4?oc=5",
+      "source": "패트론타임스",
+      "pub_time": "08:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "자동화 공정서 터진 세르비아 방산 공장… 탄약 생산시설 사고에 사보타주 조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXNFTERab0pzVDJxV3htS1R2dElzcmFQeFdEOHFQSTFIelpsZU9CaUhvZG5mT0hRb2RCSEhjcV8yLUFIalZwX3JjbWNpZWhIcUV2NVN0UFVqcnhhQVkwSjJrcDVkbXNPWjd0d3I2aTYxTmt3Q3JHcmdXTUlPSWlmag?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "경상북도, G-토큰 결제모델 구축 `소상공인 결제수수료 0원. 1% 캐시백`",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObDBIeHVmdVpEcVZXbWU4VEc5dkRtOVF2V3dUazRfNGtHNXE0LVVOSDZXb2ZxU18yZHZVeGlrclQ3NUtqaVZrVWVyNWdfeG9YV0ZUbl9xUHNhaGQzcnRDd0xRa0haanNBQW1yRTRpTW1pZTdHb2RJWU1kYVpGd0VSSw?oc=5",
+      "source": "CBN뉴스",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "경산시, 인공지능 전환(AX) 시대 미래산업 전략과 기업 성장 생태계 구축에 박차",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSFJoLV9kRTZxY2pYTFVjUVBacWlYY0pQZ3RSdVFoLVFUSDZidEYwSEtPNmlaQlN2bXFMUkw4RmRtZ1JYVEdZUEVwUDJsbmRTQ1o5S3F3aGE1Y1hhZ3haVUJUMA?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, GPT-6.3 아스트라로 반격…성능 높이고 이용 부담 낮췄다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1X0xDZGtSa0t1WWYyU2E4czBhM0FyNzdtdVBqOEpVb251QmZIZzBpVkI3b01CM282Q25fN0VuZUxlaHl2eldKVjY4dVpnbEM1TllHSUNTYTIzMzFJU2o0bVdSVFZKMGlVVktz?oc=5",
+      "source": "대한데일리",
+      "pub_time": "08:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "메타 뮤즈 \"안녕, 코리아\"…한국도 ‘AI비서’ 전쟁 시작",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdkdaREl4UVg4Q3BueDZjY0g4bFdOYUZZQUVyeHQ4QVY3WmRxaHpqX3FmNXdBQk0tSzljdElrMnpjOVBPZGcxenhrNDU3ZGplWjdR?oc=5",
+      "source": "JTBC",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "오픈AI, 매출 부진 속 내년 상반기 상장 추진…관련업계에 통지",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nSXJuZnpOLUZ1WGNDWU5CME1wTG0xU053NG9NbVg5LUc2bXBmZ3pKcDlwWC01eHE4alYwQ1VlTlFaNzFaY2ZuSUJDTVVVeVk0UXNTQkd6LUhnSk3SAWBBVV95cUxPSkZTbGJIWUZfbk5xRFl2Zk1COFdPRF9XU2t4QjNUcDVkUE9GRTBubVJvdkxHem9rUjRFSFpvaFF6dW1zVjd6S1BMTjk3Tkx2WHo5RHBkQ0NfSGw2REVrd18?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "'요고' 있는데 또 '냅냅'…KT, 새 통신 브랜드 띄우는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hc3IzUUViVjdaYTFpQWgxOUREelhsc3NfVGRyZm9iUHQxTDRrakVDZG5EMU5xRWJkajMwZ1FEWVlwRXhhYkxwLWhoQzgwenZKd2ZfN2p4dUMybjVKaFZtRQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "기관별 엇갈린 정시 합격선…반도체 학과는 최대 7점 차",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14UzRuQWNjRWk0WnBmbnY4ODJhaDdTazByMU9NTVV4c2RiQXZUbU9RVWR1M2NnU1B4XzJ0Vm1ERzR4TXhRbE5palJUaEsyVGdIVjIwUUkyUDB6NExQa0JkU9IBeEFVX3lxTE5KODdjN1VEd1B5QnFjcV92dm9pYkZpdm5HcjFGd0c0WWtzWC1tTDBZREFwN1pVOFhkYU81WlRfWm9hSDN5Q1pTTGk4ZmZ0Qy11LUtjZHdPQ3pQdFhvRGM1MkdBTnRiMUs4QWcycmtYell0UEMydXU4cQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "08:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "장애인 의료이용 장벽 낮출 방안 논의…18일 동계 학술대회",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIU29CTE9kRS00b3dIbzRHX2pFTndORzJXOHNCUGl4YklObUtCNjdNb0ltZnhYNUwtWXkxNGR6Uy14S0FXUFloTFZ1Z2JkdGRJTTdQSTBfSFN6NU9HWENzanNfQVg?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "美 할라도에너지, 데이터센터 전력난에 460MW 가스발전 건설",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nNHo1NUg0eWZnX2FCVm9UZjN3TFpkcjFZREFreUt3bzlWNW1NM0wzVTJ6bHlDS1J4MVJkTl9La0ZjalBvMWxlZGo5Z0xXaHpGMm15a3lSWUlXbFR2Y2VGRFY3T0M?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "08:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "(특집기사) AI새마을운동, 근면,자조, 협동의 새마을정신에 인공지능의 날개를 달다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xcWRoU3JVRkk5QWlqd1NNS3ByMnhDVkRfTjZfT3lpMkg2V2hGYXVucFVia3N3b2xEa1BYdUdZS1NkZkw2UFFMaU1IS0VNc0d2QVlZcm1pZ3VTd1dQaWFuam5CNzhwU3U2?oc=5",
+      "source": "한국소통저널",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "19년 만에 떠난 네타냐후, 이란전쟁 달라질까…\"위험선호 전환점\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qU3dGZXdKdlNRUnNpNXB5c3FLcXFaZUdLRnJITWsyYzFqVHROdWI0a1pTdGVNdEJ0VlQ5MUh4S2Z5Wms4NDE1ZUVNUGhnMEp5NDB0NWJLZS0tbU4tNXgtYjBWNjdnN0hTRWEzU3dIWFU?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "08:05",
+      "round_step": 2
     }
   ]
 }
