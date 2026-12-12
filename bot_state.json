@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -297,6 +297,102 @@
       "source": "Vietnam.vn",
       "pub_time": "21:15",
       "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "이만희 \"한준호 中합작사 모기업…美서 보안 우려\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTFZaSjVDWnZKaUNFaXI0T19FT1lleUxNclVUNWZ1Qkg0VGhDTXhQdFVFN0JvWG0xRFB1SVZzeVF6Q0JoVkNjR21KR3VzOFA0N3VidjdmYnVFQ1RVTXF4MzVNdkdndnc?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "21:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "트럼프미디어, 바이낸스에 비트코인 150개 입금…\"매도 목적일 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5d2Z6STdpcjE2MVJyR0NOdmlZdlh0c1ZaRGc1T2ZlN3VZY1UyVEVzNnVTa0RHQU5oRDZFeENlVjVMT1ZDWlFoXzZLRGRWYTFo?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "경산시, 인공지능 전환(AX) 시대 미래산업 전략과 기업 성장 생태계 구축에 박차",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tRkk2c3NuaTFXclZ4cEMxUl9lTEthS1ZhVExRUEM1c1FrcG5SM1FEanB4Q21ZZGpYWEp0VUpaSzdYclRRZ3dYbHZONzBnYXlJZGpEbkdXM0hEVEFLSS1yOA?oc=5",
+      "source": "한국방송뉴스",
+      "pub_time": "21:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "일상·여행의 풍경 화폭에 담아 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUQtRVc0ZUl3cTJac1hzNE5TVmlHRHI3QWFkRzVXcnJIQ0xhUDh3V2Rsa1JzbDl6OEw2MjQtMHVQOExONFdrYnVxeWZremZHYlp4MG03Vkx4Ykx3N21rbkxUQkk5NDBOOWRIbUZNTEllN3ppV2RDMk5MOUwtYXRHZy1xQWJBdw?oc=5",
+      "source": "대구경북일보",
+      "pub_time": "21:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZMXJtOFhmcTlqOEV6Y19vV2NaeU9ISmNFUm94Q2pEc3FMU2dEZ2xuOTdMQmpIV2htOTJrX2NYcC1kUWlpYUpYd3Q1WW03THhRczB3WjVHVEpURzB2eEVVbVBFcTA2ZjhFbGM4QUxyc21ybV83cFlpVG5R0gF6QVVfeXFMUDc3dy1MTnQ0VEpKUzhKOFppRXNia1E0Y1VDSl9qRXJocm1MQWJWdjBVcEVQTkE2ajl6TDhjbnJxdzlaTWNrYXVmWktfMnlDdkNpR2NkaDJqZ2FNcFZtU2pGU2FwVjdMUmJUY1FSWVV0QTJqTlZfUW5IZ1E?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "21:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "李대통령, ‘모두의 AI’ 출시에 “우리 모두의 아이…함께 잘 키워가자”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYXc4Q3oweVI3UFc0MTQzc1lEZmVNTHZPSExOblNxT0FhdXZfdXZPVjJodVJ0UG52aDRzdTBReEtuTnJzYmV3R254VlZ0bnBHRFEtQ3VQZ2FqQ2s?oc=5",
+      "source": "경기일보",
+      "pub_time": "21:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "경성대·케이엠지, K-뷰티 융합기술 개발 ‘맞손’",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WX3RjVXFaOUpha2l2ZHBqeFh0a3lIV1p1Z2VpZlpqaHl2MlRzTnEtck9Xdmp4UTZTNEJmTDI0Rlp5NDlDRzJhcm96MHE4YXFUQVExS25VWk9xZGFyaWxTdktzbWtCOWhQSmtQekMzT2hCZw?oc=5",
+      "source": "인더스트리뉴스",
+      "pub_time": "21:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "메타 뮤즈 \"안녕, 코리아\"…한국도 ‘AI비서’ 전쟁 시작",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdkdaREl4UVg4Q3BueDZjY0g4bFdOYUZZQUVyeHQ4QVY3WmRxaHpqX3FmNXdBQk0tSzljdElrMnpjOVBPZGcxenhrNDU3ZGplWjdR?oc=5",
+      "source": "JTBC",
+      "pub_time": "21:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "한국수력원자력, 원전 공급망 금융지원 확대…재난안전관리 및 지역사회 상생 강화",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzWlE4R0g1Qk1NWHJENjhfLS0tNWw1MUIyZm9wMHlfZm5PeFJ2c1NEUWhfYl96cm9QQU9ZMVowMnF5aDFFaFJsbWlNVVE5VzM4WW1FamxUcVJpSkg4amNrRW1yRDBvbWRnNUdnbUctRFQ3dw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "21:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "통신",
+      "title": "광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAycVUxaXVEZjh3Wmo2NUhxTUEtRE5XSzUzVlpNSDlScERPZ0NxQ2NYSXhlNzV3ZEVDMkJaQmc2aDNENV8xbXdBdHpocEJpMk40TzlIY3FJdHg0am1uNUlTN1VJdTJwV1lV?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "21:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "구글, 네이버 검색 왕좌 뺏을까…점유율 격차 절반으로 좁혀져",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92QUNjVG1zOHVLRmhtWkNuU0xLSVc2UFVmQjk5a2dfd3djblRTUG0tSkI2em9BVTkyZUVramZ4LTZiUVdUT0t2dW1wWExzdXZSQzJDcDNtX2lreHJsVkVhMWVtVEk5T1FFU0E?oc=5",
+      "source": "데일리저널",
+      "pub_time": "21:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "저널리즘과 AI, 공존의 법칙은?",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9faHNhelFZdnNlbE1PWFVYMFpCOW9kT1ozelNlMXN5Mmpla0xmR3MwandERUFiemVwMXM3eEhHbDVIcEl5YXFGa0taVWhQNUpYNnFtcnJxcWFKc1dab1NYR1V0djJ2UU0ySkxZ?oc=5",
+      "source": "단비뉴스",
+      "pub_time": "21:46",
+      "round_step": 3
     }
   ]
 }
