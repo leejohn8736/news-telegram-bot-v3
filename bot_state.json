@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "구리",
@@ -33,6 +33,46 @@
       "source": "광교신문",
       "pub_time": "04:48",
       "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "넥슨, 코딩 없이 게임 만드는 AI 기능 '휙' 출시",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JSlg2T1lmdmw1MWk4dFFFSjhVeUdyZ3V3X0FQaEE5ck15QXRWdGswMzNBTHMyZWo5N1ZKa19ZcGZfWFVHVERRZTZsLUFhSXJCVVZJaVZqNHpNbU5EUEZMdFRMWGJ2dGdxbGJ0SVRRV2R3UkVpcDNqWkZsdw?oc=5",
+      "source": "시사매거진",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "글래스 스킨 대신 블룸 스킨, K-뷰티가 광을 다시 정의한다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1maVh6aFRvRllzVnk5WHB0VHNkZTMtbkhNczZycUNXODJFa2g3YmdoeEdZV0lSZmpGSVJadVdCUnk2S1A4dUdCVWYxa096aEwtdE4w?oc=5",
+      "source": "유스연합",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "메타 뮤즈 \"안녕, 코리아\"…한국도 ‘AI비서’ 전쟁 시작",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdkdaREl4UVg4Q3BueDZjY0g4bFdOYUZZQUVyeHQ4QVY3WmRxaHpqX3FmNXdBQk0tSzljdElrMnpjOVBPZGcxenhrNDU3ZGplWjdR?oc=5",
+      "source": "JTBC",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "李대통령, 오늘 4박7일 순방길…'한미 안보협상·K방산 세일즈' 주목",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fT29DaVV1ZmlDZVpKX1BXaWI0MG1SWUZvOW45WWFoYWN6bHdKVXZrMzVkM1ZFZW1aQzNHTVd6Ymd6TVVpUnNDTExyNUsxc3NyWFlvamtVNjJMaXM?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 장비 2028년 372조 원 전망 속 솔리다임 뉴욕 60조 원 공장 철회",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLXJmcWRzQmZ5MHhHazdWZmZBSi1IRDhaeGRmQk5LNDNUZThjOTBUQUVjRHVkOVBSV2VvZERxUUZPNFlDOFM2TWVuckxFUzEwWXRNMUtsbU1rTjJDUDJKYkZ3NkxzeUZIOFpJSVdvMTVKX3pDWXlfNkFvU3RlOHFkdA?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:26",
+      "round_step": 2
     }
   ]
 }
