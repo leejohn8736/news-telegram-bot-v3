@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -465,6 +465,142 @@
       "source": "시정일보",
       "pub_time": "15:36",
       "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "이재용 삼성전자 회장 딸 이원주, 첫 직장은 '구글'",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiOFg3ckJYNXh1Y3dJV1hMZFRwdmRzUlBuS3dPc3MwOWhWY2lWdVJmeTd5aTlodmthaTlLSmpDLUdfQQ?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "16:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "체스터톤스호텔·파라타항공, 상생협력 강화… 양양–상하이 국제선까지 협력 확대 추진",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nS2wya0NvTXAtaVdLcWlBTnA3ZlZ2TDQtTnR6ZVVacEZIQzhfUE94MnB2a3Z5SGRYR2g4R1RCRjl0RlhVNlNucXM1bjRMMXpCUDFtd1FRQkg1cnZGZ0ttSV9JTXBld1JkTkVN?oc=5",
+      "source": "뉴스인",
+      "pub_time": "16:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "일본 선진 의료 벤치마킹… 좋은병원들, 한일 교류 17년 이어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcWo1bElpOEhXci1lZ0EyakNYSXJvanh0NWJ5LU1PbFI3MTNUeC1RaEZXclVxaEl3QkdhN1ZGU0t6bFRsNDd6X0F0ZkpEZzdscnBYOTZ1Y3N5M0RibnZJVQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "16:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "[토큰만평] 2027년 AI가 AI를 만드는 시대… 인간은 무엇을 잃는가",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3YmMtaW5lQWhnMnJUZXRMWnZxelNzMkpnMzV6S1BOdmRwUnh0MlBHSFVzYmlFdFZWYkZ6RzExc2psUjE5b2k5QWd2S1pQX3JSUG10MEpsSlnSAV5BVV95cUxOZVRyQmlCTlFyWV9HNUZMVW51LWNLYmdnQ015dGpnbzRuV1NRODlNTU1xdWxrQmg1aGFnSnpWVVp4TW9Za1NwTkVaTmFOLTZDVWhQM3R2ZXdOWVdVaUpB?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "16:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "\"실적 좋아도 주식 팔 수밖에 없다\"…큰손들 지갑 닫은 이유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSF9UQno4S3BnN3g2TGNqN2t4NE1VczRFTXR2ZkFMZkFLbHhoTzhxbzE2RzJmelU4WHNoS05lSmRiaHhscXg5LWxZUlB5NWlzcUYtYlJNQUZHd1YwaFZYaNIBeEFVX3lxTE44cFJsNHBva2VXcXFUaFBPb3JvVFJyaW1IbU9wNWRIWjg0QXlGbmlyZjRCM1h1LS1HT1I4WGdrd0Fsa0hZX0hPNHd4RUtYbjNUb3dqNEg3TkZ1Ry1NdGZ2cnViZ3h4dWQxa2lQUkJWR1ZIelljNG1HcQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "16:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "‘빈딕투스: 디파잉 페이트’, TGA서 신규 트레일러 공개…내년 1월 OBT 확정 [쿠키 게임]",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jbThYVFlsdHhza1lON3B2d01vZU9paXNPRlJZNVNxNU1weXFuaG5VdWdSTHhBUlphaHF2RG5LUDdzVHdLbFZlWUo0b3l3WnhDT3lqc3o1THNWQTJCS1lGTG1YMA?oc=5",
+      "source": "쿠키뉴스",
+      "pub_time": "16:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "해외여행 갈 필요 있나요…먹고 놀고 쇼핑까지 多 되는 제주 호캉스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wLXNza0hZMUNpTC1KbTNURTBWb0tfcXhwZUFVY1RuMjd0Nm43MGJRR2FjNmQ0ZDFOVHM1RTlFZFhYRFZDMDl5QnR2T2JMMkFvZ0ttQg?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[수다 한 스푼] 무신사 뷰티 ‘갈아타영’…쿠폰은 반갑지만, 이 타이밍에?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13SlI2aGwxd1N2YnpIa2s5bTZpMklGMjFMYnloZlR5VnE1RHMtZ0xPRVJOaDAtLS1qdjNDdFhQbUJfNXkxeVBKSmIxQzV5M0lONzRka0lfLW9waGJwN212RnN0dHM4RUJfWUI0NA?oc=5",
+      "source": "뉴시안",
+      "pub_time": "16:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "AI에 들킨 암호체계…양자시대 금융 보안 비상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kT29qV0YySXBZbmhhWFlZeGstUGVFVzlGM204akNPcmxrMWtvT3pITzVDLUJXbmhpSmhoMVhMY1BBZnNUVmdMa3hzTTlXR0JwNkRsQjdPYmdjTE4wX19PZkNiaUY?oc=5",
+      "source": "포쓰저널",
+      "pub_time": "16:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "60조 계약에도 공사 중단…AI 인프라 '자금난' 현실화 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjQyOFl0UTJGQlkwc2V3QXZZcWNqeWZZWTM4cEZGd2RLVV90eU56VkdpWDc0dXZQV3MxVnFFVmRfUnhfQ3ZuX2NnT3RBZVJZbFltNFp4bjNYTy1qa051YzRBa3g5a1RCY2hsN2JkVHVLb0pEQjNMQ0M4b2xOYlJ2MFV1ZlI4QU5TaTJ4emZmSQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "16:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "원전수출진흥법 이달 발의...팀코리아 균열 재발 막을까",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laHZkRUtUVXd2aC1MWERYMzNPZHF0NGROUVZyMjFoOVN5M01aZ1E1NXJ1eGhUSDBRUEFwNzBDekdxUHo2bzN4VmJDTXpKeE9FN1l6WDRKOVQ2UllMeGQtOWxPMTNVVVk?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "16:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "멕시코 ‘마약과의 전쟁은 이제 그만’ 20년 추모 집회",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHMHFyaWhwT0pPbzY1N3h0Q3RKZmNETUk0bzZsODJtR3pOalpiZ01OU290UkM4b01zYUo2ZldoSEJRUlotMTlFa0pvQm0xWGNvaVVNZ05GMDRoeWN1YWttUExtcmdWSVJJclh6VzRXalY5LTlGc3N0Nw?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "16:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "[초점]첫 '재계 5위' 한화…방산·우주에 3세 경영 안착",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Cbm9KbjhFR2V5MndxbWV5ZFh6akJqRkpfTWJZRzhobEpXMjhDUFhMWjJ2NGtSS1djSjYwTlpBZGZMQmhEcFg2ZkVPVGU1akZDZS1n?oc=5",
+      "source": "경제타임스",
+      "pub_time": "16:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "이재용 삼성전자 회장 장녀 이원주, 구글서 사회 첫발",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZ2F0bEM1QjRROTlHSHlyZzZIMzd1SF9zTHhzT256NkVOckVCYmkzTmpzUFUyM2h0X2hOVENTVklGMERhNU5GbFNmc2xud2FoWEdwbEl1MXhFZ1lyNTdYZlNzRnJkWWszS1dpWjFncExIU1lM?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "16:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "Skydance 이사 Gerald Cardinale, 1,100만 달러 규모 주식 매입",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02a1dpQmZFbFFHQWdVWHVoOGE4REtTMzNyeGVic1B0WF81eXBlU1ZZYUdGdzRBajdFRC1CN0tndklvbWlPQUFqc1JPZmhySWR4QUEyQkM2VG5qZ0tkN3RwVkx2NE5TRjRYY3Naak5BLXc1eWRsODZyWkd6Zw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "16:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "부여 홍산 보부상 시간여행길, 국토부 지역개발 우수사례 선정",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95c1YzNGYyUEtLOXJ2UTY0UURxbU13TkcxRndGd1FkdTRDVFUtTkgxa2t6ZGhockpTNWh5TllOOGtybHBYYWh6eVBEOUdEZ3NWTDNvbGJvNjdlNTNuVmltbk1jbkpMVjlLUjVTdHk5TEx4cmM?oc=5",
+      "source": "충남일보",
+      "pub_time": "16:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "[보안·암호] 암호 석학 42명 ‘방어용 암호 연구까지 막지 말라’",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSRERZd2g3bTBaQjN1MU9LX0p4MXh2OUJRWG5vWmRteVRIZzN1MVk4U3Q1bUYzUUZJbTNtWFE1NUNpSG94Mi1GYVZ3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "16:01",
+      "round_step": 4
     }
   ]
 }
