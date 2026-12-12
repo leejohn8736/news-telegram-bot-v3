@@ -1,5 +1,158 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "IPO",
+      "title": "DeepSeek, 2500억 달러 IPO 질주…AI 대형사들 '현금 가뭄' 직면하나?",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GUV8yb0g4Q1BITzdNcmVlZERzUXB1RDduMDZmdElCX2dLSDM1blJvNXVJQkJCWGZQNHNwRWxUX08xZEFmc3RvdXRzdnFYUEVGM0ZibW5udzBBMUlKSzRkLVBaNndyd0xodHl0Q0E1Wlg3WjgzUExHUkhVY25zY28?oc=5",
+      "source": "PANews",
+      "pub_time": "20:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "李대통령, '모두의 AI' 출시에 “우리 모두의 아이…함께 잘 키워가자”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYXc4Q3oweVI3UFc0MTQzc1lEZmVNTHZPSExOblNxT0FhdXZfdXZPVjJodVJ0UG52aDRzdTBReEtuTnJzYmV3R254VlZ0bnBHRFEtQ3VQZ2FqQ2s?oc=5",
+      "source": "경기일보",
+      "pub_time": "20:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "이재명 대통령 “체코 두코바니 원자력발전소 사업 차질 없이 이행될 것...신규 원전도 협력 바라”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yaGlIT2xLUWk2Qi1nR1FaYnZmTDE5OWc1RjI2eHlRZUE2ZTRIVmx3eW9ac2R0WGVReU1RZ0VDMFJhbUgweC1ENGtzLUUzQjdEYUJucmNtc3BuLUpmSHlKYUJFVQ?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "20:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 제주~일본 하늘길 확대 공로로 총영사 표창",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83MEJiMUFHQ0FqUEVKcGo0cG9HZ0k3TVUzd2Z4ZjRyUEdhaGRNZ3dIeHVCWFAzanY3dTk1akI0YUVncVk2YkU1U2hJYURxS2hTRWZsdzZKNXM?oc=5",
+      "source": "경북신문",
+      "pub_time": "20:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "[주간 구리시] 신동화 시장, 토평2지구 보상대책 요구…",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Mdkdoam55QzFKZHpSQkFHVF9jdVYtdHRheGs3bXY2MFNBYWhPcXF1R043ZDBZZVpPWUtqSTBGV3dBLWc1MHc3ellNWXIzUDlnWWZvT1pZVWJFSUE1M3VlMkVjZlJHZ2FaWTZqbw?oc=5",
+      "source": "전국시민의소리",
+      "pub_time": "20:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "비건 니트 바이오 나일론, 식물 발효 거쳐 생산",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yTEdha3lOalNMcUxYUDBqZGJxaDFhaExVX0E1T2pWY1FvbF9ucXRvQ0E1cVJ3UGl5WEYxTk9DdVotMzh0X2RxRTBmdWdhYVc0c0RSZzFkV0YtNER3U0Z4RWhOelNsQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오게임즈, ‘아키에이지 S’ 공식 홈페이지 개설",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXTkFzcTY1NGhFQkVHLTNrajQ2MEFFaGhmQTFTQWhJV2dIQk13RnM5Y3QwVmw4UHhHN2tPRVVfN25HRnFONTFrdTlEbFdKYUVqYVhaMUJhOFROQ05MY2VKbHl2SXN4Rl9QN2FwU2hWejYtZw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "MSI, 2026년 하반기 다나와 히트브랜드 선정… 엔비디아 그래픽카드 부문 2회 연속",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDUDV6amRFc3c1RmNrMFNET0VCemd2aXZfYTZObHhNamRqVWJQMWlRdkdORFBlLXNiTVRXZVdmRnYtUVlDajZaSlRVcUdVamJQUnVvZk9feS1GaEtSMWxFOTl4aTdHVnZGNTJYVA?oc=5",
+      "source": "뉴스탭",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[반도체포커스] 마이크론, 차량용 LPDDR6 세계 최초 샘플 출하…최태원 SK회장도 \"무궁무진한 수요는 계속될 것\"",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KQUYxSkRMUm94cGhkSldGUHF1Q0huTHpIckxwaGtiOHgwZGNaRE5QdDQ5Y0N3VTVKN2toSWNSRGsxNGZfaVJOMjA1dGEzeWZpTWh0Q2hvUURuSU14eks5TkN0UjF6b25QV1BldTIyZjBMNmFCNnlJ?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "데이비드 색스 \"내년 美·中 무역전쟁 벌어질 가능성 매우 높다\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZYm41eWgzbHZ1a1RVVF9tRFg5NkV2el90UTVqNlBSNHF2Y2F5bXpRVkhtb2lPQXlBSTY2cmxuS0Q2SmxyVXJ5UEdaLTZjTm9VTlMtZTBRWF83Vnl2RjBCbU02dGIzVnREVW04?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "20:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pMUlBendsVWw3QTRwSTYwNzJ3WnFpanc2c05GLW42MGpXT3dDcWlYQTliQU96d0lJMTlTeWNYM3J2WEtUSHZ0X011a0wzQVB2WlZjd3JR?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "공안부는 2026년 베트남 국제 방산전시회에서 약 300여 종의 제품을 선보일 예정입니다.",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdVFURXMtckk3ZXEySG5mTWxBM2ZEQW1HdjRRMEhjM1VhYjJVSlFPMmllaVBNUEJLTHpDX0xjN1VZWWZVTjVyZXlrdGZ4ek9sRDlxN2ZURVRMZEs1aWhDc1oxcVJmQm9MNjhfVHRvMFVKWV9XM0luRmduVWllRG4taFE4LUU3ai0yTWxuVzJNcjVyZXZ2a0NKMjRTOWxVYmRjX2xCdm1FY0pFZkRvUFlXTQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "비엣뱅크는 매달 진행되는 \"즐거움 쌓기 - 즐거움 가득한 여행\" 이벤트의 당첨자 20명을 선정했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkoyN0Z1eXcyUTM4TEx6RFplQjRFd2lmSHlFcUtYZEk1R2gxb29veDE5dWNiTnZWM0V5LUlBTVBVTVI3NVBHZHYtUlpMU0ZtaUc3MTFtWVhZOFJpNHQzcGdqbi1kQWhuXzBuMHI2ZDB2OWdjd3E2b281YlQtRnh6d2kyQk56TXFHOEZpQVB0cVE2cnFVd1hwdGM1bDVpRnh0?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "문선희 e-의료정보 부국장 모친상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1S3IwSnVuMHZZU3hScW5RQmJsRlI3dTh2QmxKMDdUYlBYblU0UEVicllTQlBKYmtMZTU3S3RCeGx3OWlPZUozaXNxY2d1Y0poZDhaRmJJb19hbFAtNjFBQ2tlbUdyOWx2RWc?oc=5",
+      "source": "의학신문",
+      "pub_time": "20:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "‘텔레그램 채팅방 이전합니다’ 피싱 주의보…“2단계 보안 인증 설정해야”",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WNk1rN0tQRlBTR3FSYXFqZVRfQnJaenNKWmxnNGI0UnUwTDNRMUJsOXQ0R0xDUmxYQ2U2WTJDY1A1eUxna1MzOEtTVHRLLUFremxBTXJOR0c3eEFTbWFKUVNsVWR6WDFWTU42ZHQxSlE1dw?oc=5",
+      "source": "한겨레",
+      "pub_time": "20:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "영주고, 모바일콘텐츠과 3학년 학생 삼성전자 고졸 채용 전형 최종 합격",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96bV8tRDQtcm5qeFM3cWUyVnlRRzQzTHBTWWFzdG5lZnJ2dWQ4cTc3ZzlTMDhBV3VJakJWRVVKT3ZZOFdKZkJFUE16WmJKNUZJYWhrMWtwLThrY3VTN2dLUVNfSXJOUHdRSmJzeG5n?oc=5",
+      "source": "지금제주",
+      "pub_time": "20:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "주간 해킹·개인정보 유출 일지 [12월 12일~18일]",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GcllSMUF4Wm9MZ0hYUGdnSmNlSmJlV2F1aHlNbm9YUUJ4TmRzZDRZX3JPZktkQWt4dlBRa09leUs0VkdkajJONlVKS1o1bUM2Tks0MXp3dW43WEZYWUZzZE9zRTJLUERpVUE?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "20:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품 기술이 점점 발전하는데도 왜 피부는 여전히 손상될 수 있을까요?",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3J6SGhVUElhd3NFeGZfRFBxVlZLbU9zOWpuUUoxcWZHXzlKcEh0MGNueV9UREw4MFI0ZF84d3JOb2RPS1E5N2E2ekx3SGZBOTFHZG9KcjE2N0Y3eHItaVZQWG9qZ3ZfN09hUGpEazhRUWtCbG11bkpxUEd5MGQxdFNVR3BYaWJsVWotZ0JtV2hmOHc?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 하루 만에 부활, 브로드컴 9% 치솟았다…유가 폭락에 에너지주는 '털썩'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uQXJZZGtwSTNzdXdTMFJfSklTSURZZVpfZmpaeUdRZUlTOEdDMHFCbjM5UG9SRWx4MnE4Z1Vqby13NnhsUGFpMG9nRzVEVUhIMXpIQlQ2R05rRlZvaFl5aUZ0czdsUmdoZ0E?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "20:44",
+      "round_step": 1
+    }
+  ]
 }
