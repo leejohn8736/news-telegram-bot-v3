@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -153,6 +153,150 @@
       "source": "콕스뉴스",
       "pub_time": "20:44",
       "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "학교 교육과정에 사이버보안 교육을 통합하십시오.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWkd1SG56WHFRR2ZOeVRySHhmbDMwMXhQbS1BZDlfNE44WEtlOWk1VHZkS1NGdVd6QWZSellLU1lPeldYUk5oZU9ldTMycng2ZEF0NVFhMHNaYlU0bXZrdEVQMzJWMjNHSUpadVZzeVR1Sm9qbUZyU0tzMm51YnVLV0NwM2dULUJaNUlaVGNUTVBxbkxaQjhFUWNLRnA?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "21:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LLXpXNG1zYmJ1TUEtX1VvUW1tNThQS3BFV0VYQThGMmdUbVlyQmNPYTZsTzJZVmx0Y0h0aFhtcUxiYlk1cTN2WVA0MU5QSHNvczBvd1RXZ3d4bmpNQWJTVVlWRlBvaWUxWEdsaDNRSGdjUQ?oc=5",
+      "source": "에너지신문",
+      "pub_time": "21:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "강남구, ‘2026 TV조선 경영대상’ 혁신경영 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tVnptNm9sem5HNXZDWktETnRFZlkxZlJvSXlSM0lMQ0pKYy0wNFNrM3Z0OFdYNlZVdVpFTGpMc3U3cEVTOXhFY0gzNmJVMzNFU19LX0tIMFFRTWJxZzZ2QnZLSXlfd3dO?oc=5",
+      "source": "서울자치신문",
+      "pub_time": "21:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "WVCEA, K-뷰티 해외 판로 연다…내년 2월 정선서 수출상담회",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yN1ZveXJNdk50MGxnZWxyRUdIV2pzQzlncDd4cWZ1cUdESkR3b1NrQkItU3lmYUlDb3NJdnhWSEpwOW5kTzhuS1hJYmlwSEpleXg0Y1dPanl5MF9nN3d6TllwWDVSZw?oc=5",
+      "source": "열린뉴스통신",
+      "pub_time": "21:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "\"○○연고 있나요?\" 끊으면 또 거는 AI비서에 약국 당황",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41OU4yTWoxMlhLaWdUYzJBYlRyc0dZWWNWMVNvTFp1QUhFNjlORkJfS2VkLVE1d1pqYnlNSmJ1ellXb0dWTFQ4MlV2dFQyMFBneHY1Qk9R?oc=5",
+      "source": "데일리팜",
+      "pub_time": "21:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "오픈아이얼 CEO는 인공지능이 광범위한 디플레이션 효과를 일으켜 기존 GDP 성장 측정 방식에 도전장을 내밀 것이라고 예측했다.",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEtJLURoTjVnVGVwY1RsZC1scnVycTI4YXhTd243Skk3em8xbW90WkJYcVk3NENIV3hvdU5DZ01kdlNWVXFtakF3U0ZZOEg3VklsVDI1Rl8zOGM4U0hOM0FFa1huTlQwTHdGT0M5d2pNWVVNQXZBdEJhMzIwcG8ya0x0aW5LMDA0cFc5bWhxTmdMRlRQTTBGcEJmb29yRXZxemFCUTk3OHlTMl9odndUYlMwX0FoVTdYNXpoVV91d212bE16bGQ3ZVJzM2xlUQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "21:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 4만 8,000달러 근접…카이트 34%·비트웨이 13% 급락, 파이코인 5% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiQnl1Vm9TSnY1Q3dGVl9YdWxUZHVzc2ZWZ1hfLUY0d29iOC1BVFpScWlFam5WVHVEU2xCd0NSNU52SjZCZ3pQSTVR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[부음] 문선희 e-의료정보 부국장 모친상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wdk1Cd3NxOUFVb054aENSOTRYWGs4REl5NnctOWU0N1pnRUN4a1R2RGUtRVM4ZGp1OHlPWVZjdnVvRzl4SndNVDNfNzl3YmZSazFLb19YeFBBTkljbHNmcjdqb1p5NHlZQlE?oc=5",
+      "source": "병원신문",
+      "pub_time": "21:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "풀무원 온라인몰 '샵풀무원' 해킹…고객 개인정보 무단 조회",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RTEdTVEg4ZE9DSjZ5Y2dfLVRMVFAxUHQzUGxPMmhHYlQ0YUkxanhadEdZQV9RajltQXlGb3BORlZPaTNWWlY1bU41cUxIRjNNcFg3Z3lWMTRNVEd0YmhwdFAyUGJYdG1obzlwNnQ2YUZmc1k?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "21:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "'박승수 전역모 하나가 결국 후배들 발목 잡았다!' 아시안게임 금메달 병역특례 폐지 권고…올림픽 동메달까지만 혜택 유지",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaTBRWG5ITl84d2pxOUtWV0Y0YVVTWFhGc2F2UlQ1ZEZsNnNZckN1VWRCUjVoRUJJaW5CTGpjYUREUTYxRk9EOFVhVHpublN2elpMZ0piOXQ5anhHRkMwY250bmZtaXVGRFHSAW9BVV95cUxPVENETlIwM09zQWJQaEt3akk3dHE1U3BQbjVXdFE5N0NKQWhVRDAwOUlkWF9JdUpjMzlyWktZaHBIcEZUNXpwdG9fU01XTG8yUGRmWU5GSXQwZG1fNXE5SjI0WFZDSmNUQzV1Y3hPNzA?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 호황에 커진 용인 재정…본예산 사상 첫 4조원 돌파",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pSzhIT2hqRnhkQ0JldHhoT1R0OUI1Mndrbk13a1Vnb3B1WldSUFhZQ25TM1E3R0h4YXRCMFRzS3M4QjhNX2o3N0FHOEotc3BCU1JFOVg1RERiaGYxMjdkYkpnNTB6WHltSGI0Mw?oc=5",
+      "source": "폴리타임즈",
+      "pub_time": "21:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "글로벌금융판매·나이스정보통신 잇단 해킹…정보 유출 정황",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4WTd4aVRGR0gyeXlGcWNuTDA3UlpnS2JQSHBsLWZUTjlBWGw3TTJmLUc3TTFseWp3NnZsU1JGME9ZSUhCZzJxUzZCMnF4MGtSMWx6ZERxdk1yQkZzYVlCTQ?oc=5",
+      "source": "뉴스토마토",
+      "pub_time": "21:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "무기 자립 꿈꾸는 베트남…K-방산 ‘맞춤형 협력’ 모색",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41S1FtYzZCb2VLcktCX281aUlnZk10LW5XUjRBMk1KWjJQWFdzWHZYLWE4dk9IVG05TGFuVU1zVXhqTC1kOHJ0d1haRTFSZXEtMTVaM3pLMXhaUXhaZEhaaTB1eEhjdw?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "21:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "이재명 대통령 “‘모두의 AI’는 우리 모두의 아이, 함께 잘 키워가자”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0NocDR3UFVZbGh6WFhRY00yWmo4SzhOZExDOU5VSlM5clNrRmkzc3JNdkgtT2lEbFFiSlFZSThMZFFLN3UzQWk5dDcwUWhwNUxHTjlnalgyQQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] \"비트코인, 5만2000달러선 매도 압력 절반 이상 줄어\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05bUV6NnAyNWstR0N6NE5qTVFaa09iV0o3c242M3lpVXFKSnNOM3hDU2tDd3RhSE9xbEJmRG9VbG9vVlhaSWNNblNhZXFIU25X?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "[서학개미 레이더] 게임스톱(GME) 13% 하락…시총 웃도는 6억 주 신주 발행 신청",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GNnNPbHlwc01LcUIzT2k5WVA2X21qSkNEYTVIMkFPSU1fakd4ODZtUHgwOXhTa25RNEtPYjBMWThPVHd1Mm8xSmZB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[조타수] 낸드 값 일주일 새 20% 폭락에도 반도체 호황 끝 단정 어려운 이유",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fZUhuODczWU9UTnN0d291T0Q3dkpOb2JaT3hCY3FVTmhDcFo2VWU2SjQ1ZnQwT2xlUnpQTnlCbzVsb1ctUFpUMnBMSzdJcW1IOGIwRUNoS1pqWVBTbHFXUU5kTmk1b1M1WGc?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "21:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "방산전시회에서 선보인 특수 스마트 폭탄 업그레이드 키트.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0hVOUV1aTlMYlBhbFY3a09SbHEtWl8xbXZqajg2SUJxZVo0X05QQUh1dU1XUzZybDBZVEpyODRCdlpFMG9sZmlwUnpnUWRLWE1NRmVpUFBONjdCeXZtaU9GME1WTXVDTXhrLVh2TW9YMG92dFgtQnZ6ZC14ZXNNRTRQOWZEZ1hwTUdrdDU1c2VNLTlCcVg4SVd6cw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "21:15",
+      "round_step": 2
     }
   ]
 }
