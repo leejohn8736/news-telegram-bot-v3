@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -481,6 +481,190 @@
       "source": "블루밍비트",
       "pub_time": "11:41",
       "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "부산 해운대 온천 여행, 겨울 바다를 바라보며 몸을 녹이는 클럽디 오아시스",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5ZGl5bHo2RW04a0FGamE3bDFCeTBzODl6cUEyX1JjSDQ1RVhxRkVTaG9jLUwtcENxVno3S2FQanpQMk9xNXFFLWJqcFd4ZzNHRDBySXNicnotbGRHS2lqc1RCUWNZcXVoV1JXQUcycFJKVHk1dFYwT0l5c3hheHc?oc=5",
+      "source": "여행레저신문",
+      "pub_time": "12:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "동나이의 예술가와 작가들이 D 전쟁 지역에 함께합니다.",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IUGs2UGZSdUZoWDRySHhqYm4talh6ZWRtS3pqdmpIX25pMnhMUkg2MW42LXlRYzZxNUtzalNCV3p2VEhxQUxhOXdZZVpBRExEMUFqamdIM1pNWG4zVlRYUlBGdHVjZ09XOEdqNVgwYw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "폭스바겐, 차량용 반도체 자체 개발⋯TSMC 등서 2030년 위탁생산",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wakx4T1NWSmVWZjVybllPZk1URk82T0tWNTNMS25uYU5mM0Z0OGlReTNPaW5lU1VhNUhacXVERmJXQ3R6S0xrTVRkUkdNWGRRTGd3clZNajlxMUxVOHRoNE54YUM5cW94VG9mMXBkVQ?oc=5",
+      "source": "엠투데이",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "에어프레미아, 메타엠 이어 믹스패널 해킹으로 개인정보 유출…잇단 공급망 보안사고",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUlJHcGZEc2d1dEJwYWRNVnpBMnRfWVRGQTA2WmdqcUxVWURMSFFrYllKdDBTa01KZ2ZwZDJMUTFENGx6MU1uM3k1Z3pmU2k5c0hCVEZGWm9KbW42QVpybFZSS2FtOTBnMlB2WQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 내년 국제선 항공권 최대 14% 할인…20일까지",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eb0dZUFc1c3dqT0J3eEE1R1hoU1M2V0F2VFJBc2lMTkQ3TUpSV2c5aG5adVdzVFJzemJDN2lZVXlDYUxnYkVud3c2TEpYckZ5Z3VkMGNOOUtRQQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "12:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1GNVZELXhrZ0Q0blpENzhwREprbVpQYU80T2hobDJ3bHpIT1pEV01TWHdLaXNJT0hGZjRqTmdHeHFoaVNyRnltN3YwSFQ1OFY2aDR6a2dRTUF3b0FCQnRQYU4weENnWF9vcHQwcXNkOVRiYmlRV2VIVEFiaHl5UGVjU1dubHFaaUowVG96WQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "12:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "코스피·회사채·AI 광통신 ETF 4종, 15일 상장",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93UVNQNTZ3RzJDTWhwaGFGSWtmRWtTQy1pelQybkZSQ0NVV3NNdzhhRlhfQ3pUV3NIUmE5eXo5MXMtZkFGc1hqdl8tMEFJVXRDSDI0OWE0RkxPOWJXb1ZELVFEWnJPakJZbktIQWJsNzk?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "12:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "김정관 산업부 장관, 현직 장관 처음 ‘에너지산업대상’ 수상",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wV2FGRkZTa0VHMkxmam9HSW9DbDR2UHA1aXRqMUpWSG5RUE54a1dVcG1zcVhmM3FoQjhjVzNWcHdnUkllRzZXZ2pEaFNnQk9CUk0tR2lOa01Hdw?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 이대로 주저앉나.. 추가 하락 전망 확산 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xN0htdmdfUGF6aVBXZFdEVnJDMVdPMGZyeU9JM0tqdWdxQnJQNU1RSUNiUy1VNkRWamhxSmJuVEFyWnRIeHNCaE5zdE9sSGd4bk1EbkRSbXFvRGNZOUdZTXJTeWpLUTJ2M2V5Vw?oc=5",
+      "source": "지데일리",
+      "pub_time": "12:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "보안 업데이트 제거…설치 후 오류 발생 시 되돌리는 기준과 절차",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRDJMR28wRndMTHlocUJSQ3djc3BlOUlGWkNIZTJSYzlSa2oyd3ZtWjdZWnNYTEdpYk5HRHVKajB2ekJ5RWFBUXRYS2kza0x3RVlZWVlNMUlFNU9NMzdvNjRTSTNDVzdHVkd3RVdMODZveVU?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "12:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "핵잠·관세 협의 걸린 G20 앞두고…국힘, 외교장관 청문보고서 채택 제동",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYVncwNlotbHZ6WG1NMmFFTjZVYS1Na0M1cUV0Z0luczA0Y1dncEVManlXdzZrbVYwd0lxUy1LOGNjcGxGdnBjekxRV1J3WVI4T05hUkFFTll4NVJmZ0NvbE8tQ0V5amJma0NEdw?oc=5",
+      "source": "고발뉴스닷컴",
+      "pub_time": "12:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "전북 농생명산업 인공지능 전환 전략 모색",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MmZULWc3OS1DQzJnV0k1ZzVidmQzX2lNdHJlN2gySFM4NlZQajNXaDNDREJNRy1sZUxqRWZFdGVDR1FoWXdZVmhrOFJzc3ZVZ09lUXRDZHBGcGhBd3BUUTVvSzIzd3UwMUE?oc=5",
+      "source": "전북제일신문",
+      "pub_time": "12:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "철강",
+      "title": "\"中 철강 감산에 철광석價 약세\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hREFydFVPcGNJUWFSNHZIV0FtSE8yNENnM2tkZmtCbzFibzNOb3VBbktQbGcta1B1MWlnQlN0ZUVwZHJUWjk2Wkk2STFYRllGVkNQakFwdjVoaUpnLXVPMjE5cUNJUWVF?oc=5",
+      "source": "철강금속신문",
+      "pub_time": "12:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "모퉁이돌선교회 17일 남북 성탄 연합예배… 주제는 '임만율 피로다!'",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SVW51b1BaLWlyQnpTak01ZmpELVNrZGVfRGpZMEFpUkI2R3FfSUpsTFVPUVRjVnFEcTJXMG1UaloyaG50eXgtNmU0Z295TlRodGln?oc=5",
+      "source": "유스연합",
+      "pub_time": "12:29",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, ‘토평2지구 내 토평동성당 존치’ 2만 8000여 명 청원서 접수…LH 전달 예정",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wYnJZeUxmZjBmdmlLYllacWtieDR1T0NwT0FvaERJYno4TkYxUmNSa2F3ZkZNRmwwMXh5bnF4emh5TDVubG9HOVVKZUZwemdVMXMyZmFvY05ZUTdPTDhCZzlB?oc=5",
+      "source": "경기신문",
+      "pub_time": "12:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "BNK금융, 자회사 CEO 5명 중 4명 교체···증권·운용·벤처 외부 수혈",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwVmdnY3dEejBmMmxBaHYycWRwQ1dRVjBBVWdhRHZDd0xkVzg0dFpYUjR5RG9SZHkwLU1CNE9kYWU5NEp0ZXRkMEpMdDFfV0l1UnNjOXVlUnNxY096V1Y2eFBUeWVZckd2Vmc?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "12:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "\"○○연고 있나요?\" 끊으면 또 거는 AI비서에 약국 당황",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41OU4yTWoxMlhLaWdUYzJBYlRyc0dZWWNWMVNvTFp1QUhFNjlORkJfS2VkLVE1d1pqYnlNSmJ1ellXb0dWTFQ4MlV2dFQyMFBneHY1Qk9R?oc=5",
+      "source": "데일리팜",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[윤성임 AI리터러시] 월 200달러 시대 AI 비서 4강 전쟁, 어디에 구독 투자해야 하나, 구독 판단은 '남는 자산이 있는가'이다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nV1pEQW8tOFJ0bjk0N1pxbGhxanJNWXM0UmNMTzNnRDR2NG1SU241aVpWOFZmcEZWRkg2U2NVdndMVXkySExhT2VQTVpmWWdKV185SmpqUFM3dVNYR0djNVlhUUtRTm84bjZ4Uw?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "12:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "美, 양자컴퓨팅·첨단 반도체 수출통제 강화…\"국가안보 위협 차단\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaQ3lIeUkzbkViQmRCZmlidnJxYWJmX3U1TERNb1hKanZFUlBMZ3ZYTzdCZVRoODM4MnJmTGVrMUpLQzdpZGtiRF9QVXJKcElwSzBtcVNWaUtucjdrREMwQ9IBeEFVX3lxTE15aVd1a1JYRTRVSjdEcEJMZWVMVEsycV9fdnNDMUZSNjZybGdZZHFZTUgtVVNqVHhNZnRqQXVwa1ZxUXRmTFF4SEFpZWJndzdGUmIzNnVTQjNtMzk5dlBKY0JWQ3RDa1BQZ2poc1kwMnBfU21DYjBLMw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "김장으로 이어진 남북의 정… 새터민·시민, 이웃에 온정 나눠",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13RGFnWi13TkV1bS15dnFaRmh5YkMzNU44ckl4TzZrWjZMWHphSjJMWmhjSEs5Z3F5UjloQWhXVEFnazh1ZEp1LUNaQ0J3OG9qVnRhZUh2YkR5M1JrWEFUYlhleDJvVFE?oc=5",
+      "source": "코리아방송",
+      "pub_time": "12:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리 시민 운동장에 인조 잔디 축구장 2면 조성…내년 1월 정식 운영",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxSkRBSWtReXlQeTMtbHFWcEdWdDd5SVRHcks1aXd3X3dtYlhCYnZzeGUxcmJYUWxDQkxVYWtCUzBnYkZieS1reTNpREo3T2prd01PQjBUc2Y1UjFTUFU1azVB?oc=5",
+      "source": "경기신문",
+      "pub_time": "12:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독] ‘AI 커닝 장비’ 사기 기승…약점 잡힌 피해자 심리 악용",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mVF9KNk10cU9rMUQ2ejhTTHF1OGRWZ3lLWHV2aWs5R2x1R3FkYzRuR2VxQi1hNlNjY1ItVWxJT2NxZ3dOeW9ITm9BZEc3UUFfeVVjVkt1UW9OSWFyYzVpUzBWS2E4SE4yeHhTbThzZl9BQQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "12:11",
+      "round_step": 3
     }
   ]
 }
