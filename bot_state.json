@@ -1,5 +1,38 @@
 {
-  "date": "2026-12-12",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "date": "2026-12-13",
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "구리",
+      "title": "노르웨이 심해저 구리 1억 4,150만 톤 추정 — 에너지 전환의 물질 비용과 해양 생태계의 충돌",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRWHZfZ3d0aFlYdk1ISlFlMFdzcnF6bzU3aHNMU0R1VTU1SlhWZVdNdTBULWZpaFZfcU1MSnF3T3JlSkhjUVZQbnB3?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "04:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "NSA 경고에 비트코인 곤두박질…36%는 공개키 노출",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WeWxwalpKdjhZSmxGS2dEb1ltcmdpSzQwTUgyYmNWNDlsQi0xVS1VVnhqYkoxeXJWVHlOM0ZQaFI4MF9WUVZqQjBR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "04:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "2030년까지 공공기관 100곳 국산 AI반도체 도입",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYckdJU1NzQWp2eVVDR3NxM3RTQ2ZleTdDNXY5blpiS3l0OG9XTENyODVtZWc5RkxYTV84SnVVN29iRUVaRU1hM3FUbURrYUQyVFBqSEY0Y2UzSUN5R2o2WEZmbw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "기아자동차",
+      "title": "조용호 오산시장, 강성호 금속노조 기아자동차지부장과 간담회…지역 인재 육성·복지·체육 협력 손잡아",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHX1hpSUtuV3U2TTV3MWNwb1lISm9tbnBvdFJfTjhlZUlJSjdnRldORTlpRkxiRm5UWVYtbkZIZDZKUktPemJVV2tlSFo0MkdpNkRoZXhxRU41dGNRclkxR01kTVpBSlJ0?oc=5",
+      "source": "광교신문",
+      "pub_time": "04:48",
+      "round_step": 1
+    }
+  ]
 }
