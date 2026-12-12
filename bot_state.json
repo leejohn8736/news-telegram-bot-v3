@@ -1,5 +1,94 @@
 {
   "date": "2026-12-12",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "항공",
+      "title": "말레이시아항공 쿠알라룸푸르~부산 신규취항 환대행사···관광기관 3곳 함께해",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZzJRQ1VqVlVsUnhRT1otYTBjSVluZ2l2UDc3ZHNZN1Rsb3VNS25rN0luX3BzVHI2dkU2aFRNcXNRMnc5TmFHM0FSbmtiajk3clV1OFl3?oc=5",
+      "source": "선데이타임즈",
+      "pub_time": "17:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "빌 게이츠 \"비트코인 암호 해독, AI로 가능할 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfQ2Q5T1lGYzdrSHA4T1h5djBXMWM3Y2RsM0h5UGdyZ3lIek1jSDgxc2FGSE5YX1M5MW1FVlVRSTc3djd0V3dEUTcxWmFPWkQ5?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "17:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "AI 시대의 데이터 고속도로 ‘해저 케이블’, 해양 안보의 중요성을 말하다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PTGE3SW9ZWDdWUUNFMGJxdXJSa2hPUFdrek5PZ2hYX0plc0V0OE13RDB2aThZZDNMQlhLZGdvNXRZQXJvRzJjQzN0TDV3b3RoNzViSHZ2RWIwX05Ick9Nc2lPclE?oc=5",
+      "source": "https://www.entv.kr/",
+      "pub_time": "17:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹 8조 5천억 원 상생… 2030년까지 48만 명 미래차 인재 키운다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41WDNsMHl4N0pMMENwX2I1VXd1QTFjck1mc3BYV3Q5UXBEanpRRThZc2p2Z2I1Rklqak1Va1EyUmFTdnhGb045bjBR?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "18:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "진성준, K-DEX 찾아 “K-방산 대·중소기업 동반성장 국회가 뒷받침”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUzMwZ1BuTHF1Y2psSWN5MmRmZXg5eXluX0xidlZ0NUxxelUzS1V4OHo1cWlZM0Zoek1WVVh0Y0FxUnV6S3RuY2EtWDFISWhVa0M4UzdGdWJmUGpfYlBvcFJPM1dhMkdJSFE?oc=5",
+      "source": "www.sisaworld.kr",
+      "pub_time": "17:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[기경학회 기후&에너지 칼럼(끝)] 전환의 성패, 검증 체계가 가른다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TR3YxUXJhbDJQTlVGZTJVTS1UaWw4QlhjYm5va203RU9yWHN6TjBlRWxELUJ1bWJHUkpIbzFRZW1OelYtVGJjRjJKTElzREY0Q3RoSGln?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "17:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "中 보안 퇴출·유일 승인…英, 현대차 '스팟' 8.8억 수의계약",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbHNCYlFzV2U0ZVVhN1c4Z1FFQXRvQ3UwSW5CS3NLNUJJcW9ibFdBd0JrSFpyX09LeEo1RFJoc1psMXlWczFBNm96Z3VUTll6WDE5d2VBaEhnUmN3WmtYZ3VUYnp6UjFWUjQ0?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "17:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI상보] 5세트 11-14서 뒤집었다...삼성화재, 한전 잡고 연패 탈출",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1M1RQVmYxdWRfdUM3OG4tU3poTkVGSGJUSmRJRWMzVmhmOUstaWdVcHJXLVZEM0F3ZHVJUVF5WTRNd1JLT3gtUVhfS05Ba2o5NVF6QjQ5ZFFSYTNR?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "17:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "KKR 계열사, BrightView 주식 1억 9,440만 달러어치 매각",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhbUZmMk9hUHZXM25fTUduaGdZc3d2MDNuNzVHOTdrZk9WZHIwNmV0bUpWT2pidldjd0V0ckJqbEQ3VzFNVzQxSHMzN0VTSzAxV1F2bmVqR0hOenMyMUw0dlMyQ1RMVjJyYmVNR0JfYnNUaURxaU9WbDdKWQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "17:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "'AOMG 걸크루' 키비츠, '음중'서 당찬 에너지로 무대 압도",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TRGJnWGRMUVlXcE1iUlVRVXJoa1N6VEFjYnZ3T29Yang3bUdCVi03bDFORFJrNTdyRkl1UkoxVlVYT0s4NkFIVHNvNnQxMXdTdWxOdERzdUtGMTRlNWYxaQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "17:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "한준호가 '외교 성과'로 내세운 '中 합작사' 논란 … 모기업, 美서 '보안 위험' 지적 받아",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwYzVPNlpKZWdoVzlheWoyMHcyS3VuQ3FPdnk1S3AtUWRBZnFQajVYR21HcHRzUmlVX0hUS29EWHJfZ040S29ZXy0wdzQwem1IYzA4UXZXUEx1anVqSnlOVGg1RnV0UVM1WU1kWXFNT0pLME9ERjJIeDdVQdIBgAFBVV95cUxQc1RhQU8wUWtXNHZuOUZJSzhuNjNhdGJ0SmtEYm9JcUx6bVRNajJ3VEw5bHRHdFU4bDVFQ2pqLXpyRk5UUUJ5T2wwY0xuSmRORzJRVDFKbG5RajZjeWJLTkpsUElpcmVPNkFWaXBtbVBRbnlnYVU1dkplV24xUm0zQQ?oc=5",
+      "source": "뉴데일리",
+      "pub_time": "17:46",
+      "round_step": 1
+    }
+  ]
 }
