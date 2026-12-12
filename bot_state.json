@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "구리",
@@ -217,6 +217,206 @@
       "source": "아이뉴스24",
       "pub_time": "06:00",
       "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "카피바라는 온천욕, 고양이는 세계여행…제주에 이런 곳이 [르포]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJODdrUUtsbVl4UllRSEVHMm9DMG56eXlEbU9JOGFNX1JKLWQ0a3pXVnBFRTZVWktuM1FOSXhyRjQ5RjA5V1FxR1ZiVzdOZnNRdHhCSG9fQURLaDdyZVlVWg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "철강",
+      "title": "생산·구매통이 직접 판다⋯ 포스코 등 철강 4사 ‘수익성 승부수’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55SzMxZTB6bEJUNk9HZjduLUpIRzRMOUdNb2tJOWdaaThPTWVyUnR5T3NVeWRDZEpLbTA3QmpmZk50a2RGWUd0MERsbVZlb2taYjhOeDN0bkREQQ?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "급전 창구 '마통' 덮친 고금리…\"5% 이자, 7%대로 뛰었다\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GZm5NazRDYUk2MHp3OGItdkl0Q0hZVTh6NFlzd3hoR18ySWhvbFdVVHZESTVyTzRRWm1uc0cwLUlJZVF6N3VvSDJycmpJZ3V0U0NvaUJLTXA4aWZBSFFUa2ZR?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "中은 임상 세계 1위 도약했는데…의료 강국 한국은 2·3상 10위권 밖",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODRYNDR5ZU80VTlETUJoTk5PaDlVbWJoRFBSUWVtcXA2OVI2YTNldEFIVXp4dW5WV2ZSc0d3Q1dwOTlWN092VTR2Y2VNTlJKRUwtS0RLWHJPQ1JWMUFtTGpoV1ZlVW9NSXA1TkQ5c2RLVmZ5WDktbHF5TnVKejg2TWU4Yw?oc=5",
+      "source": "조선일보",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[오전 브리핑] 비트코인 6,478만원…양자·AI 보안 우려 속 공포 지수 7",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53b3VCS0xzZVBUS28xNUZ5eDRiRExWaS1Kek52OVVuRDktX3BVRUpzeEt4VDE5a0w0Y2RLYVJTY04wVDhyVWlqM2tn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "5000선 턱걸이 코스피…美 반도체 반등에 되살아날까",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WN1dhYmlMVmsybXYxUkJqZVNfeEVFelppQ2loRWhaenM1azRXSkpvU05qTmNuTFZucGhKNno5U0U0VVJ3YnFNbE1KUEl4a28zYjA5aHBNb1FnUQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "06:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "쿠팡·네이버는 문 걸고 G마켓·무신사는 AI와 손잡아",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02TUxVTnNYUE9jVThYdlM4SlJydEU3TUJsaGVuaUZOOXgwbThVME95S0xYQ1VEQ2JEbHFDR0dwMk9qVG9acmtUTU5nZw?oc=5",
+      "source": "재경일보",
+      "pub_time": "06:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "미국, 가정용 배터리·전기차를 도매 전력시장으로 — 가상발전소 법제화가 한국에 던지는 질문",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iajkzRHlzQWpQWjFnMVVJZ3ktcFBCU3VBYzJMeUJXak1IV1VYMXlrWWQwWGg3cXNUYllGUmJMMktWR19xSVhIdjJn?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "06:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BUEtfTXUwcHIyN2NkZnhhc0RJS29JRlV4dl9icGxLejQ3dURUemxvOUU1Q2RrSDZOb3VOazlfcHh3OElSS2FsajI0M3lXRkUxUmRxTmxHSnZXc1laTDBuUEhncWVuSmx0RGl30gFvQVVfeXFMT1dQVTZyZGNOOHI0RU5URlBfRU9xanVxbVN5c3VSeFpzNnVIWk9TRmZua05pQldOV1g3SnlWM0ZuSjlBVzYzdnQ2YWZkeW9rTWFrUDB3QkUzdEVPdWQzSkxNUlJPN21MVEZadXR3TGlR?oc=5",
+      "source": "글로벌E",
+      "pub_time": "06:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "금값 올들어 20%대↓…金현물시장 출범이래 연간 최대폭 하락",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFclRyeldrQ3g5ZlBkdGZtMkpfcjZkaVY0V1UyZ0ZOQ1NPckExQWx1OHh0STNzVmNaQ1lRQnlxWklXQkFsbmJmdm9WMGJrVG9yckVkdE9nWDA1Z2PSAWBBVV95cUxQVU1qRFVkUWhWNFZRbzA3TmNVM1dRdWVsUTlsaXo2SkZYQTBvdzdRY1ZVLU9ScVpEOXU2alh3X2paX2U5REZ2QWxKZkxsLUtJNGhUZjRkNmdLZDZ6bnJsWGo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "“젠슨 황, 엔비디아 이끌어선 안 돼”…미 하원 비공개 청문회 후폭풍",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IOU42aHlCeG1zcllrRVlMT01MQjhndjVwTmFidDhZQ1daZjlMVGZrazZFMEdJN0VOenBkVW9rdkRmcHNJV2N0el9JS3NkdC13cHBSU2tDQ2s?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "'삼성도 로봇', CES 앞두고 달리는 휴머노이드 ETF… 한 달 수익률 30%",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kLWdlamVIUE1XRUlBUHRQNVg1U3N4akdydi1TRXRhNWtra2ppZVBvdS00R0I3VmdfUnBTSlU3OTNLVjdteWRPT1ZMSkZVLVhPZzBWSUhxLWFtaF9fMUQ5RGloR3Y4Yzc20gFuQVVfeXFMT1Rid2F2M0h2RTMtWHpybjBaakYzMW1QbjhNQlRXQXVpYzRUWGdRNmczX0VaUmh0TUJ4ckVQS3ltTkI3MEJYM3lrQWlsWVVSMV9SakkzVTY5SVQzVWVJOWFDTFFwa2JGTnlUM2tNdWc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1ckRURFd0cWNjdmx4bmtSWDNua0MxTWh6UHlZc2ZYSDRfNFhkTDVTYURDeUMyUlc0QXdSYzdlRFJKdFM0ZU1nT3Jha0R5Zw?oc=5",
+      "source": "전자신문",
+      "pub_time": "06:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "“주식을 감으로 하냐? 리포트 좀 봐”…6할은 볼 리포트가 없습니다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53bi1KcXVSb2xNY09NeFdwcURyWF9rYkxPXzIxSHBMdkNCOVRkVUFDVGJSNWVsSTBYczZyVVZKVDg0Tmc2MEFoWUNPQjh5UklKUXc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "[인터뷰] 초평탄 구리 기술로 AI 반도체 패키징 공략하는 CIT… 정승 대표 “유리기판 시장 대비해 기술 고도화",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTU1HMHFRRGd4ZjJmRzF6RE9ZSkthRW1ZZkRLME5ob19JUWZGNWR2OF96TXpOMlJQQkxmNndURVNaSWJGSFZPTkh1Y2tRWXR2U3RrbEczQWszamYtQ3JCY3VBOTNBRjFJM24tZTVBQzNwdzluRFA4cGdlVGpRcWpoNkJB0gGWAUFVX3lxTFB6dTh1aW9BTE9uUWxMUEZiYVNycmktQnI2MmRIcG82dzRVNVZsVnFpYkJuTkktM3pOdWl0OVRuWlBla3pNdExtN1NkTmF1UjlnRzdxczdTNlNpWVJQRE82OXltMW1Id3lGaDRLVE0yMzAwRXAxYXVmSHd4ZlBPMG1vSWxORTFGVXYzZDlzU2NVQ0pma1hJZw?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "美데이터사 머코어, AI훈련데이터 中 판매논란…구글, 계약중단",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxcUZWSlhGMzZBZWZBc180eVV6MUVxYVRtTGV1MUVJTm1DYzFNeWEzZWlXc2Jla3FvSjNodVh3NDQwT05XYl9rTnVNUHhMSkd0SHhDa1BORjc5RTjSAWBBVV95cUxQZ051VDYxR05NMmgybkdWMkhXcUY5Z3B1T29iN3psYnB2UU4tbzAtRGpldFFUMEpXTVA1VjZVSnpNWXFNMG11eVY3VG1oU0tiMDI1Xy1SNWJKSnhpNXI3Z2s?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "기계 돌리는 에너지가 지능의 원천으로…‘전기국가’가 온다 [Book]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wU0p1RzhvTHlicDFtUXJYbzAxY2pfZC1zN0l6OVNCdnV2OXBWcHhjVFJtSjZDUEZzSEVVQjBmaFAxUFEwa2ljQWZQb3czWHNvdDN6bA?oc=5",
+      "source": "매일경제",
+      "pub_time": "06:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스 시총 비중 7개월 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WV3hjUGp2VE41Z1ZSSzI0MGd3UlZGVVl3N1Nud2NrYUFfeWFlRXpZbUNhalYxMFBaSWl3eWFyZmlrck9fb1JsN05sem43TVdyQjhFQ0QwY1pnZw?oc=5",
+      "source": "경북매일",
+      "pub_time": "06:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "삼성 M&A 실탄 여전히 215조…AI 확장 넘어 바이오·로봇 겨냥",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qZ3ZtTVpmZzBCM1lXVjFFZWZwYndTanNaeDV2UFRRSExKalBXVGowT1RBWll3czZaVUZia3hPWlhVMWlLZkN5c2JBT0g5eUllY2dkbEJPVFJtNkc4a0NGTmRCQlhDc3F6SVNpV0pxOVdHaU01?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "한화오션, 칠레 잠수함 수주에 '구리·리튬 대금 결제' 승부수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtVzVBeWU2TnV3R1ltellmUnRfdWRHRWhHOWZRcDRCUDBHYmxIN2lCNjBRenJWakFITjhCYUNncHZaaXVQMFp6X3NuWnliSGRzQkN1ME1UUXhlMVNTRnI2SHBmejBTSUhobGZlbHJMTDE?oc=5",
+      "source": "리드경제",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[뉴욕 코인시황] 비트코인 4만7700달러대 반등…월가는 목표가 하향",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16Ung1UDktMS1aNVJhei1MYzJtNmlvN3UxY1doUXM5a2JKVHBsOXlBTnQzdlg5ZmxvWXQ1bUluNjhzTzRlbnRMZ0RiQjJMZ04xYlBmWWt6YVA?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "코스피 5.36% 흔든 AI 데이터센터 자금난…반도체 수급 향방은",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVlDMWw2aktXMmFkc3BqQVVVbXRaTXNDTVB1aDJqM2NZTFZtV0NMN3hDSTBaQWtFWEV5SGVHMll5NVo3SXZ1NGJXOVZCelhFYUF6TWZacXBLYlJnSFIzSE9ITVpGc1dOTWFDYnhzVXNmbGdCTnNILW9NNnlSUm5XWEZR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "호주 전력망 배터리 저장용량 29.8GWh…2025년 말의 2.5배",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yMkNraGdqbkpvZnowZF9BUGNJZVJiWFBqaU5Ta1cwdkRyUXVic3AzdkFKUTBMcTRFeHd5dnRUNGdpa19jbzV6OTJ3X2Q5bkdmSzFJVmpNQW1NdVBDYWx2RzNSbGtTZw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "06:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "美 의회, 中 AI 다운로드 시 ‘신원 확인’ 의무화… 中 AI 업계 강력 반발",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSHhnWlJid0w5MkJBSnJlMGJxX1RoczhiZmlpTmg1UTNKdURLbXc2Q2h0OUFYWHJUWUJsR2tCejNTdkxLU01DdlkydVc1RFZwZXluWlozUzJIbE5PRk1EZDJKMlRHd3V2U0tRSFIwLTJRVFdHdV8tWEN5bVNqcm1PemZ3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:15",
+      "round_step": 4
     }
   ]
 }
