@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -961,6 +961,222 @@
       "source": "글로벌E",
       "pub_time": "18:15",
       "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tRnJCdG5Qb2dWSlBxUGpkRUdHY0syT3dOSkV2MzQ1NVhlRkZ5bHZlRmtha2luc1pFekVBWTYzd09DOGhHXzZ4OVZ4OVJaWldEc19pUURKMjBnYkx2N2lxWQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "KAI, 기업들과 손잡고 ‘항공 특화 AI반도체’ 만든다",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFRtMkVBTkJJLVp5RVBrX2U1WkkydmRWMTRxTDNOWl9FMTFqNGotQ1VqQWJDZ0d2MFlqUFUtVGgzWVBhUjVwZnIzYUtNRjBFR3lpZnRXX05KSTFKcFhFeVd3OGxhQkJocXFQb2tua19PQkZyT3liRkRTUnp3S2R6bXZySHF6bTAwdV9ubWtkaFc5QUhZd3pkTQ?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자 3분기 HBM 점유율 35%… 1위 SK하이닉스에 9%p 차 맹추격",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnVno3Nmt0WTJtT1pMT2NiOXFWSk9EU1RXbzU1MFRoZmdnZFp0el9oVzRTRndlTTU1bXhwdXVhd1NvcXJtT1MtVUVqREo5djZxb1E?oc=5",
+      "source": "경인일보",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "BNK금융, 실적 좋은데 수장 바꿨다…증권·운용·벤처 ‘외부 3인’에 맡긴 숙제",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52Nnh4ZjhaU2lFWldYcEZVS1lzQUdvV0hvNzZyOXJvXy1FRDhVQ0xkQm1HR3MxLUZ1WDlkM3RoMHRzRlZmNGlONmR6UjQ5dG5OVFFhODhGLWNQejN0OVF6ZFZ5NA?oc=5",
+      "source": "쿠키뉴스",
+      "pub_time": "18:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "[경제인칼럼] 경남의 제조 경쟁력, 로봇산업이 핵심- 엄정필(경남테크노파크 지능기계본부장)",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1odTNYbHppRHVyZnI4QnBEcnJOc3g0djdPVHhfaC1YcExldW5jcEIxd0VydFhzYUdlZlphZ3ZUc0ZwTWlQaTVnOWNUX1cwblRIek5yanJkbGZWeDE2S3dBV0p5RTZoNlZmV2NvRWFnNFdlSzQ?oc=5",
+      "source": "경남신문",
+      "pub_time": "18:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[C리즈]\"60개국 사로잡은 기술력… 휴대용 초음파로 K뷰티 노크\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oak42RktjUXozOFZPSTBNUWxsVzJfNTRuMWprTVpYajNhbC1nZ1R2T21CTjNFZ3haYVJ2ZlgtR1puVy1CRVd6dDNlanE4WUNjRFkwSFVadXdQZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "알래스카부터 미시간주...별자리 따라 떠나는 2027년 美여행지",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44dy1zd1Q2cU5jamRFZU5SVHZObkdGdjhuWFd3b1Y3R0tyMkVoODFmVGN2RzJabjhhRWRsU2VpV0JsOXZDS3l6Q0VsOEJvR2tHN05tMEk1Ykg2WXQ0NGkxdzc3MEpOUQ?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "경남 방산 중기, 말레이시아 수출시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTW4tQTE3bGFxR3c3NFBGR25oWE50S25wOFJyTEg1Yzhkc2FQVDM5WEFtT2stX0NUVU1LTEpYQVA5clpMMWtjMzZnVzNHbXRkNXhPRGltTlpfUQ?oc=5",
+      "source": "경남신문",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "러시아 진격 둔화 속 우크라이나 전쟁, 블랙씨 교역 위협",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EdUw0andJVi1wN1d5Y040VHR0cWY5MmhpNGJ5eVRIbjZNVWp4Z1ZqR2dyQUdvTHRQc0NWU09uN1cxaFdzZExJb3Fra3Z1azFKR1E0MC1pTGhCOU5XV0NPUl9SOGlzUmtLQXc?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "18:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "경북도, ‘G-토큰’으로 소상공인 결제 수수료 0원 추진",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTGM3RTZoZFg5N2hHbHc2WU9XekU0dEpDTVdNUDhQaWVfWUh4UF9KWmJUZkdlYURKVTVUWXJRc3ZpWk92VUJ5alZ1eHFvdUJfYXlVYkZLeWFiYXNLZEwyalVJWUk0OEIxOXFDUnZGOA?oc=5",
+      "source": "경북일보",
+      "pub_time": "18:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI상보] '부키리치 23점' 정관장, 선두 GS칼텍스 꺾고 5연패 탈출",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zYzBSVnp6YnU2UzRCQk5pdU50a2pMa1ZXTTVBeTF2cmk1UUZVaDBLZWF4UkM4a19PQ2g0TXFvbTRnYjRHTDVyUFB5VXdZMmxGX1NscnZtcUNNaUxw?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "18:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "[게임 앤 플랫폼] 연말 인기 게임 대대적 개편…신규 서버부터 3대3 대항전까지",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YRWkwTUprUFNWenZ2c3NyLVRxOWk1akdWYVpCZFFWMldZdWo3NUItWkFsbmx3Z1NGb1hUYk9nMjJnMy0tUnJsbUFPZTBLYjdaU0JaVGI0WkRkZUVxOTl5QW1IR2FLMXB6Um1J?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "18:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "[고교학점제] 경영학부 수학·영어 빠지고, 반도체는 화학 제외… 서울시립대 권장과목 ‘전면 재편’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvNjB5SmNYcG1kNHlwdzBkbEUxT0VZYzRoTkE1Z3poUE1LaEZPU3VJOXpocE1ZTXhQTmJsSzQzT3RrTkVGa1Vlc1pJNE5nQXpaN2dUa0RSN3JEWURaZ3V5LUxPMnJPUQ?oc=5",
+      "source": "교육을 비추다",
+      "pub_time": "18:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 서울시 상암 무인 자율주행택시에 '셔클' 플랫폼 적용",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XRUFldGRQTGc2MVdvUWFWV01idnZtUWtsbDYtblV6em9NZEdFa2c0dXZCeEJvLUJZQkY2MHMtRW5NM3oteU5fQ3NXWDNIVmQ0U1pONVhkeVFRelZiRlRDcmhoT0xrS1BwaXhj?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "18:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "현대건설 \"20조 불가리아 원전 건설 성공해 유럽 입지 확대\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11S0JtOHIxUWtQeW9veFM5SVJBUENoYy1sVUIzSlpnaVpmUWp2ZVZtWEg0TkdRNzgwYkt1SnR3THk5ZkxPeUhTaXV3UzRwU3hfNDIwWEFTMWFpUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "오픈AI, 내년 상반기 IPO 추진…앤트로픽 흥행에 속도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mWlJOSGFnM3BhY1hSa3g4ejhyOEZzUnEzdnRqZ3JXN2RfMGpyQjBhcjRlaDc1Z2lPcS05LW5DU2pteFFELS0wNjNvZjU5UjVqRTJwNHRUb1dwQdIBVEFVX3lxTE9oMU8xdWlpZWRhVUhQZ2Q4Um40cUlTU1ZIbHk5NE14UVpQMkozbnZMZ0V1MVczaHNfenlvTnJ6bU00ZE9LYVpvWGtGeVZqWC1kN1VtYg?oc=5",
+      "source": "더팩트",
+      "pub_time": "18:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "사람과 통화할 권리 [이서윤의 인공지능&인권지능]",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wQ1FIVHNOWUhtVGp2R2pwaEl0TXJXdU16aGJhakNXVF91bzRweU1tdC1uaUFCYml3LTFaTEdOMjNvYXFzb3Z1QkZFTmZIWnRxSGFvN2NwQkhFX1FQcTNkTkFvTHZZZw?oc=5",
+      "source": "한겨레",
+      "pub_time": "18:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "[그래픽] 부동산 전문가가 본 ‘내년 부동산시장 전망’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JRk56UUVBU0xpdFNpRGhYd2NSZUtha0xHMWdlRUR4bllTdTVUTnZWNU1tWDdrRE9ZbDFRTFhjZ0pVSHBPbFBSNHQydWUxTkl3ZTlIMVRkVnJ2c2U3eVBEaWY3UFhMUQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "18:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "통신사 새 먹거리 양자보안… 전용회선 구축땐 수익 9배 뛴다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91VG9UUm5VUmI4YWJZQTlsd0lGRV9Nc2NRREVkZXE1T1RrQVRONFdxVkVVOGQtTk1FT3hDdlEzbGEtU2R0WWZYSV82MTZEcVI5b0ppRWtxa1ROQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02UjVvdHoxaGkyM2RCZHU2alZjeU16Ulg3QWdSTFBsSTZzTWdtYzZvUXlXVXN3cXJMOVhHUHpqRHgzaTJQMVBGYmJfN2VDYlpSM1dBYUxieWxuc0xmM1JhWGVoa0JEdU0?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "18:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "통신망이 AI 로봇 두뇌로…이통3사 ‘6G’ 핵심기술 성과 공개",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUxuUG5sdUlObW91M0NTa0RoNWhxQURBcWNkYmV2ZlFDRGpVSXRpdVloV0pmX01GbENMbl9sbmtUMll3ak1YV0dCeXhFQ0RjekpSV3o1RTFtS29WVk9GMHp6RHpybkhMQWVYWExoT2tRUWt4b2EzM1o2dS02MHVLdjRmVkw3eVVPejNveWJn?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "NC·방산기업 ‘독자기술 국방 피지컬AI 구축’ 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjRQTDhFY21JejZqaE54VGxFbVRwRkZMSGlMc1MwNDhuUVQzYUtUUTNybkNDZ3NwbnVNdC10VUJlbUp5aFhwTXZHc091TUpJODhwcDA4ek1aOWRqR0FRVzdVcXFkb0RUM3NQdVJqZWduN0thWjA4cW1mclhyYVRGMHZtX0tIT2FQcF9N?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KakpaWjZRQnRvUFRSTlhCOGdJdzhreXEweUhjNkVYRGtRVGZkUnByU001S3FhRlE5T3NEcVEzVUpqYWNxeUE4aUQwZXR6eUlheHM4TTlB?oc=5",
+      "source": "매일경제",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "[핫게임] 넥슨 '블루 아카이브' 신규 스토리·캐릭터 추가…넷마블 '블레이드 & 소울 레볼루션' 신규 서버 개설…넷마블 가족친화인증 4회 연속 획득",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02b2szT0lqdTNlSjBPOU0wd0JOU3dyMU5aaWtnbEJVQml4eG9lQXk0bDlQTW5OSDFiRFlUa0hMc0piYWZhSWlYME9IQm51RzlkZEZ6YXJBTmdxSkhJQURVT0l3OGNTdjJtSm1sRDQxVUtTdw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "18:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
+      "source": "매일일보",
+      "pub_time": "18:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[독자기고] 인공지능(AI)이 서류를 살피면, 행정은 사람을 본다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBVWZfTnVSREVNWWJ6NzVSSXZtczdxUjg1REJWVDNWaUp5aEVFb3hzX3dDSGNTY01Nb0dUaXRUT0JWU2VTUnA1bC16ZXF1eUx2QWlaVjBTZXdRSTh2ZU5VRU5mUkpwRUU?oc=5",
+      "source": "제민일보",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "전담 인력 0명… 구멍 뚫린 협력사 보안, 대기업 위협한다[AI로 무장한 해킹, 제조업이 떤다(하)]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRWNISV80TG5DdW91T3ZLZDF4eGRtS2JZVW1BWUNHUi1URkNseFBoc1Q0dWFtek0xLUpzUmc3akJZNWpLdHhIWGdRUFVrU1lsYWM0dVloUFc3dw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:36",
+      "round_step": 5
     }
   ]
 }
