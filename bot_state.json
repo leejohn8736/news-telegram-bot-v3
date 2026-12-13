@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -281,6 +281,222 @@
       "source": "연합인포맥스",
       "pub_time": "08:05",
       "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "\"대동아전쟁, 세계침략 막기 위한 전쟁\"…日극우논객 망언",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBia0tKMDRSV0x1V3FESHEtc3pER3VMMUs2cGV2Z1dPTzRuUXJXejlzT29nd2VtUTVoOXM4YUxWbnI1bVZOV2VieF8yZXItdjllX0YwS1JTVVNZMWPSAWBBVV95cUxNbFNjbE11TEFFNWRGcDRYcWNib2tBZ1Iwa2VzWktySklDSDlUQktOd3RSblRHSDNOQk5iS2RqREVHUWRuZ3k1WFdjZFBCOEhmbHo2WGtDcmRLMU5fVkc0Tms?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 16일부터 글로벌 전략회의…내년 전략 집중 논의",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bE5LbGlOZktNNVQzOFotZ3gxV0Q4NGF3NDdJMkIwTTZFVm9tNlM2ejZFbFZ4SmpBX3lSRkswSDdfS2tub3pXZ1dlQU51U0tNVXZVRG1n?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "08:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "[기고]공장 멈춘 사이버공격, 기업 보안경영과 국가 사이버안보 컨트롤타워 돌아볼 때다",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hOFJWSFhILU8xLTFKbUN3ZGl6ODhSNkhGX2FqWjVtZVkzUEZaTnd1ZmdoSm5nNnV6Ul9FN1hyd0tZU2ZkaG9Fd2tmOUhuS1k2?oc=5",
+      "source": "문화일보",
+      "pub_time": "08:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "美·유럽 중국 자동차 견제 강화…현대차그룹에 기회 되나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zdENYU1dmT3diQUdHZE5Gb0hfcDhTMENoajRtREw2OWg0LVhCbTYzQ3FnZ0JiVkxlQUEzT1FPM2pMbV83VWVGdmNWTjREWEhxaU1kYml4Y0NIVnV2SEZuM2hGTFhWX2I5YUx2bNIBckFVX3lxTE1pNE1QOENSSHdNOWdjVURETHU3UlluS1Rkdl9rRlhpbVUzSHRDZjFYWnF1cmdQRW5PTlRYZEtRbXp4d1lmTEpacHhmV0NpVnh6bXd4dG9iSDJmcDQtNDJnREl3TFdKWGNkTlpKb2FOdnFWQQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "중국 에너지기업, 우간다 유전 개발 속도…첫 원유 생산 기반 구축",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EOGxmVlU3UjF5NVlBWWtoQ2xBVzVMU3JfdEVkd09MUWpnYnpTQnM0c3U0QmJORHFyeUxVLWwxd0Z0VW5wWC11T1RpVTZvS2hHajNBSkNuNFlsOS0ySzQ3ajFkZ2QzOUxJQlA2Tw?oc=5",
+      "source": "재외동포신문",
+      "pub_time": "08:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "경북, 소상공인 수수료 ‘0원’·즉시 정산 ‘G-토큰’ 도입",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CYTdXZ3AxcXVsdVFpdEw2TVFqSk5JTFBFMGJKS09kcDJuZUNHMm9YODYteG9EVlhXd1JkamFUY29hTWhyd2tFYW1UQTh3WGd4eUVIMnY5RFpMMkNyeV9nbk5NTkcybWFZMTdPZ25maw?oc=5",
+      "source": "서울신문",
+      "pub_time": "08:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "해진공 \"해운·항만·물류 인공지능 전환 지원 대상 확대\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11eGNRdWNVMUNRazFxRVpveGJJQWM2UjRSMTBiWjQyaGMtNGNSX2g3TUpSZllOM1VpRjNuLUUwb3pMamJjMk1wazNVY01CVmt0dzk2SFN3bi1QUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "원전수출진흥법 이달 발의 추진…팀코리아 분쟁 막는다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJQ0kxb2pEU2p2MWtkSEwzWUNsOTFSaXR0Z3p4dGJUR3ZzblJBWE9jQzA1Qm8wcWNGNXQ4aldxRjJ0OW5RTWJTNlRwbjlSRkt0RXkwblRyaW5XTVM2eWdOcHA1ejg?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "08:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, GSA ‘우수 아시아 태평양 반도체 기업상’ 2년 연속 수상",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90bTJkcnVQekNpN09rMWJjRmtZRm1YTUFERi1QalhYLXAzYXBiN21MaWlGeng1ZlIxN3pnMENfa2NyMXo0WDVaMHdqa0lONm55SkdUSGVsLUVJWWpvbTUzVVNVZ0UyV0M1TlpYalJ3?oc=5",
+      "source": "이코노뉴스",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "[이번주 관심주] 엔키화이트햇, 상장 첫날 240% 폭등...AI 보안 수요 확산 기대 ↑",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSE5tZGZiUmFrbjdwUEltckswdDFkQW9qRm5kWkNoUmhLMWk4Q0pNaXZiaDVSSWpQVG9SVy01UWk3MDBDdjlqdVZKLVhybzgxN2JXYS1BdkhCaWlGVWZONFN5U3hXbzF3aV9KWGxYTlB4UQ?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "\"직진하세요\"…주차장에 등장한 휴머노이드 로봇",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uUldfSUJrM0RsUmxSRUlmcENoR1EzWmwyejVaNl9sUDlOcmVyVkNZbjQ3cXZXRzFGbkNqb2ZFWUg3VUIxM3JubTN1S0tIMkI2STFYYzRsTnpwNTEyS3o4dkhrS1hNNm8?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "08:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[김대호 진단] 데이터센터 위험!... 엔스케일 사태와 엔비디아 순환금융",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjh4MERRUXBGUm8ySFBZNXNzV0FVdGxFWWRpcDEtQTFXdVlwdU9xeGN6Q3ZZS1ZOdUlOM2V0WTFkOENLMkxtSWRLcWhqUl9DUDRlWmtOTFk0Mk9kS3JGY3VLMndNcHVwUURwbUtOdXpjdEdUb1ZuS0VDTGxjTWdQNXlyR1c?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "돈으로 살 수 있는 확실한 도피처…망망대해 위 크루즈여행[르포]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZnR5aGpZODdtdHEyZGl2R3B3M0ViaUxpRnV4dTJoRlFkcVFZUWNWeThrQmdBVmRRUU10cERrdmYzVHlXQWU5QWF3VVBXVlViWFM2eg?oc=5",
+      "source": "매일경제",
+      "pub_time": "08:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간증시전망]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlNGbGFqU3diRngxbjJYY2F6Z3AtODRTYkhXbE5TMTFNamtRckgzVHllVmZBeU1la3lnVmtXd3FwdzlYVHc1Y3NKemNfdHNDbkJlZDhVR000NmpEbjNYRU8wdmZ1SXU4VUNsamYxSUJaLXN1M2I5SEZ5X05oWElsMA?oc=5",
+      "source": "이데일리",
+      "pub_time": "08:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "충주 농산물 통합브랜드 '충주씨', TV조선 경영대상 5년 연속 대상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3RGJBbWMzQ0Vrd1ZzNlgyVjlwZUhUdXJ3RnZDV3ZobVlIb19tRXdWaFUwUHk0c1dlVVN6d2ZLWDl0VTJzRDhpLUc3Z0Myb2RaWUJINXV6UEhiVmUzZlg2LVVvck8?oc=5",
+      "source": "중도일보",
+      "pub_time": "08:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "다비오 상장…제논·피지티 등 공모청약[증시캘린더]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGJwcnNsY04wYmVXRlNVbkd5Smt0OXdhM2pveUgyaUhzMzRQQUQtcXRfcjM3RERHbDFuZWQ2LTBTNWh5dlljZ05teUhMN21OUVl2NTlVcTFIUTRoUTlrU3N1eXdfVDVXNHpjSGVvY1VxVTBOZkFPVndqeWlac0YxRg?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "상위 20% 평균 순자산 \"16억 돌파\"…하위 40% 부동산은 '제자리'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nNmx6RENaMlNEdTRGaVlZMVZBMWE3WTVxSTRTa29SUFh2anlJVXI2WXhDYzM5TV9tZUpOYUdjZXA1bXNZV3NaMDIteVRCNGQ4RnY1X1lzZXdoSm0tejdOWTZYcjJXM1FFUXc?oc=5",
+      "source": "청년일보",
+      "pub_time": "08:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "대구24시바른동물의료센터 이세원 대표원장, 대구 최초 ‘수의 추나치료 인증 수의사’ 자격 취득",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rOFo5SzVlc2I4VndPY3dVWE1zQzRGNTEzdEtYcjNYa3hDRHFuMlEyWUg2V3pVM3NlZ0RKdERHdGJ5bVphZElCNG41b3Y2UGNqMDctUjQyVlJVVEJNTGJKcTVhMA?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "08:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "IPO",
+      "title": "오픈AI, 기업용 제품 매출 목표 42% 미달…내년 상반기 IPO 추진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WY2pIR1FZbGRQUWR0Qm94MUtQWnZHMUVmemhOUkRoMWVaMGRHSWdlZ1BKaWtha2VSMkdSTENSWDVkaFNkbWNxX3pIV2FvdTlhN2QtSjJNMWNlVkhjQWhOY1hoZ2dydFE2WVE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "08:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI를 활용한 복지시스템 발전을 위한 제언",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ieldaX3FFTDdjQ3QzMnYweDdLQ3M3WmhLNkJJd3NJQVp2LXJld05JVENoc3RaLU5yUXZWbkVpTFZNRmI3LUI0eEhXT29wNzFsZnRJTU9ZSW00VXNCMTFoNU50ZkdLM3h3WmhYU0tmR0JrakFpcWVSdWUxNk0?oc=5",
+      "source": "경기헤럴드",
+      "pub_time": "08:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "한화오션, 日에너지기업 최초 풍력 보조 추진 LNG선 건조",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ObDhCY2RnRnVKRnBRMG9ERm9hQmdJSGoxTzN3N1BDWlpwcWkyVHRjbENhTWExOFgwdjhYX2ZMMGVJZGYtdklrcFFlN3VZU1Z5UUZRaXhrS2ZMY1QtN2xGZVdtbw?oc=5",
+      "source": "더구루",
+      "pub_time": "08:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "경북도, G-토큰 결제모델 구축...소상공인 결제수수료 0원, 1% 캐시백",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83aTBXWlNzVFgtdE9DNHQ5QjdiakI0Ym52eVpMUHlEU2lsLVlhLXBKZ2Q2WldlVUg1cmpkS2ZPRzE0ZXJ5LVZhZjdnWVlVMC1ZblI4?oc=5",
+      "source": "패트론타임스",
+      "pub_time": "08:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[주간분양] 이주 '용인반도체클러스터 라온프라이빗 파크원' 등 5곳 청약",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WUG43SlFNcWdIOXdZMWhzazNxM0ZKY05YSVY0ZmQ2QWMycTNobnBaNjQzY2FHM0p1Uy1JeElpOEl5cVhFWjRLcEtMaE5sNVM3M2tKazZXYlhnWmx4UVJPNU00LV9RMk1wbjFBQ1BVeUo?oc=5",
+      "source": "신아일보",
+      "pub_time": "08:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "한화 美조선사업 수장 \"생산능력 확대 투자 최대 과제…후속 일감 확보 중요\"",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLc3MzVXQ2dHlLQ0p0VTY3eUVDVU96eHZsdGhGLUt5Q3hzaVJhLVRNOGdoV2JsMW9Zdi10cDFqRUlYRHA2VTJQV1owS05NWHRmenBsME1MMm1zZW1feC1lcjZQWQ?oc=5",
+      "source": "더구루",
+      "pub_time": "08:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "오픈AI, 매출 부진 속 내년 상반기 상장 추진‥관련 업계에 통지",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96dWJ6QmVuaURrbWNhZFRTXzdDOS1XWVlFdk5OZTJCeTZhcFd5OVBXbXNRRmdmOHF5SlozVlFRM1h2RFdKanNXZ2Q5bE1RV1k4amhlay1kZnktWkpPNUloUFc0QjNDTUxKMXhHbFJNQVRSUDduR1MwctIBeEFVX3lxTE9ndVJ1MGlzenZ2di1jS2ZkNm1sUTMyUUJITFdPT2FLSzFfMFFjR1FiM1ZnUDZCR09JSGVFSzVtUnU5cUsxbkNSdE15SHdTNDdyNGZ1YkFmb2x3cGZxaVhfU2N3TnVyMDhVVmxaei1GMXhmQzVRMUE4Wg?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "08:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산 자산, 상위 20%가 65.5% 차지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfODZwZHphN1czbktzeEJCQUFFOG5nYmdEX29EWm10WUM0YXlyOXFjbWxqS0NYbnZoTUxHVWdmdmZKaXpFSURJdWVKQnYzN0hOeGdNckZBdEtPTHZXZWk3VENZQjY1REVnbHBZbU5sYw?oc=5",
+      "source": "미디어시시비비",
+      "pub_time": "08:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "경기교육청, AI 시대 교육 방향 모색…사람 중심 교육 전환 논의",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ETnMzNE1FT1BfNDVOVjY3TDZwbzMzWVdsNnVNTWFjRlJTYXpvN1B2Q0s0MHBHN0tpa3p5bWZsMFBiT1hfaXRUVTZCRHVrMFJreVAwTC1zUGVha2dfRzZEVTh5VkJHVkRrckVYNXRwYV85NU0?oc=5",
+      "source": "동방일보",
+      "pub_time": "08:57",
+      "round_step": 3
     }
   ]
 }
