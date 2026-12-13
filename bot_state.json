@@ -1,5 +1,190 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "뷰티",
+      "title": "EU '티트리 오일' 규제 앞둬…K-뷰티 수출 처방 점검 시급",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rSDdqbXNBLTRBaXJrOVF0Wlh4djBVelk5VTdxdl9UYjRPOXZxVFRPcHB4QUw2YXpqU3lBV3VFUTNXd1AwWHVHYkx3YU9DZ0dDTzJkbGRzaUFuellEd1dSQjNUWV95NVIzZlQw?oc=5",
+      "source": "헬스경향",
+      "pub_time": "19:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후에너지환경부, 전기설비 기술기준 71건 심의 추진",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6cFJfX3p3UVZJd3R2aGl4TnFoWHU4bzY5QXZOOWQtcmNmcEZTX21oZzFzS2F0bWtDSkRlb1plSUhmd2FvOWduZTBXVVZ1V0JhcWRWVUJObXI1MGZuMzkzeGpGQl8yQmVEMm5hempR?oc=5",
+      "source": "elec4",
+      "pub_time": "19:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "대통령 이재명, 2026년 다자외교의 마지막 여정... G20으로 향합니다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQ2xkSVBZSi1aTlZnS1ZUVVhSU0cxdmpyMkFWS1Myai1EUHZ6bGZnZklTb1F5YUJrNHlidUpxcjJBS29KOFNmYlZmUUotYVhUeTlOVDFqQ2tTSWlnZ0hxdDR1RGl3V3lhSmc?oc=5",
+      "source": "의정일보",
+      "pub_time": "19:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[그래픽] 외국인 증권자금 10개월째 순유출…누적 1760억달러",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5meHRsY29JVDdnRmNrd0EtbExXQ1pQUU5oOERsYW5iMEl6U3hUeDZZN2ZUbWRlSjlMTkZwWUNlWEwzVjNKSnBZaFNwRHVPVzdDa1I2T1lQNDV0dHFVSXc0cnNMZVQ2dw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "19:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "2030.12. 15. 모두의 AI는? - 한국의 인공지능은 망했다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRQlZSdXp5MGJaQ05VT3l3RjYxMG5vT1FZY1ZyZjhZdUJMTzZ6MTFVN2tJcUhZMGQ1Q3E2eGd4eUlXa0I5S1lXWmhpaUxYQ0ZxNUxrb0JTWHR3V1NEOW1lVFBFcHg?oc=5",
+      "source": "포쓰저널",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "[사설] 해킹·개인정보 유출 잇따르는데 보안 투자는 뒷전",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmZzMVJCTlNhYXk3VGszLS01LWNMUHZrTGpOc085MGJxMlJpLTNpeW1vbF9HcHRjYzJROTgwckZKRUtpa3UwS01qVnBsdHM2X1FMMmZ6czZFVUgwM0sxQWg0UUl5bkI3Nkh3Mmdtc2dVLWlMV1dzQTgyM3RnOVBmTEctcEtvTnVzOUtjaV9n?oc=5",
+      "source": "국제신문",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "\"HBM=SK하이닉스였는데\"…삼성전자, 점유율 턱밑 추격",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DaGsxZ2JVV3AtVVdEcWN1Ui1xZEpKYVg5UmdsNDV2TkwzQW1Ba3dnZm9DbXBUT2U2dmh2MFhCQTlpVkdtel9MOGZHRUJ1SHNNUWw2NlZvQkZXUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "한국장학재단, 디지털 협력 협의회 ‘정보보안소위 우수상’ 수상",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wekNFMFhtdDVSeWcyNnlUd0xuSnpKYmtycC1uMVRxUDc0Ti1JTnpJbmlyZHpmUnFkNFRLWmdneWdYRHNvNk53Z0VrRzRBZnVlQ3Y3YnBkUHBiU3VDc1d3?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "크라켄 상장 종료 21종, 14일부터 잔액 정리…주노(JUNO)·바나리(VANRY) 포함",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4Mm5wbTJlczdCRUxVZ2hrWTQ3ZDJwNjhlb0llVUlYU0l4MmRTQmhGNWF4TWFGWWZLQVpRRV9nbWRYQVlfTGFOdGFkVDQ1UmE2NHEzRjZtbEFVQl9jNFBNeGQ0RmlPUQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "19:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "“해수부 중심 조선·해양관광·물류 업무 재편…예산 확대 급선무”",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDFQeWVidGh3UUJjZVo0ZU4xNXRiZ1hHU3JHWXdyZ0pnMzNYak0yaDRLSE5wYVpySXNScHJSVUJrV19YWVFTWkozOGUyMWNteTN0NU52ZlJYakx3TDktT3NkVXJfdW5tWDluOEg2N0tNUkx6bHo5VmpqVllMR2JCZGlUZy0tTm9LZE5yV0tB?oc=5",
+      "source": "국제신문",
+      "pub_time": "19:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "[네덜란드 여행] 유럽의 시간이 겹쳐 흐르는 도시…마스트리흐트, 중세 골목에서 만나는 오늘의 유럽",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SNnplUEZHQ09adVY3Q0NhbENCNU03eDhBYm8xSi1jd3NZZjRzczJETFhvV2RCUkdOTTdnTVFWQzRwQTdWQ2VDaTNxdGMxLWtGSml4U1R4RlgyM29JZ3pLWjVleW9FUQ?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 선거 활용 처벌 어디까지?…“유권자 오인 가능성” 기준",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HRWQwNnR2cDdWQ19VblhGNktIelREeDVpRVZSU2trUklxVDFKMTJ0SFNkbGtabVBNbVdKVEotcHJqVF9YTldzOVN3RnlGaW9VRm1HRG1ySXN0eHQ5YThObjhJd0RTQnBHX0R5VVFsSU9OZw?oc=5",
+      "source": "한겨레",
+      "pub_time": "19:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[기획·분석] “20억 넣으면 세후 100억(5배) 보장?”… 부동산 PF 자금통제 허점 노린 ‘기형적 고수익 투자 유혹’ 주의보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SeU4yYWxLNnY5MUd0WTY1c3ZRQ3Z5OC1uSUlyN01ka1dLVlNQOW1jaE5CZnZzZTBMTjkzN1ljNFR0ckVfbE4ybFNHMVdvNU5EVGNQZGRXQnFla1AyMy1NMERYeURwQQ?oc=5",
+      "source": "뉴스비전e",
+      "pub_time": "19:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "[분석] 전기차 경쟁 속 LG화학 '오픈 티어다운'…고객과 차세대 소재 해법 찾다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80MUd6ZnVTbXcwUDduRld6bkdIVkh4S0U5R2RFTHpxd2xqVzRjakVneUxtdVdmYWR6Zm5WTWZqdHVESGl6VFQ2OHhGcVdlcklvVFFNOHRHWDRyNW11SXNmYzN2QUFVTmlYeDRVUXpnYTlTYV9J?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "19:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "경북도 G-토큰 결제모델 구축, 소상공인 결제수수료 0원, 1% 캐시백 제공",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QSzNIc0Q4ZG5XMVBjMEhPaDhmTktOSE8xckoyN3lIbFZvdTdMRW1LTm5CZldSNEg0RlZNZnRleWR2TFh4Y04xdUY5TmI?oc=5",
+      "source": "한길뉴스",
+      "pub_time": "19:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "매출 23조 '메가 캐리어' 통합 대한항공, 17일 뜬다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfMGhjSkoydklrelZyUFdTWnR0OFBtWnV5bjFiMlJjZGdFYm0yVTFRc2tQaWlNdmhVUmFJZG5HZHZhenpTOGVQSmZyckVSQ2I4VVVod0JWY0tOTW9ucENLODlVVGQzWGkz?oc=5",
+      "source": "공감신문",
+      "pub_time": "19:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "한국선 기능성, 미국선 의약품…K-뷰티 'OTC 벽'에 막혀",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqeXZUakx2Uld3S0x6V3c4REJQS2p4dUR2blFraE1VNmhmVENENGUzSU5kRUppcjQ4VmVzUEJ2QnNMVXZXYXpqZWNtQ2NaN09YdHg1RXJkckNENFhjR2stMlJWaW9ZNEMtR18w?oc=5",
+      "source": "헬스경향",
+      "pub_time": "19:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "AI·에너지·반도체 특성화… 실무교육으로 ‘현장형 인재’ 키운다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oSXpfSWEtSlBNRnZmU25tSWFPQzdKLTdSQ2JBbnp2Mm5XemZzS0dWZmJkbUxGOWNlQjk0V2lYQm5NSnJNWWM3d2VpWVdrbTd4SG9VeEZaU3Rqd2xiUW5KRmRjVjhXUk1zNVNZ?oc=5",
+      "source": "서울신문",
+      "pub_time": "19:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "용인특례시, 인공지능 활용 생활 밀착 서비스 ‘호평’",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ndXVjdHhGTXM3OWp6YTVpQlg2eFYwTklUVTV0RG1lRTl4TWVjRFQ5eGctWW8teHJscmlaMDVlalpHc2RadjA5WnFaZ2oxZExmR29rTEtMblhIbWk1UE1Ibg?oc=5",
+      "source": "경기경제신문",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "지방공기업 평가, 안전·사이버보안 항목 도입",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM1R2VFVxcW9aVV9DaDg0MkROcVkweGJpMTRCM0xZUktRVGRNS2N0VnR0elZWNUdTcTJ3RXNhWFdQTkUwZ0NVYjJRTldKdG5MVkc3Z3AzODROV1RkRy1FT05FY1ZEa0wwSEpNQTVhY1AyLTlJb3R6NDg2bnp6MldwZjlmdlMtLWNVVzJwd2JB?oc=5",
+      "source": "국제신문",
+      "pub_time": "19:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 과학 경진대회 ASK 2027, 내년 1월 7일까지 접수…본선에 슈퍼컴 ‘한강’ 제공",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uTTJrYks1dVBobk5ySlhQNTAwQzdnMDM3czh3ckJUbjJTUnpfZ0d1Qk9fS0hYOWhINjI0SFY3UUFLc0NibllnRkFKR2pBM2JKMDN6NVlBQjNmUHFXaUNkLXZlbXEyQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "이재명 대통령 “불법 부동산 투기 행위 이익 이상 환수”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5WUs2SWNETkg5QnE5QkJMSFBPNWwtMHI3R1Q0TWFWd1FjUVREQWxRMm01dExZNlBQR1FFOUQxSkR2eVFJOWstc2JNaFpoZDlveFE?oc=5",
+      "source": "경인일보",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "포항시, 차세대 디지털화폐 ‘G-토큰’ 도입 손잡아… 소상공인 수수료 낮추고 지역경제 활력 불어넣는다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lUW05aUpZVWdvX0Rua05aZ3N4QldoT3FEQThUcHRWLVpIVHNJamxzWlFwQzRiSHRWLUNRX1ZGN1V1Z0ZwbUhEa1BpZVFBYTRYVnBMYnFTRFkwN3YxQm1F?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "19:43",
+      "round_step": 1
+    }
+  ]
 }
