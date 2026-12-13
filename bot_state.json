@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "뷰티",
@@ -545,6 +545,166 @@
       "source": "S저널",
       "pub_time": "20:41",
       "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[서평] 『공부의 종말』, 인공지능이 대신 생각하는 시대, 인간은 왜 공부해야 하는가?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40N3VkQ3BYTUZYUW12QlhzaEJ3WGZjVFItcjkwVjJOMThnMGV3d2VZdFpKcmliS2ZuazdJdzhCdVBIQVQyM3VxbUU3bUswUHB6RUlYQUdHcll5UmJkU1FTVEhDU1lXWkhfZ2s2QXFTcw?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "21:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "“엄마는 화장품 왜 사?” 김나영, 子 신우에 잔소리했다가... ‘10살 언변’에 K.O. 패배",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mZ21HQlE5Z19DUlN1ZWpBSmtRSlhEdzQteUZiUV9YYXdLUUdINU5idWJaTVBZQXhzdlo3enBUWWhYMzRXM1A5TjRtUVpoeFFyZUJ2akhhMEdFZ1hpOGfSAWNBVV95cUxOT21RRzFPRk1pMU1yQnlDYV83UjB5bmhGb1ZVMzEyalNWQ1RUeEs2Z08yb0pCRkZYamJldnNDTjQ5cmZjNWpXa3U2Nl9DcVZtbUVaZ1UwYlBBVmU3OU16bndtM3M?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "21:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지 피말리는 이란, 관공서·대학에 쇼핑몰까지 닫았다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCMzlKRGNSaUhabnVDTFpOOWFlYmlRTjZBSUhQdjlCTWU1NVFnSzh1ZFBoXzl2ZWVKd3AyOUZkbFNQeGxBajRJT0N5ZENNWkFPOGlfY0lUWGJYa1Vyc0tudXFB?oc=5",
+      "source": "뉴스1",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "LA관광청, 할리우드 촬영지 여행 캠페인",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRQXpMRzhqMkJDUUZvcFJQRUk5OG84X0pXRzljUkJQOHlNbDNnM0hEVndURl9VbE9ZTWtLY1NLOC03c0EzamxpOXJnTlg0R0RZcFp0cVI1OC14SnVXckpFaENSMnhBY2dTY084elA1WFc?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "구리농수산물공사, 임직원이 가꾼 초록으로 도매시장 공용공간 녹화... 도시농업 활동으로 ESG 가치 실천",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYcjZEX0NXdENrSE1aT1NFNGVVMGkzWEktQVNGNjRzVGNXM0VTWTNWcHVxX0lkLTJpazBRZ2lMN0tPV3RQMlVwYmExWU9OQlNuMlozbWpMc3dPMG1fQ3ZHSw?oc=5",
+      "source": "비전21뉴스",
+      "pub_time": "21:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "그랜드 조선 제주, 아기 몫은 젖병 두 개…부모 몫은 브런치와 요가[PS]",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vTVJiTEZUVkF5QXNsdHZSR0M4Nk4zekp2SzdlUmxxb21BY056TW9zZ3hOUjRyRm90a0x4YW9GZS1Xa1JXeGw2aXpuY2d4QmtZSUhycFJjVW1ReXo2eF83bzBRY3NpazJfTXNGT3d3QQ?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "사이버캡·웨이모 질주 속 '도심 로봇 세차소' 뜬다…로보택시 병목 잡을 승부수는?",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZRDhzR1VCNFFKeU0xOUFBUkJraTZnX0k2YnpSQnFoQ1l0MEZPX09LdHdpbTlNbWE0ZER1TnBhT0FUTkVmMVMtR2xUaXpDR2FDaUd5OERIT2dVWjZyVF9aS0tmc2YzVnZ6OUNYMEhR0gFyQVVfeXFMUDgtOE8xcVBjVUxOMVh6OG52QjdPN3RTTHMtWEJNU0dfSWpBTjhtZVB0dU5VNVVQV0NZQ2dVLVgtZDRXTVRGV2NoMGV2WHllVDV2RGdGZ2VkUklYTHFCbHBUQ18xSkNvSHlaNXFQWjRJRk9n?oc=5",
+      "source": "AI포스트",
+      "pub_time": "21:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "비건 뷰티 라라레서피, 55개국 진출해 수출 100만 달러 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xNG1DZG5ENGRZaVNtLVpLOWxLUVh5VVpOcFR1OW5sMXVIQm1zNmY3M2RIeG5BY1NFeHR3Vk1wS0FmcnprcWhTak1Tdw?oc=5",
+      "source": "재경일보",
+      "pub_time": "21:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "수도권-비수도권 순자산 격차 1.74배 ‘최대’…부동산이 갈랐다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NLVp4RG5YclBNZUtTS1NQZ0t5Z3BXRHlIZ3JlTDFsRnkzTWdCYmw2ZkxwNzR4NXFPb2lhQ0RndmdvZVV0R0VqaUpRc05jaDZ5N19KOF9aV3o2VGtSNjlVOS1yd2lqS2tKcjlFa1AzUms0QQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "21:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "경남대, NH투자증권 '상생 쌀' 기탁식",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjMHhUbG1ybV9YU3lGOUNNTms1VXdIQkR6bFRzejZuWkRxdnpVb1R6NF9yVHhkV3dnOXJtNVNaS1A1ajY1dzItSGs4MnB3bkdBRzFpaTk5eWxLRjczeEU2VlVkbEd2ZmR0aEE?oc=5",
+      "source": "경남매일",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FNHlkbXpJbW5KTk1WOGc1VmxrR0h2SnllT1hsbWdCQjRBcEU0b25MalcwLTItWVMwZF9aM3MwVWxUUGhhMFVtS2RBU2t0ZE9uLWI3WTlsY2dDdy1VTFZmZDJ3aVhDVXpSMFE?oc=5",
+      "source": "한겨레",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BUEtfTXUwcHIyN2NkZnhhc0RJS29JRlV4dl9icGxLejQ3dURUemxvOUU1Q2RrSDZOb3VOazlfcHh3OElSS2FsajI0M3lXRkUxUmRxTmxHSnZXc1laTDBuUEhncWVuSmx0RGl30gFvQVVfeXFMT1dQVTZyZGNOOHI0RU5URlBfRU9xanVxbVN5c3VSeFpzNnVIWk9TRmZua05pQldOV1g3SnlWM0ZuSjlBVzYzdnQ2YWZkeW9rTWFrUDB3QkUzdEVPdWQzSkxNUlJPN21MVEZadXR3TGlR?oc=5",
+      "source": "글로벌E",
+      "pub_time": "21:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSS1qbXlNcXhwQ0FELUg5YXpFZ1Zra0NLOGlBX0FQOWVjODJLM1gwa3pudlRnMjItV1Z6Mk1WcXhCOW9WY1p5TmRFN1Z0a25hbjNPdktB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "업비트·빗썸까지 양자 위협 대응…비트코인 다음 불장 3년 늦춰지나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kdENRLXlIbHNfVG10LVo5a1c3ZmZCRkdUVnRmVnRZRDlRMGQzLUJrR1dGOHhaUjdzemxPX3V2MFFRNWZteWVSSERn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "엘앤씨바이오, 글로벌 의료진에 피부 ECM 기술 전파",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00bXdETF93allQSkN3TllzaFl5Y2pUMXJtdEU4cmFZbG5XUWl0MmFtcmRVendWMFQ4WHZXMm1BLVB6QmJ0OHh0UGVVZVFObnE4MG5zM1ZvZ2FWOFBZdFFFMGhLNjU?oc=5",
+      "source": "보건신문",
+      "pub_time": "21:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "에어프레미아, 항공안전문화 개선 워크숍 개최",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vcW9VekVYLUhSS2Z6VzF4cUx2ZDdKcXpqa3lPbVRhTE4tQm9aVS1DSnJtSFdpMFd6Y2hMMEZhSWN3clFKNVhDNVpvZTFtcm8ySk1wekZXVmVxaDFqa0g0QjNtc0RtaTd6Q1ZwbFo5SWc?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "좋은병원들, 일본 선진 의료·재활 시스템 벤치마킹",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPUk9TRU5hd1NsYkNRZWZCZk9KZWF4dVdjQm9IUV8xUmZDY2cyMm9LeXJPYnF2Zk8tamwwTXdBVld2ZXdhR3ZrQkZXZnJaTXZkczR2SGhaeUszWjMyOE5kMWJrQQ?oc=5",
+      "source": "보건신문",
+      "pub_time": "21:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "[에너지이슈] 미국 텍사스 ‘고객 없는 데이터센터 67%’에 ‘11GW 18개 사업 제동’까지...텍사스전기신뢰성위원회(ERCOT) 제동이 우리에게 던지는 경고는?",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhcDVsQVV1b1Y0Ump5TGw1M0tLRlNVV1UtanN3X2F6WFVEX1phdngwZEpWeG52VlZDcmxIRGlVOWpqWFVRWVFjYnc3M2x1LUF2M3pyaHlhSVVsRk00Mzh6bXBZQVoxQnM?oc=5",
+      "source": "산경e뉴스",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행단신] 남이섬·부산관공·트리니티·제주",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QT0d2U2RpNVpuQkFmbTJpTTFkdkk1YlZ2a200NDVrNTBmOFF5LTF0S2pCdzVVVmVYNFQzb2JUYjVIT0FKQ2tqd2Q0UUE4Q3VYZDZ5RlZ3Y3M3Y2h1TDhOR3lwNUFpeTM4OGVfZ2oxdG0?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "클럼엘, 풀스택 AI 보안 '클럼잇 시큐리티 플랫폼' 출시...\"글로벌 시장 공략\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQnNzbjViNkNYcmNRWmVyTDBMVnlWd1B6S3A5dXNrX2dTbWxiY3ltaDFyeDJwdG93Q2Z4SlE1d0ZWUlpPMVJDc3BweHBUU0tScjJ1U0x3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "21:20",
+      "round_step": 4
     }
   ]
 }
