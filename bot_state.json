@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -737,6 +737,246 @@
       "source": "국제뉴스",
       "pub_time": "09:06",
       "round_step": 4
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "트럼프 대통령은 우크라이나 대통령에게 협상을 위해 모스크바로 갈 것을 촉구했다.",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLW52WnBlaXZXZndZX0tGb2Zkc0JIVjZXOW1KeFJNVmlVU1RZNklZS3FpY2pkT0NnNTRsRWxWN0F4SkpTZmNQNWg1eVF2b0NQempuS2hkT29Lck5zSHFwMERacXFvM1FnclV3ZjhGWG5EOXNNRk12ajQ2NEVhaUoxTUZFQ2VDNE0xaV9XVA?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "미국, 수입 배터리 대상 안보조사 착수⋯관세ㆍ수량 제한 검토",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ad2R0ZjF3SVl2XzFUOHg4UjdvTTFOU0sxR1pFdXhzeUFlV3k0S081ZUp2WWFzQU1ud0pyMXRpM1pHcGMzY21JMUxJQlUyZUhtMUhCSg?oc=5",
+      "source": "이투데이",
+      "pub_time": "09:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "올해 국내 금값 24% 하락…KRX 금시장 개설 이후 최악의 성적표",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LUzBZNDNOVklOWmFzZ19xR2dqMFdLVXRpVmRNSHAwZzlnUzBzSGx6RmJpWTJibUF1WGFBYjQxdEJ5bmpSTEhaS2pxQVQyd3JIZ3FoR2VmVkFjcmp0UTQ3azdNMGNhcE0?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "09:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "영국·유럽·일본도 이번 주 금리 인상 전망…G7 통화긴축 기조 강화",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1A5OUFIOENGZllRQ3lNdjl6M2ROdW1PWHRDNThQb0pkUzZTSFNfNTRILW1SbkNBQy1FaTdzTUMtMHNOZDZOWmpxYUFFRGF4?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "09:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 美 `GSA 어워즈` 2년 연속 수상… HBM4·분기 매출 100조원 돌파 저력 입증",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWGdISVhfc09VTkViVW5pandSMzdoQXJKRGZFWmJYOWltWkxIOHNvOTV0N3BfU3RTQjFacU5lWlprUXpkZ0FPdTVvYVJPemVQaFdMRFVTZk9uNXVlWFRkSnYwRlQ?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "09:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "메타 뮤즈 \"안녕, 코리아\"…한국도 ‘AI비서’ 전쟁 시작",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HdkdaREl4UVg4Q3BueDZjY0g4bFdOYUZZQUVyeHQ4QVY3WmRxaHpqX3FmNXdBQk0tSzljdElrMnpjOVBPZGcxenhrNDU3ZGplWjdR?oc=5",
+      "source": "JTBC",
+      "pub_time": "09:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "[최신 의료 서적] 세상이 서툰 아이들 / SBAR 가이드북 / 2026 자주하는 질문집",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMXlnQ3JEekxzUnZkb2ladmZkSFRTZkJNVGVpYnVacllBS2lDeXo5RDJrU1h5Z0MwSWRMOWlIM1llY19pLWpPY0loLVlKalBxVXJyRGEteUIwMXpaYzNsUGMzR21HRG9oWkE?oc=5",
+      "source": "경기메디뉴스",
+      "pub_time": "09:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "리가켐바이오 파트너 소티오, 최대주주 변경…ADC 개발 지속",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5reG02TFFMM2tQc1o3S1EzV2VXVllncnRYWGFYcmU2T3JMREZfVDFha0JwQVl4ZkVrVmhEMi1pbXM5OXVoMzEzQ3cyVVM2SklGWUt6cUhTRUVBeGFta0JNNHlfRUo?oc=5",
+      "source": "PRESS9",
+      "pub_time": "09:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "현대건설, 불가리아 대형원전 7·8호기 추가설계 계약",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2dub0ZrSW8xZFAwdWtDa2VoXzlqNmVPd1lwOGxmWVl4VVFITy1XZU9QQkVRZnN3WE5wdk5hdmRDZzAtc1daLVQ5M2pTVzRvQXo0SUxIN2pob3F4MENfbHByTlE4al9PQUJpWGE1WnVwb2NySUZtUTZZRTNGdTQyN3Y5UDZPUkxPUTgyTVF0X1RxTmg1UHlmZdIBrAFBVV95cUxPSENDNG5FUElERUI1Wlc3SU1xYVFfZTQtajVUY2JNeHA3ZG1ISWY1OU11UzczaEk3UVFYdDVsSHk2NFhhYko4cnZVZlBHNks4MGtzOUE1T1JHemRZUmd0Mk9aZExkQkJBRndTSENhMHM5ZWxyVlphU3gyS1BaUXp5dFNMc0p0QklnRkF0b0hMbzF2MWJyZDN6c040R3hSdnY0NVlzaHdIeHJtcnV5?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "09:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "현대홈쇼핑, 태국서 K뷰티 행사…\"수출 상담 442만달러 성과\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kYzhhY1RjeWFUUWFuVlY4VWU5VVAzN2pBcjUtS0xzN0YtUDhkNXFzOXlxQmZyRm9QeHQxbzBlcmNLbnI3RXpJRE01SHF1a1BvYzJ5Vi0wUUQwNVHSAWBBVV95cUxQajNkWHZ6UjJwcFd1ZExlOTVrekUxMkZlTHVaeU5qdC15SFN0eEhjaktxOHZ3ZjZqb21OZTZFc3RMdGxQRm00ak80ZkYwRE5jUTZTU2ZxckdieWJjNFUzSmY?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "09:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRTnJQcUljVF9XU2NqVU1OeElvWHJRQXRKOUJUQnlJMzI0cmJ6OHduUDZYcWllT0w3UHl5cE81RUJvVnk4U2xPU3dGY2J6Zw?oc=5",
+      "source": "전자신문",
+      "pub_time": "09:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "머스크 \"AI 에이전트, 2~3년 내 인간보다 토큰 1000배 쓸 것\" [IT썰]",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Xbndrc3pOcVE2UnZOZHBhanpqRzFZMTFKc1NvaVJGSzRvUWc4dlBjZ3Z6NmtqZ3pNTTFtd0FGRXMyLWpGNHRQeXUxWE9ZT29xRDNDNEJ3YWw4RXo0ZG5hMmNEOTF6R1nSAWxBVV95cUxQbVdvWEVJRnJQdS1xdjNKV051ZnJkOGVSc1RTbllnVWZFLUNjV25XNU1EQjZJdEZXYjJXWjhPYnBudWotZ1ZPSDI4R1JZWlhJVm5yVk5CV0ZhTGJQck1qU0hJSk56Q18ybUN4UE0?oc=5",
+      "source": "머니투데이",
+      "pub_time": "09:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 국내 최대용량 키친핏 냉장고 CES서 공개",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZExnNkRXTk5nMUluVzRCNXNPSWlUZjJFVV84WlZ0SU9hWk9KWTR2M0ZHSGg1WEgxLV94MG0zbDgzWTYyNU8wWlVrQWRtTEtnR2JYaUpn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "티오리 ‘진트’ 팀, 글로벌 해킹 대회 ‘제로데이 클라우드 2026’ 3위",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZTNNWnFNajlVUmNfd0o0WHVHa0RnTnVOQTE5cTFqbW82TV9MTnFsN3c0bWlHX1ZuOEZ5OTdJNXFyMXJyQTU3QmhCcHFrdkJzZmkxel94d2phZzdrU3o5akhqYmc?oc=5",
+      "source": "위런치",
+      "pub_time": "09:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "삼척시 기후에너지환경부 장관상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WX252bTl2WHF2LWJfVkY3TDRIQ1VkMHlBdUwyLThOMC02elIxeU9kaGdhN3plM1RSOVJhNFl2YnF3X3lWM2dOUm1kOGxCQ1Mwc21fLXVOZ19WczlpclAyUlhja0V5RWs?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "09:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "엔비디아·삼성전자·LG전자 피지컬 AI 로봇 전략 비교, 반도체부터 액추에이터·자율공장까지 3사 3색",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmR0V4THZ4WHR2aHpiMEJxWl8wTm1HSGJyYk9kb1B0OE1kZURvc3h1cTE3TDFpTGg2QUlYWEZQU3dPemNQdGl2VnVrcHlwWGN1QVVaNXkyYUsxUlFKQ2NRWDhlNFhIY2xM?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "09:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "'비트코인 옹호론자' 스카라무치 \"3만달러 초반까지 밀릴 수도\" > 시애틀 뉴스/핫이슈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdlBHbUltLU9adDJMT0NqMFNGNURocjZVOUJsa3RpUWRMYkdOMVc2TlF5d1dpU295QURjMTJOcnJVaFBEV0gyMldQaHRObTJEREtOMDN6czBNcWdNckNQU1pEZHN4MURQclo0bFFUdEM?oc=5",
+      "source": "SeattleN",
+      "pub_time": "09:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 인간보다 창의적이라는데…글쓰기 실험서 드러난 약점",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yeGlaVXhRQ3NVblUyOXh2OElxcFF6RTBrZmh1SUcxcnBkOS1RRXpoTGZXU0tiTzRhaFlYV0ZFUnVtSTc2dWpjaWprbXNPb3JrUzRzNTVR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "원주 성지병원, 무릎 인공관절 로봇수술 2180례 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByLXdzeGRUcFZQOG43cUdBZ2RBdVJLWEh1bTAwaUJqVGRRajd1SnNuRzF4TGdfaHpBYXNfY25pLVJTSmxhYjRmSk1mQm5NS2doMmhSR1ZpMUZDS0xXdGRKX0RoaTliSzA?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "09:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92LU54MHJvRmY4Ym92cnE2TDJ1NjBMTUpBQmFiUV9RQ1pJSWU3ZXZPUUs4TS1IaExFWVdZNkRoY2l1c2NhY0ZjaHlpR3ZoeFc2Rnc?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "10:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 넥쏘, 1469㎞ 세계기록 뒤에 숨은 수소 기술력",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamlja19OVEFHb0JBcEtQbjJ2cU1sQk85cFJCRS1XN1NRMWluQ3kwUzRpRkFqak1zVXhWNXAtS0NLZXczS1pNdGV1V2tuTjNRLWVFUm1fUWtScHoydXR2Z1diR2ZuZmZXTENGQzloX0l3cGNMazdmUm95cmJ1OEx0czk1TVE?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "09:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산發 자산 양극화…수도권·지방 격차 9년 새 2.7배 확대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53QTVXaVZ1bnAyNmF6UGhWQmtNbWhrNndTUDZWVk53eG5FMGZ1YVB1emNQRjhQTXRYWmNQTWhYWXZ0ZzY4VTVwdVpfOVZkd3llalhwLTlNYzBpODhJdWFDaTM4Q05RZ3BMNHlHR09Ba2jSAXRBVV95cUxNOUE3alJMZTR3enN4a1NjU1ZGcEpjRHI2cnphMWlFTWRlaUlSYVo4QUZCSnNsUUpUd3Y1VFRVdXp4Qm1oZ21DMXhNWVA3ZVBaSEZrVmhsNHRTMXBDTEYwZ3IyMGZGd2tOd05NWDVDTGp4QUNWYQ?oc=5",
+      "source": "산경투데이",
+      "pub_time": "09:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "日 前 항공막료장 \"일본이 싸워 인종 평등\"…서경덕 \"망언\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fVFMxQ0VTZVVBc1g3bVFhWVVTazBzLU9yT3F5VmwwMjdsaGJqRU91bjBOclNzQkt0MzRqUVI2MXAzSjBWZGRQQWduR0dnb0RrQzJhMDFZRl9mdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "09:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "[포토] 용인특례시 \"또 상받았다...TV조선 경영대상’ 3년 연속 수상\" 쾌거",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LaWR0UUFzeXZVOFdrcXZ3Z043cUxKdC0zZ2NoSVNmVlJJZWw2a1VCVUtKYjQwTWdTUmsxc3J6N2FrZ01hMEljanUwelE2MDFwZjdROHo0VnB1ZV9XajZSNTRPQlhTdU1G?oc=5",
+      "source": "수도권지역뉴스",
+      "pub_time": "09:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "2026년 12월 13일 오늘 금 가격: PNJ 금반지 가격이 온스당 200만 VND 상승했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUkZ1QkZXVEhLM0NPMXZXRWVnS19jcURvZDVYcmM1dHhsQ3VVcjl0bWtEc2FSaWJjUzlJa0g1cTZXSXlQR1BKQVlnRzJJNEdlNVV0dHV0SnZ5Nnp2ZHV0UkZXaXBCYkx5WDN1SWJXUHpLR25zbUNuU1d0WEVoSGtqSE5VQjNyeWljTzljZV9tdVdBdTJlWEE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, GSA 아태 우수 반도체 기업상 2년 연속 수상",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTTl3Y1hEbkxfM0prb2Jld0dWSlpGOXJqenRwVlY0M3haLWQzeWJyX0FGdHZyNVR3M2RNZEduN3ZUVUdUcERnVy1TOGszZkJxdUdHaVZ5bHh4QQ?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "09:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "풍산 신양 의료폐기물 시설 6년 분쟁 '일단락'...법원, 안동시 처분 취소訴 1, 2심 연속 기각",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51Zk9sWnBpaExTOWNYbjhCZDR2VFh2QWxQc010SG9fOVZoQjFmVmVnbDZKWTZHZjBSdVUweXlRNUktZVNTQXYtTG9veXpYVlVrcG1md19DX294ejlWYlhYR1dlbTlTa0FkNEE?oc=5",
+      "source": "안동인터넷뉴스",
+      "pub_time": "09:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "현대건설, 불가리아 신규 원전 추가 설계계약…본계약 속도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMb2FFN1BmNGF3TFh0Um1SR1NOTnlHalBKdk1zdHR5MGdjYWtVLVlkd09kaHZzU255bWFiUVNkSUt1LTc5N004Zklwc2JCWHFUdU5wQ2pfZDZLaU0?oc=5",
+      "source": "뉴스1",
+      "pub_time": "09:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "현대홈쇼핑, 몽골 이어 태국서 K뷰티 공략…사흘간 1만명 몰렸다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmFMdEwzcklic3RTUnV6WHF0c3VwcEk2Z3BZYVJ1X19vYzdnM1M1YVNNS0N3ZE9JemptTjBVUWg1SC01b1dhb1E4dzVLbnhQaHczR0RNTWM1LWY5dVp2bGNMVXNlYWp3VkVCTUpUU05ja0VlQTN5Z3pqenNYc1NiUA?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, CES 2027서 국내 최대 702L 키친핏 냉장고 공개",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzVKYnBKQ0lLdEZpd2JiTGIxMWxjTFR4Z1BBMVVoOE5pejliM3dRcFRNR0JFaXVzclNpd09CT1RpYmtkbHZMb21oVWp4TlV1bzRadTN4S1Mzejd4SzlsdVhyTnlVZlBLUlo3Zm84THh3a2tuSmc2a01VMWwxQlo0bHliRQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "10:00",
+      "round_step": 5
     }
   ]
 }
