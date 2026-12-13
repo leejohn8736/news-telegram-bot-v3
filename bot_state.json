@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -57,6 +57,30 @@
       "source": "뉴뉴스",
       "pub_time": "04:53",
       "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "USTR 대표 \"中 생산능력 확충 방치\"…韓 자동차 이어 반도체 겨냥",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vOWpVUm9SMmt6aU5weGRmekFEdGc1WnBVVUdtdU9XRXFrR3VlcTR0S3JrQXlYX2ZOZGpfOVRiOG1mSUxZeWZzUWZ6aEc3cExRXy02ZC1iNkZvMDJCQXVwNw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "“2033년 수능, AI 쓰게하자” 교육학자의 파격 대입 시나리오",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTW9wcWxkZ0tjN3RoRm5JbmNLU3I3dnpwMC1Ma0o1QkJmR09UazFVZ3B1M29mSUhleUI5VVotdmtTeW5fOUVJXzRFY253aWNTNWJCN09n?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "\"美 LNG선 발주에 군함 협력까지…K조선, 내년 1분기 '겹호재'\"메리츠證",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Ykg4Mm56YzZYbkx5WkZvU3V6dUY4dWNJYTBHcjdiSWl4SkhMQ2VUTlQzaVJZcTNsYWJkMnpBdGVDWkYzRU5uYXpLdy13bzF1NWJqRW1vWVFuQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:29",
+      "round_step": 2
     }
   ]
 }
