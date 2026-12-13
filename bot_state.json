@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -961,6 +961,230 @@
       "source": "테크M",
       "pub_time": "12:07",
       "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "운전석 비운 자율주행택시, 서울 상암서 달린다… 국내 첫 무인 서비스",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lWFJTbDlremVqTXR3RENPS3JqRzViWGdQb0NzUlZKdVd2ejZkYUlFaHhNbFJRNmg3enlGS0VteUk0LVc3Tk1SMWtyWHk5Q1hMeXdSd3ZB?oc=5",
+      "source": "어반톡",
+      "pub_time": "12:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoNlNzOENLdFBQOVlTbF9Kak5GS3ozd0NlY2pwaE00R0hCWnNFVFN1bFgxUG5nVEREY0UxcG9USVNyR3p6VXpxNzdIZlVsNFU5cXd1UDhWV2s1MjBjZW02QUJ0cWxjeXdiaXJPbjJFS08?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "12:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVTFBWWhTZ1kzUWQxSUVYZ1hoeTU0R1VydTRONDBtZzFqT0s5bHhfUmlPRVRsQUlnZzFQQ0NyUVd1dElfcEtSWmVVQW1NOEpySFlNQjRaaWJVT1HSAWBBVV95cUxOX2ZWZm45SjUyM0luVlJnNXduNENDMmgzaWhqWkFpX25sU01rWDNBb3dYa0JPc19Va05hc3VJSGp6bXVzbmptNGExbVFFak1NTFltNXI2bmloMnVvR1h5RXA?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "12:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "[이슈&논란] SK하이닉스 美 증권소송…쟁점은 '공시 누락'이 아니라 '설명의 충분성'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oam5TcFFVbV9lb0JOblhtSFNoZ2xuT2FtVTliUWU2VG4wUnk4dG5ZTnVGTG9udE5OR0JkTUM1VS1yTkU1ZTdHNXVQUldGRl9zRzIxSi1tYjlCNXhUMlhPcg?oc=5",
+      "source": "뉴스스페이스",
+      "pub_time": "12:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "기증으로 되살아난 조선시대 공신…경기도박물관 특별전 ‘공(功)을 그리다’",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kODhHbXhhMUpUX1I2QXdtNnBGd3pFVHlBbUhYR2p1QnJZYVhUUGZMT1lITzFhd3BXeW9mNmNxQlpTREtSRGN1Y05TRWZqeXZjZDBjUGZLRk1IcHJfQXlzLVdQSW1VVmQ3YVR1Wjc1cw?oc=5",
+      "source": "기호일보",
+      "pub_time": "12:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "메타와 엔비디아, 차세대 GPU 베라 루빈서 AI 학습 속도 높여",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10TEFBQWJEX2tzSHF5SFVsVVpYZzJKQmxsY0U3UWJ2clBMTW5WaWE2UVNmcnY5YlpZNEJUbjVEbmJvRUlPYVc3YVcwaWwwTUduLUhDNQ?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "12:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "LGD, 사람과 눈 맞추고 다양한 표정 짓는 로봇 얼굴 1월 CES서 공개",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qUnd0ZXk5UVRRQmJ3TXBmRWRqQlFkaVNXMUdzYi1KMFNmMzM4Rnc5d1ZNUEUybU5XaVBNV29DdWtJVEdqcmgydFpXRy1YbjQwMDhRZk1XMFp1cEQ3NTY1WmhFSllpZUI5bkxmV0R30gFzQVVfeXFMUFJvemhjc0NiVnhYQ1dRM2owV1JHZ3RfWDVCSEtmUkM3NlNRLTgyc04wVnlDWk42U1U0VmhCTV9fa2R6VU5RTUZnbzJ5QWNsdGtGc2Q3RzVSSkhtMnpkMm5Pekw0cTJOZWt3clpaMVFIb0pHSQ?oc=5",
+      "source": "한국일보",
+      "pub_time": "12:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, ‘GSA 어워즈’ 아·태 최우수 기업 선정..그 의미는?",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RSjNQTmhld255RUZSbFZyN0lwNjFiMENwMnd5SG4tbVRQZ0habTMzUWlXX1l6Z2pvX25Rb2RLaW93ZGo3THB6V1MzY0FNOTVLQTBoMzUtMHFITnJxd1pRSmpTQW9VODU1Y0FScDZXUFFPQ2xjY0E?oc=5",
+      "source": "데일리카",
+      "pub_time": "12:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계 계약",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ONVBuM3JWUS1pYmtxTnpXLS1SUWprM2NoSVVDQ181emhwSFlycVlJWTNXM25aVGxHUUp4eFRaakZnY0o0eDhkcmpuYWlmNnZzVnNfMFF3UmRvSTliQmpsTg?oc=5",
+      "source": "뉴스토마토",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "AWS Bedrock, 100만 토큰 문맥 쓰는 Claude 요청에 PDF 600쪽까지 허용…기존 100쪽 — ABLE",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93V2NveWJMSHVLN3ZHa0xvWDNRbnkyRXBtSjE4UlROLW42bnc4OGE5QzBqN0ktUklERjFn?oc=5",
+      "source": "Howl.Link",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "울산소방본부, 전국 최초 인공지능 기반 인명구조‧수색 드론 배치",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcWhGMFlQeUIxMk15VWVlZXU1a0ljcmxHektQMnVwZUJBVUhWeVJVRHl5VzZXVEtGY3ZkdEhkNTB2ZFlNZllNdU52MzdBQjZ6XzZ2a3cydEhKcTJ3VFZOdW42eHBWX2lkbTRfUWNnc3E2eEkz?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "pub_time": "12:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "국내 의료기기 특허출원 10년간 48.5% 급증",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42bkx0UHZIMzQxdkd2TjNQclRfXzlBRk1KYXZsVXVHV3FzcHNjX1J3MnBJc2JrTm5WblQ4TDlDSk1DbThXVFhudGJ5RnZSQ21tMEV2R3JNd2gwTXlBcVhPeDk3UnJqbnVD?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "후방 기지를 강화하고 장기 저항 전쟁에 필요한 조건과 역량을 구축하는 것.",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGVzdUFuVEZIbnRHUGJTNGFNV3g5QXplMGN5aloxeTBWR0k2SW4zOXRSNGNIa3FhSGIyQjVWc1UzMlQ5Rl8wQnhYd1dmTExpTEFrcEdtYWlaZklwTE4xZjZaNkcwTW1ieUlBUUZIYXV3V1h2WGVkQUNWazRfUlBndUR5SlJzaW91Tzg2UzV0dno5Zw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "상암 레벨4 무인택시, '셔클'로 부른다… 현대차·기아, 15일 개시",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5odDlxbnVLZVRKSFYtcHBQcjduU1EwbFBzZ3k5dUZwZHFWcGRrUXl1d2s0YmNybElNWGc4NVRfT1ZSb1AzaXRQYWRYVU1OLVUzeFRBODFObXdXVXdMTkNENQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "12:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "동양대, 게임·e스포츠 대학 연합 전시 'GEEKS' 참가",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15MlMxMHZxWm9vWEJRdWVYdW5HMGUyYkZ2UWxJVkV2S2kwWjFmaW12OWZWZkJZM2MxQU9rWldzcktMTVJVM0l4TUtkcHQwOFpIQ2psZU53MlN5WklXV3k3WWVJWkpqN0hqMGtRb1pHcmg?oc=5",
+      "source": "신아일보",
+      "pub_time": "12:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "이 대통령 \"모든 불법적 부동산 투기 엄벌\"",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUxYdWZwSHF5OE9IbE1uY1AzN0hjOUxFamdLMDQzalNTc1N4bWpzYWtpeHJ1OG5KeVFycFktOE9LaDJibUZaLU1sTkc1WWNtOXlTZlpNMDQzajBqV09icFVQVFU4YS1leFh1cWs1VE9lMWJqWW5kV2VwbTY1aGZ1YlBsd3BOLXFLS0FkNWE1dE5TUWVES0E?oc=5",
+      "source": "news.sbs.co.kr",
+      "pub_time": "12:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "이중근 유엔한국협회장 “유엔데이 국경일로”…참전국과 외교 강화 강조",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBib2xYMmJwRDl2VnYzRlBVTkNRZTRUclFUd1ZNSnFQaEpBRU1CZ202eFdRNHgwb3JET0hoaGZsckhFbGFOTWcySjFMeWhUaGpYbDhOZFl2NURPaG9TWjN6bGhTcWV6R1U3dDVqb0ZaY3dJeTVNTUlEd2lacE8?oc=5",
+      "source": "한국금융신문",
+      "pub_time": "12:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "한국폴리텍Ⅲ대학 춘천캠퍼스, 강원 바이오산업 육성 공로 ‘도지사 감사패’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Y3RZMzFTdUdzWV83MDlHUm5DSGN2UU5CZm5lM01Hb3pfUWtHYVkxZmJfVWhjSEhzV1BTX0tYMGZsdjI1SFNKZV8xYzlpOVNuSy1LMWRWSlVGWENoQk5LTGJKYk1qZw?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "12:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "앱으로 호출부터 하차까지…현대차·기아, 서울시 자율주행택시에 ‘셔클’ 적용",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0a3JvVlJTQzBsY1paRUhEQTFuQ0h2VGtnWlZCbDhERXFwSzcxVFFEdWVjZ1lGRFc1RFVOQXFkMklWNTRYREQ4N0RKVjVGQXBNSU9wdA?oc=5",
+      "source": "이투데이",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "12:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[최홍규의 AI 리터러시] 식탁 위 AI를 학생 자리로 옮겨 앉혀라",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFpQOV85SWNCX2Nka1IzYzNhR1hkeTRUam1Bcm1pQUNYYzBUTHZ0UmRHZUhxaWQxdk1GVVhqcjRvdWpzU0FUVnpsLUhfcUpkWkJPVm9RZUxnUENRMlptWVlBYzQxVUlqWGp3R2NZdGhxQlZFSW1nZ1hxOEhIMzdYdTNBUVI?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "그랜드 조선 제주, 유팡과 손잡고 예비 부모·신생아 가족 위한 객실 패키지 출시",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWXA3S0V0NDIwRFFlODVDT1llLXBxZTY4b2xxUmZ1Q2ZkWTJ2eVp6LVE2RlExZWU5Z2xTY0RsZ2Y1UTBCSVRaenFiRjlydVNuUS01cFZ2ZzU5S3NyWUl4VkpQaW5JV0pMV1BVYw?oc=5",
+      "source": "뉴스탭",
+      "pub_time": "12:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "서구 배설케어로봇 활용 스마트 통합돌봄 시작",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRRmRyWkF3MjJhVUFNVWJQUXlOQ3hxeW9WZGdOemx1bjNURnJManBIUFN4SkVNTmVwaWk2RGpFSEt2d00xTWVwd2w0ZmItaFRIVFFhekhnS05WMW9MSlI2Z1NsdkNMVmM1OWJyX1U3UdIBc0FVX3lxTE8ta0tvWlhjRE9RU1VfRmNBaHdMSnEtUnpVTkUxYzFHakRhWVBkTGJsQTFYMGtnNFdhaDB4Y2V1aE1Tb2Nad0VhbTFVaHBWMnJxNk8xdGVJLTdjQnhiZjZLYktaREo4b1hRWmwyZVB6UGtVVnc?oc=5",
+      "source": "대전일보",
+      "pub_time": "12:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주에 한발 더",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tWHVJNndfOXNCNXg3UEVtaUE4YkNLSFU2elJCUFZfeHN5VDVtdVNuRU5kbE1xX05GYjhkU1kyaVVUTVJaUGRRRWNrNEZvRWlQek1LTEx1MWNJM003MkZsRzdBTjQ?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "12:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "포항시, 소상공인 결제 부담 낮춘다···G-토큰 도입 추진",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQa1pINWNBOGE2YXExZUtxZDRVd3RsVDUwdDFVb2w2Rl91bVJfM21ER3FzdERyb3R4WjJBMUlBcEZFdWxkeFpSNnl3cmRKSUtjSFJJVkxlcDRFTTFiUFN4cEEySWluNXdwU19B?oc=5",
+      "source": "디트NEWS24",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "용인특례시, 인공지능 활용 생활 밀착 서비스 ‘호평’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42bGdoZ0ZsUzNoNDdVeTBWYnZNRnJkMkVNbmhGVnQ4NnJMQ1FrektVWVJsRUlkNWNsQm56NXdmbnNyMDRLbkFJZWlfeGE0S0x4UnFyaXB3Nmg5dEx5NC1yd3lQZw?oc=5",
+      "source": "중부시사신문",
+      "pub_time": "12:30",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "서울 상암서 자율주행택시 달린다…현대차·기아 `셔클`로 호출",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubnRRYk1uclh0M2dCSTI4TW9VMDJ4ZWRsX0R1ei1GVXc3STZsWkZESTlTZjZLZ1I4MWh6NUQzb3MxZ2Vic2FEcjBDSXZxWXZadHo4OGx3MUNoaHQ2emJoNzZRZ3A?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "12:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "이 대통령 \"부동산 불법 투기 전담기구 설치...이익 이상 환수\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrNDZuN1RPN1NxNzRQMjNCZEREMmk5YkdCR0FDUUdpQlpxVFZ0SC0xRDBIc0N1UnhBTlN5dVQ2OVNNZFFQNDZ6aU9oUlhsT3JNak80V1IxY21rZUc3TGc?oc=5",
+      "source": "YTN",
+      "pub_time": "12:41",
+      "round_step": 5
     }
   ]
 }
