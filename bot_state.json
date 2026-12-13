@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -505,6 +505,182 @@
       "source": "글로벌이코노믹",
       "pub_time": "06:11",
       "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "미 쇼핑몰 한복판에 팝업 공략‥'K-뷰티' 2라운드",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Oamp6bGdEdU1TVmF0M00yU3d5bTg5ZDRFd2FqcnY3UzlVaW91REg0RzB6SHBVVkdadEk0T0J3WENPMDhmWGFxR0RGNnRxb1M0WWtQSWxtd0JzOEw4NE81bFQyV3FWWGRFUi1taGJpQWlIM1phdVhSelUwVdIBe0FVX3lxTE14RWdEZEZIclp2ekhXM3dFTDhCYXhsbkwyTjBSbUphQnE0YjUtbGptVEx6VnEzejYzSVVkTzk1R1h6UjV4aVZZVXJjd2ZqMVd5SVlTdXZ0a1NDVXZKbGQ0Q2l4VFowejlHUjBKYk1QUlJmbjVMcm85cDNVdw?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "06:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "희귀 실물 비트코인서 3100만달러 규모 BTC 이동…양자컴퓨터 위협 주목",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OczRTdjlHTFBnaENKUjk2aDRlVUxCZVpQb09vM2tFcFcyWExSSUMxSkY3OHdaUldaME1MLUxRSjM1QkplS2JJYWpieTRnZG9j?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "06:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "앤스로픽 CEO \"AI는 예측 불가능\"…젠슨황·저커버그도 언급",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MY1M0TXpxSTYzTjJucEhWeXMyUVRNUXVHd0x6UndtaGM1WHhTQmpzNVhZYnNzMGtIRmhhVDBJTVFKSUtnb0ZSQU00SXkyQzY4VWJTLTZlaGQyQndlam5uTQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "06:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[포커스│HWPL 뉴스레터- 국가별 소식(10) 우크라이나] 전쟁에 끊긴 수업, 평화로 잇다… 우크라서 자라는 ‘평화교실’",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2anBWQ1BkRkE0cHBRZVpWTU9CU2F5Nmk0ejN6WF9FU3NCVFpEbHg4MGo1MF9lOWM0a0hGeDNnM0VxTWMtUlc4ejhIUUJ6UXk5d2dzUGE2TGIxYXRMMERaMk10U0NJNW5STXc?oc=5",
+      "source": "천지일보",
+      "pub_time": "06:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 향후 4년간 체코 공장 현대화에 '1조1000억원' 투자",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fNEZRdk1oYWVEaTZrSW1Jam4zcXo0Z1NxZk5JQzl2UW80WjlrYkdpQnBBWnZkMW1CNFVqd045c2QwMFpEb1dhMDZwZFdRSGxsZFhSTUw1aFc?oc=5",
+      "source": "더트래커",
+      "pub_time": "06:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 글로벌 전략회의…HBM4·테일러와 에이전틱 AI·로봇·공조 투트랙",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVnVoYVhWeTkyamEzWS1HYU1Ucng0MUVWcTQyX1RhMHRMYzg2Mk52bFN1LW53SGQzZi1rNmVrNEh2R1B0MzhpQlh6R29vcmtEcGZSM2ZPVVdMUUFPZ0FnWFh2aE04WjlQU0FLMDVsaE9KbjNJ?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "코스피 돌파구 찾나.. 삼성전자·SK하이닉스 반등 주목 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kc1RfTE5GcG1hTlBYRE15MUhzOC1UOTZLZTRuTzBoREZnVzFUMnYzSVM1V1BtaDRTSGRQQUs4U0h2OHloYXcxV201RmI3YmVGMDlGX1prQWNPeGxVMDJxdjdCdmt5d2NpbEFhTQ?oc=5",
+      "source": "지데일리",
+      "pub_time": "06:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "[중국 특징주] 원동주식, 태국에 '데이터센터·로봇·에너지' 생산기지 3곳 건설",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OemxHdkU4MHp6LTRxSU52NFAxaVk1RV9MUDRSNFl4TUVQRjY1Y3FuZFZ1YmpfaWd6VjFtTzdSUTNySS04QXMzUTd3TDVaVnZGbkpYV0dnOU1IeEQ2?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "서울전자통신 임시주총 18일로 변경…이사 후보 5명 교체",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjV21yam5DcUlMdHAzNTZmVWRTRnU3QTl1elowMDV5dS02TUdHNGtuV3h6Rml1OU84MWw0MmVXYjJFLUxuSFpzYng5cjh0QmNQRzVDak41ODlOaU1zR192THdaVVF1WXJz?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "06:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "[빅데이터로본다] 제약 상장기업 2026년 12월 브랜드평판... 1위 삼성바이오로직스, 2위 셀트리온, 3위 한미약품",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOTFlIeE05bFc3MkZUcV9GYnh5cVR1em15dThWLXA2ZkdsZ0prZ2UtSUdMVEoxQklpY00tTXJQQlRfQ2J1aGY4eEJWSDl5ekE5cXZpWS1LYnU2b0ItUEZsVG0xMmRCRjBOdE9v?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "美·中 AI 안전 협상 ‘교착’… 美 수출통제·엔비디아 스캔들에 동력 상실",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQlV0OWlDTzlfMUlST2VSdVRnMEw5elc0Z1N0RUFlQkltVnVEV3lTMU4xZ2FNVWxoX2gyRlFxcGd2d1EySFRvTmF4M1g4T19GNG5SUE9hT19OQXRrbWFqNFFrN2FWc0otQk1LTmlkSEppTUxSeFVka3BfQkdIa0R0Unhn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "삼성SDI 무음극 나트륨 배터리, 헝가리 현지 언론이 주목한 이유",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUEzWkJpSV9DanlFSURxV3hwZ21qM1FMTGFWSkdVYUd2dnZlUUVJRVRIdzd0NFYyYjNaR0VrUjNrVmxiWWRJQ2hKWkFyT1l6bktacjZlei02QUxYQlVyNUM5NFJuUlJCU1ZTcEltejhGc1N2UzVQNksyOG1wY1o1R1JR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "[메가캐리어 이륙] ㊦ ‘규모의 경제’ 업은 통합 대한항공⋯ ‘질적 경쟁력’ 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIb1Q0NmFTelM0N2dCaWlIOWk0Qjd2WUE2S3dHeVNZTnNlbXhxeWUxeXZUUFVkLW9kVnp2WXlkdHFXS0trQ2w3Tl9mcTlHaTB2TFR4VHpJWWlPZw?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "한국에서 '필수의료 의사' 되겠다는 쵸파, 말려야 할까 [기자수첩-ICT]",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZmlSOU5xdV9jNlhXRjRSOVdUZ3IyWGVJOF8yN1FBWlhSU0JoYVl3amJ6M2taY1QwcHZmdFVpSEJQcGhEenFKZFRzV0JiTVowdGdIeWVMa0RMc0NvMVBybFdqa0hGV0hUbm5iV1E0bnRvT3lZNm5IQ2tkX0pKY1U2YjFET0ZkUm1KWWYzd3huZ1hJZjQ1WGYyWGJXTERZOHU1alY2Z1pNWEhVZEl6Z2VoellGQ2JGOFhobmJTRnVQXzR6UzZvSDA5WHBOUWExUk1OS0REWE9zN3lZZTJpMnJkbEVvN3ZEVExCbkpRdTBqVTRoZ3RRZEJaS0tNMWFyR0RvWWpYZnNIRWJiU3djVGJQdGlJMzdsYmVq?oc=5",
+      "source": "데일리안",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "美무역대표 “바이든 정부서 韓반도체 중국 내 생산 확대 방치”",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHpkMkNfSHpMcHAteXdRMmJhMnB6LV8za3I2T3lRUmNOb1dUZGczbG9NMUtWTzRWZnR5UUZhWURoU0tqelZjbTRyLV8tSk5GNkRWcmY1aGJsS3Z4SkZWeVVjS00xVHVpa0R1dTRIeWdyemI2R1hnSUhkZjNnZG13QQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "06:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "트럼프, 中에 구금 미국인 석방 압박…여행경보 상향 위협",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKUUhUYU53ZUFxR2QxZVJnbjNySE1iaGtTaW1pbXFsajhLWmZfT082QncwOHh3aEpUODFJNGxYSGhPUVFpUy1tNTYwcTJLMTBuX0ZmYlVLYWMzYjdxblR1StIBeEFVX3lxTE9LdTJKLVFUWkxIaEZRWFd0RWZUb0ZzOE81N2hnMlpLZkZTWU10Rk9neDBuQlhhd0NoOHdaNm9Tek13YTBkOUZqdWRubXI1TnlwQmhiRGRnYUNGR0tuczJSTUtscEEyYTNTenVpMFlubThRVmNGeWtZTA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "06:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "세일러, 비트코인 추가 매수 암시…235억달러 평가손실에도 매집 지속 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFbnRmWU82N3VYbHhDX25UY2hjMlpPOVdQSk5tc093MER6SlVBbjc2T3FKajBaSnQ3SFQxdW1vUGpEV05PaTFkX2wzZDRDT1hK?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "트럼프, 이스라엘 총리와 다음 주 회동...이란 전쟁 분수령",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjY2lfSENkQTRCWGhjSzVNd3pfOE5WcnpFaTduRGxMbFBiM2NveWRxV3pLWm9xMy1rRndJZmlnVFgzMTdtT2RVa3hZZmtDdk1rdndxbUVRSXNwcEJ2aWc?oc=5",
+      "source": "YTN",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "과학 AI 성패 가를 ‘데이터 르네상스’란 무엇인가",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWZmg5eXlCdFJ2Z0RnNVJxYVdjcFFMX19Eem1vTVhpNDJsenlZNGlkZ2FpMW1kSFFnYzQ2Wm42XzN6aUNHM04tUkpTeFBEMU9fdWhHd2NDdFJ6T09zTjBTOVFWNzQ?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "06:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "역사 속으로 사라지는 아시아나항공…통합 대한항공, 재무 부담 해소 ‘시급’ [biz-플러스]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6M0hoS3lLWk5ZOXZtdk9Pakw4LVh6M3J1YzBsM2owZjB2d25tZXZ2cjMwWmtWU2RMZ1pCZ1VLc2VyZDBqUS0wY1Z5Mk8zTDBWWkHSAVNBVV95cUxOSjVwS2dFbzNqWHIxMldqbU9kQThLWFJZVUFOdmZVU0VwVnVWaGJ0anFrNHIxREN3LUxBaFZZQXdRRHVuSkw3R2QwMmNGU3V4U3dKUQ?oc=5",
+      "source": "서울경제",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "의료 AI 옥석 가리기 본격화…병원 도입 가르는 건 '운영 신뢰성'[문대현의 메디뷰]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55cU5ZaldrRE9zZzZMZVdWUEpNT2tVV1p2SG5KeWRuVTFyaDZqRGFFN09Qa1pmbmdNMWhmUDAwWGNZTTZIdnpxR2xqdEJNU3Zka3FvZGJB?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 무역대표 \"바이든, 韓 반도체 기업의 중국 생산 확대 방치\" … 삼전닉스 겨냥한 듯",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DY2FLbzJlSUd2UFNWRF9FbHVSbnpwSzhXZkJDZTgxUF9MYUhVOUtqZU1SSElLeGZ6RVZNZnoyZlNaM2t1Ynozei0yQ2tjTUVHTHJYWmU3VElvV1ZGMFQyWVk1Zjl2QlpWdGdzdmIxNkFfRXNkTlFvSmRuTdIBgAFBVV95cUxNd3JvLUdfOTZOeEJjaDJxeUcwOGNPLXBTTk42eEp5RFVFSG8xS21kV3EyX3d5cFloY1M1c1dvcFRwcWROQ01QQ3dKMzdfTVpqa3UxWUJpRVpMZF8wcnU5LS0tV19RZVhlQ3Zza0NSMHh3bUJaWVZ3SnRCTkRqdWFXWA?oc=5",
+      "source": "뉴데일리",
+      "pub_time": "06:49",
+      "round_step": 5
     }
   ]
 }
