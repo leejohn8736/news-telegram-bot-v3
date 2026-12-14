@@ -1,5 +1,102 @@
 {
-  "date": "2026-12-14",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "date": "2026-12-15",
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "AI",
+      "title": "나사까지 노린 AI 해킹…미 정부기관 80곳 당해",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydjFRMS1VbTgzbk1Nbkp0R3gyZlRvX3ROWlVRWnVzbXgtNWNZanhtWkhzUEYyQ0xwdFNqRWRpSEFNQll1S210Wm1MMWtaUnNsdEYtNHdHeTh1bnFzLUVwS0NKUjhWd0k?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "04:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "법무부 \"외국인 1만2천명 전자여행허가 신청정보 유출\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTG5SbEo1QWItVkpyeTkzSHBfT3prYlNTeklqdnROVkplS3FZY20wVFNVdFFHbjRUeG51LWprWm5vLVVoVDZNcVU2SW1LZ0pvNWRnV0pCVDlGTmI5Y1FYVlg1LTF3cm8?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "04:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 커피 결제 7175만잔…‘나의 페이리포트’ 공개",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5memNMR2hvOVQ0ZmNWbzdjTFJsM3dvOUhJaFVxcmhlUGtRMU42NUJQZkc4dlFhYU9uQXFVZVhldlRQRHNnNjh1a0h3dFFuVGRSSVU4TW1YYkRzcF9MWVpyMGE2UzYydl9EYmc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "04:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "미즈호, “비트코인 양자보안 전환, 이르면 2027년 2분기 말 완료”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iR0hEaWNFZW15ZHVzbTFDVTFMNzZVRmxEd1ZKUElBWTVTLWlsbThGQl9iakNTbXBtaXpadzRtbGFfbHZLelNadTZ3X0JCaHVYbVA4Qzk3Y1dGZXRNQVJXMG9mdEJGZDhpMVlTRQ?oc=5",
+      "source": "경향게임스",
+      "pub_time": "04:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "연말 대목 덮친 연쇄 해킹에 약 1500억 원 날려…호주 총리, G20서 AI 빅테크에 SOS",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSW5qZGdfczMtRmt6cG1POGhCaEt4eXBySWQtQjlfX0hOVl9Gdk1MeWIxYk1oSFhmaUx5d1BodGVlMm5aMUdGelZpOGQtSmZEVndnVWhGZmh0OG9vTHRHdGNDU2VFakc1U0pPSFh3ZHRrN3hxbUMzNi1GUW56THhfTFJB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "날아간 기회비용만 1.9조…멈춘 원전, 호남 첨단산업도 '비상등'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RTHpCbXMxRHNmell5ZHpYVnpJNkpTYzNySV9OUkhBQVZ1bWRVcGRHMlNRUXRyTXVNM1A5SlBnUjUtTl9XckQ1RWFKQzFickZtcm50ZXlvbkZFVXB3blpvQWVCREl6c0M1MGlB0gFwQVVfeXFMTTFwV3psVjI2VUVZcDR5VmhRN1ctY3dQYzZxeWVVRGtxYm9yX1M0RHB1dUpxbHJwVFpncWdkNFZiTzJhT1Z0d2hVZzBNN0FhZnRkS2tGdjJyQlVjMXZYYkdrbDc1Y1lCT1Z3bVlwb2JBUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "04:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "“데이터센터 부실 폭발은 기회” … 그때 ‘줍줍’할 주식 3가지 축은",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zN2tuV3gwYUJxMGMweEZhOXNqWUFrSUdMdjhuTkg2YmpCUmxkd0Fzb0pGZmIta2gzUTRQbE8xSlBxQ0ZuYmhob2NWX0xydw?oc=5",
+      "source": "매일경제",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "비핵심 자산 120억 달러 털어내 구리 증산에 40억 달러 붓는 리오틴토",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0Zhc1NCMnRpMkdqcDNxSkNZSUlGX002dmdONXE4SDdMamhObDVEQXRXUmlKMjZVSGpvSTFfOTVoSWZLRGNNbFcyWGs5ZzJCYmJTS0JMUTVZdGFqVzJYNmZWelVWUUlwcDUxcTdKNG5iN2NKeU9lV0JRbHVjUWpna2RB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"세계 경제 225조 증발, 한국·대만 최대 타격\"…AI 거품 충격 시나리오",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNcVZYdEl4V2hHMkRNNFpia3FPWkJsZ1VpT2ZIak9IZFl0dHVFRlNTb19TSXF1dFFHQ1dGcHhnZjByMkpSZVo3eTZQLWNYRnhLc2JtbDczUzQtc1hzeVZNMjJLYWdxRlF10gFuQVVfeXFMTjZIUTEzZUxYazlkWUlXZEoyS0FyUVVobzJMbXBtNHNjWkc3Zko3aWtqLTNkQ1pBcGZXbjh3QTZweWpTQVJaUVY3QzNsN0dKQmM0WjVUUXd6dTlZa1RESW9XNlY5UVJaZ0F6bkhHUVE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "04:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "공포지수 6인데 ETF는 샀다…비트코인 바닥 다지기",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtRWJzeDVBRjNJdlNxTU1kaE1kNDVRV0dVLVlYSVBfcW55SC01RXJxeXN4QWRISkNpckhJOEpESy1QZzNrNVp5ZGdR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "04:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "NASA·미 에너지부 등 80여 곳 무더기 AI해킹…\"MS 취약점 악용\"",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOE9jV09KV0dackU5elNhQnB3a2tzMTlaUV9CSkhBREVyTHg5Q0d1bE1UbWVxQXRoczVvODRyejRjdGtISUUxQW9rMXhZNEhFRWh1dmZoUV9EUmtscG1LRnJuaF9na3dINWVzaGxRV29KUmhnSDNfU1JqR1d1cGlFMHlUaUJQWWMyd3c1MWdWc3lNcmotUjBFdlBIR244OEhGWGxfNHVEcTNlX3pUQUE?oc=5",
+      "source": "m.news.sbs.co.kr",
+      "pub_time": "04:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "변호사 메일 몰래 열어 ‘23억 주식 대박’…대형 로펌 직원들의 최후",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hZkRJalIxeG45OUNBRG1TTWZBWUViY1dOWVY4dHBteHZERWlQNTgtdkZDSEVGcm9oOXVzT2RWUUthbDZsbmxNQnlzdDJwTWt1?oc=5",
+      "source": "문화일보",
+      "pub_time": "04:57",
+      "round_step": 1
+    }
+  ]
 }
