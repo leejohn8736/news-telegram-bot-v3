@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -241,6 +241,182 @@
       "source": "매일경제 마켓",
       "pub_time": "20:06",
       "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "독일 전차와 겨룬 현대로템 K2·한화에어로스페이스 K9…70년 만에 유럽·중동 뚫은 한국 방산",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2h2YWJueWZjeFVpTXZueF9XNThIS29LOHRpbW1hQnR4RHZXMGRvTzRTTllDSmY0M1BlaEhIRE0zRVVNWS1ka29meVp2MzVWOVQ0THVxMWJGMEhyVGZpeFMyRHNydno0bl90aFZUdjFmSXhORUwxMUJNZkpUYXYySHJB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "20:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "‘AI 커닝’ 세무사 수석, 경찰에 부정행위 수법 시연",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTdhU0NJZG5ZR19tUF9JZ25kSmFxUUxhYUZJOFpsVlFVRGQ3dXp4REVMby1HcGt1dHkwQTR6UnBFeUZvNFpCd0ZYa0NveE9HSW15MXFQb0EzRFU0ckttRE5pdlJRalUzQmp3WUJNT25UT3RXQW5nWE92T0s3UzA3WmlpV0REUDQ0NjdBc0pvSk0?oc=5",
+      "source": "조선일보",
+      "pub_time": "20:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "영 BP, 북해 석유·가스 사업 4.7조원에 매각…영국 기업에",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FSFZoSW5Yb0V2ZGNvdnpGVm5qcHhKZjM3NHJKRUVITl9TVDQzTXFOWVY5SUtPdV9ZSXljTmhjcnBvdmdqTW5Edlp6cllxdWJTX3VUQXlaU3k3YlV2ZGxrM9IBeEFVX3lxTE5vYWJlR3R6X19sZTd1YzFQQ0lwcGo1SUJ2UEpQVC03djZlX1puNm5uYnBjSUxzX0M3SlktSGkxMl94ZE0tOGladVdTcm5HdXc4ZVdYby1iQmNjZk5vWUdKRE5FdGFFRkd1N0dOWUtJLXUyWGJwaXJnUg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "20:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "GS건설, 아파트 단지 내 로봇 택배 서비스 실증",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZWZLcjk4Q1JMSG5Oelp1WGM3TzdtWUVlVlpNSFVaMnc5TG5qQXFrSmNlRWw0WDVDTFluOGY2VEFkWXFESmdxUi1pNzNETHJ1aUd5ejFrc2p1QQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[여행업계 이모저모] 관광공사, 카자흐 에너지업계와 의료관광 협력 外",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94S3BfQWN2ZTRnNThsRmR1amVGZUdFVEhHbXJGcXhWQnFkY2JyeW5LVi1rQVZfanJ2U1BZRmhvclQ5ZGtDOU1FXzNESzdQQ3Jnb0pKclZjMGVVYXQ1Q3FrZVN3WTVubGJSeHc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "20:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "2027 황금연휴 여행지 추천 5곳｜연차 붙여 길게 떠나는 국내 여행",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OeDhjZjFxYWVXcUxCUFk2d0ZLbjkyMjJFSi1DbXlmNGNCNHJhdG1BZEE1bV9uUUlsNm94WHd0ZFN6Tm91bnltQURUellJS3VTWGFCYjNn?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "pub_time": "20:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "[모빌리티 ON] 현대차·기아, 전기차 생태계 경쟁력 강화 박차 外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVVlQVRfX29FV0RiU0hSeUkzTWZWUnNxU2tpdE5yZkZVSGxHTGpZb2RVOXdXdW16NU96eXlFWnJLNUw1bWZNR2R4NDhkY2p1NVFHbTlxNXJ1cjdLVXhuZUs4RURiMG4zX2VwY2dZVWlORjZPRmhzMzI5WXBSX093ajdWdEMzQ04xWEZxNzc5OA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "스마일게이트 '비버롹스', 인디게임에 버추얼 공연·팝업 더한다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tSkhSTGVQZi10c0JfX3FoNnZQS3ZzcGFJVzViUmx5MjYzQVk3d1gtOURXMi01QjdBclo1cUN4dXoxX3c0MUxwOXJWMGNGSTJhWWxMYlhmdGF6cklZMWJhMzhYc1U?oc=5",
+      "source": "열린뉴스통신",
+      "pub_time": "20:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "중국 톈완 원전 7호기 상업 운전 준비 완료…화동 전력망 청정 기저부하 공급 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmTDdzNU5keW0yeXZSOWQzcjEwVG9jVEV3UjhBX3B3Q2xrUmpkSjdiUDlNaHZWQ2R0a2MycEtSTndESU81MjJpWjlPSGJaZXphckctVWZ6LURhbnpxTVJhMjBGRkI1ekZZ?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "20:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "마이크 맥글론 \"비트코인, 장기 약세장 신호…美 국채금리 5%가 위험자산 압박\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40aEF1bmdRNDFqTG9YS2pIWEhFdkVnaXZyMEIteU9hdGx1U1l1WjlMX3MwX0RKOHY0TlVwNVJoa09oOThlUTR1aG5zS1V0elBF?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "인천공항, ‘통합 대한항공’ 17일 출범 맞춰 2터미널 운영 개편",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SWhSQUh0Q2tYVzZDekVya0xEaUxWem5vcHh2eW0xY2dfR2E4NHNwVVFRczN1M0x2ajVHZ0JEOXgyc1lsdEdSbXlXZllBSkt1NTAzTWFENEFaUQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xcC1CdTJqMTZzTmJ5aFRjeUpTa2pXWS05d0VvdVJwVjhxZlM2OThDczNYS3d4d3VkT0ZEM2lhd0M5MFRNM3R5OWV1Y2wzN1hxb0c5ZV9qNHJKdm9ERUFCUWk1VnhpZ3NKdkFnSFd1aG04aHc?oc=5",
+      "source": "마켓인",
+      "pub_time": "20:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "경북교육청, 인공지능(AI)이 낳은 불신을 깨뜨린 경북의 수능 수석 2인",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rd3JtS1ROcjhKYWhkOVVkaHdpVS1UbzZYT1pLV3B5LUs4VUxOdlZIUGVkby1FVEo5dFFmaGtLbHVtTHVIbDlfWkhCN2p1d3ltazRLbXluc0p4NEFxYll3?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "20:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[포토뉴스]무신사 뷰티, 연말 결산행사…올리브영 겨냥 ‘환승’ 마케팅도",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2pXZy1sSXlLZlF2cnY0UENTbWNISG1zT2luOUlsUFA5MXBNSmhMM1piMGFuQVlQNVFPY0xERnZfUDV6akNUa1Q3MHEwUy1VQ0F3WUhPajVMX1UxMDlF?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:35",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "K-방산, 내년에도 두 자릿수 증익… 현대로템은 수주 공백 부담",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UMlI2WERLbnFNUGJCNDBvNkVVNjhzdFpfaURZdURxOElxUFd2WVh3MnBybGM4Zi02YlE5TUtZdGRlNTFzc2lmb3Q0NlJrM09rUFVpdDJidC1pbHQ3Mnp0NjVzVFpqZlVrZ1FieE1n?oc=5",
+      "source": "S저널",
+      "pub_time": "20:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "앤트로픽 CEO \"AI가 인류 멸종시킬 위험 10%보다 훨씬 낮아\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mN3JTbVl4TWxnQmNoLWRSOTA0SV80UVhKYmpsMTk2Vnc1bHBzNlgyam1NQmZZdUQydHpPTkRlSXN6Q1ltUW5JV1AzV2NGVml5aU9rd3NkMGllam8?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "연말 해외여행 앞둔 병역의무자 주의…내년 병역판정검사 신청은 1월 7일부터",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBScXMxQUQ2TWJvbzJzVjlCNjIwcHkyRUU5UjdOdDRZaGlMQ2J3VnowMjllQ09qSjVGaU5odXZlY3BLSUg5by13UEc2MFFfV1lwTXJiYjRiWEtuNkhReGFldUMxWllJcHUwanY3d01XTzU1QQ?oc=5",
+      "source": "굿모닝충청",
+      "pub_time": "20:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "유수홀딩스, 스틱인베스트먼트에 1258억 매각 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ0w3SEF4SnV1QTJGTWV1emItcl85dkZEell3SzhMdS11RzNtQVdGc2VDYlZua3R1aXNMSW9FWGlicnpVc2tjT3RZY1NudHV3MlBGWnUzZElwMnpUejlNeGxuVldfYTREczRJcFRleVhDOFFsRDFsTDdoTGhRb0NuMWlFM19kcmIxUkE4VFFFcw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "자료집 오류 지적에도 토론 강행…원전 공론화 ‘졸속’ 논란",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZTXowNmVkbVRoNXdRVTRuQ255dzZoNkNrY2R2S1U0QlFmS3prZnIycG9lOUNuM1ZLdkZvZUxzYmxYT0ZNRzB6SXZ4cUczVF9OanBJYWlIRjNKQQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"비트코인 4만8000달러 안착 실패…공포 완화됐지만 회복 신호는 아직\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNNndtbGNWb2RfVEVxaDdlVnBjQUdhMDBmekc2bnRRWFNIMGhNX3hmTmlaSHJrQ1NkclpHdlF4MnpsNkFNaTVGOTRmMGFKd3g5?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[단독] 착륙 앞두고 사진 촬영을?…제주항공 조종실 안전관리 도마",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSd3VzemRxeVFQUkdoUlRkX2FBRnd5Y2g0dnpfWE53Q0lNSmRRWXl5YzFjamoyazFCRi1qOEMzbjNSY0NnaUFCR1RRVm00RmJJcUVzRDgydU5Rb2prWF81Zkp3?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "20:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인천 제물포구, 공직자 인공지능 활용 역량 강화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4R19NeUpHYlVYT1B5TEg4SDJFUGtaSk5penNGVFEzNS1QYjROMW5qX21QcGh3UWFxbXV2MEpJdXJyOWdkOFNwODdvMFVFVXVtbVZJVmpuLTJFVElfUmxLb0FVbklTS0JreGw4?oc=5",
+      "source": "일간투데이",
+      "pub_time": "20:37",
+      "round_step": 2
     }
   ]
 }
