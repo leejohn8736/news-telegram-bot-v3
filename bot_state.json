@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "카카오",
@@ -241,6 +241,246 @@
       "source": "지디넷코리아",
       "pub_time": "17:25",
       "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "광주공항서 제주항공 여객기 안전점검으로 4시간 출발 지연",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sVkhZMGdObmo4bmNUeENpODRkOW1mUnl5aGMtZmRjZzh3Rm0yNS01NDl0MkRycnRxSTZZR3FmdzhxRGo3NVNVbXRrZm9nUk1uM1VUMDVBSjc1QktGUU1MQXBkZ1YwT28?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "17:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "올레길 등 제주 도보여행 홍보 크리에이터 팸투어 진행",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iNFlZeFJtYVR5RU9TSXNkZzhRTWYybF9aN19CZGhwOUp4WElxalV1WC1FbnVhYm9WSS1GVDk4QW1QcDVxc1ZKb2V6WHN1MnJ1NjNLZ0ZqZHc4alhub1JBZEU4V3pzNmZBX3ZJbg?oc=5",
+      "source": "삼다일보",
+      "pub_time": "17:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "양 제약지수 5% 전후 급등, 유가증권 제약지수 1만 7000선 복귀",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwQk1kb1NlaEJyLTZDUEYtNUdYOE1EUjFzOG5FQXFGRmswb0RrSG1Dc3kzYTY2dDFGTHZjLWFHM0dXY01xRWdKeVlLOTlBel9ULWNOZmlGdlQtVktYRzc5U19CT2l5Zzg?oc=5",
+      "source": "의약뉴스",
+      "pub_time": "17:35",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "의성군, 경북 에너지대상 2년 연속 최우수 … 상사업비 4000만 원 확보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EdkJkVzVnREowc2JpSnRXWm9mTnVhOGFWenJjWGtBN1pKMnVOX0JxTkVLMDZGY2huYmlieGFkb0MtMmRYSXI1Nk9oZTNwc1EwaTZGVUo5WWNhY0VOYmdFT3pnN19IblZJNXhr?oc=5",
+      "source": "프레시안",
+      "pub_time": "17:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 AI칩 중국 우회 수출 의혹 확산…앨리스 황의 메가스피드 퇴사 후 행적 드러나",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SMVRDUGJqQklLdi03Q1FBMS1KanctY2J4dUFyalU5ZFA0by1pWHNMQ1JFUmhLM1RseXlDLWZLM3ZaWmNpNVIxdjQtQTdlMGM?oc=5",
+      "source": "앱스토리",
+      "pub_time": "17:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "자율주행·배터리도 '집중근로' 발등에 불",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GWlJBZmF6UmRwMDRfNHV6dkVJc196Vm1aQS1jY0FNNmd1MU03Uk5JdDdZbmdUZW96Tk1qTGhzSGJRckI2QmtEZ2VhYnZ0QUNYZTJONg?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "스틱, 알짜 싸이버로지텍 IPO 대신 장기투자",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zQnQ1TzluZnl4a0ZUeXlFT1ZlM0VCcmUwNU5qVmp0TGt3LVN6QjJLd3QzMkR2dVV1aFFLek9BZHlwdzZ1aFM1R1AzTVdFeUhmZkE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "17:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시황] 비트코인 4만7000달러 일시 반납…김치 프리미엄 1.57%",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tYzEyTnp2cFRab2tqTXAxWTlIN0YxME9zSmRyNjlxanZ2VENfemJTU2JYemNEVUw5QUNFS0dwT1lDYXptdUlncnNUSnhPWDdl?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "17:58",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "라인게임즈, 카카오게임즈로부터 270억 규모 자금 수혈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6YnppMXZRVTh2b3RfN1gxVGZ3cnotMnpGQ3VZRUl5MER1QnJvcHhjQ0dOUWowNzFUSUhJRC1HNjl5d1JmSGlJOS1pbmdpcjdFOHJWWW9WOHQtQlllZHkzdzBiSFh5akZ1eHlpM21EaGVaNDA?oc=5",
+      "source": "비즈니스포스트",
+      "pub_time": "17:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 전기차 생태계 상생 지원 늘린다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlUFM2RnJVQVp1Z0JmeVo1UUVwZVBhbUI3RlNVMjZOLW9UT3owLXgtUHJjTUhkTUlRUDl4bE9BdHJaRTdCcW9EY0lRR1VrSUo0ZUdFNzdQWWt0UQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "홍익표 \"남북관계 주도적 역할 … 9·19 합의 복원 중요\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DdlBlek1XMERoUVdvQ0pQWndXcEwyVGhhSU02NE1WWXd0d203eUxVak8zUmZnU3RmS3lBbHNIZERyWjZXQ01DbEVLMl8zOXpBNzl6NWtR?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "iM증권, ‘국내 장외채권 및 단기사채 매매 서비스’ 도입",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GNnJZMlNzMGNUQWhQNUJHbFZxS3BRWGgzREI0cGo0VlJlR3ktUUNOZ3pWd0RaY1ZsX1BxbjBOSHpieUE0T29rZndXR0Jzc3lkQkN3LUxLb2FzVHZDWWpYc1JDajhaMU93aG1J?oc=5",
+      "source": "CNB뉴스",
+      "pub_time": "17:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "\"韓 중동 건설 신화 잘 알아…AI·로봇·방산으로 협력 이어가자\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HS1lRN0tfNE5POWlVX0taWXpWMEY0QjVDM1FIenNPZ1RxUGV3YzNEU0JBeWxSRkpjRGFDZnFSdWFUWDZQQy1sTGUyZXM0eHFPeXJ3Ukk0VzlQUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "[전자는 지금] LG전자, 로봇 상용화 피지컬 AI 기술 글로벌 안전 인증 획득 外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWpCNjlCQkpDV0VRczJRakdWVDhEbHNldzJFaS1rXzBzVXIxSEZkV3lFazFCSmQzcm0zdjdQUXJ1TWtaZ0ZXcW83NGRkNlo2WVBHc0lKU1k3akZ4X2hVWVoySWRuSjZmaWw5RGJ4blpoWXY4bHgxZDNkMlpORHpGUVFYZXdXUjhNLU5hdnlONA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "17:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "경북도, 경북형 산·학·연·병 혁신생태계 구축 통한 바이오의료 산업 거점으로 도약",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSEpjenVxWG9MRUdzQjBLOTVpbzZUbDdpX2Z4WmFVRW1fXzI5NmloZVZLbC1xWnBTVXMwVms1UHVvYjFIaEtYbUxNdGxWSGwzbFZCR0JQVGYyMEliR2VfTWdlUWdjUQ?oc=5",
+      "source": "데일리대구경북뉴스",
+      "pub_time": "17:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "팬스타엔터프라이즈 주식 5대 1 병합안 가결",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Cc012Tlpfajl4UFdpcmpXLWZ0YjJvMm1LajR6aG5OX3pqSEV3RXUwa1FHbGRFeXctdExzOHU2QjF5al9EenExaGl3Y3BoYXNRSENMTVcwajZadw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "17:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "구리농수산물공사, 동절기 재난안전 대비 유통인 합동회의 개최",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PUU5ZdDBvSHJ4TUVzV2tLMW54dkpaUm5laXFkeHpETGY1Z252T3J5UVRDaFRYVHZiSjEyS1ZkSTF5UVRpcFRkRC1UTW84QmEtRXkzVF9oc2pYTzlzdUJVdE9rSQ?oc=5",
+      "source": "중부시사신문",
+      "pub_time": "17:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "유인태 전 국회사무총장, '최고가격 협상 주축' 대한석유협회 회장으로",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyRUZUMFR1UTdYZU41Vmx2R1ZOM1dNamFaQW9pb0hTMVVBTFJPZzk5OFU0YmhELXZRSW9ESHVXZWE1WDYwV3RGbHM4QjcxNWJ3MXVobzRfR1FtQkg5T21tTTZvWEdxVEZSRDE3bXNhT1U?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "17:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "(사)한국배터리기술인협회, AI 데이터센터 시대, 실제 배터리 화재 대응 실습까지 제82회 배터리성능평가사 교육 성료",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HU2RuT0hLaXlDeHJ6clRIMXkyWVJpNnA5QW8xQ0RrUm9mUU5QNzhJVl82NG9mUmJKR3Y1dlpwRFRqR0FFb0ppVW5HM2F5ZnhpVEJRU29QeFVKWkF3RDJuWlJSakVXYjlSVTJjZg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "17:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "정점식 “李대통령 ‘한준호 재가’, 민심과의 전쟁선포”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzUHNoODA4OEVPMEE1cF83ZGk1QV92S1RYMjlnSGkxVl9peHZXZWxRVGRRVkRQbmYzR2c1LVppWFNFd0VleHlQSW9OdVZLOV9ReHhteWFVUUltdw?oc=5",
+      "source": "경북매일",
+      "pub_time": "17:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBObG5zU2xPZVB5YzBSR09VeEU5VU14M0lvMzc3MW1xcEhuMkNVN3IxM25TUWxkTXBZNUppRU40c3VSd1FKM1kwYnB5dnZqeW9STWJMbVZ3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "17:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "전남광주 북구, AI 시니어 헬스케어 제품 실증 센터 구축…2031년까지 314억 원 투입",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2SUFwcHNqX2twVkhsN2k3WHdwV0pMbmFyWG9ZNWFRMnM2cHJZQ3lVTXNqNTQzeEpsT1NRNm5oOUo0VDNNZ2VOYk1vYlg4bUt6Ql9kemgtZFVYQjFyUW9jMmdyYjNUWC1MNjNv?oc=5",
+      "source": "프레시안",
+      "pub_time": "17:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "세미에이아이, 노종원 전 SK하이닉스 사장 영입",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONnJQZ2stRkxpZTdsd05TdTk1QnM1V2g3OFVHQkNDTDNCVUo1Ykc4aG9HTEtlT2h1LW94VkpySlYxZ003VDFnUFJwWjI4Z0pOeTJUaFc5U1FaUExwczY5M0dGRVlDV3lzWUxvOXVTYkxNU25IM2hJbnc5TTdNWk9lRA?oc=5",
+      "source": "이데일리",
+      "pub_time": "17:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "복지부, ‘국가자살긴급대응실’·‘의료정상화추진팀’ 신설",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RUTFQZm91NlZsTGJEdEhvYld5bDltam9yd1VGcklHc05TVGE4NEJjbUVUQXVycXZZQTZXY2ltUk1SZzB6OHcyelJWVXE3STE5T3ZTbTdPZzdXX3ZDZnBsVDhsdVNqYllERGRTVHpn?oc=5",
+      "source": "간호사신문",
+      "pub_time": "17:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "정부, 부동산감독원 설치 속도...불법 투기 직접 수사·처벌 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wRG9haExJNVZ6NkFwdktxUkZjdGgtazZyYUN6MW5aWjBSYWJQN1ViQXZMUW9UVkk2bUJ0Q3hJLVFhdU5ONThWaDQ1S0U1T3VTUDF5aDM5VFlkR3ZYMjA5OGdQTHhJRmc?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "17:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "켐토피아, ERP 연계로 화학물질 규제관리 지원…닥터CMS 적용 확대 추진",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HQmhiUDhYcUY0cl9yRUJYUFNYRGx0X0dfS3MxdE5TTXJIRy1GWlFaeFdrQ05scmpfbkpmdVNFaE1CQkZiOWVzVE9YZFRNdllJZEdmcS1rRUNDNjBwRDRj?oc=5",
+      "source": "헬로티",
+      "pub_time": "17:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "[기자수첩] AI에 수조원 쏟는 대기업, 해킹에는 속수무책",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vaW9wWFR4cl9KVXJjQlplemZmMUpSMjBkLU1NTzJrTmNJaE5EWm1tX01sLS1Bb3czZVBzRTJpaEhZaXNLLUljS0lBMUt2ZmxiMEhyd3FaLWJPWm9TTW0zQUR0VElITVpHREE?oc=5",
+      "source": "공유경제신문",
+      "pub_time": "17:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[단독 인터뷰] “K-뷰티 다음은 ‘K-풋케어’… 독일 제치고 세계 발 건강 기준 세울 것”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xMEtlNE9Pc1NEZmdpemc4a2RyYTNYVzR0V08zS19GMGp3WXZpX08tMmpubUkzb1FyVHk0YVRLbVJXOFJ4cW93TjFlWEtBY1RMQ0xlY29ySDBXazNJVjRHbTB1LU5pVXdKblE?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "17:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "인천시교육청, 학교 안전망 강화…2030년까지 보안 전문인력 추가 배치",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jWWZFTFJaajZaZktlbVhCd0pzTlFOMVdLRjhkWHZ4UVN4WWh3WHVKMEIyempwZE00UEpIWFM1TldFOGREZXFnMS0ya2tPdmxHQTNFN0s5Wms3RTdRN1lxM0JMd3BHMkFLY2hYNWFBRQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "17:44",
+      "round_step": 2
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "한국경영연구원, 17일 'AI 시대의 금융 사이버보안 트라이앵글' 세미나 개최",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOEZRaDd5OWthMlhQX0l4Z1VHYVg2aVlHcVNLMVhJU0pGTmlSMEYyS21MQ1I0NHFOTEstQ3dXLThTMkE5NVdNSDZIQm1adw?oc=5",
+      "source": "전자신문",
+      "pub_time": "17:46",
+      "round_step": 2
     }
   ]
 }
