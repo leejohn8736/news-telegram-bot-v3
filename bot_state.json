@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -97,6 +97,94 @@
       "source": "문화일보",
       "pub_time": "04:57",
       "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 해시레이트, 133일 연속 전년 수준 하회…역대 최장",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13aHhESXlFQTA4cXVManM0NEVSN2s3NWF5RTQzOEpiMGVfNnVvV2x3eGEyZ184UG9TWDZia1lNODFkZ0JUR0I0LVZUNXpSaTdJ?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "핵연료 공급 병목 경고…원전 짓고도 가동 못하나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVzVuWTRWSU1Uc1doS203RmlGMDdaamxUemNFLW1mV1FraVd4QmJldjA3Mm5TcVZUTEpKaHFhNzlLMFJ5S3RHR3RTWC04WTZsd25sUF9TMWlMT25vMTFGX25GdjA?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "05:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mTVloVFF3Nld1RG5wX1V3YURSUXlhLWdDS0pyeDU4dFZTd1hpblhiSWVpak80MF9tMTJJN2tyMm1TNXdfdXo3emg3cENPWWVCbjE4NnJDSEpabDRaUE1FVW1HSjVNNThvcXc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "05:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "비지 CEO, 401(k) 토큰화 자산 편입의 관건은 신뢰",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wbEFsMGZQaFNmaThHcFpkMWpqeU9pa1hjX1ZZdmQ1NXJIeWtuZXZzZC1jT0Z4a3RGc3BmT2JabDN1aGE0djdiMEhnc3I5SHRrRjM3NThR0gFbQVVfeXFMTTE5VGREbUNCTGxwclBSaVZQUElnY0NvVWVfUUVGazU3T2JfazducFlHZi1Cc0dPV0hzckxGZm9uSGY4Z0dEaGtTVU84U2dTMEsyZHc4QjkxSGhsYw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "이스라엘의 정권 교체와 물대포를 맞은 전 국가안보장관…정치적 이중잣대에서 민주주의의 보편적 원칙과 공권력의 중립성으로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nSXlabldXMk1qWGlVamZkLVZoNlZoSy02SjZDMWtEUkpEUnllUnAwTXVLWXlCWG44MklSbU5WeGZKcDBJOHVTYURYMlBuenpSU004QmdSSzNnd1NWemNWX2NyZVlPeWJX?oc=5",
+      "source": "시사프리즘",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "운동 돕던 재활로봇…인지재활에 낙상 예방까지 넘본다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NbWpsVlhKYS10cEt2MXpIZjdzcHVjbXBSM3dKWWlpLVZYdUVWN2QydE5YTEdGd2FQY3J2b0JvUHdaektfdExvYW5sT1gzUFlfdFV4YUp6UW9pWFQtWUlpQWNvSWN2ZFJRMzhTdXJHQkhRQzg?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "제약사 임직원 주식보상 본격화…별도 재원 확보도 속도",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01SzhpUGxVaG05TFhENzJyQzJVWGtDd3BVSjlKN1J6QlhmUE5pQXg2NHVEOWh2d00zSDVYTzk3SGtuOTVQMEF6THBoUVNvbl93aEhmdFc2R2M4WGNUc2tya3dCV1BiRUZpQXA0czFrRy1kRkE?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "G20서 쏟아진 푸틴 전쟁 성토…정상들 주된 관심사는",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Hc2RGcWFVWXctTXlOQkdSMkwwbmJRVm9TVDVhSFhhOVFyRUdKUkxaVXVlMTRHdnM1aS1yTWx2VVdVS2RRSUpKUnowVTFqTGM2YWRGVW8wWENnZk1WQkFGLVZhWnpTejU0UERPRmIwT1Jkdw?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5M1hITGpyS1lDeW9SeFMtSkpDdzNtSlpJdjdzUG9HNV9QSnlJcGJmMGlXb1p6ODViVXdqUC03OVZuYmdDRFNuTVIyVUpwUWNoX25QZUpDVXE?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "李대통령, 오늘 트럼프 주최 만찬 참석…시진핑 등 다자외교 공들이기",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zY1VrYVZ2WnBNV1ZybHRJWUVwajNrRUhpcEp0SlFWWjBuVXA3cTFYSExoQkMtcnoxRk5hSkZFVk82YU9qMl93YmJlaXRPaGNfUmxaaG1DSUhTTm8?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "“AI 고수일수록 과대망상 걸려…뇌 PT 선생님 큰돈 벌 것”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02TzlDdF8tT1Q3N1l4VTZQNUZlaWFCb2RmYWpHa0JaWkhxRHgySWcwcnB0V3hJRkFBbmJ1V2Q3aFpPQlZhN2doMjVxRnNuMlJyU1lZTW5R?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:05",
+      "round_step": 2
     }
   ]
 }
