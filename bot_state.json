@@ -1,5 +1,246 @@
 {
   "date": "2026-12-14",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "카카오",
+      "title": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93UDhGeTBxR200T2xXUDRoWlVfQ2Q3aURRZVBZREJFVWFRbzZZdU1xX1NKUkdtcGVXNmlTREdvcHhZTEFGOWkwcEs1c1RYNl82eExPSDVOLVl6dTVPVW1xSWtWZnM3X1U?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "17:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "차세대 양자내성암호 취약점 발견…\"보안기술이 해킹 도와\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10NWQ5Zml1U29hY25MQ0dNQUJuYnRmTjZJOXhMNHRrd0VMdDJOV21JcnNLUHpKMUpoajlXdmJwWGJOQ3VuSG5kb3pEYU9GSmlQeVAyeQ?oc=5",
+      "source": "DongA Science",
+      "pub_time": "17:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "[핀테크 NOW] 네이버페이·카카오페이·더존비즈온",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42eUFzRmlacElIdGk1ZE5GaVo5UHFIYlpzTmFicHlDdTBjWWdBWjh3d1FTUWJIdFpqRktxUzc3SUQ2cmkxR0FJYXNOMEFDdVR6c3FDU2VpNHhPYVl5bmR4ZThRempqR3c0WElZckhTTVk?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "17:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "우리은행, 대출수수료 면제·금리인하…변동금리 차주는 되레 부담",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zWjVQVlM3V09JcnZ1clZCMjBYS200a3NZSWY1cm1xbGZzdThQN0RVVXZIQmdyRHZFbnR6TDd5ai1jaWZDcXA4Y2NueWU0N1RvbFBXanJNLXhFUkZBVlNvaUVMSm5uU1YwcmFuSQ?oc=5",
+      "source": "재외동포신문",
+      "pub_time": "17:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "\"버거 전쟁이다\"⋯ 젬스톤이앤엠, 푸드 서바이벌 예능 제작",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05clpHS3JNZGFEdmNwQVltQmppbWZBMnU2RXl0WmtyZy11Y25GaU5LNzF0N2JsSk1YRmpTZEIzYmpBV3FIWlJXZzJCYlI1b2s?oc=5",
+      "source": "조이뉴스24",
+      "pub_time": "17:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "콘진원, ‘2026 코리아 인디게임 쇼케이스’서 최종 20개 팀 성과 공개",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wb09LSzFiSjNGVURFcEdXLWFMMHl3TDRmMmJoZk1XTDlGMDI3WER6cEI4NmNlRHl6c1BXeUNCdURnMTlIRjFMcy0xSkotV29OQjF3TW9kUVFnby05VlpXUHNCd0lWQ3NDNTRKRXh1Zw?oc=5",
+      "source": "아이러브PC방",
+      "pub_time": "17:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남광주특별시, '반도체 정주여건 신속행정협의체' 가동",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCU0xOQ09zVXpPZXhnc0dWSVIyME96SldmcFpPMkpfOVZRZDBXZFRhOUZIOUoxelJCWjFHMENwUWJEcllFS29PaC1PNGQzUVlXaVVwR25Pd1A2YUJvb1BzSQ?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "17:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "미래에셋자산운용 ‘TIGER 글로벌AI사이버보안 ETF’, 6개월 수익률 ‘1등’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VajJnR1hTbG9YYkVkYXZ3XzAtN1kyRjQxNFVrVXc2QnNHV01sNXZtU1REYUdxTjN2THJJOXFNLWVXb0RxZXBMR3lNcndVWFJDY3dITEpMVHNXbldkeGg0LVNVOU9vZklWRjM4?oc=5",
+      "source": "CNB뉴스",
+      "pub_time": "17:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "동원F&B, 인플루언서 김무비와 이너뷰티 시장 공략…신제품 출시",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mdDlYbEY3S0Q5dEgzTDNtYjJmeFluYXRVWjVHbUYybDVKVnY0YnJ0ZDE2OWtKQVg1cExjM1JUUGlXaWhHRHFHWTJDeTB5cTg3eTJFNzdzTGEwZnNQU0E4aEQtR21KMlA0OHBUWjlRUHR5UQ?oc=5",
+      "source": "인더스트리뉴스",
+      "pub_time": "17:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "대신증권, 자사주 552억 규모 소각…기업가치제고 계획 이행",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wd0hMaW0ybVhCbDVMMHRaWFNmR3d5RXpXSjAtemtodVBpQ0N0SWZ3UVZZVF82OENJZzFZa1pQNXdSRmNVMUhRd3JTamFQVW5MWHRYVy05OE1WYTlUWmVmWEdUWWEtTGp40gFuQVVfeXFMTzZlVG9mWVM5LW1pWTBqYkZtOEEzMmtidWdPa1Ewa005WEUwWXRYM0g3TllNUm5ERE11TDBhNkJhUnlNLXFoNmNhWkFHWG1ORkVQMGVOTlpWdXRGVWVFbVBZVnlhMjVxa0FKLS1tenc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "17:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "직류배전부터 재생에너지까지 전기설비 안전기준 고도화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlQnV2UDFXUXNnc0h4Mmt4cy1jVnhSQUlOV1BRQURLY1Bsd08zLTlrV0ZGT01zbHVmNzVNdHhPZ1l5SVFreXVNcHJXZ2RuUHVITXdyQkpJX3VUWFl2bmhYSzJOUUQ?oc=5",
+      "source": "일렉트릭파워",
+      "pub_time": "17:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "[법률돋보기]㉙ 사기 피해금 돌려받으려다 형사처벌…‘환불 브로커’ 주의보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KemN1YlVKejUzZmY0NEw5V3VQc1BjQ1VpdEtFcFZJS0JyX2xSZTYxVjdfUGRGRkRmSm9oX0ZrODdja3dVcXljS0RXbw?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "17:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "한감정평가사협회, 손태락 전 한국부동산원 원장 명예회원 위촉",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UODJjWHhQa0RQanRCVk9EU29UZjNxaDQwQWJQdmNqbHlUZUdhNnhwaHBsWm9TWXpfVXMwRFNDT0p4Ti1NdmZGQ0xENjhnYmcyMGoyQ0RMWkNyQQ?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "17:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "서울전자통신, 제3자배정 유상증자 28억 원 납입 완료…신주 2,025,137주 발행",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JM2JpTHIzbldpVDlrY1I1aWltYUxJcndrR3RQRGQ4RHdNOEVSMHhRRHR1bWk3Q2dRcmhqUGJlQzVkdUZLemFPTEhDd3lDNGRxbzVLXzBGcTQ1VFNEaFpqamFHMjJqWEJ0X3Y0VQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "17:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "유가, 4개월 최저치서 '반등'…후티 위협에 공급 우려",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1lXM3ZoRklNUURSb2xwTnhsV1Q4UE5Nd1k0ZU9wUmVVbDVfTllaUzhtT1FwTHZGSFl3Qy1pa09PWDNUR1BZVzVQRHRCNi1vVXM2bFlGY3I3Rkhidi1Lb2ZRRUJDT3Q4czgwSWxlZ2pzMW16aTk1Sm16VXp3SXJvNA?oc=5",
+      "source": "이데일리",
+      "pub_time": "17:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrYVdUU3J2bVo2ZW9XdEJaRy1pMWlzRG5aRGsxUU9JWFJId1NaV0lyUFVLOUZtWFVvckx5Z1djUXhsd3ZDaFZUY1Y4X1RBdDUzVVYwRVBJRFktTU83MGdDZFRpa3JaV19EcXc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "17:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "[동정] 정오의 정원·리시아, 화장품 공동개발 협약",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlQmlzVThoWkxRem9NdkpaZzFWRWlxS2YzMnNoTzdnT0xIRFR0Z1JGR3djVVFPZVhZNXZ0ZVRyd3pPVXJxdDdFN0dnN1Y0ckk5a05jZlUwd1Z3dldwOVNJNV9rbkdpV19PQkxF?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "17:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "리포데이, ‘2026 대한민국 존경받는 의료대상’ 프리미엄 헬스케어 부문 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OMjd0RjU5dV9XS19xNmZjS0trV1AzbDlERzBPdFl1OXNnRGgyWDF0aTk1MDlPYVVIUkZSVmFHR2tJYm81YTlKSlhMNWltYTdtcFNBa1JyQjZwclNxc2cxYmNnNmw1NXVQRnJoaU00cExMdzV6QmfSAWZBVV95cUxNSG1nTzZkQXNxVVIxektzUGx3NUtEY2VvTnJqY0RzX3FFa3A1REl3d0ZSdTdKUkdMMlA1THNCdHh0Qjl4RjMwa2RiMHZWX1ppdWJ6RnY0SjNvdDRrbE5EaF9SNFJiMHc?oc=5",
+      "source": "동아일보",
+      "pub_time": "17:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "금호석유화학, 장애인 자립 지원에 19억6000만원…임직원 나눔도 지속",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUWpmaUFrelRPV2FxQlFQa0FhSUx3aXhremlTVFdpUjdlSkVURVZHOGdZcGwzam5lak9JRkdXN2xVRVhDYjJ3bENSYlVYeWg2bE54cGlMZUduOGgzWC1vc1YyTURRb0d4c2ZVTUFR?oc=5",
+      "source": "이투데이",
+      "pub_time": "17:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "수혜",
+      "title": "'65세 정년' 수혜 대상은 12%?…경영계 '재고용' 제안",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11UkF2bkVvempRcDVRWVYzS01KWG9LMVN2elo5a1pYaWc5QlV1a1VFLTE1ODdUZERHcVpmZWRueXNBWVJ3cmZuZXY2bnZzM1BXckI0bHphOHJkc290N3kwZ3VsZnk1Uy1nLVE?oc=5",
+      "source": "월요신문",
+      "pub_time": "17:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "엘앤씨바이오 ‘리투오’, 출시 2년 만에 사용 데이터 100만건…해외 진출 '박차'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBodnBrcWx0d2NLaURJcV9ZRjJvNXJzM1ZoSV9DOGJpRzRwbDI0dVBDQlFJQ2NGLWY3dUlpZ0gzQlhiQ2hFdm1fbGI0TVllZDB4OTVqQzZyWF9kQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "IPO",
+      "title": "삼성증권, AI 기업 제논 IPO 주관…공모주 청약 진행",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zVFp3NERCNTVLRzdZSkt6eE5jQ2dTUVk5YlZ3RG9KOE1NUlozdjlrNDNBeTdWTGJZOFJMR09PdXdVV09RS1RqTTBTaEpQNUQyVUR5c0FKcTRFM1lpNlFEUy1zYXRWNDZRN3U3eGV3?oc=5",
+      "source": "이지경제",
+      "pub_time": "17:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "뷰웍스, HBM·AI 반도체 검사 수요 확대…산업용 카메라 매출 90%↑",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIMndTTm84dnV5TWI0RUJveXVkYmpBd2VteXdwVkZTQ1lIbHRFUEd4b1hDRFU5VDMyQkhtS3RwYkJzU1hLWkpPTTZiZVIwSDUwc2J4cGdn?oc=5",
+      "source": "뉴스1",
+      "pub_time": "17:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 전기차 세제 지원을 경쟁력 강화로...\"소비자·협력사 동반성장 추진\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkX21IMVpxUXRvbk42WTBXSWxhMHc2R2t5dmFYWXNVdGYzTW1obDZnbHFON0pGUlNvSThyWmUtLVJLNS1qVXBnX1Y0NWhjZEZjYjFjZmhHQUVRRTZVTnpHVHRneFQ1dXM?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "17:29",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "잠수함 기술 유출 방산업체 대표, 실물 장비 밀반출 혐의로도 입건",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsMTljVU8zRmJiVjN2MGJTXzRsb01ycm93OGxndTktU2k0YXRnSWMybVdEQnZyMVo4c0ZGUVBGUlBaS2dkQk94Q1FYbXdmUHpPaXZGNjNRaVBTcGRhaFdJOW13?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "17:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행소식] 광화문에서 유럽까지…성탄 분위기 물씬 나는 겨울 명소",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTGUwV2VUYkh2V3B6blhTZUs1d00wWWRuZFU4ZEJuOGF6Q2J3RWxUWnZhTURfXzdZdVdhMzQwZWtqZnlfNEUySUMwMGpNMXFEZkE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "17:18",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "“급변하는 세계, 분열하는 정치 넘어 지속가능 외교전략 마련해야”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KRk1rSFhuMGM3ajROSFJwVUJhZmtwUHRtWTlUdGpXT3EtV2YwNnN4b1RVSjBGN2VtY200ZjNscnVjM0Mzd3FySEFoZ2h5Q1czeEZDdFBTcVJXNUozS3pkY0doZkM2OUFYQ2tXX0ItLTJ2emxm?oc=5",
+      "source": "한겨레",
+      "pub_time": "17:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "무릎 골관절염 냉각 고주파 열응고술, 신의료기술 인정",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OZnFoVkFNQ24zV3g2VDBNRHVjZndLOEZIUU1Oc0xmRG1TN1N0bzF0OEdacGlpcDY0ZThTcVF4UTB3Ymo4a1VYSXZrOTVFN0tpdkhFd0pQeWo5R3pUZllYYllFc05TRzZNQVFGcnVjZw?oc=5",
+      "source": "뉴스더보이스헬스케어",
+      "pub_time": "17:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "[기획특집] 구리의 미래를 바꿀 토평2지구…주택도시인가, 자족도시인가",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GZVRvMS1XNVdBZ1BkUDU5bFN1RFJwai1jZmwyLWFWblZzOG52eXo0QUd3dDNSVndoeEVEdDIybldNT3VjVXd3OUhvS0E0V01DekNoUDR2aFItcGdwbkJHa3pLTzJqdw?oc=5",
+      "source": "경기헤드라인",
+      "pub_time": "17:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "정부 \"모두의 AI, 챗봇·공공서비스 유료화 없다\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4YlFxMnYySXZTMzdDTGZFU2llRW9wVnpIejFnSHg4V0JGTnlUZGxIcTJQMlhJTGZhZEQ3eWJqU1JHeF9YUWxKTmZycWVkLTFteDFHb1JR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "17:25",
+      "round_step": 1
+    }
+  ]
 }
