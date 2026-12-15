@@ -1,5 +1,166 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "의료",
+      "title": "원주시, 건보공단·심평원과 손잡고 '의료 피지컬AI 거점' 조성",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQQnJ1WmdnSWJHb2dSX3huX3hkeE0yRGxqWlFBM2lDR0J5QkpmM2lqS2pNU2hURm1wUVVUSGNESjNDVnk3Wl9VeTJQWXEzWkVrWWpNWHFpaC1scTJuaFpZQUtITVRFWU9Q?oc=5",
+      "source": "강원신문",
+      "pub_time": "22:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[OECD] “AI 시대, 대학 시험·평가방식 바꿔야”…학생 실력 어떻게 가려낼까",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaWUYydGhNQmRmUG1ralgzd2o4MklQRmlneXRBZE5SaWdSY1lNVGMxeGlRbzZWelVCUVlVTW91SVNUa3Z6MzJDbG50M0dJU1FVSmpWUzVBbi1fR1JsemJjMXo2M09CSU0?oc=5",
+      "source": "교육플러스",
+      "pub_time": "22:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[심층분석] LG이노텍, 반도체 기판에 3조원 승부수…AI 서버용 FC-BGA 시장 선점 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVUtKTG0tc3ZPcHRlNFkxOGJpbHJqUV83M2oyZG9VeWFBNDlXLWhFbENuVXZ4ZmRfWER0c0hCNGJJaHh5dU5rbXNvVDBEbTZoT1pYMHJldlJZMldXMWZnSGNRaDNaWmpST0E?oc=5",
+      "source": "뉴스밸류",
+      "pub_time": "22:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcEl3SzBEb2VpdmRsRi1UTWJWNXVPMmpodFVqa2tZVzl3dzVvTlNYSG5KMjRxSTlzVTZKY0s1dWstbldkUkxGQ3ExVFlsR3pOUm1nakpsLU9wTUZiQVN0b3JNeXFQR2t4NFNwZA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "22:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "제주대, 바이오매스 활용 고부가가치 소재화 연구 발표",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DRmpIdE5IR2E4eWJERmJ0UHJWUmJEUWtXY0pFeW5GWmtxczZkNF9UeFhmUF9Tb0JRektCU21PYW5RcU45SmZKQkg0QkVnTWdmV01YZzFLOVJNVkJHT3g2cVVteVFFUmFRTU52cU9R?oc=5",
+      "source": "지금제주",
+      "pub_time": "22:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "한국 기업, 체코 신규 투자서 독일 3배 넘어…현대차·한수원 동시 부상",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVkYzbGF5ZDlMVDR5VUUwQ1JMZndxdzNuWWsweG9EcjZsc2V0b2h4bXRlZlZ3NmZuZHA4c3lPeWdiVjFfdVZ3NC1NVnhrQ1hZbEZGYk1DZWtibEFxS1VMbGFLVFNadS1Sb0Vpa3FjOEFIWHNtR2djbmkwX1NhcEo5c2JR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "22:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "[죽기 전에 꼭] 가봐야 할 대한민국 전통시장 미식여행 5선",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45aDM0c3ZORnZFamNTaVRoUVo2aEVJOHRjd0d1MzVzTHdjemo2cHpSc2NuVE51U05KNG9GV0w3WTJNTTZOcHA2R2ZrWW5zaUZVOEt6QndIRzhUeXp0VkpDbm1BVDR3S0JHUkVjNE9law?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "22:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "양자컴퓨터 위협에 비트코인(BTC) 60만개 대이동…업비트·바이낸스 보안 비상, 솔라나(SOL) 기술 대응",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50RzN6bU9pV0Zwa0JycUJneXVUTUJwY0h0LU51blFpdE9iUXhVQW9BdXdFVVA1UDVIU0p0ZW43b1FrNzNSTG1VUnZPV2d0SWZ4ZGppSUM3NUE2WU42OTRnY1pYNGRhWW8?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우려",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QcWdKaUVvNTlwX0lfMkxmTElvamU4OVhyOGdKSW9tZ1l2NU1uZWUtQmhtek5jRFlQMEJlZjBISHplREhCcXRJTDkwVWdZTUtEY1dxTnhFeXI5YmVZY3FUV1FQVDZhRDA?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성운용 'KODEX 주주환원고배당주', 삼성전자 7.40% 새로 담아",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91ajRWZ1E3VjkwY2FoN0twNE92T3M0Y19FVkZkeHdIampLbFB6ekViV0lDMVB5R2JxOGMxdlFfR2hDWlpjanZ3TzI3UlFNd0VSMTh4a2wzMGptblNTVnpWXzFvUVMwZWR0Rmc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "22:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "G20 방미 예감이 좋다..왜?..세계 외교 현장 셀럽 부부 등장",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qT3k5c0RVM193a21XazZCMXVfdmtKOGFwN2VjcXh4d0pJbVpCZmFwS2xqT1pEOElSNEhnM2NLa3VGUGJCOW5yLWpIdUxlV21QVkFzSDhQb0tKbkl3SEhZbC04UnBpUi1uWFFGTQ?oc=5",
+      "source": "고발뉴스닷컴",
+      "pub_time": "22:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 25년 이어온 나눔의 결실… 대통령 표창 수상",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsc1RhckNiVTZXN3lEa2JxaDJVazdNbWloWHdHOWh6ZUhINWdYUGhfaVVQbmZramVBVUE4SlMzYXhfajVuRE94SHJPYjh4RldXV2JldlZtdUVBR1pNaEdMNVZ2TEFwc0gySkhrc0VmVlc?oc=5",
+      "source": "비즈트리뷴",
+      "pub_time": "22:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 주가 변동성, 금융위기·팬데믹 이후 최고…고점 대비 시총 2조 8000억 달러 증발｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZWtOb0JOUDAtN0JUUFhqMlgyUjN1SDN6NW5mMUlnNU82Zkp1Z29FTXNjaVRrUEcyOWpUR05sSnB0MEI3WEVzQnVxUVBwU1hhQk9tNzVjNkVJRjA?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "EU, 테슬라 자율주행 승인안 통과…27개 회원국 전역 확대",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05TXRoeEkxWllCZTA0QTBObnQ4djdtVzM4N05GUnNBbnhrVWp3bXFLVDRpNTh1OUtKTEZYS0thay1RZldqYVBJU3BKaElpUGI4Tjl5djdxOGtjdXRCWFlpcF9B?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "22:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QSjRYcllCLWNMMng4aWJkT1phNzMyV19NNFNsMVdwelMtcF9rZktVekVOc1p3ZUUxX1MzdWJjOTNfRnRiR2xQMFFIckdQYldhTXdTc0Z6R1VCREJZdzN3SFU2Zy00aEdlTGUydTdVVlh0dw?oc=5",
+      "source": "KB Think",
+      "pub_time": "22:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "[봇규가 간다] 로봇, 씨앗을 찾아라 ⑤-② | 로봇 한 대에 담기에는 많은 이야기, 미래 로봇공학자들의 포트폴리오",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16X0dncGx1bUFMbWlENVk3TFdrejJBaTRQdE84RlBGWEthR2lFdkF4TlRfMnVlOGoxWXVxRElCNzVUYUc2XzJHcEc1djA2ZlJhVGtTUEpmY0gyMDVnVnh3?oc=5",
+      "source": "헬로티",
+      "pub_time": "22:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "[설왕설래] 한은 13년 만의 금 매입",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YZFFxZDJiNHFBR1pjM0NGaVl6RkdqSXJBOUVIQllZRVRTd1BILW1nd01mWFFvbkZNVDVZVWJrVWpFdVA2T3ZYaHctSnN6YjJMcEJNcFAwQ1E?oc=5",
+      "source": "세계일보",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "로그프레소 “오픈 XDR에 AI 관제 결합…2027년 ‘자율 방어’ 추진”",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSR3ZUWW1BMXByQ2pCZV9HdUZnck9iSU96VG5RMHVkZzNiN1NRX0NiNWZBNzVKSzczWml1MmNJS3ZldTRxSDhFZVg3WW5fX00?oc=5",
+      "source": "바이라인네트워크",
+      "pub_time": "22:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "[포토] 해킹 실시간 모니터링 하는 보안 업계",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZVlCTXRPdEVhak9ER0lxQ3pXTnA5MHQxNkdGdUlXRFpzZUh5bVFxNjJVOGhaV0QtZkhlZDEyRVJRb3diN0tWbjVOc1ZSdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "22:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "오토노머스에이투지, AI 자율주행 모델 공개⋯ 라이다·고정밀지도 의존도 낮춘다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1obEM2TmxIeEhRVUc5bExYSHhVM2cxc0dYaUZoa1RiNHJrc1hPZ3VpOWdwd0tRU2xGV0NSckRJazJUdVQtTGhBVGNlM3N0ZTNKRmtRb3pLaXdtU0hGQ0wxbXJhMjhUNnNSWUZGSWhVUQ?oc=5",
+      "source": "엠투데이",
+      "pub_time": "22:40",
+      "round_step": 1
+    }
+  ]
 }
