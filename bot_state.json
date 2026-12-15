@@ -1,5 +1,246 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "주식",
+      "title": "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZkRLUkx0eEdwYXk5dHN6ZmhtV05lSnJlMnQ5RWZIcVljdDlWWUZhYnI1ampSbUdhZzY4eG9OdWRvR1A3OXhBQm5tS3RMemFYLUxjSWJ0QzBXc3BTR2s2X0xuM1hzOHM0NXd3R9IBckFVX3lxTE93bjFkX3RING83b2RwcWYxR3lWS2thVURXTkhheFVWWHhlRVd6aVVWZU5yaTNmQzNaSzlBU25UdmczQVBuREV5SksyNXNfN2lHa1BpOU8wTFpLZjNUWEFjUVZ6Q2dBQ1FjemtpRlpfWUVOUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "저가항공 만족도 꼴찌는 이스타…불쾌감은 티웨이(현 트리니티)가 가장 커",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85TXRIMUxDS19Nd3VyNm8yNTFBZXFPQTVhcko4TC1va2s3OXpjRnItc3U3T2NCSVdDS1V0ZjVSTWJxUElzXzNwVkNpa1BTNHg0MHZhcDNKTDNudTk4bVJOcGpzOWpUaGVxc2c?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "10:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "현대건설, 디에이치 입주민에 부동산·세무·투자 서비스 제공",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04MHhEUFpTM2ZqUFBEYnREZHlRLXlCUnp3Ny02emd1NEJ1M3kycVNqQk9XdEo2dXdJUE5ZOVluWnI3YUpEVDRaZVgwdlY5TWNOYUxDcmpQd3NYUQ?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "안양시, 지방정부 최초 ‘와콘 2026’ 사이버보안 우수기업상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVVN5M1ZpUTJYVHRMcElOQ2hxckdKWWpmb0lHWXNYaHRuVHBuRUlQaTlUT3V0SURLRUFOSVZ0TjBSVkNka29IenEwUGhncHFYN3lXdjZocHBlZw?oc=5",
+      "source": "데일리엔뉴스",
+      "pub_time": "10:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "여자친구 소원, 화장품 사업 망했다고? \"재고 문제, 말 실수했다\"",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0x5bmdCRVhjVVdwc2w2MnpMSm5DckN4VVBydmV4bVZnNmxWSVMzZE5qVGUxSHV4T3FadTNzdzU4aWVzanFELTR6eEs3RExWVEQycXpTNXVKcC13NHBQanJJSkdKMVhNS1RjRDctdXhSMndaaWdnUjFYSTE1dHZsZDRvb2x6S0RVaU9nRC1Bdm9NNWYw?oc=5",
+      "source": "조선일보",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "서산소방서, 대산석유화학단지 화재 예방·현장 대응 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYSmxUT3hFazU1WG5PS1ZHUVd2bUl4cWQxVExDU3lsclQ4MDBsN3N1cnItVFhaOUU0dnRod2h4Q2JFUWRWTVQ5bVJ6bWJTdHR3cGZ2RXVhQm5SbmlNSVVYSHlsZHY?oc=5",
+      "source": "매일일보",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "놀이의발견, 여행 유튜버 '세계는요지경'과 지역축제 여행 콘텐츠 공개",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wTFFUS0drZDNudnJBMmZXS1V0aXJHR0dPRU5MUF9qNkhJblUwVnhTZEliNVFGeWd3R3JMY25BMDJHQ05fTjlGMG5Sd0ZWSnhHWHlsbHZhVEphV1Ux?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 협력사 인재난 해소 나선다…채용부터 정착까지 지원",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ma29TYUFSY19tREY5WTRhSDlIbkdHckhIendZczNZSGhUeHpLRGhxWkdrUXpzMklhUmJJNTlMY0lIZHF5NV9hVEI0dVBhY0szTGNvVkVxQW5MX0FPU0xsWW16MHpRUQ?oc=5",
+      "source": "PRESS9",
+      "pub_time": "10:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "KODEX 주주환원고배당주, 삼성전자 편입",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tWlp2bXhjeTF3TGEzeDlOcmxlZThmWjQ2M2FCV1Z5c1hLZzZXOU9SQ0ZCRzVZV2l3U3lHbF9yTzlKTU9naE11alNxOVVzY194T2l4RC1sSDQ2cG9WZGpCbGh3d1l6OUVWWllhODU3VkY?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "10:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "신한운용, 'SOL 미국AI광통신TOP2플러스' 신규 상장",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JMkFrYnB0dlFIVklmRzY3YWkwRWZuR2J0X250UDROREFHOExvY2FIbkRVWjVRSEp5bVBpNU42TF9GOTlvMUZJRTh6blJ5bmtpazB1akpjb1c3Rm55QlFj?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "한화오션, 해상 원전 시장 공략에 한전기술과 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JNm9vemZkV09ZY2NEd25KSS1qQ0lfcmRXcjVJa0tuR3pjc0w0dWFIWlJkNXZCMnkxWEZNWHdOV1FQenItNDVNWEdHbEpZcXhtNGFpUkNHUkF5Z0xxQVRB?oc=5",
+      "source": "스마트투데이",
+      "pub_time": "10:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아, 시총 3조 달러 붕괴…두 달새 3800조원 증발",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xd1gxNXh6akVKY25YME0yN1dNWlRTdjlWSllfcXB5endrTTVBS0ZiU3ZzQTQ2cnJwMEF6ZmJYWmliVlRtWHlkUGpqV0NKYXdCWnRSUEd2U2kxbXptYWNpVdIBeEFVX3lxTFBjeTFzSXRXanhZRlRVb1BRRmJaZURMa2FEVlMxNTN5TFpQejBWNHRiR2xsWGMwaXhYbk9WZ1JxOWlCZGZMR2l3a3k5Y2ZxSXpMUDdNaHZXenJsbGZzVkt0SF9LR25oQUdWbmRLR0xpSHBKeXhyUU1DUQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "10:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "[AI 브랜드 노출 리포트] 생성형 AI가 가장 많이 추천한 물티슈는? - 마케팅 - 정보공유",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OTzNhT1N3QjQwbjlNTGRGVEs3YkxaOWpLV2RBMVRuclhVTXJoR2hxekxwTUVLeXZ2ZmVlQXBpTEJJclBITl9aUmFxRGlXMlk?oc=5",
+      "source": "아이보스",
+      "pub_time": "10:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "로옴, 휴대용 오디오 반도체 개발…칩 면적 66% 줄여",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RQVRoaTV4VmxEb2dYUDhfcW1fa1lBVE83QTh6cUFGYXE2SGNMTm1Dcm5TNGZueE94UnNxUktxY2Q0a0R1anRNWXVuNjJROUZlNGtTQ01NWmlsYVRBTzczTkpQZ0w3dw?oc=5",
+      "source": "디일렉",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "[영상] AI·로봇 기술 접목…미래형 약국 모델 모색",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xODhHUkdoZ3RaTnRWVGJ2UExJQS1aQWNHNjFFYm5MQjJBODFDX2lRTnVxWjduTTd2cFRRXzJwUzJqQkV2SUhjaVRZaDFzYl96QTNhR0lkaFNScUVxMkxid1BiRHdhV1gzeGNKRg?oc=5",
+      "source": "약사공론",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "우상호 지사, 주일대사 만나 한일 지방외교 확대 모색",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xa2Z3UTJVNjhMSG1XbW5EWkRURHZrQkM5SG1SaGRLdUZpSHE2R3U4YjlaU2o4X1FBM2l2NXhKTWZOaGdhVHhMdDlEUllTdmY3cWRCM2ExQUdwaV9CV0Z3elltYkVPdkVScUhuTl9JbVVLajQ?oc=5",
+      "source": "동방일보",
+      "pub_time": "10:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "하성용 의원, 제주 바다에 새로운 산업을 입힌다…‘제주형 조선산업’ 육성 시동",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KTVFzTjVFdTVlczhqY1k1UzhCSlZBUWdzZGxXM3pOMUlMN2UwTU9IaUdZR2NiSjZNVjhlbFl0Z0l0M0xySGZ1MVZrNDRZNXNhZXF5Nmw0bWQyYjZhdFo1UFdJd2cxUUJFRkV2MA?oc=5",
+      "source": "뉴스N제주",
+      "pub_time": "10:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "李대통령, '모두의 AI' 출시…\"인공지능 강국 대한민국 향한 이정표\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tUGhOZGlMZENBSUI1VzFYTTU0cTVGYVhiZkNFbi05aWVnWnhlNlVGMFpTVlF4SnQ3TGtWOWJValBEZXMxam1LWTNBME1KaDhtUHJ3Vw?oc=5",
+      "source": "데일리안",
+      "pub_time": "10:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "[카드] 김성환 한국투자증권 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9maUJncUp6ZkZfRzJwMXhLQzlMd1dxYzZLZnlEdjMzRG9LM3hoT2FvVXFkc1dhaTFxVGhHV3pkamVXZHk3ZmdPOThtaEZJRkxHVTdtNU9jcHcxbnVqLW9jVWJOV2xSZw?oc=5",
+      "source": "프라임경제",
+      "pub_time": "10:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "KT 사내벤처서 글로벌 통신장비사로 '발돋움'",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ibUF2TlBQUlZvWlVKQWNZTnB1eEFCNFBOMUdEZkE1blZUMTJwczh0Sm1EYml6dTZRa1g1UFBQLTBZWHlkeGZrNGY0cEN3WkFN?oc=5",
+      "source": "톱데일리",
+      "pub_time": "10:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오엔터프라이즈, GPU 운영 부담 낮추는 AI인프라 전략 제시",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BTV9fMktFUmR2d0ZOWFJrRy1CTXBnRXd4M2Vka3RkRVNyTzBZbVRINVJuYlVaNVMza21EQzRLZjdtYklNNnIyaTdPc21Rb2tLblQwTHRRUjBmZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "10:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "철강",
+      "title": "이재창 전남광주통합특별시의원 \"광양 이차전지 특화단지, 철강·화학 위기 속 소재산업 전환의 절호의 기회\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qR0RUcVpRU0ZNRjZhbFBGZ1VnUDVIUXhKbFdYQk82REpRRXJNWW1TZVJXdjdOM1RTRU9sRW5KbWVpeDFYWjdiY1M0MjR5d1E0SWV3azdqWDBsQUVD?oc=5",
+      "source": "누리일보",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "소니뮤직, 겅호 최대주주 올라…그라비티 게임 사업 시너지 기대",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96a0NfT3duWkRQVnhPSEFCejdab3pMc0M4b1o1Rm1Nak1tLWdKLTFFY1RzXzUxMWhxV0ZQdXlXOFZfZS1CNTJLWDhPNGlQWTB2R19DRjhB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "LIG D&A, 협력사 방산기술 역량 높인다…유·무인 복합체계부터 스마트공장까지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBweWhOamhRY085YXNhdzBGVS1pYVd6Y2p5ZkJvYndveGpVbEVSS09YNEoxWUNUNHFBcDRkbE5hekJtT2NCNWNhSmE2bV96eEdrNkJYSTRGYjQ1c1NqNXVKLU4weGRsSDBhTjRlRUozWQ?oc=5",
+      "source": "이코노미사이언스",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"인간-AI 공존 과제…AI가 창출한 소득의 귀속과 과세 문제\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94VW41X25iREhEUEV2eklzWHVTYkxWaE5vbVR6bVBJNFNJajhSSFNlb2VseWpjV0tWWk41Q2hxQzVFVHRkSldiWXR0THFPSGdxVmliQ0FDRmd1elBYM3hTTGxoSWU?oc=5",
+      "source": "한국세정신문",
+      "pub_time": "10:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "달러 7주 연속↑·연초 대비 7%↑...비트코인(BTC) 하루 7% 폭락 부른 '강달러'",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WV1JQVFIyTTJhUGhETDgyVWdpZElNNzNlUkVfbnVjZkd3R3huZ29jSTNKTFN3dEhNaVBMT2tHVFdtdW5nb1BOZG1n?oc=5",
+      "source": "코인리더스",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "한미약품, 평택·팔탄제조센터에 재생에너지 공급…탄소중립 속도",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSmpCWko3OEdfMkdUTmtIay1HeW5XMkJwNmZzSkx3S2puZmgwZnRGMmZxUVF1cURvZFJHVmtWT2ZqTDdZQUE3SWxVNF9pcmowWEhBN0JkT3JKMV93Rnc0?oc=5",
+      "source": "데이터뉴스",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "\"K뷰티 올라타자\"…해외 자본·기업, 제조부터 투자까지 '눈독'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXkzR3lrazhBQlNoaHZBTTFPeXZQVTJSaHNCbkdaYlJSOVg0Y1BOLThyUXV1QVZ4eWpyVkU1SzFlUTRKQXVjTHBrMWdqUUxuWHBsaU4zbXpzb2FxWm90NkE2RVgzMS1KZy1FTl9pdUtVNFZVRk9oR1ZaZm5BT0J5dQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "10:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "에이피알 첫 미용 의료기기 '맥스트리' 출격…'제2의 에이지알' 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VUlRueERUNkhFZWd3WjI0d1A3UGloUWdnYUloREptZ1hSU3JRNkdoZkh1YldsczFWRG1FM1VrcUJIa3otTDdRXzJ3V21fQkU2UU5vdURHVTBwSGFKcS03WQ?oc=5",
+      "source": "더구루",
+      "pub_time": "10:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 9조원 투자, 협약서 숫자로 끝나지 않게…전북 지원 조례 통과",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZRmRvS2hpNndValB6NTFGYlhyYkZjRlRsM2FLWFMzRm5uTzNrWXlPdVhmSjlGNVIzUFREdXE2R0k0WTBkaDFJZDFCcWwtb1RDbTh0aEN5azM5NkdvQm5yYUxINTEzMVNYQWQ4?oc=5",
+      "source": "프레시안",
+      "pub_time": "10:55",
+      "round_step": 1
+    }
+  ]
 }
