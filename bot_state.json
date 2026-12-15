@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -329,6 +329,198 @@
       "source": "베이비뉴스",
       "pub_time": "20:04",
       "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "HD현대삼호 조선소서 숨진 20대, ‘이산화탄소에 의한 질식사’ 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGlSTExQR1FzeFFOOVcwV3JJLVc5MWsyYWJSLVNmeGFWSWxLMHJ5X2xWeW5sbzBHQTZ6OGxFc0s3YlY2OFFEMHNSdkd4ZjYzajhFX1RlNl9JWVZiaXM4NGlRd3RHZ0RsZzRUNmJlR0JhVWVqdmQwRHN1Y1RLcm9xaU1xOWVsQmxGbGRoN2JkQlBFd0JkcVAzZHhQb0gwMEhKOEc5Vk1hdElsQQ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "인천공항 보안 자회사 랜섬웨어 감염…\"개인정보 유출 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OTTg4LUNBdVpBbjFucnIwQXVNcDRCeXNNek9mcEVqdkVYTndrQzg2VlVSU3lnVDVCUzdNcTM3ZDY5dUFMdWhnS3RLVmNnUHdncDI4Qk1GVUNjUWPSAWBBVV95cUxOYWVfQk05VmFudDRyMDc2ZGFMQmJQRUZPNGpHOWFKYTgwR1RpQzhoWlVPbjZkOXpzMTlRdmhEU3BLSmlRWVRSQXpsMW85SVc1cThWRHFPWi0wZldsQnZVLUc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "전북특별자치도의회 서난이 의원, 현대차 9조 원 투자 지역동반성장 이끌 제도적 기반 마련",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiaDdoY2FGaEF5QUdwUFNaNVJsb08wM012T1hLSXR0RVF0NW5UcVF5cEFxN2gtLS1yRGRlbTlpeUxiTF9ualhEcWVBdzVEYXRheHNZdmVhdGtsZ0hpMUhkTU1SOEZYdw?oc=5",
+      "source": "한국미디어뉴스",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "[기업탐방] 에너지를 지키는 창에서 에너지를 만드는 창으로…남양주 ㈜글로윈스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtbUEtMC1lRmswSk5ZcC1DU1ZBUkJ2S2lBNGJFSXJaemxuZ1FLaW5rMWRuejc3YVdSYXpIV1lNMmJEdjY5Ni1GcTBRQTdKcjRqdDR2S1JnLW5HQnVReG9paDI1Yi0xX2lyZHJZRA?oc=5",
+      "source": "포커스경제",
+      "pub_time": "20:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "자마, BNB 스마트체인서 금액 가린 토큰 시험",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUXBJSmR5bi1HOWthcjhUTWhNa1hyZnEyVkcwRVE1Tms3bktzamxfblNhVk83NjNQRTJ2UUtvbDdYU3ZRTEJVTzJ4ek9hR0xCUU5XMFp3MzdHX2vSAWBBVV95cUxNTUg0Uk5INWp4MXlJemNVZjJlSjhYdjEwREdtaDNJMGpFUmdvQUdCektnLUpvanE0WmxZR0ZZcFk5Ym1qX0l1VTZpdkZZdWdWajZPWjZqVTF6M2lxRzV1bGM?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "20:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "칼라스 EU 외교·안보 대표, EU-이스라엘 관계 새 단계로 끌어올릴 것",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42b1FqbWpiSTVVcldmeE5aTEdmdWhtQVV3NHFXRVloaWlqRWNrZTRPMHVpNlotMUZZbnJNYXBENU1XaTAtVHJncDhEY1RkVlZ1Zk9nSVlVVWtoVWJlbjc0ZtIBeEFVX3lxTFBIWjVRSkd3UzZxT2VDczhBTWVjVFJGbVdEWEdEV09vQkxJVVFUZkE2cnFEd3k3Nmp0MllxdTE2ZmJhVDVWNFVwLV9MNndvSWlCTnlhSURaNk5DN2R2eDZobGY2N2lfejN3b2kxN1dBaW9oVGwwdkdIUA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "20:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "정규직엔 비서, 하청엔 감시자…AI의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR3YwQWdtd1ZmYjRFQ2Q2VUVMMWN0cmQwUGIwVm9YY3EzWnFzdjEwTklXbVZZS0ZYcWxFZUtiSHVKZ01ZQXpLOW8tSldZYXREUm1wLUUxbmZZd9IBX0FVX3lxTFBVRGtyX1ZDcVNnaGhBNThWZ3F1dm51bjhYTFZpcXNSLTRVWVdONDUxM2x6QzdkS0FKZ19sdVVpN09EcTEzTmxCRDd2VzlaMV8xWk1PWF9EM1dnTlVEZUdJ?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "이스라엘·EU 외교 수장 회동…\"새 출발·가자상황 개선해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1teFlxMW5hVFhHc0NtZG5nT1VLU0xaZU95Wm9OWGxmU1JFZ3NnN3hOUWl5UEFETVZzdUJ0ZGFZaWh0MFlHZThtbTlXWE93b2UyVS14T1pmLVlhVXfSAWBBVV95cUxQYWZ3UUdsUm1tbWR6bEZIQUpvSzlfbWxmdXktR01xNElMTTh2S1h4SXdJb0cydEQ3XzZBNDFGOWZmT2MzUGpVZnFFSjNfN2wyd1BxUGRBb0dGX3NFbHZhRTk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[美특징주]엔비디아, 중국 판매 허용된 AI 칩 일부 출하 중단…개장전 '약보합'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdHVIeGhNcDhsX0FvMXZyY0xHMjFKUXNNOFVGTzJXcndrRzFQaDBuWUhRYmx2bE9IczhMSEZHVDdraGZtTmdHT2k3cXVrU2lXSlNySlRqcVpfb1pKd3EtNFpGaU9VYlFzVjhjSjN4NUZxeTA4VEZlaURLdUxFb241eA?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "서울시립대·삼성전자, 낸드 전하 저장 원리 규명",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndE1pVUhsUXk1Sjdxa2VxbjZfanZDNmdnaGZUM1FQUjVNcHVUWGpzMDlRRGp6N1hyVXZUSlpOS05rZmg5eHRwVTZ3ZWNaWHhnRm5NQmdUc3dnZmF1ZFhHMDdzRy1HekxvcXBJdQ?oc=5",
+      "source": "서울동북신문",
+      "pub_time": "20:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오 앵커기업·벤처 손잡았다…송도서 상생협력 공동선언",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdEtsNzhJbjB2b0NSY0lKUkJWU19ldmJxc3VQVUlSQTRFT1VObVctc0dCTDBXazJ2dGNjdDZoYmxpdzBrYVB1TzlUcUNKc2FjeC1tR0FQMTFHQVg3YWJkb1pKNkRLOVBNN2h0M1hn?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "20:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "로봇이 총쏘고, 포복까지?...핵무기보다 더 위험 / 자존심 때문에 전작권 전환?...국민은 반대한다 - 정창욱 광운대 교수 [이것이 뉴스다]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TNFZDMGN3dkZsQmlvUjFMVDZYZ2htRkhRX3ZGU0RNMENjZDZMWkV1RmF6ZFJPSmdJVFhzUTlPMk5jMFBkUEpQOGY2a3Zsd0tNN1hyWG5hNW8wY0RSTHQ5LV9TVXpNeHdsOVFV0gFvQVVfeXFMTlp3dV9QekhxUXlqdFJHRjllbkFScGFPeFRxXzJ1alBjUVdYaTJibmUwMkhzcldFRGRFVWJTb015MDJpdDdPdmhwbHprNFVhYTNhN1VBUzEwaDhRYzdqbTFtLVlzbTJkUUNmeHJhT09j?oc=5",
+      "source": "펜앤마이크",
+      "pub_time": "20:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "인천시, 운영난 겪는 적십자병원 필수의료 기능 강화 추진",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40M2xoYWF3VkVGYUJ3SUFTWldQc1hzQm5OT0VKbzV1bW1xdGNiZXpKX1hUUTBLOEQtcnFWbUtoTTFNdndKUklsQ21CY2drenpxWktXUURBc0VodHlIUW9sYkJjbzlDYUhjS01DZld4UQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "21:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "김기환 제주도의원 대표발의 '제주특별자치도 청소년 인공지능윤리 교육 활성화 지원 조례안' 상임위 통과",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16aExUT0szVHE1XzBMMHh3RUU4eGZwdTAzUTlRSUQxNnpjS2JyUTBiRTdETktDVk81a1Y3UTlxVE9XcEhXOU1mWnRBOWU1VFpZVHE4NVRXdFY0Rldp?oc=5",
+      "source": "누리일보",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "[오늘의 게임·콘텐츠 소식] 넥슨, ‘마비노기 모바일’ 시즌3 ‘용의 피’ 17일 업데이트外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2ljWFVZOGVhWXdINU85THIxMjk4SXlONzdpbXN1MGZMOFp3bHkzbHFHWTVRN05ZZ2lCNGk2SG9sb05CU2xYVEpIM2JvZUFaaUVsMzZpS0RqUFhadjY1QUNqNjFmd09ucU1YSnJlWUdpTWtVVHl4VEhyZzlUY0VtQ0gtMlVacFNjcEgwdEhYZw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"트럼프 미디어, 비트코인 600개 바이낸스 전송\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSzB6bWVhQnpSTGVFR0VQRWxMTE9CY3p5SUJYcW5zbjBaeWJNR2VEZThDcEpfaTJSdjRUN2QyZmVSbU1FWmd3eERGV2VueU1W?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "부산디자인진흥원 온라인 플랫폼 해킹…회원 1만5117명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QblRCaWNGcTJWLTF2ZDcwTGhvbEt6Tm9XNzlsTnBPSUVnckx5LU84UXVlMkRSdFV5cTZjNkRuYjZTWlVyYVBkVUJ3OE5sV3djUUNnSA?oc=5",
+      "source": "이투데이",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "영암군, 조선기자재 기업 40곳 지원…사업화 매출 84억원 성과",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcnVvWlhzclpNWC1YUTVyU21BLVhtdlE2TmZ3QmhFcHl2d05RUlJCSHdEbWxqY09MNjVhYVpOek5mZkNUSnlTVjluZjcxVTJZTmhHSUZXWnZ4VGZQMlpkbGZOOWtmcm4xcXE0?oc=5",
+      "source": "해사신문",
+      "pub_time": "20:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "한국지역난방공사, 미래 에너지 산업 이끌 청년창업 육성 앞장",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nYnoyRmpqaXFzb0FfODhweVUxME5GenBFT0NfYTdsdTctb3NKbm4wS3VJZjZpZ053QXRvSnY4ZzhjRjJpaF95VkRqS2xRcXFaeW8ycDl2aE1uYUlKcE9HUUl3YWozWG04aXc?oc=5",
+      "source": "천지일보",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "딥시크, 미중회담 앞두고 새 AI 공개…'화웨이·엔비디아' 칩 활용",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uUExJeDlyZkFaV3ZnU3cxbHFrSFVlSDhvQ2ptZW4zSHQ2aUxJaG5jLWgwbzMxeVpJeFQ2SjFuX09pMUtCbUZvT0dramVkR3I3anBSdkFHaEpacXMwX1hXVUI2UmMwTjBB0gFuQVVfeXFMTVlQXzRmcmpWb2Q3cW9qNXc1RHpYeGo5MWhXWWlYZHhLajBoRlhDOVFkRERJWlpKT1BfMDFqaHNRNGMwNGo3RVJiNWU1amtSU1FQRmExOTdyYjdEaVdhazlWS0RQTXZCZGhvUlVUTmc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "20:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "칼라스 EU 외교·안보 고위 대표 \"EU-이스라엘 관계, 새 단계로 끌어올릴 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YbllHdDdORm52T01JSFNzaXpEajBmWEkxSEJWT1ZxUTJ2S3JyMWJXSFBjbDFBSV85Ti1SRi04TEJrdmRXOThFNnJhS0hHdG5pUWxpUHNmWUUzdXRJM0NIcjJ5NmVvUQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "20:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "보건복지부, 인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Gdi1QLTlKNzNSX0dyUHNqQnZQaGVkSkJDNjhHd3lvT2hXcS1hMVhFRHRxQndwRTl3MGQtbWJQaklxSDA4VTZzSGUxTWdka2g5MXlpejBpRUVnRzA5WkI5QXNR?oc=5",
+      "source": "경기남부뉴스",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "지식재산처, 인공지능이 훔쳐간 얼굴·목소리, 신속차단·처벌강화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CVjlSTmZMSVlQUnp2eDI5VmNLSklnTl8zN2dPTVRSQWhwNUxfX0VJRkRXUS15clVETXVpVVJzODZZUlQ0YVRJSzdhcmJqVkJVa2RZbW44TW5mQl9GQTBtQi1yczlqNGREVVE?oc=5",
+      "source": "한국시사경제",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] \"비트코인 3만9000~4만1000달러까지 하락 가능…아직 목표 구간 미도달\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UX1VtQnFiYlEtT2Z6b054NzMyejVKWTMtb2J3c0lWS3lmSjFXUlgxRVZNcVVsTEkyamgwdFlpWDQ3Y3RydmZFMnQ1dW94aExh?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:31",
+      "round_step": 3
     }
   ]
 }
