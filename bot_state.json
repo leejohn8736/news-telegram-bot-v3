@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -169,6 +169,166 @@
       "source": "프레시안",
       "pub_time": "19:38",
       "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "윤정두의 주식투시경 시즌10",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rYmFBc3F2THF3QU5tVnRCWGtVNTBOUHczLUNzeUZRSHh0MEZ6WTc0eGpwck9GM0g4MzB6bkp1NFNSV2xsdjUzbl9uTjlIeVBZUVM5UlJ4bDN3Zw?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "20:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "구글, 인천국제공항에 제미나이 AI 체험 공간 오픈…여행 가이드부터 맞춤형 코스 추천까지",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JZVZtSm5SYWxteVFVZ2xIRDVPeHlqLVlabVkyYWE2ZGl6aVY3MHlGd3dzaC1QaFd0Mnl3QUFOYjREaWN0STJZMEVEZTVENEF3MUt2bXlnVEpQS29IVVR2TVg5NXVBTmc?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "20:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "바이낸스, PNUT·LYN·GUA 무기한 선물 4종 상장 폐지",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydTdGRmxVTFljYTFkWWU2VTFKc2RONjdBNF9PTUNNWWc1XzFqamE1ZHhMNW0tZkRWQTJvdnNPQndSaGthZTVGWHNlc05JZG9s?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[TODAY엔비디아]아마존에 ‘1년 외상’ 파격 조건…AI 칩 수요 방어 총력전",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlBaTVdVYUEySF9KVFZTVXUxemRpdmZVN1hkdmt3QmRlNFhDLXotR20zUlUtckFhQll6YVVHTWhwVjJOVFFqS2VNRWdCWHhtckdIRU1ES25XYWVuSHZuaTRBMHhYQ2ZIbHFSODF3ZFJ6aHhzdXNESDB0SlNwei1OWQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "극자외선 출력 최대 36배 높여 ‘반도체 미세 결함’ 빨리 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tc19yVF83ZWowVGlyNm5wdHdnM3VXdEUycXAxQTlUQi14VUl0eGhwUWw4d29Ta29wdlFnY0RmQzVSS0xqN0JVOGF3RVRISE53dWp6OUNBSGxXQdIBX0FVX3lxTE56UV9qelVmSkQxQ0FtSU1mcVdGV3RidWxtZ0lMbGp2akQzdmFjTklrMnRGbmFESEJfdTFoQTFtVUYwd2ZselVTTnU4d3NpODRxbHQxOElIbG5Rak5ETGVR?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) 0.09% 보합…하락 종목 우위 속 밈코인(MEME2) 25.88% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jekxfR0VSeWxTWnY3RFF4ZGhXT0dYZlZOMjJ0aWlLWVpVUEU2LVdKY3BfOHYzT1NLeFVUUC1sT21IblZkWFlvSmRR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "LG전자, 미국 T모바일과 차량용 무선통신 활용해 실주행 성공...5G 통신망 연결 시험",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHMmFnTTFJd0F5VHA0TzcyeFZ3ZG9nSWhrcUxCdVV1SFF4ZDg4aXV5Q3pKaHM1Q1JwWFk3UW1pcTduaFJLWHdhVlVSXzhhUTY4U0hQaC1oeEVKamhxWjhWVUZNa25YNG5rUi1lWkJB?oc=5",
+      "source": "이코노뉴스",
+      "pub_time": "20:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "[영상] 꾸이년-찌탄 구간의 남북 고속도로 파손 구간 15곳이 기본적으로 복구되었습니다.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLV9xdVVCYklWWGs3VURfRHJtaHRQcDVWYVNGeWQ2VnV3YzJ0NlRESGl5X1F1VDc3cXpQeXdDdmYzZzRzRTA3SDlPTms3MUswVklLUHRicUdRNEZ2dTJFUWhmbnpwcnYzdGd4SEdJTXlZTGVoU3gzVHMydGk3SHpPVHBWMTVCQzVJN1U1U3AwSUE4cjgyN0JxSUhSUkM5SVBKWXFybnpPWlpySktiSElncURkUDluVG54a2d0a0V4LTh6RlR2?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "대산석유화학단지 대형 화재 막는다, 서산소방서, 현장 대응체계 강화 나서",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04ZkVaUV9xZ1BBVWJnUkh6UXRmdmhPclR2Q2o4QXA3M0hTQXBfWHVHS1p3ZGY1bC1oWnFPTzNmMWg4Q0pIVTVpZzBiekdVcFpoREVsaklrSDFZOUJNUmt3Y0J4d3lyTFVpS1VvRw?oc=5",
+      "source": "중도일보",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "철강·전자 넘어 AI 로봇으로…경북 산업체질 혁신",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zVENWWUFfa3E5OFFtdnpfc2xXMHJHbkFMbzRZZlFvWXpnTDVOZlctOVdjMi1qVDFhSXQwcWZHenRtYk5mTE5PQmdGQkpUN2Y4Si1Qb0NHdHB0X2l5TEpj?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "20:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "K-바이오 상생협력 위해 대·중견·중소기업 원팀으로 뭉친다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Q1hNSEYzTTR1VlljdER2Tk5NVnRsaUIxTUhmcy1jejdWQVlJdm00V0g4UHRFM0o5UHRqeG9IWjF5bVBVUHJhbFFpMDVnTzdZZmMtOUhOS0NKSkR5V3RjQWFn?oc=5",
+      "source": "서울Pn",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "러-우, 15~16일 벨라루스서 전쟁 포로 교환…역대 최대 규모",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nd2xHM2QxdDdLck50YU1LcG1EXzdrZjF6dndfWG5qci1Jb2pMaEJySEFZWjgxSmt6YVBfUUNOeHZfMlIxWEF1aG5Sc1Iwc080bURJ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "20:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "로아앤코그룹, 26.4억 규모 계열사 주식 장내매수 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaUxIN2g4QU1uTmk4R2RNODVZb19iQlhiczlwRDMzNGR6Y0N5ZktUQVdlUTVheEhzdUFtZWVBZzNEUGtSa3FnT1g1bWRra3JUVVlOOXBtWTUyV1A1cUlkbnNfQUFVa09WaEdBUWROakU2Qkpna2FBUXBmZzdaQ1p1dEJxSTF3Yldpbnp1ajl1MA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "무신사 뷰티, ‘올리브영 환승’ 마케팅 … 갈등 확전",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hTW9TSU1KVXJhUGRaQ0JNU2tycEZxaWZfQ1FGVlYzX1VFaGhvMy1Tak1JLXg5TWo5Y3R3TkNJTFg0amVMVU82dU91UzM3MFAyb3JrVFA1NVd4N2RHWmQyOFVWX0pYeFp1VlpKbkxabXQ2Z0RkeUE?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "20:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성자산운용 'KODEX 주주환원고배당주' 삼성전자 신규 편입",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzb2NTYmFkZ3VMNi10dmZRelRkRFRfT2liUmgyc29YVlA1Vks0MUtSRkZnSzZleS10TnZpWTFqR01HNENQczd1clBFblYya3I4Q3R5TXM4N1k1dkJ2YVRoWG85T05NSlQ5ODNr?oc=5",
+      "source": "마일드경제",
+      "pub_time": "20:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "박은희 대전시의원 “안보 위해 60년 희생한 장동, 이제 국가가 응답해야”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91eW9pQkN5WkVMV1dGVjVrM1VJUFdteXNKOXktWjB3dlRZOGFROVYtVmxvZjV6djE3aWtTTXhTdEozRkNVZENhUE9NLVRYbGQ5UVNrQ3dtWWcwazAxS1Z3V0pOSEZQV0I3NE9V?oc=5",
+      "source": "www.hdnews.co.kr",
+      "pub_time": "20:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZkRLUkx0eEdwYXk5dHN6ZmhtV05lSnJlMnQ5RWZIcVljdDlWWUZhYnI1ampSbUdhZzY4eG9OdWRvR1A3OXhBQm5tS3RMemFYLUxjSWJ0QzBXc3BTR2s2X0xuM1hzOHM0NXd3R9IBckFVX3lxTE93bjFkX3RING83b2RwcWYxR3lWS2thVURXTkhheFVWWHhlRVd6aVVWZU5yaTNmQzNaSzlBU25UdmczQVBuREV5SksyNXNfN2lHa1BpOU8wTFpLZjNUWEFjUVZ6Q2dBQ1FjemtpRlpfWUVOUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "20:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[유럽스타트업열전] 피클·뮤즈·모두의 AI…넘쳐나는 AI 비서, 유럽에선?",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhYmRISXhyYURRZkJlbklmUHhkRmxJN0d0alFyMWxsNXcycWd3X01SYTZDSUdaeU1Ic0g5U0c0X3RXNEoydHFhREk4NFdDMlg5RDhadTdYUmVES1lBLUJnR1VaaE8tak92NS1RelQ3SmJhRE1xUUE?oc=5",
+      "source": "비즈한국",
+      "pub_time": "20:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "녹색 화학은 지속 가능한 생산을 촉진합니다.",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxd2xCaFZLLU5pNHVHcVUwOEEwQm5TUDlIdjRzLXF0bXUwRmZoeUdUTE1yMHFYUVNXaHQ5WFpSaVFYR1dPRHJfUzI3MmRvbTduV3JBRjc3cmVxRW5yTlJYX3lZRXNDaWtibTdtc1NVVkk0cEE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[뷰티 트렌드] 에이블씨엔씨 미샤, ‘글로우 하이드로 그립 프라이머’ 출시 外",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYkJYQzNUMzlMQlo4TFpvc0hjX25TRGk3MG1ZWWpoRlVQLVFtQUF2MDZUU3hCNjFzcXYtRnZramNNYlBjTGRRYnF4Y25JTXRIWUpyUmp3dDdPVzd1OVdVMFcwc01oV1ZBdzYteA?oc=5",
+      "source": "베이비뉴스",
+      "pub_time": "20:04",
+      "round_step": 2
     }
   ]
 }
