@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "의료",
@@ -161,6 +161,134 @@
       "source": "엠투데이",
       "pub_time": "22:40",
       "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "[분석] 의료행위 재평가, 권고와 수가 변경 사이에 남은 절차",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WM3I3alk0Y3hjQ3lBckVXcDZNZWpkS1oxQjBIWXZtOGtRRkhseUhsV0JOdW5JQXNEWFFZWWJveFdzWHo2WUs3VlVqZ1J6OWhFcUllODBSUTRFdi1ZakF4TXhEcE4?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "23:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "광주 남구, 공공기관 난방 기준 완화 속 ‘에너지 절약’ 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hN0tVYnVFLVBmVHBwUXExUDlwQzhhbVctQWtrU0pWZ3FNalo5QTd5bnZ4RmZCR1Q2MHhTSXFZSlJxWkVJWHlnUlZERjhicG82VTBfY0phaFFRZnpxS2gzZzBBNXhmMEU?oc=5",
+      "source": "지이코노미",
+      "pub_time": "23:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "바이비트 CEO \"AI 기업 IPO, 향후 6개월 가상자산 시장 자금 흡수할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yZ1Z4djB0Tks5VlhyWUtSYnppZmVhRk1rNnhvY3lIZlF1dkRHbG9BTk15VnBlY25hQ1JCSVFjYlRVVkJoSlBuZzAydEJIYnZB?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "23:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美 은행주 줄줄이 급락…장단기 금리차 축소에 경기 둔화 경고음",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mZHp1Z3pmNjEyRlg1dDhoQkVBbXNvdDBYdFQ1RW9UMjJpSHZoalpFM0NwV3owd0NNMXV6NlY1WFNjVUVMUDNIQTh6WTlOb25rTHhtTHhpMjFUZnR5?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "23:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "미즈호가 꼽은 2027년 주목할 헬스케어 서비스 종목",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tVGhpbU1hNWt3d3hwXzRvZzFTd2JYbTNJZ0V2a1FJODJkZjJGcGo3Rno5d2tndHhOYXprVk5pYlA1eWFObm8xVDFwWDlzVHVsUFdNMms5OXFaUkE0RHRPYTN0NEtMUk1pS1d1V1RBcGw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "23:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "충남경찰청. 도내 금융·통신·행정 등 유관기관과 보이스피싱·노쇼 사기 예방",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rRm9wWHFUdzliNWtBUVU5bnhlZFFZVklmTnlCNU5NNFpTeFlUUE43Y2ZGMTlxLUYzTkczSHV4eDZ0d0hNZDFOcGFLd0lfMFF1NnJzMWNSUVpieC1JNnZVbm1hZ1Q2X2QwbnVreVAwSDY?oc=5",
+      "source": "경찰뉴스24",
+      "pub_time": "23:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "\"유가 내려도 인플레 안 잡히네\"…11월 美근원생산자물가 4.9%↑",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mcXI5dFlZTFQ1NnlfcWk0RWpuYThHZGxoeHYtamRUdVF0NUpjT1VKVzk0VFpfQk5tUWpwZmZ5eE96M0MyVlN1NC1taWk5ZWhFcGc0NzVKbV9FQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "23:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YVUstZnVlZlJXQUQ2TzBydHhTSlVBOWNTSjRNMXlUQ09BTE94R2xzNV84ZHptRE03aFB3ckM2VTZtWkJfQ0Q3Nl9aMjgxelI3S1hvQzhmVEd3VUXSAWBBVV95cUxOdFBzU2N0UUY5T2xBVzIyVmtvOXQycEppUnl2OVAtSDBldV9rcW1pSXNWNjI3Q0lHam5zXzZCSWNUN3M5VlVtV2RfYy1sWVowdnB2OTRuajB3VFdDeXVHcnI?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "23:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "‘화장품 CEO’ 강예원, 얼마나 관리하길래?..청바지가 헐렁 “1일 1식”",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hUlFDZ0laMTZ0bDh3ZXlTRFVpRW00cEE1YWM0TXNKUGxrUHg3TVFSWTBrN2JjTUtqODFVSmxxRW53bFg0US1ScUZmYUxDT3RPcHYxeHRVbmFhR2tIcjVNSWNn?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "23:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "체인링크, NYSE 실시간 주식·ETF 데이터 70개 이상 블록체인에 공급",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wendyejVhcTZHUTFwMWVuSFpRS1gxOVYzNlVwWmNucGJpVHZlTkl3M3dPdS1hODRrN1Q5bjNsLS1mZHhDQ3hTc3ZFU3BaM2pj?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "23:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "레오 14세 교황, AI 군사적 활용 경고…\"핵무기 통합 시 예측 불가 연쇄반응\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fa2J1X0NJRUFMQ2VlTHJIOVEteDlKWW9MR0QtY0RyNk1vaGpjMkVwNlhhdDlRSmlWczFBYW1fR084YzBlaTR6bEJmNHY4SUNjNnl3by1qS0VTUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "23:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "집 팔 계획이라면 1월 1일 기억하세요…워싱턴주 부동산 거래세 기준 바뀐다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oeDBMaXVUWi1FbkZybXY2Z2VQcmlHOGdMcHR6T1VwM2VIbTRuNWhacmNLUmpFNUpVblZjYWZadXNqZ21vOWotTXJnQUpnTkk0el93dmZjS1RWdDVIRXpuSUVzTWpjc3NKeEtlQXpfU3PSAXNBVV95cUxPQkJ0MF9PcnZDYV9rY2VHRlVWWVBLY1hqdWVNd1VMYm9GQl9WcFc2bnRHTmxpSHpxSkh4TWlXNTY2ZUcxZFI3VFh4dUJuVnZIaGwzQkNMdDhROW53cTNodzNSTUxiek1PX3Y1Vm8xN21UNnZz?oc=5",
+      "source": "시애틀코리안데일리",
+      "pub_time": "23:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "美 11월 생산자물가지수 전월비 0.1% ↓…에너지 가격 하락 영향",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHS29ESTNnVEc1SkZ0bHBfa3BlRURsam9fVlZPc3IyLU9XMWRQVFhFNW1KdDVUVzUtVmJsb2hQZDdfQ1VtQVhJN21ZOGpSdGw3RHZ0LTBUQ0c0aGVJQ1pyRtIBeEFVX3lxTFBxbEJwajFiZno4Y1huR2dDSTJxd05nSlowYl9OWnlmRGYyQkYtMDB6OWF6SVlNRk54MDBtS2ZRcG10US1yNFpyOGNKUVhVcGkxUVIxdG5yT3BTbEFSWE0wcXVWcEFseUxqR3lKbUZCM0Vac3k4QzM3WQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "23:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "민형배 시장 “호남 반도체 산단 부지확장·예타면제 대상 포함 환영”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMlNaWmZPNUxGVGJmT1ZWcEJZNXVRcE1BV1VfS0p2OHdrZ3Y4cnBqSll5bjJRSEF4czFKRWJlX2dZdU5QYVRMMW1xZ2lJd25RcXNVNXRKU3hvbTlCSG9wOWpoM0hELUNiYjNPZEdQRQ?oc=5",
+      "source": "서울신문",
+      "pub_time": "23:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZkRLUkx0eEdwYXk5dHN6ZmhtV05lSnJlMnQ5RWZIcVljdDlWWUZhYnI1ampSbUdhZzY4eG9OdWRvR1A3OXhBQm5tS3RMemFYLUxjSWJ0QzBXc3BTR2s2X0xuM1hzOHM0NXd3R9IBckFVX3lxTE93bjFkX3RING83b2RwcWYxR3lWS2thVURXTkhheFVWWHhlRVd6aVVWZU5yaTNmQzNaSzlBU25UdmczQVBuREV5SksyNXNfN2lHa1BpOU8wTFpLZjNUWEFjUVZ6Q2dBQ1FjemtpRlpfWUVOUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "23:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "애플워치가 대화까지 듣는다고?…애플, AI 기능 출시 연기",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBON3loczQ3djVSTFFQbEFsbDlBaGJtNVZUbVJMQ21NeHJpeWJLRENmbW4wSWJLQVNvZ3Jab1BRMnhiYm11YWFLZnk4dUFZcEVpVDVmUjdR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "23:17",
+      "round_step": 2
     }
   ]
 }
