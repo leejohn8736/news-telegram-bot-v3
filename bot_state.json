@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -729,6 +729,150 @@
       "source": "마켓인",
       "pub_time": "21:08",
       "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "하성용 의원, 조선산업 육성 및 지원에 관한 조례 대표발의",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55eWJBYXZSQmZySTB3THYwUm9mbDlrOWpLVjRsUkZhdmhLLUxaOExqaUF6M0ZPRmtyMXlsRmtkdFpjQzB6LUJJWDM1X3lPTDRWMy1TWGhvcmltQVBCcGRHcTEtUEFELVRKSml2aGpB?oc=5",
+      "source": "지금제주",
+      "pub_time": "21:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "볼보자동차, 겐트 공장에 휴머노이드 로봇 AEON 투입",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BV2JpU0VTYzFOVnVzVGwtRVRadGhKLXdFT1JCb2ZXZ2ZoRXQwU3FKNVdsNDZOMHdaVUUzS2tXVGdSV0xlSE1PYmFvUnpSYUNLVV9vaWxCd3B3cE5zdjh4Wm1NN2hhZm1l?oc=5",
+      "source": "모터피디",
+      "pub_time": "21:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "한국앤컴퍼니, 미국 전기 픽업트럭에 ‘12V 배터리’ 공급…북미 시장 공략 박차",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzTU54ODdPc3lvdGVqbzFfZmVxZjRzM3c3d1Q4Q2RjTVlJUlpxaFlYVmRQZmNfWWlVQUlSVVVpU1czMi0tbV9xT1VHX01KOXdlcWpxTzRwSUo5dmx3N29MM1VCdnlBYnJUNEE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "트럼프, G20 만찬서 시진핑 직접 영접…눈길 끈 외교 의전",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81WVZJaEtJWWxLcGw2bXl1c0lVM0RLR0R6V19pTmtqRW1Uem00SkJPZlVQMV9tdGtOeWF0bEZZY2pZR0RUUkU1dDRnaVUtYnNJbDJQS0pn?oc=5",
+      "source": "인터내셔널포커스",
+      "pub_time": "21:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "국방과학연구소, 이동식 양자암호통신 기술 개발해 야외 실증에 성공",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9acUQwT25oUUtRZmZnR1VubkVyVWdIUjBacVRwd052RkV5MlUwNEhKNEEwMGFSN2NlT1gyZS1HN0xESzg2YlpaVEJTakxBQXV3QU5vSk5Rbm05OG42cmc?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "21:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "'임직원 정보 유출 됐나'…인천공항보안 서버 랜섬웨어 감염",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SeUUtRUNnMW5oNmlGaVFNTEd4djE4aDQ3T0RuYjRsWmJvMGpwbDMxVG00NGVucXpfbFZnMTJZeHNkUnJ5Z1lSWk84VXFMNGR2RmxPdzZmUlNQNkxHRUtUSkxuamtQQW5jX0E?oc=5",
+      "source": "월요신문",
+      "pub_time": "21:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "충북 중학생들의 슬기로운 학교생활 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnZNTllZQmkwUHJkdllxQTJObWlJbDFTMGhQU0ZmMGRZd3ZkX1M0YWdVcUpWN0t4cWRxWlhpTGlQdkxKb3FEb0IxV195TWxGVk5EMnBxd05kU3FkQXcxdWVxUkZwTXBHZFNneFQ2LXhGdmlmd196aG5JR2hKdjl6WU01ZVZPNTdFWG4weThUdw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라, 유럽 자율주행 서비스 확대…EU 회원국 표결 통과",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzhrQ2NyVEFFUkZteEJJOUptR05aTVp3dXlRU3ljbHQ4RWdSU2NJNThGbWQ3NkVCRDNSZTU3ejZvNUp5ZnBjNkRHamlCNnBWTG9XQXB3WkkwYTVtZVdUTVhFdmh1WlVxTUVBX21KYVlfY3hHWDhERHpiWVRHSXdfQw?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "[리포트] 부동산 한파에 ‘선별 수주’ 확산...정비사업 수주전 각축 ‘옛말’",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11TUlCYXBHaGxJN08xYy1EQjhyQ2RWV3FXQ0tKX0tSRFZUYWtqZ0QzZ2ZOMnZqS3JuUWRUeUo2Ull3RnctRkg4MFV3R1h2aU1GVUUxdFY3TkJlZUxpblZYb0F2Q1p3akU?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "21:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성·SK 요청에 '호남권 반도체 국가산단' 75% 확대...438만평 규모로 조성",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PYTQwWC0zS1BqMmRRTFBHQ3ppd3EyTlV0bnNnY0wydkprMnFpLVFRU3BtYkw3cExJa1hhVWUtM0hlR3l1aTNyRzNWQjY4MWJJUDRCRjgwU1RWTjVMTl9HXzZR?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "21:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "보건복지부, 인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYRU5WOV9qQWdpNXRDT3NRRmt5UGJzUTc5emJxQnVZRDFNRHBpZ1dVU2Mtb3FRUXQweURRcGI5THdLZVlBa2NzcnFNeE40NTloZTJLa1lxUGVjM3k5YlVZMC1Qckt2X1RUaWtFOA?oc=5",
+      "source": "행정신문",
+      "pub_time": "21:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "“마우스 대신 말로 컴퓨터 조작”…오픈AI, ‘스카이다이브’ 공개",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNXhZd1pnZTFxdnVmMUZEZ1paZ0kxbjh0R0VqaUZGcGhZaTFRbUhwb3JqYXQ3NmxzVmhuTmJCYUg0bi1scm1BNmpHaTk3c3VWdXJvUWVBcDk2ZmJvaEdPR2ZYWV9WRjNEWFdXblVVSQ?oc=5",
+      "source": "조세일보",
+      "pub_time": "21:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "마이크 맥글론 \"비트코인·위험자산, 연말 추가 하락 가능성…고금리 부담 지속\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4Vk0tTXgtTVRmUTVxRThWenFlWk52ZlduTVBrd3JGYXhzemgtY1Uwb0VySGFuY2UxRm1GZDZyNVBQNkhpLUxMa01Ea1B0WEN0?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "EU, 테슬라 자율주행 27개국 전역 허용…주가 2% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rdkFSQUtvdVVtTm4yQ1dDbkdza3hmZTZSMXNTRFBxMzdLQV92UlZTU3I1ZGxab3JUbXlLSkJDeXJ6Z21GWkFwMm9qU1I0SjVoZ0ZiaGVhckI1VkItUDFwNm4xSzFta0FO0gFuQVVfeXFMTWMzWlZCN3lNYmhzazZwMEdnYmwycjN2OEI3Vm9RaWRNMm12RE4zRmRZaW1lZUVQWHItTW9XTG82QnpFS0xWT0hpTXNuU0dBdnNqTmNNLW5icjhiaTBtSFNXeWRYcVN6cG9MZUtqRHc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "기장향교, 부동산 매각 관련 추진위원회 제1차 회의 개최",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tYU1TSUpCT2x0cVNPT29EeTZMVWZYRnA0Nlk5X2gyY2szbzlDSTdFMi1ORGRuQUNGYnBGaWRfMnpZeldVODNFS2NjVzVWaHFRNGFZa1lzemZfZS13NXc?oc=5",
+      "source": "유교신문",
+      "pub_time": "21:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENm9yazNpZDBYUUZSRTlhb0NrRkVDQ2RhWGFvZU1tbGVsVGpibG5GcEJSSnRTeWFqX3p2MlUyOUVlQlN5T1JKNTkwZTdjZFRCWFdkaXM1aW85QUFtNThnLXhfT3lEQQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "21:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "\"오픈AI, 美행정부에 AI 연방 기관 설립 제안\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ydmswZHQyU2x2ekdHb3RaWW5sdE1YM3ZUMVVrZ1FSTHZGVGx0NC1ZRUx5QngteVZhSWQxYk9aSmpxMzVpYkg2aS1MbWpvQW5yeGY0YWVGNkpWMFhSUkVaUTZTaVZHTHVueXNGV2JYNXZ5QQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "21:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시황] 비트코인 4만6000달러 일시 회복…김치 프리미엄 1.27%",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkMGQ3bzIwYnNac1RNSndqTm5zVlpTTVhPMnB4N3dwamxYNTVDOHJVNEhJZVkzV3ZxYUd5Yll3djJBOUJyNHVrZlUwcUhwMlpX?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:37",
+      "round_step": 5
     }
   ]
 }
