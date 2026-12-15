@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -73,6 +73,126 @@
       "source": "와우테일",
       "pub_time": "04:48",
       "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "혁신 의료기기 시장 진입 빨라지나…각국 허가제도 손질",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50TV9HSzN2RThueHBwMmdQN3lzVktxdjRKd25qZ1AzMGZITnVzYTZxR2MySlBSSldHTWNqcTg3aTZzUzdQMmxCWGZmWmtPd2hvZHJfc0xDLUMyN2tOb2VjU016X2Mzam9SdTk5NEpwNW9YVG8?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라, 유럽 자율주행 승인 문턱 넘었다…1월 말 공식 승인 전망",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96aTNCNmd2ZFlCYjJZUmdrbnFzaURwc3Z6Qm81dDNaX0pPc0ZOb0M0N3NmcVlKTEpvd1JvazBvLW1HaWFyNThJV1FPYldOWlJPNUlBSV9DbGpxdnc4VHNlUjRn?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "05:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "한-캐나다 정상회담…李 \"철강관세 면제 확대 요청\" 카니 \"적극 살필 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veTJCM2dleDd3eFVnRldSLXNXZVNMQ2NaakZiOHdVcWdHR0VqOEt1RWlXQXhiWEo3Sm8wcU9Ja3ExNy14WFY3Ty05dzJyNXdva0xqMDQ5aWxybHc?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "프랑스 은행 토큰 2종, 시총 증가액 합계가 유로씨 앞서",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3cFk3WFAxckdldld2NDg3S1RJS0pHQ3FjVWNfanh3MlhIX2NCR3dnN1l6cWFuUlBGYml2LU04bFJJM3dLb0xrd1hlWjN4TGYxWk9PemhoaHZ1OUJtek0wZNIBZkFVX3lxTFBsUTJQQzlwYlFrOUpkM2lfSkIzZ2NhVGpjRDhYaXBLdzBWTGxIc2l4WGY3S2dMZE9MUXZJcHRlZ21VVGFLU09YaTRNRzMyYnlXRVVPaDdCN0J4LVRFWFRsOVJtVE5CUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "오송 오창 바이오 기관 기업 한자리에, 제117회 오송 CEO포럼 2026 송년세미나 열려",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UejV2OGpJVEtXM3hiaVdRdTVoT3JfemVNODE4bG5kQV81Rmtkd2xrT1JGQ1lUSmNONm04b2xoOE9LamJPaU5qSnVfd0RORExpakRtenlObHVid0pPVWlKMHdhcW9QYzQ2R29zSQ?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "‘인공지능 수도 충남’ 추진 제도적 기반 마련",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RVzFzc003N3JZZGNtYkpuMTVLT3E2YXdUejN4US1IOVV1cG9OZ0xGc2NFcDZPckhoeVVSZDRsZHRxUnhpSWJRNmtCWXhfdHJzQlJTWW9iVjVoeEZEazJIdExvZ01LMlJaZjFMYg?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[월가 레이더] 다우 558포인트 하락…엔비디아 연중 최저·오라클 10% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TMGpGbmxsTzVMUE5zV0l2LTRRN1I5a2JTNDdvbHhSd0V4UTBTa05uY2hITnF4YldNdFpGSXR5RzNjMG5VWDluck5HVnItRS1HVzhiQkM2NTdRLUkwX0Fz?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "한미약품, '2040 RE100' 추진 본격화…평택·팔탄사업장에 재생에너지 공급",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JclNaMDFXUk5zNkVMbDlIdTBsRlJtMmZycUZJek1aMklXb0NRbVloTjFmQzhiUVVacFdIbU4tNFI3cFFPdHBRaEVJZTVKeFR1c3J4RWZpbHdHYmszeEMya2pDU3dnbDFRQnc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "LGD, OLED 투자 방향 전환…돌파구 찾는 협력사들 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU19aQTRxYXhDQ1B0cEV4MHNiUVdsVTE4cnFmaEYwZ3BLZXJMZ3I3WUR4STdzeHJmOGdDblBnNzV2VFA5Sng1SVdJYzVNeVJwQjhnXy1iN1p6ajZ3WlNtZElxS3o3YThqc1V4N0NRSGFmZEJoZ3R0a0duckxZOWk2SUpCYm96TXBTUmNEdGVQYw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 보안 이레귤러, 2억 달러 시리즈B 투자유치…가치 15억 달러",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pQ2Y3eDN2VWtjTWs0RzlfSUtPa0dHVWpJYmF5QjJ5UTFybkRiR0dfcDY3VVVYemZxZ285RjJKZFAyQ1FmU2FrUW94YWJHOUE?oc=5",
+      "source": "와우테일",
+      "pub_time": "05:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 9주 연속 하락 끊었지만…공급량 60% 이상 손실 구간",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mNk8zVXJsTVNBSVdFX3JfSVRHaEEwUlBsbnAzczRJaDFnVlljVHhGNEJleTAzWWJ2V0l4VF90WFVGN1NWNjlHT1d4enBTd1ph?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 글로벌 수요 약화 우려에 WTI 1.9%↓…4개월來 최저",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlRW1vYkZqblBOcHlONWY3aFZnZ2pOMUUwdzNvT1d5QVJPWUxFREJTR0lFVXJ1YkxYU0h5MWVvSm9hRVdNMmtxdVZBN0pLNjBsYWtLc3BJanN6UndZY0ZabDVFNW4ySTZqYW9nWDZfRFh0dw?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "국산 바이오의약품 소재 부품 성능 검증할 실증지원센터, 오송서 첫 삽",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOWxXWGdTOEUwT0R1WlQxQTQzcm1paXZ1UTlKek12VEFfTy1BYzFPdWVpNXQ5aGVWOVNhODVpOXdxVy1PMlRPalVMMzI1Z081VU9MR3VabnBHNXlTYlBUcl9ZaVZkTTFzVVBZRQ?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, `AI 전담 연방기관` 신설 제안…트럼프는 규제에 부정적",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiemJ0SWZqU2FzX2dkdlVTVWlYbi1EMWU1Rm00UzUwdGp3aTVuUjczSnVwUkZMT1U0b19yRkloS2lmeWN6SUJPR2Z4eEhqdVR5NEVwYkFsVTRqS3FVeElrdXhXWU4?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "05:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "2026년12월16일(수) 비트코인 시황",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdk9YVXdTY0NqWVlvZThKU3RsTzJsbGVfSnQ1LTFZc3pKRjQ1TFVwaW83NFRqSkpObHk3N1ZKSTIzUFRBSjhLandkVG9xamZHWVIyQzJLNHpKX3lRdGdybXo3X3NfM3dneTZFUWJrWTBNbnQyT1E5Z2JVVkFiMnhCUkx3?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "05:04",
+      "round_step": 2
     }
   ]
 }
