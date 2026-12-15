@@ -1,5 +1,174 @@
 {
   "date": "2026-12-15",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "바이오",
+      "title": "인천 송도 바이오클러스터 생산시설 증설 주춤… 삼성바이오·셀트리온 “추진 계획 변함없어”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMDNkSnotV2x1Y0VVSTYxUlpEWkJZMkhaY1l3RTVMSUtrVHhsb1RYbm1DWGtaZUgtRk94WGtQQ1JENzJoeGwwNjZNbDlSYmVCWWV4U3FoaWp1ZDgwNmxROVRwX1BOM3Y3NktNTDZmcw?oc=5",
+      "source": "중부일보",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오모빌리티, 엔비디아·뉴립스 자율주행 AI 대회서 우승",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxc1ZPQjV4bXZnNlMxWGRlY2tzNktnWm01eGpjWHdpQ0hBSklXLWFoMER6RHJxQnkwRHhyMjdCZXh5MDFhTHozSFdYYUZVaV9oYjJ0dHo3U1JMczdaYzVqa2xPVkw?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "19:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도 ‘국가 1호 반도체클러스터’ 도전장… 균형발전 기여도 변수",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0bnFteHNSVnFaVU1fb2k3YzF2VC1ZRklNLS0wWG5lTFdFdkN4LVFFeHN2NXNwQTFpX2ZBdmg3ZTVfbTEyMy1CUktZRE8zNlkwOGc?oc=5",
+      "source": "경인일보",
+      "pub_time": "19:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "화순군, 한국에너지공과대와 미래 에너지산업 육성 협약",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IbFU1a2VMVlo0UEpWdWh1MU1hUUMxZDJqNWVwUHpUUFFlVm5wOUxSMEdGVEpiLXMyRWVkdlFnRnVrSEQ4anNXcmlWTXZ1X01CS1FSQnBrRkR0VDhFWDgzcWRZQUhjdHFOVDZvbFNEaEHSAXRBVV95cUxNN0R2LXZvZFR3cVduQ1N6ZFNqQkc5aE1waHctY3hjVENQMGNJMUtKV0tveFJUYUNYZWlWZXBvd2RObWNia0k0QzQzNFFDSWtGX25yX2ZYOEpUTlFUNWtVMjZPU1NDZUtvblhXZUxVMEw4czM4UA?oc=5",
+      "source": "뉴스워커",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "기준금리 인상에도 대출금리 내리는 은행권…예대금리차 1%p",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdVZsbWV1X1VyNkZWbFVfdlk4Tng3TDEwMTJMSUJQRE5mampfNW5RNTFwMG83LVlaX3dIaDlsbjdESDNLem1hREpIMUFERkppdFZGX3JNck5VVmxmbVc1Q0JnVUVCMmZaQnIxdQ?oc=5",
+      "source": "메디컬투데이",
+      "pub_time": "19:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "녹색화학의 핵심 가치를 홍보합니다.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbWxRcVdBdDIydE94RlVBQWVZanlSYjlhY2xGTUVMUWRnNjNPa3hCTzN2OUlCWWRzcVBSckRkS2FZaWlrZ1U0ei0yRUMxWGQwd1RmYlV1UjVwSWlISFF0ekRjaGwzS0x4Q3lnSV9RSmxRYWVLalE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "삼성중공업, 미 해군 MRO 시장 진출… 대미 조선사업 보폭 확대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DeHRWZDNGX0JHT3ZBbklTUzZlaC1LczhyN1VncVlIRzI5c2tNMHlfQ0dsZ2c1SGstUEU0eVo5OXVVSm9WSkU2NXNDVktObl9iS0I5TUJfb205LUdaQnFYNWNaU3Y0ME1FNHRtRVlZaGc?oc=5",
+      "source": "비즈트리뷴",
+      "pub_time": "19:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "\"여러분이 옳다\"…이스라엘 외교장관, 정착민 폭력 근절 약속",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XSERDdkt5ZUdsZDZucDhTajAyWjl1RnRoR0hFeHVJREJNT19TeXlqUGQwMC1MTHJHQTVIT0N2WUxOdm9NNktVanRmUE9WYnJTNUN6dEhqUkJuZDRPSGpBYWxR?oc=5",
+      "source": "뉴스1",
+      "pub_time": "19:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 만든 작품, 상은 인간에게…프롬, 국내 첫 AI 명작 시상식 19일 개최",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ERXRzcmVYTXBiV3FGYjlFT3puazlJQ2FaYnRGMnVKZ19ORGZzbV9YUGs2amZzbEw4NnZqUHZQaVY4b203ZDJyN2w1QlpNd1UwX1hfRjBBa3F6d09LTDZKbEQyMGJBWWc?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "연구 및 혁신과 연계하여 인공지능 분야 인재 양성을 촉진합니다.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHNBVjJwWmI2NUtIeWJuTi1OWlpxaUZyUloxM1o1d3FrVVo3U3NNNGtnamdzTDZSRFpUNmpSbW02dEFnZ2RCeUVzd2xQZnpicDVhWXFNb254RmsyTm55TlBScWlQbjNBRUl4UGhNTkRzMTZhLUVlUkppTF9CZ0hxakNwdXMtUWdhWmdqNmNVSURiMnNYMk1KNC01VDNlN0JHa1daT1dMWG82elFxTkhN?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "19:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "[전통시장 탐방] 반세기 역사의 구리전통시장…40억 원 투자로 새로운 도약 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Nc2ZXUWRMM2o1Rkc1VGtKQ1VoaHZsaFVSdTdESTdKUEpZeWtIdWJZTzBtS18xY1o3VzNvTi01ZGx3WE5wQjFPRlVmaVA2cVhQUFRLRTU1N0VPNHVhYm14VGtUZGdFdw?oc=5",
+      "source": "경기헤드라인",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "복지부, AI 기반 지역의료 수요예측·재난대응 시스템 개발 추진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QS2JqYVp4REVwNmdyZU4xc0lERkJRZmxnSFRiU3NXNnhOZWFTZWVJbXc1bkt4djkwdWgyVnlDcmZRR0NZaFp5T2ZySTdTSnNzTnE5NmFSUU9hSEtOeFQyNFY4cXVOMnUwUmc?oc=5",
+      "source": "의학신문",
+      "pub_time": "20:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "[현장] 소문자 로고에 푸른 오각별…이스타항공, 새 리버리 항공기 공개",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYi1LcUdQS1FxM0JlZVFDQXZkNVAycTVHTXJQWEVHX3FvVUxQSFVHSmZ2SGRWVjdNaE9xWEdUTWhrRkJ6U3c0NW5tajZtcEJtUjBzS0wzQjl5MnF3VzVqYnNLSnNCMFFjS2pVeGt5djNFb29lNk9EWGRFVXp5Zzd6aHdyQTU?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "철강",
+      "title": "철강산업이 맺은 인연, 고향사랑기부로 3년째 이어졌다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HbVl4MmtobklEejFDNS1PNEltNzBBOWs5eVhXNWhzUmswVnpRQUd3d0tnbmIxeU5OanJCbmI5NzVRd2VhWl9WTlVsRjFES3o1RlJ2c3l3aWJsbTVuT3l1LUQ4ODk2eEpkeTNRakRDbw?oc=5",
+      "source": "경북일보",
+      "pub_time": "19:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "넷마블문화재단, 남양주에 41번째 게임문화체험관 개관",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4WkYyUDZFWkJ2eVZOeUk0WnVVUVFtVC05bTA3WTVtN2ctZVM4ajhRTTI2RTFUczNNWGdRbGhBem5ac1JWNTNKN1pGQ0JQakNnN0Q5cmtIRGpSZEE2NlhxMDRRWGo3bk1JdC05MFdKVmdVWF9L?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "19:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "HD현대중공업, 방산 사이버보안 인증 ‘CMMC 레벨2’ 획득...미국 함정 공급망 추진",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5la2s5Vjd1a1YxYUk1MDhYckJNa1hybzZEU2FSTHNEMmZSMzI1eXVZa2hPUldQZkk3Vm9ZR0ZTMWJZTlhhamV0OXFGNDVrUnNMNXpWUHFZNVVtdm5Da0lITERwZUpuQ01IMkZKYnhacmc?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "LIG D&A, 국내외 주요 방산전시회에 '협력사 대표단' 초청 행사 진행",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIMUdpVWk5V3p5djNxWWNZYUtLQmtLd28yTFFwU2prNHZJQ3JFamk2TGNGc2ZfXzlxcDRrLTZFOVhlU0xNem1uLTZ6dzF4emV4a3NVZkJ3a01LWG1sZXJyWG40UHk5SXdiVXZF?oc=5",
+      "source": "마일드경제",
+      "pub_time": "19:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pNDliak9KUkFybVQtdTY2dFA5S2pZNl93Uk5FSnBjeEI5NE9WbFozT3YxNnQ5NDRJZEk0SzROYUszWUxiSURvYXJrWlU1OUx4QjQ4N19ZQjIzQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "삼성중공업, 미국 해군 함정정비협약 체결…한미 조선협력 MASGA 사업 확대 기대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWb1hzSnplMUc0bDc0NVhVUGhXM000RmxYLU1LRERNRWtCaUE2ZWlhYmRscG52Nkl6RWtqVERZSmpybFlrSHlZWmtzYk1MSGtNanVKZUFtektEeUpZdDdlbXJjMVpmZWxWUkZEa1RB?oc=5",
+      "source": "이코노뉴스",
+      "pub_time": "19:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "\"누구 좋자고 하는 판다 외교?\"…루이바오·후이바오 떠나자 회의론",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kekdlc1ZCeDV4bkZ6b3hmam1veXZtb0Fhd2tWaUstSEVJTF8yeHU4eG5PSlloMDRjbUNMN1B2bjdWN25mdG9EOTBuT3FwVTlhcEF1RXdySTZiRnVzc0hkTmFfWnFkVGpHemlB0gFwQVVfeXFMTnJBSXhOTjVMb0FESFRQRHpjS0puMkpVOXBoLWZuWUZHR1RvRlg1d28tMUtmQUppMTVGRE01YnY4N3AyQkRVOHlQbDZtRVJ2a3g1dDF4MmJ1cUM2X2tIRkxCY2tWRGdaMUdnR09BUHVDdg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "데이터·실증·인허가 '한 번에'…원주시, 국가 의료 피지컬AI 거점 도약",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5relc4Y0N4ZVlXMkxONDhxd19HMldzTFN3bWc2b3hFVFpFOGNSY1Z5VGJyN2JiYXhJR2hESnhXR050enRRdGRSZndWMzZXMTM2cDRhVWk2VWZEYTZBRzh1Vnp6cWJzdkcxeVpF?oc=5",
+      "source": "프레시안",
+      "pub_time": "19:38",
+      "round_step": 1
+    }
+  ]
 }
