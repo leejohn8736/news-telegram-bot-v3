@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -193,6 +193,222 @@
       "source": "네이버 프리미엄콘텐츠",
       "pub_time": "05:04",
       "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "'화장품 CEO' 강예원, 사업가 변신 후 바쁜 일상…\"1일 1식\" 헐렁한 허리 [★해시태그]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0LVhFZXRnZkpmV1k5OGwzOW9QcFBhMVlQOHlUcURVeEp5TG1OendZV0tSQ1VYZUx6TTFKbGZRd2xrRFRnMWxrMUNVMGZ4TzJWUTZwTg?oc=5",
+      "source": "www.xportsnews.com",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "[금/유가] 수요 둔화 우려에 유가 4개월래 최저…금값은 저가 매수에 반등",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50VFpBbl9iRm9mdE9FTXVtRFpwZVdmdWVJUzJodVNvUEpUYnA4TzljbVZJNGt0ZVFBR0FoUHVtRFNUMGRsYUJsQjFOSTBGWXBiM0FGYkdnZ09tNzFn?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[뉴욕 코인시황/마감] 비트코인 4만5000달러대…롱 포지션 5.8억달러 청산에 약세",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yXzl5Y2o2Yl9rZUFBZjdpVXFBejhxZjNWMzR0RXNuV1NKMEY5bGJiVTRWR195UW1mXzJjRGFseUpUMGgxU25OWmtWVWFPUHV0eWJRN2k1enc?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[대입 내비게이션] AI시스템반도체학과 신설 … 자율전공 특별전형 수능 100% 선발",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWHdPaktSWkcwUUg4cWVzem84cV8xYkdoZzMwMFc3T1RhUnVXRHI4Tnk5cFhoLTk3SFBwRkVhRFJhMFYtdklUNjFnUm9YRlllX1dVNHNR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "딥시크, 화웨이 ‘어센드 950DT’·엔비디아 GPU 공동 학습 신모델 공개",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmNLTGF2ZnBTWVQ4SlMtUDhFQ1d3UUEzYnBEVEo5c3ZHYXhPTy16UDhwUnBENnE1Slk5WWgydmdNeEVsdzRLSVQyUlFIZ1FOd2dEUVl6b18zdGszTmx4YTRsNEFYa3dxYUFMcWhQSkE2bnlSdEl2dlFvM2w1OTlUQmRR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 산업통상부·KAMA와 전기차 산업 경쟁력 강화 협력",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wMEIwc0o5UE5ZLW4tZkc5QUZ2aU5SWFRPVGtUWmlrVmtnd2xsR0Z2YUczZ2RDQVpsckhTTXdXeFdYaVJpT1NhOVpJZUtKbUpUZlQ0a0JXMHl3VzdlcGZaRm9KYzdFSVllak1Tclp3WUF5Y0U0?oc=5",
+      "source": "https://www.autoelectronics.co.kr/",
+      "pub_time": "05:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "트럼프, G20서 알래스카 LNG 사업 재차 언급…\"韓·日에 석유 많이 팔 것\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRi1PZUJrSk02Q25KYlU3OXB3ZG1CaFdBaHYwcmh4Q1NmbzZQNF9jMWRhOUhXYU1LMFZMYUdPeWVHaDhCLXdxSGYxYkN3emJkOUlNWkpaM2NLXy15U0NUaS1Mb3ZYZk5fSmwyRnFVOG9UVEpm?oc=5",
+      "source": "조세일보",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "철강",
+      "title": "李대통령, 카니 총리에 철강 관세 면제 확대 요청…K-방산 진출에도 힘",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wdXhUbFJVTm1NTlY2RXpvNzJvcHZuc2ZDdDhkeVdjME54VjhrR0VOajdWLVFJTWlydnZxSzIyVUw0STJNRzZFZzRTazJDQU9CLTNqOFJR?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "05:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "올 3분기 파생결합증권·사채 잔액 100조 근접…2022년 이후 처음",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KTmVmOF9aWEp4WFVPRnFuYl9iYV8yUkxVaDBWV2FaUGdXRnZOaTBwLTBmOHhoRGY4MkRTUXRSRWdzSjc1MmdhMmNLM01kTlZoMWo2Q04teW1KUFZDaktlNldCYUFaMFNlRkxub2NzSzMyLTVUOWc?oc=5",
+      "source": "아시아경제",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "교무실 침입에 해킹까지…학교 안전·보안 ’비상’",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUUpqajJoNm44NG9obm5ya1E1SG9rOGo4d200Znp5SWIyVE5lVHktRXA0RGllLUxMTmpYcS1ORVJndXVCQ255ODNlLXRISzN4RmYtVmdtS1NLdHgycTFMMU9sVlFJbHM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "K뷰티 세일즈 나선 李대통령…멕시코에 관세 면제·쿼터 요청",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EVTNqV3QtUmZBekxsLWY5VGE1NEw3NE9SYWhHeW5lbFJGRUR3TDZKaEw1M0Y0dXZYTmswQlFRX0N6ZEVCRjUzNFlMRjFneUJtY3IybU9WZWtvZElobDB5V1F4M204TzlvQXVUbVh3ZnY?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "05:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "“임상 현장 불편 해소서 혁신 출발, 스마트병원·재생의료 게임체인저 도약”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxZE81RzFLNEFrazd4X1dZWDVnUC1mVFlacmxxc0FkbmZuS3hFQTQyc19PaVdoc0R6WU81UnJuVkFFdzZBWXN1RG91SU9EczhPS1JVaU0zVDlVRXNDcThIaWo2UTJYYzFBWXc?oc=5",
+      "source": "의학신문",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "“고객 유입에서 AI의 선택으로”…G마켓, 오픈마켓 경쟁력으로 AI커머스 선점 나서",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUI1YnFrZTRGRkJXdWd6NHkzVDY5S3hfNHZNSDROeVoyRE5MR3FKbXJVdk9RV0xHX1NIZ1lpOGRlaV9oZG5Td2lNSEdZRDhnVi1nMU9kLXJ0aXRxTWdvRmxrTVFoTEQtMHZZdmd1OVhDbUhkeTg4QVpSUmQ0UGF6cUEzaw?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "[속보]G20 정상들, '도럴 선언' 채택…규제 완화·에너지 안보·혁신 강조",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XT0NqVnh4QzBzaS1lNVd3b3hsRjRVU0R6eHppc1NoNEJTOVJrZmNWY1Fsa0d4VjJEOHlwUVMwaTRLbDhJd1hkUDJnWVhOdmJXaXZpeUN6dGNuUkNodS0xadIBeEFVX3lxTFBkeFJpeDdBQmVfVkZNSGVTZGpURXVQXzB6WTVpNUJMb2RQQXRYOHQ2M1BjbC1kUGN1TmhGdjZNMlRLZ21rSUxGeW15UldUanRBYjdiaURCRDRlOThBV1pSY3dNbDRzWDI1RlpGYzhTenlDdE5KN0IyNw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "05:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "[대입 내비게이션] 반도체부터 피지컬 AI까지 복수 전공 가능",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05djl5QjJEQ1lHUkl6MmxRWlNCLTJicXo2RWxfQ216Vnk5RVZfS2dkRmtHLW1VclE3c2NocXU5OFJ2MlBJVjhuQW5yY3I2eG5DZ05XUnZ3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "운전자 없이 상암 달리는 레벨4 자율주행택시 [포토]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IQ1FpcVdSUGoybW9EQnlxNlVZMjBwY19SclI3RXJBWGhDOHZtUzVhNnVXekVmeVR1UkM5U1pTOHVZNm5WR1ByRlFmMnpGS2xNTDhzaw?oc=5",
+      "source": "이투데이",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "李대통령 부부 그린 伊멜로니 총리 딸…G20서 꽃핀 'K팝 외교'",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DeFd1SENQRkFnTGtZZHVrb1lVN1RmbU5CSTNVZUJvUlJONW5teGlNeEhJTDhxSWZXb1pEREFvVE5NVmJmcVVDWjhxREJSVXJpQS14VnVvMkZwZ2VYQUQ4R2h0N2N0eUJBbDJzMVNWM3hsUQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[대입 내비게이션] 신설 인공지능학과 다군서 10명 모집",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RSk9xMHVHa3dOcWEwNF9wcXpPU0hWMkdWUEp3a3MybVQ0aTJySlRLWDZQRnpUWi1HYzlQS0ZON2g2NU52Ym9PYW54UVJOT0RUQktpeE9B?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 급등락 우려 줄었다…단기 내재변동성 11.7%p 급락",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GNVVEX244cjdoVFY1QU84bzJ3a3RvNFRTNDNTaWg3TWEtMnR6REtKOEgyQ2pQYmFIMzNYN2owNUJ1WVF4Q2VwM19ZVTJhUHZTaENJeUxJV1Y?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "中 하이곤, 차세대 AI 칩 ‘DCU-4G’·슈퍼노드 아키텍처 공개… 엔비디아 도전",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zSUZRNFJaQ0U5VzRBc2tPcnhES1V4cktFSmdQTVZhY0Rkd1RiV20xZ0hKM2lUYnhQSWtvRkFheHhhVVdwZG5tSUNCc1owdGs0U3ZVc1B4VWdkTGwyQUJrcXp1NlFrV0k?oc=5",
+      "source": "초이스스탁US",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "\"150도 넘기 전 케이블 뽑고 탈출\"…현대차·기아 美 특허 공개",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUklyVzJiMmlfc3Yyazd2NHZPUzVndW1lRGJWOEN6SkcyOFFYcTM5bjVFUGFiNnF0Y0w3eFlYN2xHNXdFdHFXM2dlak8tZ1QxQ192aDFxNTBlNDNjU0JSNTJadGZxa1NsTVlR?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "05:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "철강",
+      "title": "李대통령, 캐나다에 韓철강 관세 면제 확대 요청…카니 “적극 살펴볼 것”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94alhqeDNxNEpLX3ZqSUg4UmlPeXZGVVVyYmdKbHFEU0d2YjJLRzRZMW0ybWlfeUFiOTVKM2ZXbWZxTER0TEp2dlRYM0ZvamFHX2g5Zw?oc=5",
+      "source": "이투데이",
+      "pub_time": "05:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "신한투자증권 '은행장 출신 대표'에 기대와 우려 교차 [인물 포커스]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSVmVuVDNDbkY1c3pONFBjS0tGQXhqUkg1aGtlUGcwXzFEd1F4THp3TmJuemNsNG5VV1V0MThqakhVQ2ZHVWFwT1ZneXJQSEh2dU5PSmxNeFoycXZYME5QS1NqcTlKcXhMQjE0?oc=5",
+      "source": "뉴스저널리즘",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[비트매거진] 창신, '뷰트랙'으로 사명 변경…K뷰티 프로듀서 도약 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZE1JZE9zWnZpVVpXekpGTHpSX1dQUndUNjkwX2dEWEZVSkVxMTJrM1BzVzB6VjRRY2ZqUU4zWjJuTWVfR1doREtSdkd0dlZzNXdrU2JMT2NKTThZMVhjQ3dVT0lSUzV3ZGhIU3NHaHlUSDJBUnZtRjRqdzJNdzIxZHppM25fY1hiRS14d1RNZw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "인천시, 운영난 겪는 적십자병원 필수의료 기능 강화 추진",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40M2xoYWF3VkVGYUJ3SUFTWldQc1hzQm5OT0VKbzV1bW1xdGNiZXpKX1hUUTBLOEQtcnFWbUtoTTFNdndKUklsQ21CY2drenpxWktXUURBc0VodHlIUW9sYkJjbzlDYUhjS01DZld4UQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "05:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "장기 예후 예측으로 영역 넓히는 '심초음파 AI'···임상 검증 필수",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdFB5SWhRc1diQmFSZlVDVmJIdmN2M2JWTC1NbUZjLUQ1cGcwUzAzbnFZTDhCdC1PQnFEeWoxUkVLRnFzRHpiUktVcll5MGl3M3VSTHQwZS00b1FTODgzSEhOYzhxQkpSMU9v?oc=5",
+      "source": "메디칼업저버",
+      "pub_time": "05:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라 자율주행, EU 27개국서 달린다…머스크 “압도적 지지 감사”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4waVJxTXRsVExyRnhVZjNQWFJtRWQwTWI0ZWZDMGlDQS1wSzl3QVJleEp1UndJdTUwVVA4RnExY29GcEJpZEh4YVNlaF82TWFXRWhFQ3FB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "05:48",
+      "round_step": 3
     }
   ]
 }
