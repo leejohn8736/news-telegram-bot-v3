@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "엔비디아",
@@ -241,6 +241,246 @@
       "source": "뉴스웨이브",
       "pub_time": "11:24",
       "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "젤렌스키 \"러 전쟁 멈추면 대통령직 내려놓겠다…향후 선거 불출마\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIZXppeVRxMzRNMU5MTXRsZVpuVWFCakw1VHRHNUdobnZ1YmtKdktCRjQ4TFVNS0EzSmlFVEx4eFR2R1pJeWs5NW5fbVFra29xU2U4S29GLXZfYS1DOFhBVtIBeEFVX3lxTE5HTXlFZkg2b3lJVXZ1LTVDaXVjUkx1M1lRNmRhZGN3U3FsWVJFR3pRanR2S3pxVlZ5akgyb09meFJ3aUI1Nm44WFgzRWxIdWpxdkU0a3J0Wk5vYnRSdF84aTdnX0ZXbG5qU3dUNmg1TlEtazFreF96UQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90eFNqWWJCN0g4WVR0SDlMamN4QlBtNy1MVDVkRzhCanlRb3pGbFgtd05JN3ItY1dFMldPdHJZd3BUaGd5b3hJNGoxSnpIYWE2NlR0R2U2X0dFUHdWTlRFb1I3aEotRklkV0E?oc=5",
+      "source": "AI타임스",
+      "pub_time": "11:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "JW홀딩스, 화학·신소재 중심 ‘피지컬 AI’ 사업 착수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tUzctNmxveFZfREF4TmZybHBPZUNWZ3hPRHNZTkQ0SzFXS2JpWDhvVWdscU5NejRXYkhLRUtqLVQySmFQdmZiVEF1aExheXRyS1VsZ3A2N3E0XzdReWtsWWMwSjNCNVJRZVE?oc=5",
+      "source": "의학신문",
+      "pub_time": "11:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "몇천 원에 가능한 AI 해킹…로그프레소, ‘에이전틱 XDR’로 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQ3czaHZuMngzMmlvd1R2LW9wZl9WNG40bDdjeEhJQ1gyN05wMUtpTmRUbUY0Z2E4UnJhQlhZRkZxT3czaEptQVZKRXgyZE1zMy1XZlNFcklMYnVIMEtlSUxOZG9PWDBh?oc=5",
+      "source": "아이티데일리",
+      "pub_time": "11:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "“의료격차 줄여라”… 과천·김포·평택, 대학병원 유치에 사활",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kaXN5RUk3TWNVXzVVNWhQZ2FsUDFrY1ZJU0VHazZDQXFNRkl1TnZOQl9qUkJKS3UzNHRILXNtRkQ4YXpyNkVFZGp2MUZINVNl?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:58",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 스캔들, 경쟁 반도체 제조사들에 기회일까?",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mV09FcmsyWEJOd0k0RE5rcjUzS3lTRHJRZzYtaDRGUHNnY1hpY1FQalhWeFNJaVJJZ1lxNzgyeXVyVGRJX1FSaHlJQnlYc1hYc2o5V1NBLXItUkxEZWfSAWNBVV95cUxNdnU3Y0taclNXa2Zfanlqal9VRFk5eDg0S2ZCSDI4OXNpRmUtRnZSSkFKamM2UUNOaVNlakRZTnhFRVpPTF9NczNWTFV0S1RJYW1aRVpIUFlIdHByUkZ1VHVDR1E?oc=5",
+      "source": "BBC",
+      "pub_time": "11:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "'한·중 외교갈등 촉발' 광주비엔날레 대표 사퇴 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nXzg5cHJEYmU4Y0J2Ymh0bEhTNy0xdDNQQS15ejNpay11NkpCQ214ZnpRNTZTbEFYeGZjTW1NWjNzQU1xOFp6cWtlaThmQXlNR09GUVQ3VWI1Q3pmWGpZR9IBeEFVX3lxTE9ubUZ0QjhmNVpZM3hGcUh0MXVZWnUtdXl1MzMyUFBERUFuZ1hGMlU3T085bng1a3QybVQ2QzdCSE4zS0I4RVhzb3BYdGpNWHk1TnMzbWtSNXhTZ1hnc3hiTG55NFJBM05ZUnpMcGhhMlkyOGNoMkVQWQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "해가 지면 진짜 여행이 시작된다…청두의 야식 기행 [신예희의 나홀로 한입여행]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Cbm9xNGtiY2trWGw3WlE4VEg1T1JOYnZsc2RERkMtMXhmb0Eya2hBVGdfQkVXdGhsZ3EySnotRGY1dWRtS2cwOW5DcVdTNldwUEZaYno5YjRtdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "11:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "평택시, 내 손안의 건강관리! 모바일 헬스케어 성과 확인",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GUmFnYlhUR054R3dQaUJha3RKdnE5VnJrejZiTkt5aDhqeVBzSEpwSlpZVGp2bUtJT1ZCaHBGdTNqZVJGSFBrVUtkaUJIdTc5YUg5QWhlZzJQc2lHMmlBemxSVFphOEdz?oc=5",
+      "source": "경인경제",
+      "pub_time": "11:44",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "운전자 없는 ‘자율주행택시’",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lV0lPM3pJRUU1cVZiZ0ZhSllpWGs4U090YmxSaXdZc3JETEpxLUhXeEVoeGhESWJTeEQweGhNU3Z1ZUt2eEVHemw4aUVZYldE?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:58",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "[기업家] SK하이닉스 ⑥ㅣ 미국 IPO 조달액 역대 최대…일본 후공정 공장·자사주 확대",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbjF0bURxTGt4dWlvZ2VzWngyLWYxajFXdGVQUEx0dXBtVzhqOGNTVGJteGxNS3BBUlRySTRlS1NnTml0Ync0QjhhckJ3eGk0YzZFQmRMRlFXdFlnLUZQOVh4OHQ0SkV4?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "11:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[인터뷰] 조정묵 평택신재생에너지협동조합 이사장",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fNEE2NGV4ZjJMVzlkeTN1MkQ5MFNkQ3JiTFNTSVlKMEdkZVhfeFFBRFRLUEtjWmdrcHRucWxDai1YeTJpc0tVVkhENXRYZFI4ZkkwOWVadzZfc2tpTFFyeUg1S2ppWXVV?oc=5",
+      "source": "평택시민신문",
+      "pub_time": "11:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "‘겟잇뷰티’, 7년 만에 ‘겟잇뷰티 2027’로 귀환…소녀시대 유닛 ‘효리수’ 새 시즌 MC 발탁",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yWWkwN0VNbnhUNE8xNDh3bWdHWXAyUTF4NktJV2dYSkUyTno0dExfYUh6dEVmN05UdkFNVm5JbUFCcXRsM3VEX3JqaTFPMXhDX2NmbzdmOHhaUkhZSWR3R1p4VDJCZGZzdURLdFRfMA?oc=5",
+      "source": "케이트렌디뉴스",
+      "pub_time": "11:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "울진~영덕 구간(남북10축), '제3차 고속도로 건설계획' 반영",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QLXdXNkVDOFFySVgyVmxKbnFobGxzdUhGYkJGT0UyM2tHMUltbVNWamNUX1hDNU9kbjJkejQ5U3JLaFlzNEtqUmZ1cnNBekxsNGJFMDNIV190dG9ReElKa2ZDNFlDSUxYd2lR?oc=5",
+      "source": "울진투데이",
+      "pub_time": "11:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "금융보안원, 중소금융사 380곳 보안지원…24시간 보안관제도",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWRqLXA4ekFIVFl0ZDNHNjAyZ3RsNm43azllc0w3YUpyajM0dWVNR1Ixem11LVk2M0ZIUnJOMzYtNC02Y3FqYzhPdy1hbk11d1AxRFRHdTlQN2xCbENVTllmOUIxem5NZ3pKS0FhaF8xcGkwZC1LSjBWOExldjFmdw?oc=5",
+      "source": "이데일리",
+      "pub_time": "11:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "심평원, 인공지능 읽는 심사기준 첫 ‘공개’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93WS11VkpQbXNPTFNDcHQ3U2NGTTkzWkctTnAtcy1WTW5hOW03N2ZzQ1V0cEVDY3BBRkkwVm9tZHRGUkQtNUpRcVg0ZWh2Tmc0NGFJM3FHcEQ2a2tKUi1xUTVKdw?oc=5",
+      "source": "데일리메디",
+      "pub_time": "11:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "\"지역 특성 잘 살렸다\" 성남시 판교 게임·콘텐츠특구 '국무총리상'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NTHg3WWQtR2VVR01QLVJFZ2ZGb0lsWXFzNXBnblVYLWR4VGl5NFVFdW5lQ0lGMDlDY01OTUlWZTBpb2lkWHE0VnVwYW9uODJOSUIzVXJMSXp5T3ZlWFFkckhCWG40Y1lOclHSAW9BVV95cUxQZ0JwdXI4WTFOU29lNHM4WThXeURxbUxQYVkyZDB3WUJ3TWZsSm5QVkN0YnlxeFJ6NDdoNGRsVC1JU2tWYnhWZ1drLUdXek56aDFUdG1Ba3lXNVZiR3dzNDFtVzlIaGZzeVEtbVEySTg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "11:42",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "조선의 농사점 ‘용경’, 연못 얼음 갈라진 방향 살폈다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03Ykh3THdyLVdJV1k2d0lkM2oxNW5qanduUGRaQW45dG05OTh6aVVyaWhtWG5ZQ0lMTGhrNnVQQzFZUkVoYTBLWnV4T0FlZXgyY2RrcUYxZmhaT0puUGhIUlBJYW96Zw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "11:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "박희서 목포합동석유상사 대표, 1억 기부 약정",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tbkliYXRXMTBWVjRnTmhCRDBnMHBuSWdHTXdQZV9TYUVtV29RY3NJQmNvbWxUT1dQWHU2amtsOUQtQWpyVmFNMFZVaVpUdDVWWU94b29B?oc=5",
+      "source": "목포투데이",
+      "pub_time": "11:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "현대차그룹 보스턴다이나믹스, 美 베호와 로봇 배송…2027년 하반기 투입 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRDBuYUg4dFZFaEpkbUx0TFdtQ3g1ZllyNmtxSHRlQWJXbFhUb2pjc2g3eTZlU0Znb2dORDllMUsxMVNCQUhtY3BWSDl4ZWhpYVhnX0YtTVJsQ1ZBS25lOUt3THY?oc=5",
+      "source": "인더뉴스",
+      "pub_time": "11:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "AI 기업 상장에 밀린 코인 시장…\"6개월간 투자 수요 둔화 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nWHdkckdoaUxyd0FLN2w1akZRbXdLbWQ1QUo2YTRkSUx5SFdzZWNuUGZKZFVTRzBmcGVnRDVnTS1uSEp0SUxYeVpEOGVzeGJISndWM2FBRHRHbUp1WEhFTVJkckpfdw?oc=5",
+      "source": "뉴스1",
+      "pub_time": "11:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "저축은행 주식 보유한도 두배로… 금융위, 개정안 입법예고",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pS0RfaXQ1djBJeDllRDJkREpLNjNJTmhyTkVPeHhWVERyaGFWLTdTdnFlVzhZZkxFTldQWUFRRDJJeXIzVFhHeXZjZFhLSkRN?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오가스화시설 입지 선정 반발… 완주 소양면",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aY19yOWpDdHhTcnREdFg1VWVuVUIwOTAyY3pfLV9RSzFrbmsyRUVGV21hYWxXZ0gzS2tOcWxrV2dUOXh6NW5HNGhjeHZBZmJSVDRuM2J3NUNaZFRvWmk0?oc=5",
+      "source": "완주신문",
+      "pub_time": "11:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "한미 정상회담 19일 개최…안보·한반도 현안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UYjJ5cHlpLVFMU3B4LUtISHh2S3dpOVpRc3VhdzNtWjVidmZwZEcyUEtpcDZWWXJKUjZRcnlLcXlOZFI5dDc4ZnBhZjdyN0dIVDhtVXkzb3pXYkhkMFNtREJkN3dOaDg?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "11:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "유가 상승에 日 11월 무역수지, 7개월 연속 적자 기록",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZdl9XVnhLUXVaTTlWcGhhS1JuRjFQNk80Q0c5Zll0c3Boa2lFQlJmaFplRGtjRUlmWVJybWhSM0R2SDdRZy1YT04zY01pd2tvV0xjTFJ0dXFjb0JJYl9FTdIBeEFVX3lxTE5xSjV2Yzg3V1cwT2wtQlNfUVZ2a0FlTmRka3g1cVJQbzV5ZU5VS1YwaTlhUTFTZ3NXQ2I2LXN6aUc0aE1LczhTQS1VamFDdVNGVDVLTFdQY281LVc0Rm5WaU1oOUhFTUZJenpTZXpTZXhyczN6SldkcQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "미래에셋증권, 홍콩 토큰화 자산시장 선점 나서…MAPS 투자 영역 확대",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMWY3MXA0cERHUTRjSmVQUkFPWmpESzdBTXRsXzRXSHVta283a3QtZ1BpSEVRN2tGb3RWalRKU2h4cmJFdGFNMDZCeWpmSzV3N0swaVpSOUVwNlF4eWtFbThBcFdhZ1ZHai1xV05FT2F4N3RPTUFV?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "11:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "빚 못 갚는 ‘부실징후’ 기업, 87곳 늘었다…“수년간 침체” 부동산은 2배",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZ2ZvNE1LMkFxYkFBUnh5RzRWSmU0aUpmZVUyZ3p4T2FIRzllOFA4QUd1RDlva2FQc0pxei1YZ0lmdVEtaFZnM2RZMFNSV0NrZ1NiOXlVNk03T1lxYWh0Z1pjUWRLWVk?oc=5",
+      "source": "한겨레",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인시, 반도체에 양자·AI 기술 접목…지역기업 연구개발 지원 확대",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxN05xd0hvaFRySl9xSk9lemd2NHlWdXVQRFV6VzlCaUF3NTc0UVAtWXBnMmQ5MzRsZUFDVWo5UURQNHE1VFZIY05JbFVTcy1zNXhjdkswN29JSTRuZGxDQQ?oc=5",
+      "source": "유교신문",
+      "pub_time": "11:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "하정우, 부산항 찾아 '피지컬 AI사업' 현장 점검",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RcE9tYnJHeUNSVXlsT0NJYVE3QW1IbENXV3RnUEtUanNVXzM4Mk04UlpNRVJCQkJYU3BuVXJGdUgxT3RZMVVmTm5WbUlhN19RdGR2X19aNkNtQ1ZDSTJ3YtIBeEFVX3lxTE9HVml6RllSV0FJQ3E3UUE2ejNyR1Y3cHJaS2hXUlVDaVJ6OUFETkh6TE1OZExub3ByVmpKUTdQeG0yVlNhU3NmdTY3V2VQUXI2X0g4VXUzQlE0M3NfMERZVzRVTFk0YTN5SnBFbVAwa21wb3NGVThrQg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "아듀! 아시아나항공…'색동날개' 접고, ‘태극마크’로 탈바꿈",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBbkNCVEZ3YWxVZEx5b0VEOVVyQ3c4QlF5bTFONzg3RHVITzdPZFUzNGVpY1ZQZ2NSSjd6Z0ptaUVpeXVubGU4M256bmItWE5ub0d0dGpIaGVkN3QwTjBScnJkSmpKWk5zckNLbjRn?oc=5",
+      "source": "서울이코노미뉴스",
+      "pub_time": "11:54",
+      "round_step": 2
     }
   ]
 }
