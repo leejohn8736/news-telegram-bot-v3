@@ -1,5 +1,110 @@
 {
-  "date": "2026-12-16",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "date": "2026-12-17",
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 美 텍사스에 첨단 팹 3곳 신설…투자 최대180조원으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hbm1ldkE5RE5JN3p5bi1nMTBzbTR2NjBRZWJZeFNpVlEwaFVpOVEtaFl3QWhiOU9aR1FvUFhDZWo0b0JNMnJjb1c1UTBqdnBmVDFPbXhGREdjZ0VPYWs0SlhqeWp6VUx1TGpiYjJ4eGQzVXls?oc=5",
+      "source": "아시아경제",
+      "pub_time": "04:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "연준 금리 인상 가능성에 캐나다 국채 금리 상승…자금은 주식으로",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hZUk4UmZHVlpSZ2xVTTNLSzdXbGNfVm1QOTIxVGk0dmpsYnNyWUNFNmQteGFFcHJ0RzJsMGVWT25vd3duNEpHN3RPSkZSSmhuN1FjdXFERFp0UXp1aVo5Nll0czhRNU85MXNRdlI3cEQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "04:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 더 뉴 싼타페에 차세대 하이브리드·플레오스 커넥트 적용",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05endUcWNLRnBJS20tblFRMkt3ajZBcl9kTEVabEFQSjRhN0U3Z0NUN200M3A2U1gwVjFjaEhFcmViQ3UwdGRuSEhHWURTQW0tUEFQVmRwX3dzMFhEMFdNa1puTXMwV0FVdTJtMl9JWjFHYW84?oc=5",
+      "source": "https://www.autoelectronics.co.kr/",
+      "pub_time": "04:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "굴뚝산업의 AI 대전환…혁신과 생존의 갈림길에 서다 [2026결산/총론 中]",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GZzRENHhobW5UZFprMW9ENDBXbDlJTGZJaHJHU2I2aHFFeF9LUm1NdTI4ZmYwZFBJaUNBZThabWMzSDF1VkNfY2EzbkFuU2JlNjByWmk2RVNnWU9pTlhwZFJKQnY?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "서울대 경제 나와 10대 개발자와 게임 업체 창업, 연매출 140억 대박",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSWFmOFJWLW55ZWdlTWV3S0dJRVd5ZEJfZXZQcFJ5UVFRVmMzaTlJTzkwNS1PRm5QV3lwdTRIWHFDTk80SXVsNURoZlNGdUlzS0Znc1BfdkFlRno4U2JtbVFKQkF1eWxJQnpHRnItanVjenBkOWF1ZFdUM2JOTWRha0YtTkdaQVEtZFlv?oc=5",
+      "source": "조선일보",
+      "pub_time": "04:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성전자, 美 반도체 투자 180조로 확대…텍사스 공장 3곳 추가 건설",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zQXg1LVBlMEpPT3RGU3U1d1VGY0FqaDFjUnZwUTlTUmxacFlrUkZMRGxSTldRQzY2U3phaUlJRmNweDhzS1cwNVFyUnZ6bG0tSG5OODQzSDM?oc=5",
+      "source": "뉴스1",
+      "pub_time": "04:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "철강",
+      "title": "[단독] 철강 가격약속 수락 전례 없는 日…13社 전원 퇴짜, 韓 열연·냉연 가시밭길 예고",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5ZVNZcFVTNFVjRUo0V1NmYV9LaG16YkJDYlJsRlVkTVBoNnlFalFOS3RoQU0zLXhJT2FuSldUUkEydF8ySXVZaVlBQmUwblcxMU5hMjNiQUhJdUpRcXJsMUwzaFktZDRz?oc=5",
+      "source": "철강금속신문",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "IPO",
+      "title": "“LA보다 억만장자가 많은 회사” … 역대 최대 IPO가 만든 앤트로픽 ‘개미’들 [앤트로픽 100]",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1ZUFGMXFURTJsTTBBajRuM1dFSE9Lakhrc1JiMWZmeGxKRTkzQnhwRVF1XzN2SEhQZUVlQi10eEs1LXdjTDZZVnppYWM2QQ?oc=5",
+      "source": "매일경제",
+      "pub_time": "04:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "앤서니 스카라무치의 2027년 비트코인 목표가 7만 5,000달러",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2l2Y3B1MFdrcnlKYTUwSEU4dFRDY1JDVmFoNkJKSmJ3d3lFdmhzS194Z2U5ajg5dnJwN3hZcVpWMjFHMFYyUld3S25pdTdqLWdobFVyRDJhOEJ6OFYxNTYtYnNUU3pSOVY2Tk1GdmV5WV9Da3lnUlZEcWt3UXBOUkREdlRvekdzaFpkTw?oc=5",
+      "source": "CoinMarketCap",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "블룸버그 \"앤스로픽, 엔비디아 칩 구매 위해 170억 달러 조달 추진\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LNE1WeXBVaWFjMzN2b0hUTS13NmRhSjNubjlXSHJfM0dIZWRQanRfTVBlRTZKczVWZ1BROFVNZ1VKeThGVi1nS2l6anpMcFh6eWJwNVV6TEJPR203?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "04:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "美 금리인상 언제 멈추나...골드만삭스 “내년 1월” 전망 앞당겨",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pSG5YN3AyRE5KVmJFbHFBcjFUcTlPXzVhWjZfTVRPcW0wdXlhM09IS1J4Szd0ZWFEN185MHpSSnlKanNTWC00UkR4bmRmUmUwZE13?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "04:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 美 반도체 투자 181조원으로 확대…공장 3곳 추가 건설",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YRk1LWmlLbVFuM2NwSExTaUZnUTJQN2xMVHpvN0xjYkF6Y0xLWHctamJMNnN1bFA2bWtYUC1NX0lvZTVzdXhFMzl6eWZoMTZZNnhDUHBnc3JpTF8xUjlxYWYtQ1lzXzEySUw2R9IBckFVX3lxTFA5YXlzTkdkX0h2eTRCaGRwSzNJNFM0NVZCVzJHcGU1dXBSYmRidkVBZnBldjFHdDJaZ2JZcFFlMDI2Z3dwUTNSVk84QUs4aDF2RUxMU0xzY1pEdHhQVWp0NDJDVDVzUXFOX0hONmo2MnhfQQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "04:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "라인플러스, ‘액트엔진 AI’ SaaS 오픈 베타 출시···코딩 없이 10분 만에 AI 에이전트 구축",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IREdFZ01uMWpsN1c1b0x3cjYzUy1xMFMzdFc5a2Y1Q2d1XzI2OXlYWmx2TEtMaE9tc2psa0hSbkZxcWtSLWVaWGpYUnJFSGdkTkFfWkd1X1RkcmRmZXfSAWNBVV95cUxOQ24xLWdUMTNXUDAyNDB6a0tBalJERVBLQzhHeUpjRWFuZGFUV0JjOGptLU1QYnhZb3R2UEk3VkxTLVJfUWkwcnpRMkVEaGVxVTNjZk5nbnhkcUExRTFqZFNyVmc?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "04:44",
+      "round_step": 1
+    }
+  ]
 }
