@@ -1,5 +1,222 @@
 {
   "date": "2026-12-16",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "생성형 AI",
+      "title": "강동구의회 환경미래전략연구회, 생성형 AI 활용 연구용역 최종보고회 열려",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qZk5qVWtIZ2JPR2JmQTVHVGdJMUNwNDlrWnM5V1lPOXl6bThoUzhGSzdpUXZNdFZ6ZmVxUzJWclNDMkN5X2xvdXlEYk9rZXJBRC1paG1QdmUwR1JFZHdicnlnU2MyOWcxNUlZVGNoZkd4dw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "20:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라 자율주행, EU '전역 허용'…한국은?",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzaV9PVWVGd1FaV2QtN0c0S2VSVHpITGVwd1J2WXNPVHJEaVFNS2pLZlhCUVFLYTRVTlA5ZFRTTm5fa3hJQ3pZMmhvZw?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "20:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "동서발전, 인공지능·스마트 안전기술 우수사례 경진대회 개최…우수과제 7건 선정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4taGxHdnc1OEJYMmdNcHR0YmhjYVR3ai1JV2dTR0xCQjFzSVBNYV9hNDFwTGp3TGt6WGtobUJwOGQzdDBuME1JaUdadk9JaGdJZjlRUXRncUFoakhQWVZDbmxUSVBTSWt2SW5N?oc=5",
+      "source": "일간투데이",
+      "pub_time": "20:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMODVhUzMyS2tVdXRPeW9MQks2cGloU0E5bFRtcHhUYzhwOWhpZWJZMmRVOXlBenlvQ2VidnhTMU96azRBbTU3OGlDUDdRc0ZMbV81UEJB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "20:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUHE2Vmt5UXJXaGUyZUtJRkViSHFkQzVCMF9VWlhSWDNzUGM1bHdScjV5YmtuUnY5YURBdmx1WWUxMWlmU3VuWTc0aG5PUjBEM1EtV28xdEVUc0U1bFFWaExaU3RtLWs?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "20:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "순천향대 부천병원, 로봇수술 심포지엄에 의료진 150여 명 참석",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kVUQwYXFkVkV1Vk9NX21RTHpmeG1aaDE5MFRXNS0td0ZQQWNReFZCMjlNRlNpWnd2V2NSaEtBUXcyZnJzRUVpOEZaSW5sU2ZkYzhQSTZDUlNocmpMdGZHUUp6QUc?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "20:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "구리문화재단, 한·베 공동 창작 뮤지컬 ‘마이드림’ 하노이 초연 성료",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3aXpTRmd0UWVaUWxaa3M1b05sMWVmNTBHbE9rMDQ0S3hENjVtWjU2Z1ktU3paX2Z4b0lMYzBxemR1V3lNVGZCbENoaXRfd2lWWGEtbDlVMHczQVlGV3d4V3dqOVFlRjNjRWNfSzdJMUpIZw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "20:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "한국지역난방공사, 한전KDN과 손잡고 재생에너지 보급 확대 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ldWlPTkF0ZzJsUG9yLUpia1RENnR6b1hHblNIRkZsOVJIZTRqU3dTVXBrSDhOSllhOFMta2oxRnJjYm1ISnVlVkNNWTVmajlfREFDcTJocXNoS2xOUC03TUhkMFBCN0ZkWUE?oc=5",
+      "source": "천지일보",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "고객 지키려니 활용도가 숙제…‘AI 비서 출시’ 네이버의 고민",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UWc4anJhdW80ZmZjYVI5Qk1zQkt4anI4eXJVWWYxUkY1Z0RTLVJiUFFhejFPUWNoMUhaeUFFNDJIVlp6dXNLWEFfYjNUYWUtVTJ2UE1UaXZvZ9IBX0FVX3lxTE9BeHRMZjBmazZOS1lXcXlnOG12VUIxMXhnaklta0ttRzBEMkVnQkdic0JQZGptUDVrOUxyS0lpMnlIVUhMbHRXTjFUTmZIWWFOM2Q1bkM2aWdQLVF2MEdB?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "[사설] 李·트럼프 ‘마러라고 회담’… 안보·통상 현안 매듭 풀어야",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaXpMZW5lZUF0eTQwRFVtZjBFUmJ2ZjVaNVBTb0FkMXF2MC1kQ2lTamhMV05wUHpvOHZLeFJzRVVQVlFhUnJWa1JBdXNTRGh1X2hvUlJzMzJQVVVRS2ZJV09oRFBWM3Uwa213d3FkQlN1bUowUlpOOE14WnBUYUNtaDJB?oc=5",
+      "source": "서울신문",
+      "pub_time": "20:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "‘아시아나 아디오스’…통합 대한항공 탄생 단 하루 앞으로",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mNVpDUjE1d0xhZ3phZ2JmbFhWNnVtUDRwbnBtRXJXMTROTFBOYkZzM3lZeVJLZjlTOHVTQkpjZGdYY3RENWJaeDdLS2xHUFBUQVIyMDNXM0Ryc2tISi1VRTdQWmxaMlBiR3pqTXBn?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "20:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "유망 K뷰티로 면세 쇼핑 승부수… 신라면세점, ‘리페라’·‘코링코’ 단독 입점",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OZTJEQl91RGZtOHZEd3lWaWZ5ZDB1Y3hTdHRpbHZWbEdFMl9OSEk5U2YxMzVOUVZKeExhUEs1ZjhhUlBMT1RfeUFZbUZJZmNYYzh1WG12S08yMHNtc3V2MWFzRmFGb1ltWjBJRERB?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "20:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI에게 찍히면 밥줄도 끊긴다… 인간의 생존권을 기계에 맡길 것인가",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04S0tSMXNob01fNmpJYVFEZmEwbFhRenllb0J3ZEZNb2NMa3JONlFjVjgzVWtWdm1DVTJGam1TbDFST2tmMk01NHB2cnN4SS1kLVlzRDFOTkU5V1IzUVZaV1l3?oc=5",
+      "source": "시사매거진",
+      "pub_time": "20:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "Show GN: 보안 담당자 없는 중소기업을 위한 오픈소스 로컬 AI 보안관제 도구 SelS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HeWFBY3BYNE5ZS0dhYjZNemkxMDFrdjhUTWJOTWQtS0NNZ2wxdTM3eGs4Ym9acUtDNUFKLS01OWpQSVA5Y3hkQ0Qzbw?oc=5",
+      "source": "GeekNews",
+      "pub_time": "20:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아 전기차, 내년부터 충전 케이블 꽂으면 바로 결제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OdXhORTZ3TWdOZEFyelo3U0NzWklpVHgtQ25TalhtTk1uV3BGYTVfUkVXR19EUHVrZUVmLXRpeTZnQXUwRE9PRkJHc2ZSZUZpeFluMkIwWjRzZ9IBX0FVX3lxTE9NNFVlNF9lRWllbGZLTlNrRkg1cEw0NExXY2RudzJidWhFb19lZHY3aU1PNU03LUFIaUZHMVpiMHl2LXF1MFBqQW4ySFpDWm9XUnhmY21BdXlqLWp4ZzZj?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "수혜",
+      "title": "데이터센터 양자내성 암호 전환 수혜 기대되는 5개 종목",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZUdCVDhOblR6aXFlb0pDY2tUb2VkX3lNeWJqZE5XTnFFbHVmeGt2elp2WUxWeGZyRXFvN205eG5fSk5qQ1Z6ZUY0V0J0RFdRRFVwelJYSXJKeGdsQ1NpRlFoQnBENjMwTGN0dlBuRE8?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "20:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "신한투자증권, 퇴직연금 원리금보장상품 수익률 부문 증권업권 최상위 선정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LVTAwUmJMUDFvc3lpNWY2OFV1ekIxV0hIMnVUaVdaeUpHZ2cyMVFnQ216aUpyWnNBMzRzWm52TWZPODFnLTVLbnowM0hBbk0ydzViUmlYWEo4c0lrUkFiR0tkZ0d4Y0czZHV3?oc=5",
+      "source": "CNB뉴스",
+      "pub_time": "20:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "‘K-뷰티 글로벌 No.1 도약 추진전략’ 확정… 화장품 수출 세계 1위 도전",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0cnNZN1dRV0dyTzZPdHlib2QzZWEyVFZfSlpVeDdMTkFzMmt2Vkg2T0FQdjJxT3M0SnB2TUR5VWVlaTRCUGgxdjdJM0NZcmdPQUgzUlM0MWU0N2ozTmNjcDV3?oc=5",
+      "source": "CNC NEWS",
+      "pub_time": "20:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "젠슨 황 '불륜 스캔들' 후폭풍…뉴욕주도 엔비디아 조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pZVdvOTBwd2tCS1c0U2lFNnY2dkRnaVJFVmZIeHgzcm54UTlZV1BIOGdONkpuN3paMjcwX0xwNm4yNDRvN2VWN0Z4RHV6SDdJNkk3SnhsVnltUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "EU 테슬라 자율주행 승인…안전성 우려는 여전",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15ZWI5NmdMeFdqX0NDYUxLWTE1WVZ6YWM4YkZnOUpfVTdFVkRONTdlUlYwTFR5blJweUhJQ29ockYxU2IzVlVwYUJ1WXNHQWdBeHd0dGRMSDBXM04xdFR0aFo3T2o0MV9hajNKOXF3?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "20:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜 인지 여부 등 추궁",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EM1p4WGhWWnQtWV9UVmoyYjlWdFRIdDlYb3FUaDB3cGZPNnNQejJSNF9jdGstUTdsT21hbjFrbHFtUXE0T1ZXMTJYcWVvQnRQQWtKUEIySzVETG_SAWBBVV95cUxONVo4Z2hJS09qWW1jc04tWVNLejIzWmY0MGs5cGxqclp4OWx1RGk0RngxZFFDcnczWjlldzNlbDExSDJ4emZGSXF6ejZkV1dybkdVZk1KUWo2OTZtNFBtWXk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "“로봇 증가는 의류산업에 기회”… 코오롱FnC 볼디스트, ‘로봇 의류’ 시장 정조준",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lU2VIYS1MY3QxZjFWQ0hVVTl3cHZrMHBmTXR3UDV6TUNYanJ2OXdsUU16T0xHWjk4YjNwdnhuSGlNdS1qOGNoX2RicnZKS1FXZjZ3U3lSaWNHemdPSzRVcjAtVjk0ZnBPekgzNGpn?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "20:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "구리농수산물공사, '다시 찾고 싶은, 신뢰받는 구리도매시장' 캠페인",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRWndFWm1sV0lGck1xQXYxS0Y0NXVXZ3R0Um1xSHVxUy1FY3VWY203S3B0bUlCeXZnaUo3M1ZtT25MM0gzYmp3V0VOR0xFV1R3MXZfaVY3R3FxQjhnQlNyeFYzNGRsa2FtVVlr?oc=5",
+      "source": "일간투데이",
+      "pub_time": "20:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "한국에너지공단, 겨울철 에너지 취약계층 대상 찾아가는 에너지복지로 사각지대 해소 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGNvZFdpaEZXWDJpTXdiTUlGbkUzWUZXSnZIUVJ6N1FBR1ZKN2J0bVJqa3VlWkhMek05WE1SeEpVWVI0bHdUNktaVm9YV283b282QzVIdDg1OUQ3RjV3MVhNS1pJTmNhLUE?oc=5",
+      "source": "천지일보",
+      "pub_time": "20:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "日 안보 3문서에 ‘비핵 3원칙 견지’…러·북 핵동향 신설",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PZmlySWhuaW13V3NOUmpOOG1Xd3hGRFdqY0F5NG0zeXBUMTlBMTBuSjlNaDVjSi1pZllCYnM5N051ME9NMUppM3UtUVAyRGZZekHSAVNBVV95cUxOb2lYZmxXNDBMVUNOc2F6TFp5aWpRV0h4a0wyN3hneXUwVVhYdXE2c2w1c01QaEFlVVpMdThqTWY4N3Y4WFdaLWxzNENxS0ZQLVlJcw?oc=5",
+      "source": "서울경제",
+      "pub_time": "20:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"데이터 협력이 국가 경쟁력\"…K-멜로디, AI 사업화 속도",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qRG5FN0laa2k2QTVOVm9Kb3YyMXBFUkp5MjVuOURFMkswR3loWS03MFQ5TFdJbXd4TFpwbGMxVldXYXlaeXFIUUx1UTFFajZS?oc=5",
+      "source": "데일리팜",
+      "pub_time": "20:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 싼타페, H자 후미등 바꿔…세계 첫 트렁크 문 충돌 예방 기능",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wc2E5cVF6cE1fSUxkT3lYV1pqN1lhRGRVMzlOZ0VJMEpHaDN6MGVka1h6RU5OUl90Z1RFSS0xWF83a3M1TTRyZnhLSVJPMnBlOTJzSzE2QmZETlNvZ3gwTkJPWWJyOVFyZUNpcWg0TmI3Vm5t?oc=5",
+      "source": "서울신문",
+      "pub_time": "20:37",
+      "round_step": 1
+    }
+  ]
 }
