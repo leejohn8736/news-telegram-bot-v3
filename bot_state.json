@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "네이버",
@@ -193,6 +193,134 @@
       "source": "Investing.com 한국어",
       "pub_time": "22:32",
       "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RSm5xTVBjSTZ6TDRmd0QxdV9aYjVSMTA0V0ZoY09KQmxYTmlKTWhURTF6ZmVGQ2VHYmwyZlFNTW83VWUzMF9lU2U3NzNuN2lJOS1JNU0zTEFjRTZkWXo5emlMRDRhbE15VjJUVA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "23:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "보건의료정보원, 국가통합바이오빅데이터 의료데이터 품질인증 획득",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yQzJRdW9IRzNsYXV6cWhmZjJwQWhBeTBVNXludUY5a3JER3lHV0pGSGxKWTJ0NUM3YWRwTTRBazBKZjZ0UmRXT3J5MmgwakFDa29Mb3N6RnpyMDhOdUNxRjR6bUh3NHpQSkE?oc=5",
+      "source": "의학신문",
+      "pub_time": "23:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "경북·구미 방산혁신클러스터, 성과 바탕으로 기업지원 강화 !!",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93M0prdDdDZlJZZXVXSkkyRVlEMVc3YTJ6V1V4NGJjTjFVbFkxekdOaUdMQzh1Z2lNZl9neWJFU2xmRDVsRUQ0eEZuZEtuZlpub1Zkd0FSWHUxN3hMRnpaU2I3d0hhRzhkdzRZaDZsYw?oc=5",
+      "source": "내외일보",
+      "pub_time": "23:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[속보] 김민석 민주당 대표, '베트남 골프여행' 이남오 함평군수 감찰 지시",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0UTNyTUxtdWdRUDBESGtFRU8wM0cwMGptbloxc3ZDRjU1X3V5TXEtSnJCbW10dU1kaGZjS2hjRGRSdFlJXzhmcXdGVjNNSnVfYXQwczZCZ1Q4bjNuVFlPN1plWXc?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "23:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "李 대통령 “멕시코, 韓 화장품 관세 면제 검토 공식화 감사”…‘모두의 AI’ 격려도 당부",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTV8tOTBOeFQzUkZMVFVmQjFIamlKemphOUYzN2puRzN4R2ZLNGRGS3AtNzRjWllfRWpUQXZCWWZNcExCNGh4X3E1enl2bmxzRnNDY2ZWN05DSWpLMXlZeVNWUUt5bEhKeFE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "23:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"4대 시중은행 모두 털렸다\"… 금융위, '해킹 비상'에 5대 지주·은행 소집",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MUy12eEFyZjhyM25VSnRBRGhGS3dpeldSYXpYNkl1alVIZmRmVEN2Ukdia0w1SnJCWHFNVGlxMjc4TThlWExFNHQtbVh2akNqYWhlU000aXc0SGFWM2FvWg?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "23:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 ‘AI 팩토리’ 간판 걸었다… 수익 창출 시동",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ZXZ5MHJaaWdmdjJBM3lrc244SDhFZ1ppcGhwOGh5N3NrdGd1MWtSNk9WYnVnd2NWcFhlVEFtTHpBSjRSbGhxT2lWRC1xV2NoeEFSZEN0TXFCV01sZm9aWS1MZW9SUjhEOHc?oc=5",
+      "source": "천지일보",
+      "pub_time": "23:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 보안 도입 시급성 96%… 현장 활용은 26%에 그쳐",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nejJJaEFaUU5rekd3Yk5FVjhlZzVfdGI2Snh2bF9QWUlyUXR1ZU5fbTZlY0J4YjNDVHoxcXExUUdIalBkS2N1bkF3Z1lWb3kzb1VvT2R5cE03LW1RRU1QS1FlWjhScEozaHc?oc=5",
+      "source": "천지일보",
+      "pub_time": "23:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "현대차·기아, 광주 자율주행 실증차 200대 공급···민관 상생 협약",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Ylg5S0VuNmlkUjlPY2VHOGdDOVhCaERLb2pZcnRmdDlPbkZwejZuZFFXdV85RVVuMkszbWVvX3ZuWkVqVmZTVVVjRm9WYkpURWJXNW9WcnZvblZzMkU1dFktd3M1UW5QczVVc0V5RFg?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "23:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDYUdrQmtBcGVQTl9LdnJQeU1HQlEzaG1xLUY5Q2wtVGV0M1JnZHlzVUpnMGhRb0xVSGcza3hzd0d1SDEta19kN0t6SUdIbFhMU0VkWXZ3QUhNdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "23:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "머스크, 엔비디아 ‘탈출’ 시동… 스페이스X, 브로드컴과 AI 칩 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kVTFSSDlwYW1VdVk3WlZEYXhnWktETUdBRjdaekx3aERIVlBIQUtBUGRaaFJJR25oWWV3akxQWUhNbFJfU2JGdWZUS1NKbGRqVTVnMGJfUW1LbW44UExxeWQ0ZGxLbXdkZFE?oc=5",
+      "source": "천지일보",
+      "pub_time": "23:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92bmpIcjFuMkdyU291MHY0a3hSQjhCWEdxS3l4MzB2SW9EbXlPNGdSOFVfUEM1ZkJLRFZzQzBHNm5YeERYQnBvT28yUG1JTmttOTVJWGV4TE51R2Z4d1FOYmNKXzZFY19WWHZyOQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "23:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "`아시아나 출신 바퀴벌레` `역겹다`…대한항공 통합 첫날부터 `시끌`",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwUnBvdEg5Unpnb2p5bjltUHpnR2FtSHBXeEFpQnlfNlhjRzFmSHhsZXF6SlhjbC1YR2NtaGNRc1VLZkFlVUNrSm9fX2hoZy1NWUd0SUJCNDVfVVd3bmZuR19n?oc=5",
+      "source": "매일신문",
+      "pub_time": "23:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "국제성모병원, 데이터 기반 의료장비 교체 평가체계 구축",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6dVBRTnE2TEV1dFB5RWFaOE00Zm5tbUFhcjNfUWotOXVmbWhLamUxalVZYzQ0bWxBbzdROEpWMEJ0MERENmxpQk9ZRWVaNDA3TU1pT1d2Ymt2VjNBanJQa0NIYUVBYmJLWHc?oc=5",
+      "source": "의학신문",
+      "pub_time": "23:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "유럽중앙은행, 올해 세 번째 금리 인상…물가 안정 2029년에나",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mel9qc3lHOWFCb3FZSE9vYUZHTGg5VDV2MHc5RUd2WHNxRVlWRUN5MWR0emZYbHVEUlRNZVF6cGs0NkV5dnByREpobHZiRW5BUkQ4T1dhTUZoVVFoOHNZWHBHWWFpaXgwdXc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "23:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[서학개미 레이더] 엔비디아 주가 휘청, 임원 3명 팔았다…테터 53억",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13d3c1SndncFAxVU5OQjc3eTRpa1ZheUY0S013SzV2WEo4MDdPUzNlZ1FnUjZjQV9mdU5PWVUyaFRJZVJzb21tWnlB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "23:04",
+      "round_step": 2
     }
   ]
 }
