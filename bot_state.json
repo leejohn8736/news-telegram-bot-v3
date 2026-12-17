@@ -1,5 +1,246 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "배터리",
+      "title": "나주시, 사용후 배터리 종합관리센터 유치 나서",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAweXJyTENPV3ZfdmVsUHFEcnE1aDJMMFAwZjhBQkNnUmo3ZWVsQ1ZDZ0w5V0NzLVg3bUNkRDAzNzNpNlIxdF82MVkwT05lTE1PblZqYm1UdmZldWdhZ0k4YzZYQUE1TEZEWlZmQg?oc=5",
+      "source": "투데이에너지",
+      "pub_time": "08:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕채권] 국채가↓…기술주 급등 속 유가 가세에 10년물 '5%' 가시권",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wTWNTMG03T1o1dG1TQkxUdFlPaDVENGdBN21ra1oxbTk3aU9MaWlIZ1hKYVZsdkJVUENFWUN6VlNWcGxUODFtUkx5TFF1bFNKcnFKTnZIVGl0RUNyZkFzZDFNak95RUc3VG5KNXhORzE?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "08:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "코트라, 페루와 조선산업 협력 확대…K조선 중남미 진출 지원",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTU9pN1k5TFpUTmRlRWpoc29wWmIxeE03eTRqSlJOZEpTNzFVN3NvenNMTDdURWtDRFItN3ZzZnhCMkJ3UUdrbmVSak1Wd3ZkTnlHVHVOUUlPQmstWnAzeFU2cEJVUmlxWmFaTnpyOFFTTl9VTVAwTVo5RUJ2VFRZUA?oc=5",
+      "source": "이데일리",
+      "pub_time": "08:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "NH투자증권, 실적 안정성에 배당 매력 부각-현대차證",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ES2l1c0ZDM2ZnZWJCWjRUNGgwRmQ4S0t1c2NzMkljSnc2aFhyTUp4QzJZVGswQ0pnX3lXVm9hdTZLa3FYNmtwUEd5VVNBZjNjUkNRTUl1YjJ4UEx6aXJ5SEItTVBmZw?oc=5",
+      "source": "PRESS9",
+      "pub_time": "08:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "해킹에 주목받는 사이버보안주, 덜컥 사면 안되는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Db3RNSEtmdE54UlJHWjJSb1F2VmV5V09MQmlxV2N4SGJYTzlFdEg5Y3Rjc0dLelNLS1liWkxyTnNOOFpHRVVKVGFBb3VjTG12MVpySUtnNDVsYXZmWjlXaw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "08:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "[클릭 e종목]\"바이오포트, 식품 유통망 타고 K뷰티 진출…내년 화장품 매출 50억 목표\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYWmtKSFJyaGpGZzNsU3BfOGZHb09tTWlnNXU5eTFCSlRxeU9JVklYUVdRa0pROV9sMzlaVldBTHFKOVZqRENvWE5EVDBCVmdVbUpoVjc1NnhQV3VNeGJIZQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "08:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "\"하필 내가 일본 갈 때 이러냐\"…여행 코앞에 두고 '날벼락' 떨어진 까닭",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FZ1ZyTks3N2N3WENyQW9QNDBIbWtRMGlPd2NBQ0VTYnJZb24wLXpFbVkyejEyQXNVRzZiVkE4SjEyVEJJSWlLak91aE1BeVFzeXpTWXVxck9UYTdqSzJWbw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "08:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "4대 은행 모두 해킹에 뚫렸다…금융위, 5대 금융지주·은행 소집",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tQmFMQXJ2bFM2dWJPQXplTDUycGhpQ2pOd00yY01KeGx3c0IyTS1mLUZBVmhVX1ltV3FVZml0dFUxcTBreUV6aF93SUM3dnpHMkcwaGpWazlSck5YelUtUg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "08:18",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "충남연구원, ‘충남 AI 국방로봇 육성 전략’ 전국에 알린다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZWW5iRXQ2UFVkS08zbHRReWlIV2JjdVhtdU80dEdSQXNYeWVlcHRaWGlaU2w3LWs3MktLOEhyTTcyNmExMnp5V2xSMHVYbkd4c2dCa2xkWXY4UzBWbUNPWDVVMFAyOVM1bF8ydg?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "08:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "2년간 월 렌탈료 절반으로 뚝…코웨이, 연말 헬스케어 승부수 ‘테라솔’ 반값 카드 꺼냈다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEVTUwem5raEQtZlB2ZzdvRThVc3JHUFg4aFIweDhuczdTU3N5Qm5uQU1vdk10ZjI2WmpxX3FTbEo4Y3VUTHp5eGtwTXoxVDFwc1lxS21TeHBtbGpRc1BCWEgtWThuUlJDZHc?oc=5",
+      "source": "청년투데이",
+      "pub_time": "08:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "부산시, 해운대수목원 파크골프장 AI 음성 예약 시범 운영",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hTDJtMVFTV3g5OVN1a2xscUVUc19UaHNCOTNyZzdMMnBYQ1RtM2x2NXVJdGRXSm1LSlVJZFdJZ1cteWszd0Q2VXBBTTYtRFRLRXAwQVNqUUJ0cEg1?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "08:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "방산 수주를 조선 진출로…한·페루, 협력 실무그룹 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNejBvcVAwV1R5LUVrR2R0YUtTYnlDMGJ0ZWxwTDFIRlZHUGpQZW1oZHRDcGRNb1ZQdHZKdVRBM01XOTAzRWhLVjY5cXhabGVINC1jUlYyUmdzMmtGUGtKbE9zM2rSAXhBVV95cUxQSC1ldGpqUjhtblNZUXJ5a2p2MGx5M3FBaGV0R0JvQjZZaWpjRWdqcXhfRW1YbHc5b0JxZnJ4amI5WHptMHh5UVNWcDl6OC1mdFZmM1dMN1RuajFtdndzdXV3WGI3aW96OVhjcFh0MXdwX2tKRTFEcTc?oc=5",
+      "source": "뉴시스",
+      "pub_time": "08:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "수혜",
+      "title": "NH증권 \"엔알비, 모듈러 공공주택 발주 본격화로 수혜 기대\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mSmZyaFQ5WU5nUjNhUzVVbUgwdU1tMXFJY0FEbEpRNXZLdkdRMWhGY0l2U250Zkt3emRmM1hjWl9lN2prZlpSZldvQUV1dDZFRkhVd3JTdDc1YjTSAWBBVV95cUxQZGxKTW1BY0lYWnZwSHVQTkR6S1h5R2VxVkdxZDQwODdiUDIwZGlYZHY2N0h0N0xlY25LdnUxbG0wQ3dZRS1HNm93cVNSYk5QRnZmSkZqb21fZk1QcEZuaDk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[이슈체크] 얼어붙는 부동산업계…작년 매출 212조, 사업체·종사자 감소",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JbG5PM21KNHN4aTFHc3hVbjJNTThnZXBVQmJ4eWZPaFc4NEVtX3ZQbDhiVTRfTmJvS2FQWldJYXdwQmJUZ1U3aHFEQzY5aXdSTkp5NWlXMW95dHREU1hnN2hIdw?oc=5",
+      "source": "조세금융신문",
+      "pub_time": "08:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "에이피알 '메디큐브', 日 뷰티 가전 1위 꿰찼다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoTmhVZG1Qek9KOEFjbEw5YzQ4N3F4Y0tEUURFUktKR2RkWEZhYzlZOTVkMURESW95b1JzNUM1TUNUM0xKclhHT0ZXN1BMNjBxeGNCOEZadjJ6N0F1WV9WeQ?oc=5",
+      "source": "더구루",
+      "pub_time": "08:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘의 주요일정] 광주전남 (18일, 금)",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04MkJrQzRaZ2wtUldScFRNam1PUzhlWkRLbktINUhTMkZWdFlDekI0blpkQnE2TzlqT0hHOXdVak1xdkVHWXhWVkcxVTQ3ekYyZ0paWnRoSGhvYUVFbEVZ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "유럽중앙은행, 이란 전쟁발 인플레이션에 기준금리 추가 인상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40eFhvSlFxSTY4ZVE3T3V5REZ1OUJmVEJKYUYwQmtpem15LWQ3NEZILUlfVFdOSXlLQ0hhRjFiM050bzB1UGtyQ2hWVVRZamljZV9yaDdsY3JYX3oteE50RXJhQTEzMTZycGJjdw?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "08:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "외국인, 11월 국내 주식 20조원 가까이 팔아치워…석 달째 순매도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdWZJeERvTm9DbC1lRU44ckpGSUYyT2F5Y0VrbkpBeEh4T25NMUtwYm1UZUJGR1BIV28wMVF6b3FDRnF4OVUydnZ1LVAtUDV4aWYwZXAzR0dJWFk?oc=5",
+      "source": "경기일보",
+      "pub_time": "08:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "콘진원, 게임인재원 2027년 신입 교육생 100명 모집",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RVBIOHV2TjdQUTJlTXYySGp2ZUlNUXV3bURLSWpoVEhvanhrWXo3cnBGTXRNSjBQVEh6WVQ5TTBtclF6ZmZ1em5oVTlKb0Q4N3pHVUxhaEVRdlVh?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "08:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "[모닝 리포트] \"내년 증시 주도주는 무선통신장비주\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fczdKLUZRci1RZ1JaRkdrdzdaZzFERkdBWDZiV2swRlhYdUk0WHAzMHd6SWRzVXdMdHdyNThEb1c5czRVN0JPR1hkTzU1Z1c2dWpuQmZfYUYtWVh1?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "08:26",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, CES 2027서 북미 특화 냉장고·인덕션 공개",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSFFkUV9HZDZTNVVxUHdYandRSU1QQnJ5VUxnbXF5M2ZibGdsMW1GWFdMLThyM3NUSkNrTzBFMnZQUE1PS3p2a3p0ek5sZmRFN0ZvNGE2S0YwUUhOM1hxb2FOM21FM3BuQXhJ0gFvQVVfeXFMTi1xRlljSENXbEhFU1ZkN3ljRmFBWjA3bTBKalZISlJHemJoZ05MNzNVZnZCVWJ3c0ZtUXhVdUVWUzRfZkllUXFReDM0dWNDM3BpaEhhYnZ5OEhaaUNjdTF6QUFPVlh6LWpBS0dHc0ZB?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "08:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "키움증권, 주당 1만8000원 배당…자사주 10만주 매입",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yc0VIS3BELXNPMElYU1NybzBOcFNoZmVQRFcxeG4zYTN4S1BBbjhPbkJSTFN2SnQxcFVTVDBpR2lmTjhrQXNWYVB0UllPSllDWjk0V1Z6NVZjVzdycUFFLTVYRTlsQQ?oc=5",
+      "source": "PRESS9",
+      "pub_time": "08:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtRHk1V0w5X0M4eVR4YjRPQmFmNDlWcjZFUjl2c0w3d080aDgxaFBtWmpKZ3NqeG5CbDE2UEgySm1YaElWa04yQzh6NktUcEpuMGFVOHZzV2hwUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "08:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "남북",
+      "title": "검단 남북 교통축 연결…드림로~원당대로 잇는 도로 개통",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdzVmRFBZbURDNkQzSVdUVW1EQVhoXzdhblhyMlJjaEJaTHhVWU5JVGcyRGU3MXZlQl8wUlQtejRiN1VDMF9ET1U0WWxnZWwxYlJsdTZIRmcyVVRPRzhHd0stYzFaR3BFdERPeG1yeGZUclh1OVY3WUdtMDlyRVhLaWQ1a2tvYl9aZ1JvQUlQOGVhTjN2aVZMVXpaS0dud29PMEloVDRaWUQwQWtDb0h5c3dQVEFJTWJaaWE2OGQwbmdXRkRfSzhkV2RPWTFFLXBPSHNaVFM3dnlTdXdUWHh4czRsSTI4a0QyVE1SSDQxNmNsVkxqUVZ5ZmRwNW81Ul9oazdUNTIwTkRWM3luR1drY2tNMFdoallqSEtYcUR4NlZzZw?oc=5",
+      "source": "데일리안",
+      "pub_time": "08:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "러트닉, 엔비디아 청문회서 \"베선트 책임\"…시종일관 '남탓'",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JdURlY0d2OXQ0aThjNHRWVm1kSVZJakg4LWtFeXpOVkIwcFpCaXl2THBVY2R2bUJjR25OeVU5R1FEaEItS2l5bUZEeVBtSlVQbG9abjZyUzJ1MkljWXBNRU93dnRNWm5hTUV5RlA4ZHBGUG51MUxxTQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:28",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "올해 나의 최애 캐릭터는?…카카오, ‘2026 이모티콘 연말결산’ 공개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IcWNad1hRVVJvR0N0ZVVjWkJWbVo4Mm5LbVYtdUtWN1ltRF9zbTgtcnpPS1cxQVpDTWNZX1ZPRW55VDdIT2ZBbGJ2Vm1tWUtDaTNnRVFURFRObzZySURnUDg3Y3FjSUEzZ2Y4Vw?oc=5",
+      "source": "워크투데이",
+      "pub_time": "08:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "파주시, 인공지능(AI)으로 재난에 대응한다…'침수 등 재난예방 인공지능(AI) 시스템' 구축",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKcWctdDduN0VINmZuQlN3OEpNQU1YSlpBOC1oV1JxaFM3bGJsZ1RLaHVBdDNWZUxYLWpPSG9nYWpZRWNxYzk1N0gtbGFKWGxkaVBSNXNWalBRemF4TlVGZ0p5TjQ1VzA?oc=5",
+      "source": "코리아방송",
+      "pub_time": "08:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMm1ITkwyekd0eG41enZrTzNfalZaOU5WMFVxcVRhNm84U3VrYjZKUm96OTcxaHhyX0M4WVM4clkyM016ZERSaUEtak53Si1wRGNtTy05bmZTdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "6K, SPAC 합병으로 Nasdaq 상장 추진…기업가치 $5억5000만",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMHN3QjhjRmNvN3libGpjM1pzdGZIVklDQXJ5ZTBQX2JIM2kzdEhXODNrdzVrM3gxbHkzc2ZkNlhoV2hlUHU2S3BlaXR4WkRRZkFhLVdQcHctVFhfeGFNNVZwRFZGN2dMRnMzYUVuU0Q?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "08:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "[모닝 리포트] \"금호석유화학, 4분기 흑자전환 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlb1ZKWEE2cktlWGtpenpjUzdCVEVBeFplMVlIXzhacmhDVmJwSGRRdEVyRk5GMndna1pITU1BaXIwQzkwdWszLXFORy1pVUdndHoyVTJiZGtqT3U4?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "08:29",
+      "round_step": 1
+    }
+  ]
 }
