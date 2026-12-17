@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -177,6 +177,174 @@
       "source": "PRESS9",
       "pub_time": "19:43",
       "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "윤정두의 주식투시경 시즌 10",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wN2lVN24wVGZ1R0JvdWNORG9QaGg1Y3MtcmxTQmc3VTA5SWc0S2dMbVVlb09aYl9IYTZxT1luVjVPOTN6ZW5EZmtYcmlKVzc3NGJYaUtYSWRPQQ?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "제주에 첫 AI 데이터센터 구축",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rZlo3bGpjSUt3b25Hb09JTmNkM2RHcVZlWmk0QnpkLW16a3FCcW5TZExTVXdPanBfUk9ZdnZCT0F3TEVrT01yMlBRYWtfSExfRjBWRm45dEd3dkczSm9QWnliOS1WcmJhWmhjaQ?oc=5",
+      "source": "제주일보",
+      "pub_time": "20:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "충남도, 보령·논산 대형 행사 연계 여행 상품 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pZTJZNGZsYjZ2UTFBRWt3WmRQY1JyU3lmODdLOGpFNnVJT0pzYk9QNHlrVjBSclM5TU5reDBNTXI2UzF6bjNCQ0ZPOUdZTjFqTDZxbE5VTXlSZ0pPY2FWUA?oc=5",
+      "source": "한국글로벌뉴스",
+      "pub_time": "20:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "美 방산주 목표가 19%↓ 유럽 7%↑…K방산 돌파구는 중동 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkkzRF9TZkVZWmZrR25haUNNNS1XaW44bXoyeXdaVG9oNUtib055d2dEQXdqWHh1bUNkVmp6LXpsZmd1ZFFkNHh4NlRGZmMwU2M2SmQ1WGNiR2k5TTdfUExDdXU2RDdKZTIycUJPYmxaYmZXMUdYa2RoelJGU2FlZ2IyRFBBVGNJRjlBZ0hHTQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "정부, 내년 자율주행 실증차량 3000대 투입",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IR05NblRqNVBnTU91ZWlfUW1HRWpsOXg0ZlFMV2xwTEQyYWI1X3Z0TkFJV01weGNvTGsycTlPeU9YX3VrRGMzdkRscXI?oc=5",
+      "source": "시사 앤 뉴스",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "대만 중앙은행, 시장 예상대로 기준금리 12.5bp 인상",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QN08zSFdNQnJiZjBXOHBFaFlDSlVvTUF0Wms3aHNOLUlMRDl0VVlsOHVEX2FSVlk2Um0tMXJ4SnZxYU1ha0pobS02STdsTVJ0UzJoYVc3cXozaUUtTWZRQ015LTNPUHhFWldjUHpOQnc?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "20:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "충남도, ‘서해권 해양바이오 집적지구’ 중장기 청사진 확정",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uWGZKMHpHMDJmNk9YZDAyUXV0QTNZNDI1UU1KUWdPdXBfZzdnUFNqRzM3c014U3gxUTQ4WThxM05kUnpaMHFYNWlyYl9yXzd6eUt0RkZrV1FSOGdB?oc=5",
+      "source": "누리일보",
+      "pub_time": "20:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "통일연구원장 “북한을 반국가단체라 하면서 남북 평화공존 오겠나”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5c1dUdFhjRzRlMF8tdG5sT3hRNVRLWldVTkZ6MlZvVDVTdGxEVHVhS2ZpRmpKWWpFZHRhZjRRdGFLSmxkTDcyM2lmdXkxYWZfWUVaUUh0QkVGTVE?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "부산뷰티, 글로벌과 연결하다. ‘B-BEAUTY NEXT 2027’ 개최",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jVV9kTkZUem4zZjVXNFhJTnJrN1ZrendmNnRZQV9fOUlJNC1aSTVMNU1BRGpKeDlLWG9JSEhleDNkckpiUHlLTUFKZTFkbjlNSXo4bmhQX3VzTVhxOUo2N09yM1VzTXhMclpPRnNR?oc=5",
+      "source": "영남신문",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "Susquehanna, AI 수요 둔화에 반도체 장비 전망 하향",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zN3BZSFMzTkRVZEdGZTJfRUJzWUJhQ1RCTV9pbUF5bEJFbDEwYVRLSExqbDFBT0hKaXdHMWxwcjFtdTA5Q2tVVU9QSXg5QkdPT1NBUTBkR2VWeW9JN3hvbWtSMzBUMTQxTWRCNXc3SklRSnhGX180?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "20:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "윈스테크넷-딥포인트, 앤트로픽의 사이버보안 검증 프로그램 심사 통과",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BUTZ0Q3k3emtQNlhlVEhUTkJUU3ZVQXVpV0pib2xxcWhybTdBYWU0ZGU5d1p3RGxNS1hDTloyRjFpUGxXQUlRbFE1aVZ6bHBCRzYyX3dzLTViT3ZzSUFoaDloc2ZJSFlXeFE?oc=5",
+      "source": "디지털경제뉴스",
+      "pub_time": "20:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[폴리Shorts] 부동산 문제, 민주당식 처방이 없는게 큰 문제 #정국인터뷰 #진성준",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZSEVaNXY1OTExWE9MazRCS1pfWUo5M3N3RzhtTmR4cFdOT3pxa2hGc2pmLTZ2N1N1THh6ZWRpVFNvNk5WanhOa2hsNnJDUFAweEgxRXZMcmwybGs5VE5WWFIxRWZFTkg0VXA0SDZ3?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "pub_time": "20:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "조성칠 대전시의회 의장, 수사·안보 기능 통합에 시민안전 지원 약속",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yLWlEOTFYclNCcUR4R29LNzJESVFodkw4QkRsSGI3ejlTbDhsNEhvdXhkYS1TTnZWdzJ5VmJRd2Zqbzg3Ny1OQUdRX0JfVFRQU3U3Vg?oc=5",
+      "source": "타임뉴스",
+      "pub_time": "20:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "[폴리Shorts] 한국 핵추진 잠수함, 트럼프 대통령은 이미 오케이 #정국인터뷰 #진성준",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43bWFKb3VBcEU1Qi0xRnN1ckd0MjI5SFIxcVRYaVQ0c3ctbDROVUpLZDRGVEVVdkRmY3Q3N0xNV196alptUzJWVjFxZEJ2cUw4OVFrWDVMMTZzSk1KSGRXdnBnOEFhYVczMjJsVnNR?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "pub_time": "20:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 곽노정 임직원 소통행사, \"성과에 자부심 갖되 겸손한 자세 유지하자\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzY1YwcGN5UTJ2WHRSdkdhM084clFYUkJjRG9CYW1kX1prV0FiNjVEZlFlYkNHNERwZnhrMFVlMFczQWx2RVBzbndFemVKbEh2NEVidW9SRFBhdEQzNGlKWmZtTHBWRkUtZVhSYW0xWk1QbFU?oc=5",
+      "source": "비즈니스포스트",
+      "pub_time": "20:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "아모레퍼시픽미술관, 2027년 조선 화원·제니 홀저 전시 개최",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QUURMdklFTlpIeVVWTU9nWWJlUEs3RkZyS1hjMi0xeURFc0Y4NjNjd3JUS1RidUlPRmpNcGR5aFZKbmQ4MGdUU0g2UGNfNUt5QU9zY1F0MU1iaThqdEFfb1Ezb2RpSFlLR1N1SDZaN2VJbTNudmlvTmJn?oc=5",
+      "source": "로이슈",
+      "pub_time": "20:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 시황] 비트코인, 4만5000달러선 등락…양자컴퓨터 공포에 알트코인보다 더 떨어져",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00S1dvWjJrZFdaalM2d1FQbDJuUjdvS2c2dk1uTlNvS1RGRldCQVNtVUpIN0YzYzZIeE9XS2JHVW1RRVoxekluSXN2LUMwNG5MYTVteTQ2ZWU5ZTVF?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
+      "source": "요즘IT",
+      "pub_time": "20:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도, ‘반도체 인재포럼·공유대학 성과공유회’…올해 전문인력 300명 양성",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3REVqb295WVJYM2wyY1pPTTZLNFpBdTFfWFJrMHEwRWpaVHhrZlo3VE9zaWd5VTFfNnJkNUNfU1VNTTFST083RGFvNzNBUEs2RmQ0UWJUU05IVnE4Y3N5SXdiWlJScVd3bkhn?oc=5",
+      "source": "투데이경제",
+      "pub_time": "20:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 사장 “선제적으로 대응할 수 있는 역량을 갖춰야”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpQ2RqaFhMTFpPTy1tZ0ZpQ2ZiZ3EyaTR5ZzgzNDJ0cnRxU2x2b21aaGZlT25tV3RUeURvcTRuSTNGVlRqYXpQT3JWRmw3aUZ5WlBfSg?oc=5",
+      "source": "이투데이",
+      "pub_time": "20:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 1분 만에 660달러 급락, 4만 3,359달러로 12월 이후 최저 경신",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zX3NUcThwbllnWVJYdkJPVFhuY29yYnk2NFJfd1NIZDdZM1RwVmxDSFZHYkx1ODlCNVlzYnZ3MG91M0NtTjhfal9tV3JoUHdMNkIwX21B?oc=5",
+      "source": "위키트리",
+      "pub_time": "20:03",
+      "round_step": 2
     }
   ]
 }
