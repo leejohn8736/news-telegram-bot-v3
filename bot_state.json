@@ -1,5 +1,198 @@
 {
   "date": "2026-12-17",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "네이버",
+      "title": "[네이버 AI 팩토리] 18조 지급보증, 실제 부담은",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5UGhraWNsN203cDF4MnFJcm9EWkwwWTlDYW1vSThvaWI2ZEMyNThMMjFWeXY4dFhEaTNhRGNaZllKZ2pZOVp6cUJyMklvVjJMbWU4Z2lvR1VBTEhUTVVFRzhFcDNmYzlI0gFsQVVfeXFMTmFKU0FhNmZSdlkzaHpzN215ZjZMcy1MWDg5Tm5wajVfRGJKWWdweVFmTjZESmI5STVKZXhMMlJleFFRXzg5Q3p1U0tmdVlXZXo4VHQ1NUFIbDF6UVhMSlktNTN0OEc0U0txYktm?oc=5",
+      "source": "블로터",
+      "pub_time": "22:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "정부, 자율주행차 3000대 투입…2028년 로보택시 전환 본격화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Qm94YXhWeVNHWGpaNEtJSWt1U1NaUUM4a29YOWlqTUVKR0t2aTdzbHU1SzNTeER4ZWpjcEFQMlVialNqRW5mdXJLMEV5Zkx2U0lveU9Mdk1ZWTNORzdZS05uTzdDMkhwRUlEcw?oc=5",
+      "source": "워크투데이",
+      "pub_time": "22:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "미 국채가 약세…위험선호 회복·유가 반등發 인플레 우려",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SWFZ3bVZ1UVJ5YVl3U3lqMGd3VUcyaUxFM2taWFB1RUdRZUpPZG8zc3lJMDBxYXdlNWVBeGdwOGtubEJZMW9BS1VvSUhMeWI1V01zSjVvMEFTemk3NElqX0lqN0pOd3pSNlFhdjVwZklydw?oc=5",
+      "source": "KB Think",
+      "pub_time": "22:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 16일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02N0h4aTRFaTMtWVlLeW5mQmZjekNndFJPSHVBTE5jZTUxNVZ1aVBHelFtMnhZdXMtLWRQTVVkQWVOWlpYSTJydVpDRzA2cV9nYUtxTThrc2dwTlhkZlVId243Y2hORzdRYXc?oc=5",
+      "source": "금강일보",
+      "pub_time": "22:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "Santiment: 연준 금리 인하 전 비트코인 바닥 가능성",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXJLWnVHRkhLT25xRmExdW55VXVsOWJ2VnZLd1VncUIwazBBS1VHQzAwTGNHS2VvR2l6bzNjSF9JMmtFVWd6WUlQblRkTk5EbGw5UHZ4UGIzSmNsbXJVWkZPUEUyeGRqOGgxQmFvRU13MUZpYl9uUVpfVUhoTUJndUVEb3ZkQzBXcTFBbkhXekl1S0FHRzFuNkFjVTc2LUpJ?oc=5",
+      "source": "Bitcoin News",
+      "pub_time": "22:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "전석훈 경기도의원, '경기도 인공지능원' 설립 준비단 구축 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PVU5hZlBpQTJGSy04cFJQQnpXZ1h0ME1VTjdDdWJ5OXdyX0ZBZFItbVNnUVNCcVdWdk02XzJMN29UVFllcW5oUGtDWnNwSGpucE1QUjBCY01vWEVpYVc0TmlidDFGQkhP?oc=5",
+      "source": "뉴스피크",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "ECB, 주요 정책금리 올해 세 번째 0.25%포인트 인상… \"단기 인플레 압력 커질 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaVpZU2RFNnFrMmh2Q0RiTzhPdWhnN1EzckwzMjJvbmRzaWRhUVg3amlZRmNCS2NzRkxuN0lJQ2lFam0tczZCWkxNLTdsUHJCTU1MS2w5R18zZ3lE?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "키움증권USA, 나스닥에 우주 데이터센터·CPU ETF 상장",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vaXlONGR0ckFtdmxLRXp1S0dvWVN6ejloam00QlFzUmd3YkxnTUVHOEswSzhyNW80S3J2U1RFT01tdWtkU3VtU0ZuVlVYV1E0cUVPSUkydUdiRTZoclYwd242ejBnRXoyLTFVMktJLVE?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "22:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 해킹 AI로 막는다…\"보안 정책 대전환해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZ1g0Z0x2cEg3SkhGaEQ0Uy1tSGQyajNLbExBY25UbkRCOEVzY3F4UmRUd180cU9rM2dheTlpRmdxanBGNC00TXNnQnNDaXhyV1hpNVl3dGxrcElfZVBGY2hSYjFiSHM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "22:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "충남도의회, 농촌·고령화 맞춤 ‘AI 화재예방체계’ 제시",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCWW9YVzItS3hlREVTMnV0d2l4V0VhS3RfV0djalotcHJkbE5fOUplenFsU2JqUl9Wa3lDMHN4SDBCckZwbmF2dUFlUkVTU0xmZ3NpMlFoS1ZkbHNfdFR4b1NPS1FJSmVkNThuZ1dB?oc=5",
+      "source": "금산중앙신문방송",
+      "pub_time": "22:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndVk0eWdhakNhY29mM3IyMlY5dXVIU3ZNVGM4NE1jTEFtdHdJV2RKN0N4VXU0SXpQNm1rb2xJRHNrUkw5SUkxYklReUtUUm1QR2NHdXNTQV9faTQ0b0laZUtIRmFQU1pnUlB4bA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "22:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "창하, 구겐하임 아부다비 여행",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4YVQtM05FSFZQaHRCdm5jaEJ1TEVFdjRYQ3R4MWxGTm1wSWdEcDR2Qmt0Z0ctU25NcFVyeU1zX0hnR1l2QklnWkJSQXRmblJOSUt2MkJxVTNWQXowMnlhcXlrb3RuQ29tTExIMjFsd0JpZw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "22:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "구리농수산물공사, 구리소방서와 손잡고 겨울철 화재예방 강화",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56elJJQlFXLWozV2IwS3E3dzJ3c1RHZmpCQnFtOS1VdFV4amRrdVZ3blBfQm5Mbnp1ZTNsLVJkOWNQMnFQU256S2dubFdnMXFKYU5faEN1Tk84UnZDcEZ5Qw?oc=5",
+      "source": "비전21뉴스",
+      "pub_time": "22:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "트럼프 “첨단칩 아니면 기꺼이 中과 협력…시진핑, 젠슨황 크게 존경”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02Sm9DVG10MVNlb3YtV3RKN1hEOG1SUTVrMDRWRl84QU5ZVGZzWnBEWDFBdDJpTDJqaDdfelJ1czFpMzh0bTVRMWpoM054M29vMVE?oc=5",
+      "source": "매일경제",
+      "pub_time": "22:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "RH 최고경영자, 주택시장 침체 속 대출 상환 위해 주식 2,560만 달러어치 매각",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44V2h0Nm9GMUljQlY0TXJqYllWdU9seXZCNm5UQjNzbGhoV0pyMThSVlgwRHZvV0ZqRnlVMXVXU0pQTnk2UEpDZ2ZiNWxrOThuNlZXUzY5S0p4alNJZkRTVjRpOEw2NURPYUVidW9DM2s?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "현대차·기아, 광주 도심서 자율주행 기술 키운다…실증차 200대 공급",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFaWpZLTk5VThjQTROWnJhUGJfcG9ZVFZnU0pEM1hoQ2QwVmpzT2Nob1pHY1pGYjdZV1dXSWQ1dXlTV0tCQUppQ2JwbWNxQjYtRzNBa1JhR2R6MWV2dFhDR2RZcENOUE1Tb0M4cA?oc=5",
+      "source": "유니콘팩토리",
+      "pub_time": "22:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "트럼프 관련 비트코인 기업의 추락…투자자 29억 달러 손실, 가상자산 담보대출 부담 가중",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03RkxheUdDNHdKLTdWRzBFNnJnOXdOVHlubWU3MENXQkFHWERrZ2prcG1DT1JUWDlPR3JwTzF5LTVILXo0R0dWRmRuVXBieFlxZFJ5Zkg3MlpOdENURW55YzFNN0VqRUE?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "해맥 클리블랜드 연은 총재 “내년 금리 몇 차례 더 올려야”｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QeHVpR0k4a0I1NTZxeWEwZHdnYmt2clFwZUt5cC1NS2dmc0FNbU5sM3pSMjh3Smw1b1Jzay1iNXBtT28zZ290UDFpRXhmY0J4bXV6TGNxZGlGQUU?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96T0tuaFBOWklIZEttdEVUZXZpaDJtajFRSnphaGJXZlloNGlJUE5TaXRvbVR3cVJ6Y1RkbkllQnJvWlVsNFRmVHZHdnRYTklFYkltT0hxdDg4ZWpibmFsR0tiSTIwaGhlNmE3LQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"하나의 AI보다 협업하는 AI가 강하다\"…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BTlRFSUozaVFGZkIxeldMMzgySzJaQkNIQTNHRldmSTFhakt1c056OUhENS14cVNSSmVvaERDMHVXQmRwcE1XMThmcmd6Z3Zud2Y5YkEyM1RrbWNCR0JNWkxJeXY3VEU?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "22:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhM2tiRTVuQnc2YTRsMFk5bUpkMnBtRHZfUVc5bV95cWdkSHRaaDllT1BndlZnRkdsRHUwZ2NzcjYtNFNzeElrRG5teXhnNTBzZ2l1aEc1TzhyYkVaenBFdkhJcDV0Um1xenIxMA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "22:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "마카오 여행, 도심 관광부터 자연 속 휴양까지… 아티젠호텔 3곳 눈길",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NFNtME9SY3Bqc0Zjek9QQ2pjMGRad0o1RzRuMGNQS1Z3eThsYzZXZ1BNcTNLY0pNNl8wOE5JNDY4MGY4anBtRDlPX2dReUlNRUR6eEQtMERwTTh3Q0QtamJGLUQtUQ?oc=5",
+      "source": "파이트타임즈",
+      "pub_time": "22:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "구리농수산물도매시장, 2027년 신년 맞아 부류별 휴업",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54ZWtLOF82V2l2ckZCdGEyRkVPMy1VY3hPV2lzU0V4X25MN01BX2ZPanJPMnREVlZHLWN5VDNCdDB6N3VMV3ZLbDhzY1JYUl9BX0tNMVpfckZjbWdUMjZjSA?oc=5",
+      "source": "비전21뉴스",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "Silver Lake 계열사, 유니티 소프트웨어 주식 2억 700만 달러어치 매각",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NTG94RWJUSlNoMGV6Z3VtN1BYLUNjUWFJQWJlRVl1RkF6NGNuVzVuaEhMeVNVTDVQQkxYLUF0YlJWT3lNdzBaRldJM0hxWm9Jd0pqRkw3YU5OS1MwZkxmbzEyVkJqMG0zY0hTaGM0SmplVWptcHplejVtTQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:32",
+      "round_step": 1
+    }
+  ]
 }
