@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -665,6 +665,158 @@
       "source": "데일리팜",
       "pub_time": "21:15",
       "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "“북구만의 결을 따라 걷는 로컬 여행” 대구 북구, 맞춤형 관광코스 출시",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lSkxCSHU3NFc3QnhyOWdsM29JSExQQ3RnMGdPQ1dLdVVFN0NMQ0pNcFA3LUR6VW02SF9TeUd1OW9MTHNjc3QtaGh3bVBnN0NCSEkzRUVDeVNpaGdGN05VdFhRYw?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "21:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체가 국경을 넘을 때, 위험도 함께 넘는다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xZnBpbzBRdmp3SjFBejJBOENKRmROZFFrSXAtZmNQaEFoXzhZRlJaZ0dLbW1CN2NRNEx2cWs4ZHRTSWtrYWN0QWE1YnRJWlNVR2l1Y09JcmM3RkNpZTZ3Y3F1ZTUwWkdLNjlR?oc=5",
+      "source": "프레시안",
+      "pub_time": "21:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "[K신사업 결산] LG화학 '만들수록 손해'···中 물량공세 석유화학 세대 교체",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RdlltcnZ5bXE2dzUzbW5RakEwX21uWW82U0p0dzd3cW82aXY5NUFPM2lwSDFyUXBMOXgtcDBib1MzbWlNQk5rTWYzQ29hZEhDNnIzYUN0MWx2bnB6QTB5Nk9NXzRMYkdqLXFV0gFvQVVfeXFMTVV2UGstMXJFcjZWMUZOcHdkMVBCM0FXRWZwMC15bEpoM3lLLThIbGVldUV3emIwaWhxYURCRlZLZFc4SzhmajAySl9DTE1hNFQ1N1FaeGM2Mm4tUjVENGNoMnc4M2pSRkZzeWh5eDRj?oc=5",
+      "source": "글로벌E",
+      "pub_time": "21:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "이진원 하이퍼엑셀 CTO, 과기정통부 장관 표창…“국산 AI 반도체 검증 지속”",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nY3ZiMWoyNWt4c3lXdUZlSG5tQTg3dzh5dmFkTkxqQzRhb1lUWmQydml6ZzFZWGg5R01qdlBmaExBRlhUbWc?oc=5",
+      "source": "beSUCCESS",
+      "pub_time": "21:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "어벤져스: 둠스데이, 금수저를 남용하는 자식놈들",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uaTB3VF9TYTJjN0NUdnYwTXBja2IxTW42b0RhMWxUOGZnRmNxTnp6VXVhZHhLaHFMRDJ6TFZlTldLY2xq?oc=5",
+      "source": "브런치",
+      "pub_time": "21:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 하이엔드, 연말 명품 할인 행사…최대 80%↓",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yaDJfcVRSVlhsRkhyNk4yN3A3OEgtc3FNcXhEUThfX2E4TXMzTHpHRlRVd2hmOGs3dlVoNEJlaHZ2S0tua1VpZjlOdHZCVjA3VUFab3FB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "21:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "남북",
+      "title": "남쪽으로 향하는 기차 여행과 깨지지 않는 남북 분열에 대한 열망.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2JqNnBXeUg0ampLbDlBc0lTODhHMFRkVzY5NmFYU3dDOXh4aHV4T3JRbEJPbGUydGJ4ZEZZcGZYVk5NWWc4dGNhb3EyZlVrLWRNQnZESjBuTHVjVVY2RXEtVzVranY5d3BFZktPQjZ5aEQxOV94Tk4zWGVUdjgyaVQ5VlIzSk9lR3lZaFJEZw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "21:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료…추가 매입 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDTDgzamFDWUJNVEVqVUdRZXM2enZyTngteTBhYmNRU0ZZLXJNM2Z1OGpxQ3hNbUVoMU1LTEZCTGNURldJc2puSlZWLUhHV2hUdS14eEExXzVkM0VlWEZJSlRKMWQ?oc=5",
+      "source": "매일일보",
+      "pub_time": "21:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "초지능 개발 경쟁 법정으로…美 4개 주, 오픈AI·앤트로픽·구글·메타 등 상대 소송",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jWXpMX1k4Y0Z1Y05FZzIxZlMxc2ZIaWRZZlRGYmNLeFZhcXcyUVNKdUt0REwzZkg3SU5KUk5RR3BKZmQ5Y2xKbUQ0MVFFdDJiendReVJ4eW50UU85NWRncDAtcktVOHc?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "21:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xOUhBUXFwcjNfRDR0Smp5M1Rhd0c2c1EtQlBKOW5jbmNNSWFkUkdHd1MtTndvRUlKTTFQeW5Gdmo1MlBCQlFld0M3QzJIT1JmQm9ybW1vSEYzZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "21:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYURFbElwZzZJU0dwdHk1dERIajZVbkltZFgzaUxEdHdqbnJNUjdodTh3V1A1enVCcEdpdEQyODlfa3RqeVpuVDFkYXd1OEhXeWM0YU9BZjI5Mmc5LU0xcjB1cHRvYmFwN0RrcFU0MlZmN01v?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "21:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "[모두의 AI 출격] 카톡 안에 AI만 4개로…카카오 톡톡박사 '양날의 검' : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTA4QUpscUZnWXRNN25DdzM5TXFUaXp6VlNsN1gyQ25QQk5leVFBSVRWbEU4QXlUSFdsQnJwY3phS0V5bE1tUTdmZm85UTY3N0ZtTWVnVG16UXJ2eVNjT1ZkZlFxaTNCcUpDLTRCWlVubHItOVVTNUpFQUxfUHd6R3ZTTi1WbTdUSjZCR1R5Zw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "경북도, 원전부터 햇빛소득까지… 에너지 산업 대전환 본격화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSb3UyZWFMUzlHSjhtR21GZXBuMG9rX3hWUFBiNWNhbjU5VVJTdXJibVFzaWRnLVM5Nzl0bzVSNkZ5YUNTVF9pZWxxMnY0ekR5VHJBRlRfVnlzX3IxZzhqbFRVSWNyLUs5WEdJ?oc=5",
+      "source": "웹플러스뉴스",
+      "pub_time": "21:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "美는 AI 발전소 확보 경쟁…韓은 신규 원전 건설 결론도 못 냈다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zeFZMRzRqMTdVZEtiX1JyOXlKSmhvOHdCQ1k2czNueXpaUGk3Um1aZzVnLTZfR0c3T3k1LVhIZU13endjMlI2ZF9aYk5aeTRENHdYQzZTcG56dWQ1NUR4WWxDTzBhb1VQ?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "21:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "오토노머스에이투지, 레벨4 자율주행 안전성 평가기술 고도화…“핵심 기능 43개 개발 완료”",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85SnNlcVlIY1ZSS1AtT0k0RmpVblZLUXBpRFhJX3g4ZXZWUHhwbVppTUZ3WGUyYkxkSGZ2em50RGdkN3E3bVE?oc=5",
+      "source": "beSUCCESS",
+      "pub_time": "21:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "한진트래블, 하와이 맞춤 여행상품 출시",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnN0pvMjNCSkJTc2hwb1gyTmx0Zkp4YVpFbm5TU3RhUm9OVW9Ga2VLV0p5eFA3X3Q5dlJMRHZMMk85ekYzWVZ6NGZLUWplMV8weEh6MnUyNk5aYmhTYU9XUDdMOExrMVhKRGoxNzVrMlA?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독] \"와 이게 진짜 되네!\"‥'수임료 0원' AI가 변호사 격파",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNTDRQYTNvUWV4eHZQejJaRTROaGM0UWZ5bUtaMWh5S2ZOQVJVNDdOYVRJSllaTmhtREwyMmtBNV9UVjRyWXpORmx1VXVsN1ZLQm1BVk5lOGJ2Mno3YzhZN0hGZlNicXRpdWdLQXZ5dWpwQ2N1UWR5R0h30gF6QVVfeXFMTVRfNVhscUF5VGpVZHRmY2NBbk45SjMzSmZ1ajBHRXpTczRLWUtqUjZ0a0V5UDBodDV1UFNPVVBJenFyM1RsdUU5RGhqTDdUQVZRZGpyU01XSUR3UFF3Q2w2ekU3V0VjMlRLZ1UzQ2N4UzZENFk4bEdoR3c?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "21:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "뉴욕｜美 국채금리 5% 턱밑…유가 반등에 물가 불안 재점화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pd213azYwUExFSUlFVnhGVG5pdXNTREVvUW03VFhQUjV5V3JWZTAwN0l4TUVCbFNSY2RXT0w2M3F2Mk9MMlFYTk16eFZVaE4tUUx6cVNVbTI4VUlFdXU5UEUydEpMdTlDZ1E?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "전남광주 자율주행차 내년 1월 200대 실증 운행… 택시업계와 협력",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wbjJOaG9aOWNBVVd1Zi0weXRWSHhtUHM3Um9TMkIxVFhzZ2pra2R0aFo0ZGdwLTBPM2w3TFdyNFhhc0JsQzRYQ1VfcGpjNkRwcjBKNTIyc3ZWTVU5WTBfVzNGOTBENzVtbVE?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:42",
+      "round_step": 5
     }
   ]
 }
