@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "뷰티",
@@ -161,6 +161,134 @@
       "source": "뉴스N연합",
       "pub_time": "04:44",
       "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "캐나다 국채금리 급등…채권 팔고 주식으로 몰린 투자자들",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zbUNaekhyMUlFYjQyWmgtWklNTnE5SGJjemRfUW5HNGY0OGlTMlZraVJSa2cxUENUUXZWMF9Ga2VneDdES0FSclZRX1Zoc3QtM1VQYW9CajdtZ2tqNmpUQzg5cnlRUXMyZ0N3MlFzUHM?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "05:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "수원특례시, 제1기 에이아이(AI) 티처(시민 강사) 배출…시민 주도 인공지능(AI) 교육 확산 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlSW9OcjdjQ01CN2I1cmFFNFV1RkNva3pSb1MzWXVHeDJJQ28tTUo2SENyb0FuSVJ2ZXlZMDhqTXZ1TU55Q25TZEVTQQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "한국-페루, 잠수함 공동개발·아연 공급…방산·핵심광물 협력확대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFX1R6bWs0am1WQkpic2pRTUZ1c2d5OHZfbHhPNjI2ekFycmpTeTFOeW9Td29oTW10aUJKazZKdkFnblVybU5OMVF4eWhMV0tFbG9TcGlJbzMxX184blVrcGZ3MzVyZWtkc2c?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zb2V1Ny11c3NWT0EydjI3eVpyTlFiSHk1MVNvYVJ4VEVwcGxZbm1qTm40YjVPekdDMUpLVmRoWG1rdkE1aVJQY0U2eURadDdHYjNHc1E5NEVoQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "Donegal Group, A·B종 주식 분기 배당 발표",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbXVhSTZWMUxKMXVQOFFQd1djUERkUWxhTTMyOTRoeXZ6UWcxYy1XZUxoNkVpMUJSbWhJUUF3WW5KZDF3V0FrS3plQmpCSGZzN1Y3Nnc3Z2lVang5elJEUmVDSENXOF90SmpJOGIzYi0?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 이란 호르무즈 공세 강화에 이틀째 급등…WTI 4.05%↑",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HM1dFRkZ5ZTZjRjc3MzBmV2RVc0NncjFWM1NVRmx1X1FpWGxuQWxxME5CVVBsakR0R21STHczWmc3UEh4UWNKOFhza0xlU1RjcmtpVThtV2N4dldyWld0bkthaUtUOXVKeEg5RTRQT3JRdw?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "“멤버십 4900원, 넷플까지!” 네이버 정한나 상무 ‘협상 썰’",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KQmg4blhUd3d3ajFxalFtNkpmenc1SW8xWXU2UGtwM2dNV2h0Rm1TS0YxMlZMOFI2Z25RajdUUG5SaVdCUXJxSjNKdXd6Y0tLYloydHNn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "스스로 판단해 연속 작업…달아오르는 로봇 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CeWxncG5ZVzJyM3lpVXJ0Sm5aWC0wcE4zRUcxMUdVVTZnUTlfcTRpdEg4SzA5WGcwYTc4TlJPNzA4VVExZlc0UXdvcUdoNTRndzFuRzFPMnVpRU1KMGVSWmRyNDdNNEk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "영종도, 동북아 항공정비산업 허브로 도약…인천공항 부품지원단지 자유무역지역 운영 개시",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOXzlwN0JEWXBMU2czQWxmZnp0TFZLNG9uN2FyZ1lPR2hOd2IyTnBkNmN5TkdDSGJFTGw5WXNNOU9LSWZVdlRjcXpqazZKMjVfRWd3UHl3Y1dJQVFtX0lmMXJEbmV0RTZBeUQ4Qw?oc=5",
+      "source": "영종뉴스",
+      "pub_time": "05:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 공론화위 “2040년 원전 비중 30~50% 미만 권고”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BVEhVY2ZHWHJFdU85aFhpNUhYc2FZV0dKd2ludEY0cTY1MmJiVUZYRVQ3MlR3ektMRXNfRU1SdXNjZFlFbXNkUHFXWTdaY3F5Z0NUQ0JOZE9YR0o5NmF0eV9OYTBCR0cxN3gyMTdYTm_SAXRBVV95cUxPNmhjVVg0aE03Z0Njb3p3aWZzMFl4VEtqMS14cmhwT2JfVjR0aWg1cUhDSnEzaGZYeWhtTU95VU5FYmdPWVY1Zm9wdXdqZ3puSmJMMzFGbnZES0ltUmM5Y0RIekQ4VXJCdzluSEs2RVhHR0RpRw?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자·레인보우로보틱스 내부정보로 24억 챙겨…12명 재판행",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FRFV2ZHZra3JUdEFTYU5odTFBUXNPQWhRV3hacjZlNmwtSGdJSjhVUmhkSTRidTNOcmdreTctSkRqcWtwaVdDWi13clJxY09pR1BiTXltb0VaUjd1V0JrUHF1Y08xeWs?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "새해 첫 무대 K제약·바이오…JP모건서 기술수출 정조준",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FLWRrNkFtaEU2T1BWWDQ2cUc5ZzVlRktCSDVrUFVVaVduQzN2WXNEYnBfNzllWDVPWHZDZzFqU1FwaDNoczlGVF9hNTBzRFVDUlFpYTZSVS1VUDZweG16TTFOR2VRYkNvaXpjWlZ5WVg?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "‘AI수도’ 꺼내든 박수현 충남지사...3력 혁신 과제 발표",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bGk3UGtJMGV4clZGSDVBRmgtVUx4V2o4SmZUVF9fS2pOcm1Ib0pKTFJ2OFFNR2JBMXZZcnFjZmhtRTBKQTVxLXQyNzdyb1VjRmdvVEx3UjR1cjFNYzJWdGFaek9CSXpxZk0xTHhB?oc=5",
+      "source": "뉴스스토리",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "[종합 李대통령 \"페루, K-방산 최대 파트너\"…잠수함·전차·전투기 협력 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wRzFqR0JJYnNHY1B0dVVoZk9uS0Zwd1hVNTY1VXdzWFV5ZTl6X0FzdEhBX2UtSHlFeWtXNUxaTTNQSmN2MXF3cklldUxWcTRLR0pnQVVjNGZMU3BD?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[월가 레이더] 다우 996포인트·나스닥 4% 급등…엔비디아 11.9% 폭등",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfR3Q2TGJhc2ZCZFZCdkhQVUpzWHJoam5yWFpiRHAwN2dPYS1kRHlQQ1M5WUk3QTZxcU95T0J4R3R5Q3dBMUIxc2dVc2VLZElLaU92Wi16QlltMEtNX013?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "빅웨이브로보틱스, 한 달 새 150% 뛰고도 저평가?…삼성 로봇 타고 성장 가속화",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nbkloSU9DcGVELWJnX2YycWp5c2FvczRpUE1MWHJUZ1hCSWUteGFsX2poQ3dxdVl1QjNjSkMtTUkwVXZjNVFOWDEwdVo5dkp4MktDSzBYUGx1Ri1MUVZqaHBIUQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "05:03",
+      "round_step": 2
     }
   ]
 }
