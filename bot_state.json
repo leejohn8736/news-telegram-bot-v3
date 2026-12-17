@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "의료",
@@ -961,6 +961,246 @@
       "source": "데일리안",
       "pub_time": "12:27",
       "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "올해 증권 파생상품시장, 30일까지 운영...내년 개장일은 1월 4일 오전 10시",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FV2o4MENzZHc0RUUzMHEzUnNLM3lReDVoUVlZcl9aQVAyREIwOHhQY0lwLVhOWER6cUFYaGJsbGoweFJFZFZuX3g1WjRrajVITjY3RXFncm1KSHFFSXdyNDJTdlNsd09SLTJVX3JwWnRHZXctYVhIVDFlRHY?oc=5",
+      "source": "비욘드포스트",
+      "pub_time": "12:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "美 수출 통제에도 엔비디아칩 찾는 중국군",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDhNQWVYZ0tMRTdaWk1FbzVhTkVjbzZNcFlLOVZXdzNRek1oTEZMN1k0UkZVTF9CU2p2Qkc5S3ZnaGVUUnQtbEd6UlcxSWFBVlpINmFpZ0hYemw5V3NMZm14c21YVDFCVTcxVVVXeUpUdEMtN3Fqbm1FSkVlMTBDR2F1aw?oc=5",
+      "source": "조선일보",
+      "pub_time": "12:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "‘통합 대한항공’ 공식 출범…아시아나항공 인수 결의 6년 만에 통합 완료",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcVBDZDlnQVNVUTdBenZDdG5oU0RsaFJRbTc5NHZjLVlqNE9WWUQ4RnZFb1Z1VkxqQTVZZU1VTkV0cjl2RzRCaEdUX1Z5c3otOVNVYk82M2Q?oc=5",
+      "source": "더트래커",
+      "pub_time": "12:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "이재명 대통령, G20서 한·일 정상 조우…“셔틀외교로 협력 확대”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRXpVOTdqUi1INWtfN3BKUE9jYlcyOEF1YTFzQUt1TDdScHhrLXMyMi13RlFncEpWNnlXOEMxUGFzODRiXzMtWXA5X3hxWDlJYWVydXJtOW40anNkMHN4Y3d3M1pEdw?oc=5",
+      "source": "뉴뉴스",
+      "pub_time": "12:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "[AI 브랜드 노출 리포트] 생성형 AI가 가장 많이 추천한 제습기는? - 마케팅 - 정보공유",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aZERacWhuYnJnQ1dUeHg4Q2hjNHdiUkxGUEhaMzJaaHl3aUpPT1FBVDRTcHg2SFVXQmtoZ1BsOXdDNUlVeTdKQTRjZE1Nd2M?oc=5",
+      "source": "아이보스",
+      "pub_time": "12:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "대구보건대, 인도네시아 8개 대학과 보건의료 교육협력",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SNmFMcWJoNjZ0b0F6YUZQR3JvbDVjU1RQN1BVdGMxT1U4U282cHJzMk5sS19WcFo4VlNVLW5LazZIMGI0V0p5RjRxY1FVbzZzYlZnTEh1RFA?oc=5",
+      "source": "경북신문",
+      "pub_time": "12:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "롯데바이오로직스, JP모건 헬스케어 콘퍼런스 2027 참가…글로벌 수주전 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HaG0ybzlDY3FlWDFQX0dvazlxam1qRjZEcUd1LXk5R0JrY3FnSWVtNktHOUxMNjVRdWxsdGNqTVVybDI3VWpZOXZ0VE9CX3J4Q0VmVTAxU2dWOVRpeWEtcmV0Y24?oc=5",
+      "source": "매일일보",
+      "pub_time": "12:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[에너지경제 여론조사] 국민 64.5% “반도체 주 52시간제 예외 적용”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zLXZ1SEhfRnBLbzVzdmxwcGx6eXQ5eFd1LUc3S2NRV2tMcXZGV3Jha3d4Ylk2TEItQ2liM29rRjZsMG41Wm5yVjU0OEVzYndHYWhkdkFMeWF4TEU?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "12:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "브릴스, 카타르서 피지컬 AI 공급…에너지엑스와 AI 팩토리 협력",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aSU1ZR0ZQTDVHTFZVQjNXb19DMUdrSkJoVjItRnJ0T0tTak82aFlBVUdhUGdqSXV4NmphQ3lEcy1lSWRmRk1TZnVycHhoX21RWGZZQWNVMWtxYVkxUk1BeDdJQUdHNVRoRXc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "12:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 기술·품질 인재 대거 발탁...AI 시대에도 車 본업에 '힘'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YcmtRUTRBczM2am92aElUcmtfZm9Dek05SjY5N0cwMnJtYXJ1TnFsNVlDUy1fcENOeVFwaUplMHNhQVIwMnNYS3JncmJ2VGEycEF6bXdiMzJjbEpt?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "12:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "EU, 녹색산업 보호주의 본격화…한국 자동차·배터리·철강 비상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qOVB3MDc5SVVCdHNFSVFCRHJHS0xhWlN5bVpqX2lmNXE2Q29yRTJHc2taSDBPVFhVVFFrbDl3b00tY3l3WFF6dWZlcHpkNFllQ21ndWJJb0x2RHAxcTBoMjViSW52RFh4QTVybA?oc=5",
+      "source": "ESG경제",
+      "pub_time": "12:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "[포토] 원전공론화위원회, 전력수급기본계획 정책권고안 전달",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92YWxWbFljdUNuWmxzZ2lfNnlGWW5FcVFxdnFISjRZTFZlcE5VZXdFcV9VcGo3aXlmdzdPa1cyVU1OejYtVVZHSk5Jai1lYzA1YThTa2FzSUx1bkRObFBCQzhtelhVNVI0TGhQSg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "12:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "역대급 IPO도 모자랐나 … 앤트로픽, 상장 한 달 만에 23조원 추가 조달 추진",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sdFEwMFJOeWVaU3UzR2VRclBKT3hYeHBWd0VoX0Z6T2JnY19iMXdubkJISEdfaFA4STJSSndTcjVOd0E1Y2VkaWJjNVltNHQwX21xQnN6aE13VXl6Rlo0Q1M2eE4xTjFmZnBfajRlcFJJTkwwVUpTTlZhb9IBgAFBVV95cUxQWkJhdXZxTXZ4NXFzUDZlYjAtcTAyU0VqeVhPWVJMcFNkRDVnTGtkanZrdHN5bGcydVFHRTVSRHJKR1hTY0c4d1JfeHNORUhyQ0M2Qmg4T0hoY2FvcUFMNFpQZWdTQnpKZ19oU0s0QlNmdS1XY1ZReGk3VGhVYnpXdA?oc=5",
+      "source": "뉴데일리",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인천공항공사-구글, ‘인공지능(AI) 공동마케팅 협약’ 체결",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAteUV2QmlhYkQxUzNPeUdDSFhOdW5TOE9WampaZms5cmNoeUlZMEFuYV9jQk85alFQZ045YVkxSVZZQjU0MVZaNUxCRUlrZFg3ZHRLXzM5V3dYTTZWd1ljd3prNF9sTWc5?oc=5",
+      "source": "오늘의한국",
+      "pub_time": "12:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "오늘(12월 17일) 연료 가격: 세계 유가는 약 3% 상승했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHlfZF92djlrUDJSS0dtOG9yc3h2NE45NTZ4SFVvWGVScEM4cnM4bm1sQkJHNEFCRF9qWURndDFOd09VX1NSNkJjZ0hQM0NPTVZOb3VPZzRJT0d5VHZ1SEtsbVR5R21uOXFtcERkMXpMNDdxcUVlSkRCOFZQUFNvM1hZSmVxVFhLNzE4?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "오픈AI, 국내 AI 사이버 방어 역량 강화…내년 보안 인재 1000명 양성",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dU9CdGt3dndRRlNpbjBEa3RQQklpbjZ1ckpqaUg5Z19Vc3JNZ0lJcFpXYlM0Q29RUnFzLVNuZC0zV1FmN3NNSDBnQWQyVllNYXlZQnBDbUlSZGV1c2Vqa0dvOXM?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "12:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "일본은행 금리 약 1.5%로 인상 유력…올해 3번째·내년 2% 관측",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2c2UkVRSEFBWFpsdTJFLVJBYUl0XzRoNGdFWXdiOG1QY1BHSW50WFlBazRMMXFacGFQRjE1aExtbnJqZ3U2bEdvSjBGTFkwY0d3aDVMQ2dHR0NmaDB5MUo5bmlRQTdCWF8zSkNPSkZEdngzSGx1UjRVWkpVb1dJTld3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "경북·구미 방산혁신클러스터, 499억 원 사업 결실…대한민국 방위산업 핵심 거점 도약",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sQlpOaG0xWUg2TXoyUlhETF9scDFZZTc1NFFmaTA3aVhtdHg2Y2g0QWdrLXJlQ3dqTVJsQzNSM3h4bk80UUR4ajRaa2IxbmEwN0hWV0hWZmJIR1h3ZERNVWVGQk5pVm5vVkE?oc=5",
+      "source": "미디어디펜스",
+      "pub_time": "12:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "AI 해킹의 역설…사이버보안이 키우는 메모리 반도체 수요",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUHROSlQtb1FiWHFtTmFwZ2FXMlFDY2J0WURZbjFOLUZvVko3TkFXMXl0R1R1S0pYU1BJS3Jkeml2YzhGTWwzRTh1NXVGUy1tWENSNVRYZm1uazZESmFPbVlXUmNBZnhaWkZN0gFvQVVfeXFMT01GYlVaS0hqTmhVMmlmeUFvTnpIdThKZG5DVlc2cnZ6VDZqUzBHSXlVbGNDM1kxSTRQeFo3MlVIR3o3QlFkTzhfYlpzUjhxRlJFUExPZ3kyVnRkOWNabXNyVWJ0bDFaaW9nSjlzVm84?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "한국로봇융합연구원 본원, 포항 펜타시티에 새로 짓는다…4개 기관 업무협약",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yZzA3cG1IRTNNYzhVd1otUkZ1cUc1Q1dlM3MyMzlTOHAzNzNWTEpfaHFySmZJRnpaLTAwSGhKN0xxRDBhQ1JmZkRUMmFybTdVSktIVVhwQmF6bl9ZTC1ERHVxS2JpOVQwNkE?oc=5",
+      "source": "한국시사경제",
+      "pub_time": "12:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "남양주시장애인복지관, 구리남양주교육지원청과 장애인 가족 부모교육 및 송년회 개최",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfRGIyWl90QUwyNG03WDZ1aVhEendJVEZtZ21MdzUzOFd6eVBDekkzLUlYYVRjNXRua0picG9zaHE5QlZ0aE9GQld1R3dla1lxYzMzWGZaejdDbG8?oc=5",
+      "source": "한국소통투데이",
+      "pub_time": "12:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "美 \"아동 AI 몰래 제공\" 구글 10억달러 벌금… 韓서도 AI검색 끈다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXFSYzhibHo1eVVZTlJZNk5EVS1mbmg0Rnpad0JQZmhYTkphZmxUX25nMEFHMk9ZUHpoT0E3ZnBTWlVGU19IbGs5bE1jSEoyX21jSVRhb2RWZmMyc3J0U3NidC1Vc3VFN3VIYnBEUmtKbXZqZ0hIcGpwV0VQdDZKdzlkOA?oc=5",
+      "source": "조선일보",
+      "pub_time": "12:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "버튜버 방송을 덱빌딩 게임으로… ‘비비도어’ 게임플레이 PV 공개",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93c2JQd0RzNnR3ZUUwQzlyXzR2S2cxblkzREdXZ1pBbTJfZ2x5RDJXQWZKdFNJam03SURoZzRJb1RqSzR0aHRkcEZpYmo?oc=5",
+      "source": "인디게임닷컴",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "블룸버그 “영국계 행동주의 펀드, 신세계 주식 매입해 주주환원 등 요구”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yS003OHE4UEpGVGo3elQ3U1ZTempJamV6NVU5a25JMHZZUW1tZllYRE1UY0hFOUs1VDFiSFRuRVU4eC10ZkYyd0lCMm9NZ1FDUVNibkdaenVxZm8?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "12:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 4만5천 달러 아래서 보합…주요 중앙은행 회의 주시",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSTRfVjBKRHVzQ09KOXhJZDNIeE5pdzBtczhBblMxcU5FdHNka3gyZzlSdVdjMm01eWlNRUpVQVU2MWxCRTVqMWxjOWJKNFZlcVdTbzhwT1VZdUt1QlRWcEFSckVBSUV4N05xOXk4MUtYR28?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "12:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "롯데홈쇼핑, 연말 결산서 패션·뷰티·가전 인기 브랜드 조명",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoZndNdUVPcTJPTjdqM0RtaWdGVDRLV2llZFlJbVRYdEowLUpZX2t0eVZEOG9meFliN0VuTjZORHpSR3B6c0hWZl9VZGFEdHJTVDB6czhRN0lQMTBodzY2dWVlV0F0Zy1MUWE2R25UUWlESDhhd3ZTOEx3?oc=5",
+      "source": "로이슈",
+      "pub_time": "12:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드, 국가AI전략위에 ‘민군협력 AIDC’ 선보여",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IUk5Hb28tdEZLQWpFb3pyXzM2TXd0R2dkLUI1MVF5enhtZXRBUmZuRHloZU14N05Ec0NYbkwtdk5qYkZfNG53ZXBZeFR1ZDRNSUtfRUpkVkxtS2VjR196MFZocXRFUGc?oc=5",
+      "source": "BI KOREA",
+      "pub_time": "12:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "조정식 국회의장, 외교안보 4개 국책연구기관 공동학술회의 참석",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40VTAtSUZpSThDWGlnMU1ob2tCd205dGVkYnNJQk1JOFdHMlJCRnhfeHZWUlhVYW82MnBwdGxJNmFabFJGQzVwQVltMjJSTlUxdUE1dlV3UF8xbzVYaDBrUExCNnpzSlFsZ2FpZXp4c3d6a0FB?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "생성형 AI 검색을 위한 최적화 - 마케팅 - 정보공유",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuNFExMW8yTlpMcldXcGVEMmtSdTRXcUtmT2dSaWl3U0NCOXI4R3Jhb09WVC1uNGZ1SENYNVloRF9QazFVZG52Y2FjdmN2X0k?oc=5",
+      "source": "아이보스",
+      "pub_time": "12:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오비쥬, 과기부 ‘맞춤형 웰니스’ 국책과제 참여…서비스 영역 확장",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GdjhzaHpkekQ3MDFnNm9ZeWstYWtZbkwyRG1zMy0tX3F3MHA4ZEFvU2FMWUhhcF9Cc0taRHc0ZmlDaXVnM0Z2YnhLYnE1Z05vbEFxbVFaSmc3ZmIzTXRSSFFMQXpybXlIcEhveQ?oc=5",
+      "source": "바이오타임즈",
+      "pub_time": "12:47",
+      "round_step": 5
     }
   ]
 }
