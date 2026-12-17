@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "뷰티",
@@ -489,6 +489,246 @@
       "source": "파이낸셜뉴스",
       "pub_time": "05:32",
       "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 대신 서버·GPU 판다…엔씨·NHN·크래프톤·스마일게이트, 클라우드·AIDC로 영토 확장",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41R1JPclRSMlI0QnY3b0ZQc2xCRUI1LXpGcHBHUEZKSUdWTThURFNNWGpLVlI4U0dHd3FFZFpjY3A2eXlvSUJjQ1NxbDU3MVBrWTJLVFc3Mk5HRWEzcHctUWRRV3dtU2F4ZURVMmdoODh3Z0U?oc=5",
+      "source": "소비자가 만드는 신문",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "[2026 결산-통신] 소비자 등치는 대리점 기만적 계약 기승…장애인 노약자 등 취약계층이 주요 표적",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmWTRCbnlyZ3J3OTc0UGFGUUFUaU1lbV9mWEF5YUFvMFR6Zy1KdzhQZHMzcEV2UEp2SWFBazNRZnh4NnI2RkpxRllTU090UzF1VlRMUDRwV2F5MUxqQnhnQWhkMzBKdmI4VE9mQWZFdFIweWc?oc=5",
+      "source": "소비자가 만드는 신문",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "총 든 타라 시연에도 전선 주역은 지상 로봇, 한국 무인화 속도는",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX29sRE92UWJoYlFtQ3hmM3RtVDJSRkpLcDBYZTU3MzlLWTJ4VVk4LWNVV1hSZGd4NFpjdklGZjUtUVJSVTZSM2ZXUlpLUG15Nl9Dd3lMREhoQzZuLXV2MGhUZnZRNEEtUWVVUHIzcGhTZ3dQUmRMZjhER2NUeHdmRC03VQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "다우 1000포인트 폭등·나스닥 4.14% 급등…AI 반도체가 되살린 뉴욕증시",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MVdfa2tQeG5RbUEwdHBVajRGOWMtWl9ZdlVtNVhZR2lkVUxLVGdBNTFWcmppQjEzRlhOU1M1RmVldXMxX3pqXzlveFVWdHZOWWYyckFUVFNoSTN2clpDOA?oc=5",
+      "source": "https://www.theconnectmoney.com/",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "뉴욕증시, AI 반도체주 급등에 연이틀 랠리…엔비디아 11.9%↑",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZDB6UHlOUTRMQW5jTnI1VXBuYUNBbkhiTUJjTGJZMWpXNUhvUlhmeUlKbENuNF8yTXBfcmtYT19ZT2hQcnZyeG5PcHY5d3FzZHZmbTlZX25fbi1qUF9UdktaLUtBZE0?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "06:29",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "[K-방산 대전환, 글로벌 4강으로] (完) 가격·납기 넘어 기술·자본 경쟁…K-방산 4강의 조건",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaFcwRTk4ZTh5Z3lZaWk3ejdxVVpZNlhVLWE2Y2htS1ZScEZ0eHVkdTdrSnpPa0laNTZZSGdZNXVJRWNFQ1JZNXoyY3p0UDVncDBTMjE3Zk4tcFNU?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "ECB, 올해 세 번째 금리 인상…예금금리 연 2.75% By EBN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vX2pTam1VdEd4Tmdwdk11bTYyd0IyX0ZocWlnaDIxOWJQaGFWeWx5dF9CSFl1dGFsSl9BNnNEOVd0R3JFNGJmdHJlN2hXU0wwTjVFUk5YY294MnhMZWE5bkR0WW9SYTBQMXNRanFLaE0?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "Caesarstone, 챕터11 신청으로 Nasdaq 상장폐지 예정",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cUtYZE9ON0F6dmNTbFlIYUk3eFk3ekZEVm5hOHh2VlM0eDFueHhTeFlEVzFJQTRzbTFmVFZ1bGhJVW1XaERXU3hvNDcxVjF2aWxRYXFROTNVVHdtQ2RZaFRIQ0dMSktQSE5TdW5DODA?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MMnQtdWEzVlVCMlBKcmo4bGhvX05YaGxxMzdZaWhYZU1iYWluenpaUVFtUnBIakxHMTJjbm1WRzF4cHRnOTN5aEhCX19lcXB0Snc?oc=5",
+      "source": "매일경제",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "LIS Technologies, Nasdaq IPO로 1,860만 달러 조달",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DcHp3UUN1VnNqRTd3Q2VXUHVmYU5EVXg5R0dQNDVSMHltU3ROVjVMenF6S2NmUE95MFBFZGhTaWlKbDVpZWxQYS1BWlZQQUFSaWZPdGh5NTA1dFFrS1UybVF5cFlGakxKWEl5TkY1QzlXOGxRMndqZw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕채권] 국채가↓…기술주 급등 속 유가 가세에 10년물 '5%' 가시권",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TV1ZkdW53QU10Tk9NWktWdVBfVHQ2OGtPQXlLTHdzNkVTTWtRbENSWXFpSTNjTVlTV3Z0dDFDQ1lmc2M2VS0yaml5dkJkaXpBSUhKQjBYTGNDUGF2ekx5bDVGSHd3emRfMnNBcXFRY2Nidw?oc=5",
+      "source": "KB Think",
+      "pub_time": "06:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[영상] 자율주행 택시부터 생활 로봇까지…대한민국 최초 ‘AI 도시’ 원주가 달라진다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kdjgyOWhLOGpEdEJkTE5McVBQTjNNa0VtcHBuSW1od092akNCTHAwSm9IbElWMzlrQUdjVkFxeFJ1dHB5QUdLSndVZmJRbjRONlRqc2p5b1k3SU0?oc=5",
+      "source": "강원일보",
+      "pub_time": "06:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "한올바이오파마, 美 FcRn 항체 검출 특허 확보…지재권 확대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRUt4REVWNl9rQ09vUkdzcGs5dklmS3VlcVYwd3JrR05yM2xOdE1fLS1SSUNQQXNvSnBtZ2NSWDBKaG5GbnhQVWpvZ040eGg4ZmpHVXFWV1FPRVRKS2NzRTZFWjlLeTRtRXBBZEJsMnZhdw?oc=5",
+      "source": "메디코파마",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "[오전 브리핑] 비트코인 6,212만원…양자내성 보안 전환 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vaVdzSE1sQ0ZOaloyY3EtVVZlNDVlS1RySDgzU01tUjJmTHlZREJNSUlhTFFKVV9sZ3h4R24tbE42R0VzcENVcTB3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "글로벌 의료기기 M&A 판도 변화…반독점 규제 속 사업 분리",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BMjkxMHFwaGpwT192dFdWdWMxS21pNWFRY19tNFNiankwTlFIaGVQVVVTUnpJc18ycEdEV2Y3b2o2dGtpb0o0TlV2RFNtb3ZKUFZrYlNlRkV1QkNCdHN4VjIyMA?oc=5",
+      "source": "데일리메디",
+      "pub_time": "06:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "러트닉 \"삼성전자 미국 투자 확대는 치적...15% 지분 요구는 거짓\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xRXk2eVNEWld4clo1ckctOWg0ZGtBMUY0dGJ5LVFSMEVYSElWaVpFZlM5NmhwMHQySDlhMTl2VmhySm00SG1OM3AtQTdUNEliV2dvZDdzUTZHU01kLUE?oc=5",
+      "source": "YTN",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 아이오닉 V 중국 400만원 깎고도 부진…유럽 5400만원대 수출 관측",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLVB3Q05xTHFXQmU4aWJ6UV9nTjJjMllTUm5uNGZLYS1pWTFLTUF0QUJvcVpjVFAxSjdQd1ZUandEQU0xczdUVENVSzJ0emdpRU9TYWFiV2hENW16R3ByUDJ6X1RXSnF4aWVKQVhqd2hVY1NmZGdWd3AyOEY3MXN4bkhB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[이용호의 손에 잡히는 인공지능] AI가 만든 모형, 조건이 바뀌어도 맞을까",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5laFFKemRLM1YyaUNyNl82V1ZQdmJCak1DYVlEYWsyRkxZZ3dOTXVyVzY5UU94Ym9oT2h2UkJ6Z0JkNzVvOVZFUmNRaG43Wm1ZN3ROLWhQNTk0WkRLTHoxb19mQURtX1dhblhlR0JJR2o?oc=5",
+      "source": "한국강사신문",
+      "pub_time": "06:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "우리은행마저 뚫렸다…AI해킹에 개인정보 1만4000여건 유출",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3bUZlTGJNQUMyWVJmNVRqZXN4Q3lVR2ZIejI4dEFBNUFDdjNhc2FqU09SdTZ3Zy1nTGV0SWpIbFdaZkZKTC1MSVFSUV9oTGpoQ1BtbXVGc3lPdG4tY3E4T19DRkhSUzdPOUJJ0gFwQVVfeXFMTTdubnVRMGdXZjIwY3FjYWdaZExqYzk4MmJ3UGVyY2t1Nlh4YjktNmVjMmhoZUNrNVlYZ0pEUTdMN05Vc1htRUwyTXN5dTh6Z2wzdDZKYUZ1bGo5ZHVFeHJBc2xwZ0M3dlUwUzdoLWUyQg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "지난해 77만2489명이 부동산서비스산업에서 일해",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlFaeXNSMHFEelo2bTRFcHVqRXpyT2Q3V3VJejJZMVpmU0MyVVBiSm1KZXdRdlNsUWswbjdYcDFGTmludVRIeC1nT1NDeEI5LWR6dGFaMHZXNzBsTDNOUVA1Wk1lTC1mMzVWRFFGcTdsQURNa05Sa2gwS0wySVVvZm1ITHB1VnJHR0VF?oc=5",
+      "source": "국제신문",
+      "pub_time": "06:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "대중국 반도체 수출 기대감에 뉴욕증시 '급등'",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEg3S0c5akhlTkFWTVNOVmRPd25VdEU0S3hDcVZYU083b1dtZXpnYlcwMGxoaW05TThfa2cxdTlwQnNLVFRvRHJaWTR1MkJsNTdfQl8wVjdSZlFPWEtnbTV4OGdXMkVEZ1lJWnhfQWRvT25pMXBkbHJuRWVKVF9JcEFjTjREWHhfRTFSSnBISURCMTlIa0xn0gFmQVVfeXFMT3hLdnBSbll0NjQ5dUdUd0dQNFdZNG1YbHhnaGpQczU5WTJ6cGxhMWZ2REVNQ21qNzBQMFpoZTZwUXVuLWRucFdMbW02aWZuNXEzVE9BZEU2TFNCOFFpSkFVbjVYd1ZB?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "구리농수산물공사, 구리소방서와 손잡고 겨울철 화재예방 강화",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QQldBMXRRMFJyRXpKNHEyQnFxWDdjVjZpX2FYdUg4cGxZaWZGMF9JUVFDYVJMdUR1V3FjN3hqd3JIRHp0QURzYW95Ty1WQmNzaGhBc0JmXzhtcUZTNE02VlVtWQ?oc=5",
+      "source": "중부시사신문",
+      "pub_time": "06:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "한국항공우주",
+      "title": "한국항공우주 KF-X 체계개발 계약액 6조6785억원으로 정정",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SLUlvR2p5VE0xX0lkYW94RzJYNGhiQjNuVDhhMk1jUGQyMkdyd0RpSkRNdUxzSFRlOFI1YmlzY0VBU0xPS2R1aTFkb0dDckFLQlN1THlZMFVZZG82TDlDQzhfSlE2QQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "06:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[실시간] 비트코인 4만6000달러 회복…나스닥 4% 급등",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDZYV1lQM29hN0RqeUo3em9vUzVsQ2o4S2E3OC1qVDVkeDVQb2h5YnpqODN3ajNiaG5IYk9RNXlUNVd5MEhfeUJsR2lRcjFaX3RVQV9Tam14TTl6WVBqV2NrS0llWkwxZmtmbFRsYU9jRC1rVlpaVkxENmZZeDBpSW05U3RseUU0VkJLMjJUR2l4XzVXenBHU0hodmprRDE3WFp5djZQdXY3R3Z2ZnRDR3ppSkNNdzFPS2J2WGZR?oc=5",
+      "source": "CoinDesk",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "2800만 즐긴 '국민게임' 카트라이더, 3년만에 다시 출발선 선다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pUjhtaGZoWDVhVEpTdThDeG8zSElER182QWhGcnhNelI2V1pvc3Z1RXhmdkg0NXRNR2FzcXVZSzFzbFZOX2lUVDRmRGRFTUVlYURjeU9GaEp2NG5VSTA2Uw?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "Mobilewalla, SPAC 합병 앞두고 통신업계 자문위원회 구성",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHcGo3Y3lJcF9EOVE3VnJwcGZQWDdPcjdkQjMwV1l0T2s1dG1BOWJtWFphUjNqTWhBYWlHemdxLWxCaWd1dHJVejRWcW5QZ1EzZmpUT0ZFb1NVUDliRE1mbTlNZndfMXE0aGsxTVhwYzA?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "뉴욕증시...엔비디아 12% 급등·다우 1000포인트 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMTHVqSmQzdUZvMEt6TmFKWnJFcEEtLXExb3Q1TFFCVEdQaWdTRlZ6ay1aUnZSZFpsVXJNdll1a3E2UGNfYXZWY1BEQmFHYU1PRDlpbW5UV09MUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "유럽중앙은행, 올해 세 번째 금리 인상…예금금리 2.75%로",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YYkhGOXBaV1FHRnRmR3MzLU5yOE5VUTRqWW5VMmM1bTNQY2FfMGxhd01zbFpTZmlOZ3IwZ1VGWHB4UHFwa202c1BWNl9oRFJCYU9TLXZ4N3AwZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "Victory Capital, VCTR 주식 Nasdaq Texas에 이중 상장",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lb1QzZkt3eVFOUVlPa0VhUk9JNktpY0R2MW5kQXJGc0pvWVNpNkdoZm1wY0lDSHhVTFJBejRwb19TTHJvYVJNU3QzbHpkOXlfTjFQZUY5cko2RDJFd2oydElIZExxZ1pOb3o1YzF3M0U?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "MITT 주주, CHMI 합병 위한 주식 발행 승인",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FYkRodDhtbTktamk1QWNkNV9Way1IQmtOREhUZGhkNmc3WDBFMDZNaUU5MHlsREVrVld3RFdDdEdSNWt4V1d2d2Vmc2tDdGdaMkpGNGltU1U0QkNNZE9tQThkRm9KbzdQMVIxaTR5ZTU?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:13",
+      "round_step": 4
     }
   ]
 }
