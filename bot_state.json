@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -57,6 +57,78 @@
       "source": "연합인포맥스",
       "pub_time": "04:42",
       "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "잠시 뒤 네 번째 한미 정상회담...안보·조선 협력 의제",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uYzVzRjdxalBFN2MtRTMza2hsTGJkNVpULVpCWm0wQ0NMN1ZQRXBWUzIwdktCWWE3endtaWdZcmxnR3lwUUF6aU8zZkY5TUhqbVl4WVNJSWhuS3lKSUE?oc=5",
+      "source": "YTN",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹 공포 올라탄 엔키화이트햇…“단기 급등 과도, 실적 달성이 관건”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEMEFGMW9UTlBBZ3drT0lBcHNZcVdOMVJ6YzVTTG45cHB4ZldVQTNMbF84V1U1TnJLLUZ6THZKU1hRdEs5WEN5LTROZlE0Ri1iVGVuX0U5ejJaNnREUF9OcU1KMA?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "제물포구, 산업위기선제대응지역 지정…2년간 철강산업 지원",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vc29EdVAtbWJLeXhCNWVsem5mb1pDcnA0TTlCSFpWbmhCQmx5VmFBMkxDRmdUYnJWM0czNnFJcThEZENUMDBPM210Z1lCQWJVS3FlYTNEUndnUHRrSXByZ01wbWFCR2YyWWdVa3JoSQ?oc=5",
+      "source": "미디어생활",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "도이체자산운용 첫 토큰화 MMF 승인…캔톤·스텔라서 지분 발행",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jTlpuV3ZqTHBVcWFLQTZEaGZLQmoyQlU3XzlJT2drVEJLY285V09wdldTYjhoRjRaQS04Q1ZrOXhRVWhlbnJEelpKc09icnoyai1saXNybnBYeVJEd0JLcFBMRnE3QQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "05:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 밀수 수사 ‘개입 의혹’…미 법무부, BIS 수장 조사 시도-로이터",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc0xTVE5VZ0RGWUIySmh0cV9sVXhQMUNfV3J2ckpES0ZKV3JiTkQ5ekJiOWlOeVlVNEl2Y2haSWE3NFZoOThlRFBWeUtsOVNpYmxyRVo2U3Y?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "바이낸스 홍콩 주식 주문, 19일 오후 8시 50분부터 일시 중단",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ibXhNcDZ4d2IwekEzS1NGU010R2o2YkFPTldnMlYxT3RBWjNzQmg4RF82ckozaDBKeURLR245YVpiOE9iM0xoeURrQ2tveUl5UTl3c085VmE0aUFIWDRNLVVGSnRfZw?oc=5",
+      "source": "제민일보",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 이틀째 급등 뒤 숨고르기 속 혼조…WTI 0.32%↓",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNWFQMlF1Q0NLZW4wRHByMWVfWFhOb3Nic2N3TWdKNklGcnZPU055ZXpzOGVtYXB5YTRxckp0M0ZtT003czNSWUxGazhYVE4wcUwtZEV1TWhjV3JVcGtvUFI3UDJaa0dCNTRUbnpGR0I5UQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "美, ’젠슨황 내연녀 회사’ 메가스피드 인도네시아 법인 블랙리스트 추가",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYmlSU0c1dG40OHZYN0pLRzRkQnJ3NzZFMzhxY2F0WmRiOWxjQThocGZlZll5c2FZUU5CWHpycUozaGpacVhGUGNVRTgtb3ZqQzdQUElKX3pndk5FNGtlYkdFUVBHTXM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "제미나이 헬륨, 가격은 하이드로젠 그대로인데 출력 토큰 40% 덜 쓰고 최대 2배 빠르다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPWWxVbmlfeWRWNk1jNEJyTVZ6MTJYVzJCcFhUcTNfZGoyUXhmSUIxTE42dlJNRnNDUW9MZXNma3dwTDJYMDFOYTdrc25sYkxySG9ULVFR?oc=5",
+      "source": "위키트리",
+      "pub_time": "05:02",
+      "round_step": 2
     }
   ]
 }
