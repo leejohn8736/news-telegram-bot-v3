@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -129,6 +129,78 @@
       "source": "위키트리",
       "pub_time": "05:02",
       "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "캐나다 국채 금리 상승…채권에서 주식으로 자금 이동하며 주간 상승세 전망",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRGxEc3pocU14SnNFa2JLTzJlbHY4N3ZRNnNxTnF0WGg5bEJkVnliTHo3OGozdURUUjRIYm11SmdLZEg2MjhIaG1uTTFXaE5sajczX1ZqSHZHOU9xTDhhMHlaS0swYWRzMXBuY0VYS0g?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "05:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오시밀러 문턱 낮추고 中 견제⋯K바이오, 미국서 기회 넓어지나",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WR3RVVUtWQzBHVXJid0wwT2ZDQllLUzJyM2dwNGxqSThnekVoSlVJcVZWeFRwbEpRdjZnaWxlYW1CcTlwUXpvNWF6S3U?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "잠자던 돌반지로 ’금테크’…골드바도 진화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pb2FoX0ZDZEZsVWpJXzNkalZlS0JKXzQwR1Nhc2gxMUhTTDBDWnltczk1VjJGWGNDeUszWXpKcVBGLVp3OUw5X0V6YVplR3BaYkVTS1dVWnFLbGxEQnFCUWxjWVAtZmM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "앞치마로 가리고, 탐지기로 잡고…쫓고 쫓기는 대학가 'AI와의 전쟁'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxY2FxcE5Ib1Zsc0hsaXJzeUlpMXktQmt6amVoSTdiejRtRTRSTW9tSkxxZ01pc3lFS01PejJYVDdpOVowbHgtQ2h2TmoyVVZKRXVfVWZ2WVRIVmZsRzY3bk02NDh4TjBTQlFr0gFwQVVfeXFMUERzd2FNZThodTNjeFVhR3N4eXVmTVVwT3RvZVlKTGNmdEpNU1JYYWd6UVJ6d3NVZTRBTWdjRTVoY1poZW9HRFNqbmpRQ3BxMjRjYzRBTjN6QnZLSWdYbHpRbF9vU0JHLTJzSUVKZEVNTQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "갤럭시, 124만 비트코인 내부 이동 포착…매도·실현손실 과장 지적",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CRVpONElQR1gwcXJyZnlzQTFJQlp0d1NTSDVBdkdsX0VoMjRfNUl3MTNfbDdoU2xmY2JieEFsSnBvVDMwVWYxa1czZG50OTdx?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "\"로봇도 결국 에이전트 사회 일원… 공존 방식 고민해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TUGo3Qm9oR2dIVXBXR2pYTHhEUE9uX3o2Tmhzc0Y0elE4QzRkZDhERE5NZnJGeVU4akM3eXY1QnUtTjRNWmRnRGxXdklDOGJZV0ZRaVc1cHlnNlBWZl9MS2lyUjU?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "인터엑스·데스틴파워·제논 등 4곳 상장⋯공모 일정 마무리 [IPO 돋보기]",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LcDNoV25pV3lKTlNXbXJGU2VPZ0VHRUNyME8tM25hOUloY0FnZDQ1bjBwV3dDQXpYQWNhREdHdmRMZFhWdl8tazlxRQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uVGZ1cDJZOVF5NUFvQThMRnVaNmNaQ2xhS2ludUU4TllZNVVhTUZ1czNtRl9WeXBXZi1maFo3Q1dVN1p1Qmh5ck9vb3M0SF80M2RMckJPUUZTVFBqMFpTSDlRUmNzMkpaOW13bA?oc=5",
+      "source": "약사공론",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "'딸깍'하면 AI가 해주는 시대에…'한땀한땀' 나다움을 깁는 MZ들",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14Tk9HY0laWEx3X1AwSG1JOXg2M0xreHNwQmxFLWJyVjNPcGs1WDVSR1MyQlhvNG1zQ2owbkFvOTYxV1ZZTFVIMDRvSlZiZjJSRGQ2Nlo1dDNKby1UTXlSODlMZndkN0d3N3VF0gFwQVVfeXFMUDhpa3I4RFNfYkx2MDBpdnJFbXVmbXR3QzV0aDIwS1NWSEdLdzFvLS16MWpmT1liWlZhRE5oWUxrRW1veE85bzFqM29yM1BQbzk0VXFHcXFSdlZZaVYzV1pjS0U5cklSNWtJYWt1cnNEMg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:50",
+      "round_step": 3
     }
   ]
 }
