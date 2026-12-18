@@ -1,5 +1,182 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "바이오",
+      "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MMmllYnJESXN3REYwRVVBNG9IN0hoZXBPYklQT2pUS3k1V2p3ZzMyTE5SZHc0WW1la2d2ZmxiMDhXbmJxQlJWZlpmbnlvdF9acTJ5eTN2SEZmejY2T012QUd4LTFVMWlIZWfSAW9BVV95cUxQSi1UREdnaGx2VkI0SkRmZnZBWWk4bGpqMzNKZnVlcWl5SHEtN3pDNWg3YWl4OXNsd3BXMGtjRENGUmFvczdwYW4xdE1LeE80OXhObTlHYzEzbF9CTUhUbk1lSWloaUtQNVFJVjN0Sk0?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "‘셰프들의 겨울방학’ 김풍·정호영·샘킴, 대만 겨울여행 출격",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzY1VYNzBmakFxWVQ2T2Q4cm5lRjFmN3YyQ3EtQ1NDUm8yaWhVOUVxRzJMXzk4V2g0RFI1WGFYOXItV19Vdmx4aGNrX3JwZkJEZGtYRkR3eVZqWWdZX1FOUWNOMkNKQkJteTh0YVlGdlFSQQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "08:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "남북",
+      "title": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uXzd5M3RHbGt2UTJ6ZU0zdnNCdG5kaUJ0aHhSNFNKY2NKUzFGb29PN2E0cjdpRWM5WlpQMVRNazR4VW5HRGxBR3hfXy1VcGQ5Ul9MMHNfU0dWdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "08:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버페이, 연말 결제 혜택 확대…케이크부터 교통카드까지",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPakFwcHlZTkFvS3lZNkVaa00zNk9LcVBRWVo5dDJmT3ByVTZKUERhejJjT3o2VTUtQTZNOWIwa3VaY2I5NGlPZWNFVUhEQ1FPazZxTTN3R0ZvNUQtMUc2OUc4Q3prOW52eXRPdUlQaF9IOHU3amFQYjV3QnlTc2gxT0E0cC1LSFRSdHBPTGJUMG1iOGIzV2tJLXZ1QnQ3dnJwcVNpenRHYkJ0RmNTa3k5Qi0zVVFscEI0MmI1QUxKUGFYZjJzMm40alI5cDU1aUU2NWtsSHp0MW1rVFZRekR6ZTFyUEpoV0dzUEFXMlYzZ0x5S05OOWUwTXZ4cEUzemswU2tjR09Mc19oS0o5NXN1aG0yenFQS2R2Tk5idTdGOGNmRVk?oc=5",
+      "source": "데일리안",
+      "pub_time": "08:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "[통신리뷰] LG유플러스, 고객 추천 조사 IPTV·초고속인터넷 2년 연속 1위(12월3주차)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mUVVyZWtFNDFvSmpHRWZpcUlWWWNjZ2pGSWFvdXdyakZlbmplQ210RlhuNG5MRDIxMmdHWEdTU3pYeldYNDRNczljZnBQdDhXaGFITnNTaExyOHZjUTRleQ?oc=5",
+      "source": "더구루",
+      "pub_time": "08:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "GM, 방산 회사 RTX와 손잡고 토마호크 미사일 부품 생산",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IYk9HcWhBRktCOVBkRFZOdnhlVUN4ck9aVjlXN0J6R0xTdThfWXB1c3l1THBhdERlT0pvVVF3WDc1QzlnSUZwVjh0Zk5ybTNGblM5U193dmhESHBfMGQ0azhQT1d1OUZhSWhUVWNEbGRsUQ?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "08:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "경희대 또 해킹 당했다, 주민등록번호까지 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ULXlTWl9IYlhoY2hlRjhPVjhHcFpFSGJFQXRhODFyOTNJUjUtbVdNM1JOZDhBdEdOdzBCX3d6ZFZ6ZFBQQ2E3WWRwU29sbjA0U0staTRYN2RVUTJGclIwQ2RrcHd0SjFwS015QQ?oc=5",
+      "source": "서울동북신문",
+      "pub_time": "08:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[2026 증시 실록] 3월호 해외편 | 국제유가 50% 폭등…연준 동결에도 뉴욕증시 5%대 약세",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VZHlLendiSGNNbXJXemlWLWVNVDVUZGFZZ1FWWjNXZmhweW1jWHF5blQzX3B2SXV6TnU2UFBtd1JoLWZ6RnNtU3J2eGZRT0VHRUZ1Y1N6dk9mUzIzRU80WA?oc=5",
+      "source": "www.theconnectmoney.com",
+      "pub_time": "08:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 인상 횟수보다 중요한 신호 긴축의 끝에서 찾아오는 기회",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwTUo5ZU5qZmxkYUNNQmg3NDlqemRtTm1CUTdidmx1ODVXTXJ2VVJicndSWW9HNER4ek1ZMmVPNTdPVFZTMmdkX2hWNmRSREZuOTI2MW52cTlHWGI5LXVNOUFFN3I2a2FSdmtQdVV6OTjSAXRBVV95cUxQQXhfVDRfVzJHbkowdHhRRXRUN2lBUi01QTkxNm5WTFVvYU5qeDNzcnN1aVdrYkNub2RkY2tkOXhuUGVSUGU5S3AyVnpTVk1xZ1M2Xzdmd2J4X0tlUmswVXBuYmd0LWpNa2UwZ2hFR2JWenF0dA?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "08:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "[게임리뷰] 카카오게임즈 '도깨비의세계', 업데이트 쇼케이스 '도깨비전' 티저 영상 공개(12월3주차)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwZXBocDUwZlRXbzEtRDN0RFlqWU1td3VkNFEzOUZtQ0g4RG5oM0hwSnRRbXpOR3MyOURZX3ZnRjR4MFRGQUpGelRkSXZPN0t6czV1M1FKTGFBak9zX2NHcVVzZw?oc=5",
+      "source": "더구루",
+      "pub_time": "08:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 이슈 예측] 비트코인(BTC) 흔든 암호 경고, ‘타원곡선 약점’ 67%…하루 20%p 껑충",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFLTlsYmk4bUd6anRXcVVrcUlCUWlnY3dXX1lKaDJId1RreVVwSkktRW5XYzhqSzJkZ1llazZWTV9oUERTeDkxRzdR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "하루 만에 8척 피격…전쟁보험료 선박 가치의 7%로 급등",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxVG9Dazh0VmU0MTNrX3FNQWR3cXZGRUpMZFB0UlZwWkREM2RlNDR1S1Q4OFlaTmpjaXI2cUZtUjBhMzFXVWFLRHpFM0R4Zy1oa0l6dTlWdnZ5VW5hN1lB?oc=5",
+      "source": "해양통신",
+      "pub_time": "08:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oR2RjbTAyT01yVnh2Q21FZDRrSm9ZOWhwSFQyNWQ5aUUtN1owTWRWNW8wUU9rWVk1emo4dDN0RlFOeWdURzZYblN2d3lzTy03VHBSNnRn?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "08:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[뷰티] 성수동에 퍼진 리센느의 향기…개장 첫날부터 오픈런",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vWlF1WlhEdnlxRGhGZnA4SGIzTXVuVm9VUHRGZ0NZNzdPQTE0eGFFUlN4NjJFOWNuLVh5dzN4VzZMM0JILUh0cmFTOW5oWDk2RG1tZ2kzTEN2UjVvMGdvdlhJUmtnVkNUaUhnM2FMR2U?oc=5",
+      "source": "리뷰타임스",
+      "pub_time": "08:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"오픈AI, 언론·출판 저작물 무단 사용\"…뉴스위크, 첫 집단소송",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxX0ZkbE9HdUVvVVlCX1Nydnh6REhPWnkzbTVDcDB6dF8tWkhEVkFpOTg2WGE0SWpUeHp3cHB3UUFkdUxUT043YnRHVjRkQmppMnptNm8wdEUwQXM0MDl3N0thTjZvVm8?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "08:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "글로벌 바이오의약품 시장 2029년 1조달러 돌파 전망…中 성장률 1위",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CbG9zdW9rUHp0bVRqSjJWdFdhbGFZd2FUTUdSWngxMzlkbHpkemw1NWF5THNZQ0IwS1ExdnlnWlR6V2Rjd0ctSVNUMGJhMHZtcU5iMEhjNnRjQUtDZVp4TzREaE8?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "남북",
+      "title": "트럼프 “내년 김정은과 회동 잡힐듯…남북 정상, 대화 없다면 위험”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DeEk3dzBXWWVCdDdrZmhfV05LUDF4MkN5TVdiTTdkTHRwY1M5XzcxUl84ZnZVamxIWG9vUjBrbm1mdldwMkhKcTRLNHBaVVZmekVSX1JB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "08:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "AI 비서 똑똑해질수록 광고 매출 ‘뚝’… 네이버·카카오의 딜레마",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1Bjd0tWMVBpSXpuRW1iYmZHeWgzYlFvTnVKS1AwQW1OX1BvRC1oWTlJTEJmcDRGLUlpYldGaFRQdnUyalZNbFVHSm9vWXdXdzI5dDhCZU9PZTVIdU1QbXg4d3A4azdTTTlFcXpKWGpGRHF3Z1lmRW5IcExtY1oyUVBSdw?oc=5",
+      "source": "조선일보",
+      "pub_time": "08:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프, 쿡 연준 이사 해임 사유 묻자 \"무능해…금리 내려야\"",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PMGMwZHhrQVZ5ZUtZeWVZaWc1NDVMUDhGM1RJMGcxRWsxM2h5VXZ4U1BOekQ1SzVIMFpSdzRGRHV2TG9kbnRpRUxfUmh6S2ZaRmswalZpaEQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "[현장] 게임을 만드는 100가지 생각…'비버롹스 2026' 가보니",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QR3hiQW82Q0wzRFExV2E0bGl2NXNLYVpVdUZObTZpUnJhWEY5clBWNFF1bmdTaUJOV05xT2RJZ19LY3ZlX3hBSWdQY1RpWF9iaTI1OUhIdUF1bzVCbVUwS0ZGc0x0cHPSAWtBVV95cUxQNTlHYm9qSUxtRVVyVTVFVFNtV00zRkRGcllSX3prREcxNmxPUFU1Nmp0WWtiSzEyTkwwNlRpLWMyeTFBUnR2ak9zNHZIUGI1bnFTN1hUdVgyR3NpRHlKdHBJM0FfV2kyWW82VQ?oc=5",
+      "source": "게임와이",
+      "pub_time": "08:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전작권 급한 韓, 전쟁부 장관 뺀 美…트럼프는 '청구서'만",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XcUppVW9rSDVGU3VrTmFVSi1jYmFabWZEbWhoanJMRnNLRmZKVGU0aHYtMXVyQUYwWGx4VUhmZy1lUnJIRHAtcHFDN091cWVYdk5EaDFIdXY?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "인류가 AI 따라가지 못하는 '특이점' 이미 시작",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6RW5hOWtITWJ0ZEZnbGtXZXRPVHprejhoUndUbFUtbUZFWWVMMXhDZncyMC1GeU1YN29XOWFPbXVGWlVoM0JQbVV1ejJuT3hTaFVv0gFYQVVfeXFMT3NtWHJKNFBmOURuSHphLVQwQzVnX2xtNGprUTk1OVZLU2xBTTJ4aWYwX1dST3JRZDlFdEQxQm1XZEtQenZQNUR1djJkSEoxRlVMWTV6OWY4Qg?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "08:10",
+      "round_step": 1
+    }
+  ]
 }
