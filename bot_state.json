@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "헬스케어",
@@ -681,6 +681,182 @@
       "source": "워크투데이",
       "pub_time": "21:39",
       "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "iShares 비트코인 Trust(IBIT), 오늘 왜 하락하나?",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bEhSRm5JelU0NURCd0xIOTdqdWkyVFFyWklDd082bnpsN3FMWHhaN2NMaGdOUnZ5NW4xbG5Rd2FiNDl3cVhwOUNJMXViNVI0NWFjOW9tcWFob05zQlVtQ184SnRiaFg2a1Q4TXAzSjN2YUpSNTYw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "광양시 파노라마 워크, 여행 전문지 새해 첫 표지 장식",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15Wkl0NHBxLVZTVW1vUG9Rd0tVNXhDVnNNQ0x4bDRPel9oVnI1M1lNR2o5T1FhOS1CM2dyUm5uX1k4V0pVeXVVbUticjNTaU9SbDJHTE44WWNoOVUwRHJOalZBQ1c1ZkZnQVZxTGtn?oc=5",
+      "source": "www.theleader.co.kr",
+      "pub_time": "22:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "던전앤파이터, 내년 1월 28일 신규 시즌 ‘제국 전쟁’ 오픈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BUUJRT0xqTnlYbTJmTTluNW90dnI5MUZ2SnBKVmIzb0xmcU5yT3I3c2hxX29wT1JZVEVSNlpGeTZMbUllcjN2ejNMaFAyTEdaX3VKdHNFWjB3bVJiS2FWcVpzZmtPNFNxUU5HWg?oc=5",
+      "source": "경향게임스",
+      "pub_time": "22:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LOG9rQlFnLVJtbGFjQ1JlbV84TTFObWxfT0VwTmN6dDJDbmllNGNBT0FwajhJTkJvYzBjek40TEVmbUxtRGs5MGpwZ1JlV2RvT0NCQXBOVm9STnFEeEE?oc=5",
+      "source": "YTN",
+      "pub_time": "22:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "日, 최상위 안보문서에 또다시 \"독도는 일본땅\"...외교부 \"즉각 철회하라\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHU0J5dy0wdTNlT2l3QUdzQ0tueGdyS1ZPYzBlTm1IbE5HNkRUdk1SN3VmVVdvalpnNXRRbGh3dE5MaUF2My1aRDlpYTZDcTBTT0xIdzdPM1MtMVNlVTNRbW9BMk5BSVpOY1FN?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "22:13",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "[인사] LS증권",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4LV90VzA4c3VnYmJtM29TM2xaSk9QYmMtTndjeVU3RHhpRXVBQU5GZEtSbzcwSlJkcXV6eFg5TGNBZ1pBNzJJd0doSTBUQXpJMFNVU0Q2VVF2a1JMUnVWMGRQZWpfQ3dWeEE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "22:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "경북전문대, 영주세무서 직원 16명에 생성형 AI 교육…문서 작성·개인정보 보호 실습",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84bDNma2FZTi1ZWWZvZGphLVZOeFhDTlAxMGlGYkhLMmJrQl9uVXdUN3RBRjhhem1ZeUhfZ201UklaYVAzWjZpQVBNOThBSTUtbGh2amlyR0JEaEZVTXNKaEJESFdZOEtQNzkxc3FB?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "22:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "Agnico Eagle, W2 Critical Minerals 청약증서 400만 개 주식 전환",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSGRpWFN4aWdVb0lLWm9uSHIxdzg3MnhicUo5aHFHWDgyRUhjSXNKc3QzLXhNYm5lMDY2M3Q2eDJtRVJfcGpzcnFNZUVWZ0JGNGQ2Rm5QdElmcU1pSHpjemxZaDVXOGtHb1RhaGdyYkg?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:13",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인 반도체 방류수 수질기준 강화…추미애 “방류수 감시, 세계 최고 수준으로 할 것”",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBbWpFaFdBSnlMcmFadm55Ukl0N09qcEhXdVAyeWpXd2paM3JIUC02TkNCZ09kTmdkaTFVM1g2YUZmMHo4bzV0ZEREaUEzVG5Va1JTSHgxbUFTT21XcnBmMmJ3?oc=5",
+      "source": "경기신문",
+      "pub_time": "22:08",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[개장전특징주]마이크론, 엔비디아, 마이크로소프트",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0tEWTQyUlhlT2dzLUM5Z09SMkVtM2JhTFMya3h3YWlzU1o0c3pjakRjckk4VmRmMTN1NWNEbDNWOXFtay1sbV9TZlo3WGhuWXl5cUo2LWlFdWwyWE5zVjBTelZlX3F5VUp2NE1qbk12ejVKY3hLNVpTTUJfb0JSdw?oc=5",
+      "source": "이데일리",
+      "pub_time": "22:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "외교부, IAEA와 고위 정책협의...핵잠 진행 점검",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yZE8yVkktUVlyY1BraGlDaENSdmtva3ZPNUFWbDVkMi1TS3I5c2VUVnJqdmh3NnBJcHVMLUJKY2owNWxmak91ZU1IX1RPWVg3Zlh5YWp5X2xnYTVIUnBqZmJfempxblFTVmxB?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "22:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "구리시, 인공지능(AI)·민관 협력으로 민원 대기 줄이고 재난 대응 강화…적극행정 우수사례 5건 선정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdnQyWGNRdXN2eTFibDlBc25RQ2VXYy1Xc3o1M0dXRWJFczJ6cUhVakRLeEVfUjRvY0JhU1hHUXRnY1VaVXBhWmNiNXF1TkFzd2theW01TFRRUDZYSFYyWkJfQ0tYaXU4am1VQw?oc=5",
+      "source": "전국시민의소리",
+      "pub_time": "22:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "철강",
+      "title": "인천 제물포구, 산업위기선제대응지역 지정… 2년간 철강산업 맞춤 지원",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LQURiR01rRVcybk8zeWNzbktXck5aWlVwZmh2RmE4TFBtbkVIYmo2cU1vR0Ntc3NEd3lXS0IzcDB0VzNvcGFjQzF1bkdhMVhjdGV2RmtsU0IxNlpjUnl2OTlFSU1nSURPeXluUldfWkVpQQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "22:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "“배터리사에 4200억 음극재 공급 계약”..포스코퓨처엠, 고객 다변화·시장 경쟁력 ‘업’",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iQWY1YTd1c3pOWC14OWdTLUFGbXg0TThwSDNjUzlZY2NfeWNGcm9ZOFV3WmtaRU8yekhoeUxidnRGWXBva04tcWxCZ3JlWVl1YnJQQW9rZGFJQW1oSWdsTTIwLUdsYnl6ckJLYUFrVGkycjYzSVE?oc=5",
+      "source": "데일리카",
+      "pub_time": "22:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO파워] 티맥스소프트, 영업이익률 33%…AI 전환으로 성장성 시험대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pWjJmVE5NNEdEeXZKWURKVWVNUFRtaE9qNmI5VkRqS1RjWUR4SUZDWXVaUi1Kc09yLXcxNk51Ykg1TTdyVXhvdm13d3haRl9xdTA1S3AyekxxNi1LaExINVJDUGFtTlVQQThQMEpDRQ?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "22:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "아시아나항공 마지막 비행과 색동날개 38년의 역사",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0szWjY5UW1DRHVKclZla2tPQWtoTkZIajdsTUZqOHlLMmJRSWhUVlFhaEZQa2lWeFF2RW1pNGc1YVlnXzdnU3QxNUJkME1BV0lQYzN0MzFWYmg2WkdfS0hSSkw2WUk2dDRJZFdTbjlwaXRWamxkSzdGWnpqQ0I2QU8zUVdQdkp5X1MtTQ?oc=5",
+      "source": "코리아비즈니스리뷰",
+      "pub_time": "22:24",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "26.12.18. 바이오 액티브ETF 3종 변동사항 체크",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2NFYkJndXJ3UjgwOWlPaF9FS3hmUzFUemkwa0hneFpjYlYtNk1WbkNLN2tJS210WlFzUFB3MG1SYzJUbFdnRXc0R210OXBwM2sybm94V2dweS1pNUFDLXUzdWkyNGFSbjdNbWxaVW94SjZ0THlFSkd3R1lRd1M1SWFxdjFlQQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "22:06",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 4만4000달러 하회",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTWVVJbmZKZlpQVWpnTHBLc1hjSXB3VUtoMDJ3RWNXNUk5aFViMVZPTUlYS2k0OFZwaGxLczRadjFZbXozWUpFb280QkJ0bjNK?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "경북도·도의회, 일본 안보전략 독도 왜곡 규탄·철회 촉구",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWmhBRWZrSWJ2cDU4SEZFanZtOVpuVVVCcGFxTElIcGlLcld5a3o4TVp6VHVxNEtGRE9iQlJtWmhmd2g2bk82OG1pcmhXbU9aZHRXZU1jaXMzMUtXdUdKWVZXQ25zSkt1TnZv?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "22:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "AIFU, 모바일 충전 로봇 기업 1,193만 달러에 주식 인수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4weHpKLWJ2cnRhcXhvc2w3MzVFdTVqZGlyb2JRZDNhMnRfdWRZTXhWOU9Cd3VCU243eVJiNWhDMVpmMWVhZm81WEJWR2h4SVQ0NGtvSVE1d21nQkUxRlFKb0FON25WRzZZci05d0NXb0M?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[TODAY엔비디아]중국 칩 우회 유출 의혹에도 투자의견 '매수'…\"펀더멘털 견고\"-레...",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0o2UkptYWN2Y2cxSUpxbmVjajVuTlYyWTAwTHI0bm5kWWtYLTNrUF9yUGF3NFIwalFSbktlUWQtN2M3WURRWjNra1JXSXNKVURGVVVnZm1pZGlaemtKbmtSX0ZNQzdnRWEzS2VvdmwxT1YtUkIwdENFSDdBajNtNA?oc=5",
+      "source": "이데일리",
+      "pub_time": "22:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "TS, 나주서 ‘사용후 배터리’ 신산업 기반 다지는 3자 협약 체결",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PcGp3aVpLZ0lZOTgzNXdiMER5V0Q4Z1ljeWlNdi1malhIdUJZY2xrV3BMbkRJQk5mRFVSYlhNanduaU1kaE1hZ21yOF94QVBEX0NoQ2Ryc0VLSVMxX3RIUWlvc2xyallmeExNQ2hhTVDSAXRBVV95cUxQWERnd3RFYzlQVUlLODRvbkhTa3k4bWVleDlaOUJiU1RLZnhFTW1uWHNTa3p6MEpxUkxqaEtSTmptQjM1MXdNVkhPSkVteHBSVHBUYUhDMDFQQ0wtZmJuNHItOGdPSlZpRXkzLVBMTzE3YkItOA?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "22:04",
+      "round_step": 5
     }
   ]
 }
