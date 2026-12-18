@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "헬스케어",
@@ -401,6 +401,166 @@
       "source": "파이낸셜포스트",
       "pub_time": "20:52",
       "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산서비스업체 43% \"경영 나빠졌다\"…대표 85%가 50대 이상",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13Zk93TXhjZ0ZKaFdYUEhhOFFtTFl1Sm54eHowRkMtNDNjSlhoTV9pbjQ1Qm9Xb3RNWWpndnJDWjZfNVI3ZEt6THMxR3Bsckxka25lWW5rNXQ3a1FlTk9yR1JxQlR5TlJ6dkNtdVNfeHA0UQ?oc=5",
+      "source": "고령자주택신문",
+      "pub_time": "21:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "[신간] 자율주행 화물운송 현장실무 전문인력 에센스핸드북…트럭커 아카데미 TF B 『트럭커』",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vY1pjNVdCZlZibGRxUzkwNGl2cXlVc3ZuRnMwYVdmdjhvMXVtUHAyak9PVFhESGNhMjdOZlA3c3U5ZjdGZFlPU3NtdUc3c1podDZudFVuY1NWbXlBWm8tNl9URUhXc0ZwOFE?oc=5",
+      "source": "한국투데이",
+      "pub_time": "21:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "경기도의회 민주당, 생성형 AI로 웹자보·홍보영상 만드는 실습 교육",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41MTI2NndxelBKaVVqYVVlSG14dmExY3VhWTk2WVhjRWt2Ymw4NjNvSkU2ZWhvZGxIR3laLWZvZF9wTWl5ampCT1VpYmFGQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "21:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[전자는 지금] SK하이닉스, 용인 클러스터 방류수 관리 강화…정부·지자체와 협약 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWhwWmRyd3V0S2FOLWNldGRsWnV0UVczT3Nad1djZ3QzLVhyZmZSNXRlcmhFZGJKNmRoeE4ya0pjWS00am5YazhKaWkzM1FvbGtvSzhJTDh1NTV6a21vR3Zfak5qZWhUVFh3dTZ6Mm1XTWhkYS1jakJDLUphaTZPY3Z0UzNPQXRsQU51cXk2TQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "12월 18일 (금) 뉴스룸 다시보기",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DeFRWc3RhYTAtVjZxa1A2dWN6VFhvMHRhX1Q5eGRHakVJUXdjaS1VcldadW1vZm14NDg1SnF1ODJXWjJjTmRBeHJiaW5OcHVMUkE?oc=5",
+      "source": "JTBC",
+      "pub_time": "21:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "대전시, 충청권 에너지기술공유대학 성과교류회 개최",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FX1dmaHZsd2VMR180TjY3a1lGTmNFWmpNVi1RZzlDbS1xOVBWS3lrYlY2b1Q1UXBTOU9IcVZDRGtBVXoyTFgyUFNydUVaYTBCQ3Vod253RnVKQTdMV0k1dmV4VWp0Sjl0dEVNak1fNEtTbFEt?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "21:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "중기부, K뷰티 중남미 진출 지원 프로젝트 가동",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CaG00OEg3SmhtZlhoa3o1ME1lbWVYZlkzRFhMZG1sMDBlenNNTXZhbjlRU3lfNFA2OFBuaUpiMUZFeDg1QWVTaHZKRU5xVzNTSlBra0QzM1N6bTJ0MFVQRUoxSno1VEJmWUtn?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "21:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 훈풍에도 코스피 흔들…3거래일 만에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jUjRFSHczQzhiT1dFdUVMTkZnU1Rnd21MZ19jQTltbmN0aTZrUUpEVndfS1VDZk5odk90R3NHcVBNVWtDN2JZUXRrLVRrSjZpbTUzWVJiaDlUeUFRajEyOEpkRFhYaWc?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "21:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "CytoSorbents, 자본 확충으로 Nasdaq 상장 요건 다시 충족",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mLUdJbTVDRHplenZLZzNKV0FFb0lGUURDOGZmcVN4MG5EOXkzWGNZeTlNSjIyRmVwV0ZFakQ2MnpFblJHSHpxb0wza1JXdW81V1E3c1JNYmF2ZU4xMUtxa0Jld0dSczdzNk1Vb1AxSFQ?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "충북교육청, 청렴 ON스쿨로 학교 자율 청렴교육 강화 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1BWVHpuN0I2SS1VY3NnVXJ1RHBNb1N5WHlCa0lUalZxM1ZXU3lIeVZaM1ItUEtucVJDWThCaWstTmR1ck9fVVdNZVZ0OVNmUHpwRWdwZ2g4YWdjSzFmeE1pMVpSekRubEZmUnRRV0twRlBaNm5XaHcxWUJzblBoQ09QYnFwZi1rTUZ5TVMxaw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "의료급여 지급 지연에 약국 빨간불…은행은 대출 영업",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdGYtZ3duUUhEUXRIcDQwOGdabkpCemJjQ1RPeDIxLWVmbkM2R3V6NmtlZFFCS1NBaENzWVVPcTExU3FIQXY2WDU0TTVrTmx5?oc=5",
+      "source": "데일리팜",
+      "pub_time": "21:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인의 자유냐, 장기 보안이냐…양자내성 업그레이드 둘러싼 딜레마",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03cWZoZmNhUFFQZHFLaWk4azMzel9Ec3J1YnFuZmlSVEhnR2o0LXRpVUFHbVlRU19JN1BhaXhCU2lsZ2ttVkVMajhB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "사이버 침해 약국 뚫리면 조제·청구 마비…보안 수칙은?",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5R1BXU3lUZnF0bG9ncjNWY0pqMXYwOEpncHFnYlNlRXhKcVVycGoyTTFmaXhZbkJiYTdZTW9vX1NCeGx6QzhxSkw0TEppRTF0?oc=5",
+      "source": "데일리팜",
+      "pub_time": "21:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "정부, 일본 안보전략 개정 예의주시…\"역내 안보 영향 면밀 분석·대응\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLSlQxaHhrbzRLcnRVclA4Y3FIRXl3T0xCVkZxdDlxN2h6TXRwdjlZWVI2bTQ5YlcxLXJTY2syQW45eHdMZmNyVTQ2V0hBR1Bxc2dTTXMwMUFoU2pBcUFuZURLaXhjdXVT?oc=5",
+      "source": "공감신문",
+      "pub_time": "21:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "Vylor, Corteva 분리 후 경영진에 성과연동 주식 보상 부여",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dEZOSnBZeWlYQXNwZEFZQ0pYNENfWmZCYnhpTXRWLUlwa3RxakUxcnpIckdSRFhsNG9IaklnNzVObjJPQkpndjdvV2Z5U1VuNzV6NFJVNVB2WllOa2M4VFh5Sk1DZ0JuY05kLU85aw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "임대업 사업체 11.7% 급감, 부동산금융 매출 81.7% 급증…업종별 희비",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GWUtzd0pkWEJsUXlhUWF2eHN0cnQxcnlvaDZtb2liVmRISkxKb3dFazJwRHY0WVd5VkJjT0NPcTRqQ21HUjV2Zkg4Q2NoMDY0V3VaWDJka2x0Y2ZyMkNIYWpuSjc3LWcxMi12N2JueHpPdw?oc=5",
+      "source": "고령자주택신문",
+      "pub_time": "21:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "충북교육청, 목도나루학교의 지속가능한 발전 방향 논의 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVW5iTnFGSy1EWUJmVkVxTzNJbThLcFhnSWlQUFlPcmZWaGczZElScG1DSlVvU1QyQVpiSzBEd055SWpIS09zbGhwYzRVYTk3UXY5TzVueW5COE1mdFlPRnlEbzBQN3QwdzR4WDZpcTZYLTVSbnY4cjUybHhLd1FzWGNoQ20td0hieTdsaTdzdw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 덮친 '글로벌 긴축 삼중고'…일본마저 31년 만에 최고 금리",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5uS3lyYTlIRTFCWC1yY2FIN1d3Q0dhcDlFYTktQzZFVVlsTTlzVlpnZk5VbGtZN2RaVHZhSDNIaWtDcTg5QlIzUEhR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "[특징주] 페스카로·다우데이타 상한가…정부 보안 종합대책",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MODFNVmgzZGxULVRhbVhCc1plQ0kzV3pvWW5tYWJDbTdhREQ5Nm9EZFBQMndZcnlORkhxVXUyX1lrR0tsT0g3NzdpTTV3SnYzXzRRTEFXNzJVakkzRGg2QmQ4UEtqVkpG?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "21:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "UBS, 글로벌 주식 목표치 낮췄지만 추가 상승 전망…투자자 대응은",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2WjdJM0tkaHBNclhCcVVmdDJVaGczU1RKWmFjV1NXVDFWYXBXei1sX21UZUo3QTNMbGVHNXpIbjdTTzNGOEpHOTczQmk4UWdneFN3Z09DdGRqX0lRajZaV3FNUWNpLXNobjJIbjgwX2Q?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:21",
+      "round_step": 3
     }
   ]
 }
