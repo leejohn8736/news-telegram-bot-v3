@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "헬스케어",
@@ -561,6 +561,126 @@
       "source": "Investing.com 한국어",
       "pub_time": "21:21",
       "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트고 \"비트코인 옵션시장, 12월 폭락 전부터 AI·양자컴퓨터 위협 반영\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKUnM0R21YRmstTW1DTWk4VGhGYVUtUVhNQVI3cm1zNWI4bk83dC1jdGZFanFlRTBxNm00bTB2QlNPdzlLTVV1Qmx1R0l0WkJQ?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "외교부, 日 안보 3문서 개정에 \"평화헌법 정신 견지해야\" - 정치 | 기사",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43VTE0Sklmc1Q1eURJZ0hpQWpQclBHOUdWNFI5bXhzb3AxVENlUmNEelNTWXJQMFB5NmVEekhkYTNKbEQ0UHB0SHk2WFYxX0FwMWFjdzhVeDU?oc=5",
+      "source": "더팩트",
+      "pub_time": "21:48",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "관람객이 직접 뽑는다… 인디게임 축제 ‘비버롹스’ 104개팀 출격",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8td3FQb3Rlb0ZpbFNqQks4V0MxbUREZDlMbTZWSklsZzhLSkM5emhTODc3TFFPNi03Wnh3eVYtQThRVmlmQ2s2dDhjWlJzRWZ1dUJQUUJKTTNnUGhoYUJlRGxMSDNoY2NTdUE?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "강개리 아들, 언어 천재 소리 듣더니 日 여행도 척척 \"母 대견해할 듯\"",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORTlYU3NiVkRMaXFzYm1HU2Y4WnRTZkM2UHdfY3JMZ2hxNmstcmFlMmxYMU9MSkI4T0I4d2NyWnZWbnJUdWIwZU5la0pTVUhEVUpCT3Zyd2VfWFpWWGhKN0VXbEw3YXhocFphZHRkUFNIZ2ROSlpCbkRYYjNON3NTRERncWRkengxZDZ4VWNVWQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "해경청, 해양사고 대응 혁신 나선다... 인공지능 기반 해상 긴급신고 시스템 핵심 기능 구현",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQjRickR5SUhIRk5acE5feGZEZFlKbmNvUXJHQVVlVWN4OFVlNFNfTm9Sem5BcEhHRjBOTV9BZFBKQTNhTzl5bzE5aVpfMHQ4VDFzenB3bkZFN3ZweTJaXzRqN3NoU3NWM3FpYQ?oc=5",
+      "source": "행정신문",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "우리금융, 최대 4000억 신종자본증권 발행…내년 8200억 콜옵션 도래",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSb0FXUGZvNXdWMFR2TEJUTm1YTnlyTURVQjh0RUEwMVZQZlRqVWExQXRKemVCdm5Ibk8xTTA2eHdxYUZDVVhrbFQyY18tWnJVN1prVzhtWFh6ZUpVUWtzcTdoNjhnakNUb0s2VDd6NNIBckFVX3lxTE1ILWZSd1dqMHQtS0N1Z3dhYlQwZy1lT1RtQ2R0eUNYdEVBNTN1NTEyY1ZaMHg4X20wV2tmSUYyOFRwNVVCdlJveF9mZkk2NnV3S2ViYjZJS2RvSVE3Uk9fWXNGQThVajBnVG05WXE3NlI3dw?oc=5",
+      "source": "팝콘뉴스",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "\"네이버 블로그 아예 안 봤다\"…추천 요청했더니 '뜻밖의 결과'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qM09VM2VrNEJLeF96Z3ZlRGFKQ0gzamtJLTVMaWJqcEJaVnFTYkVYdnlreDlyOEpWU3FWVTc1WkszYnhKdHE5NkFRcnl4cVV5SVBScGF2X2Yxdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "21:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "충청권 에너지기술공유대학, 학생 창업팀 7개 에너지 시제품 공개",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RQktSTEdZakktdFgyc01BcUJLLUlqQlBLSkExUzhDaWlUNTVKLS1pVGllcXlQUC04Wld3a1lGTnRlMG9nS1lUT1BESVp1N1RZbUQ2Mg?oc=5",
+      "source": "타임뉴스",
+      "pub_time": "21:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "해커 명단에 오른 부산신항…한국해양대, 해사 사이버보안 인재 키우기 첫발",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VR3ZPLTd4dEZQdGQ4WGFfQzAzN25qZTlIM2NNZVNhbTlIYWQ5RFg4TlRmdHRDWVZRYWc1dHlMckRQckpZZXFkQ3FpRTBkZm9LRnYtMEppOFdyYVdfVWFydG9paw?oc=5",
+      "source": "쿠키뉴스",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "채용·대출 심사에 AI 썼다면 “미리 알려라”… AI기본법 손질 착수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLXlBdjB6MGRFb0dRbDd1QTVWY09hN3MydW5jc3lzc09zNTUwT0VOUlFlOVJWeEsweFFUcm9sTFpnZGsxdE1tZ2dvZ19GR3NzZTJkaVF5Q0hwUUg1TEpreHNZQ2RVc0NDTkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 단기 투자자들, 40일 가까이 물렸다⋯본전 찾으려면 35% 올라야",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JSTNENGVrQkJaYVh0eDVVSkJQdFpDNTV5MHVDZlFQV2xqMmhBSHQtOGFQSHRPRWtQN0p0XzJMd3c5bFdzYmlSQVFRV2ZadzFabk5jT01SenI?oc=5",
+      "source": "블록미디어",
+      "pub_time": "21:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "日, 개정 안보 3문서서 ‘방위비 GDP 3%’ 확대·핵잠 도입 검토…독도 영유권 주장 재차 명시",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HU0RVMjFuVjQydHVBTlk4MmU4Yy1oYkFiNUV0M1pJSU5sU0VqcmZBel9hbXNlQ1drcU5iYXZjR1VWa192OFJnS3VkNVVnc05QeVFJMnlRVnVGS2JET3BUV0hDcWtodnZpYlE?oc=5",
+      "source": "www.sisaworld.kr",
+      "pub_time": "21:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "주진모♥민혜연, 결혼 7년 만 자연 임신…삿포로 여행 중 찾아온 2세",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aWTk0eHgtbi1iUC1PRDBuc1ZHMFgwMXJZaUhDRVU1YUc2b1NOWGhlX2JuZTJWYUJJNklyMkFLZFdqWi1Kcy05a2lwdFFISmtaTmYzVnU3aTNwWkU?oc=5",
+      "source": "일간스포츠",
+      "pub_time": "21:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "익산시, 인공지능 기반 산업 대전환 밑그림 그린다!",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92NGJNcU1fU1pjRFQ0SjVmWnE3Y3RpU1l3dEJ4TTRPS2MyWlVyVHlKb2VDdDRjZ3VMVmV6aVc4Y0g2SDh1M2JtNTRIUVRBTURha3oyTWJnYjVzTDVWYkhaakxpb0VBQQ?oc=5",
+      "source": "전북엔비전",
+      "pub_time": "21:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "AI로 AI 해킹 막는다…사이버보안 체계 '사후 대응'에서 '선제 방어'로 전환",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZXBOWXZzVGRrOWotRlc0T05QRDgxQWgwMEVyN04wX3VqdldOWlBVc1JlYy1nZV9tSVVYT05DcWxobEtXa20yVklKVkNoWUppUnRFb2tIUDJpQ3NfYXJwZGVZZ3ZmZzBkNUJPeQ?oc=5",
+      "source": "워크투데이",
+      "pub_time": "21:39",
+      "round_step": 4
     }
   ]
 }
