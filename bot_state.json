@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -481,6 +481,246 @@
       "source": "www.ebn.co.kr",
       "pub_time": "11:50",
       "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "정부, ‘K뷰티 글로벌 1위’ 도약 전략 확정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uUU9sOGtVdm9WMkV4UmRQMmY0SUZubi1PUHI1eW8wbERnWk1MOWpHRHRwejU0NnBDRl9hRVcyZFd4dzJQV0tKc2UxazhiN0xkMmZsUUpNb2lBWlpueG9jbXRUbld1NW1hZDhj?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "12:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "젠슨황 조사 나선 美의원들, 엔비디아 주식 대거 보유…최대 830억 규모",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vakpYRGtGZjdiWi1pc2d2SE5ObXFyS1RyMEpqOFpEMEtKWU42U24zMVVDV1Zma3dvRjdiUFU4UG8teU1LV3FJTVVwTDloWDM4TXlacEJuQUN6Zw?oc=5",
+      "source": "한국경제",
+      "pub_time": "12:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "“차세대 자율주행 칩 AI4.5 개발 접었다”..테슬라, 메모리 병목에 발목",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMERMNXpSaVJwdnZvLU9XajJNYTR0QlhPQnZ3bDdNYXoyUmJYZ3JuYjhjc1h4Qm1PM2dsME5zRUJYU1BkYUM5TjlnNEhYa3BxeTVTWmtWd3FPVVBHdmI4aFdaZFJqdWJGSUVMMjByY0xFajBNWlE?oc=5",
+      "source": "데일리카",
+      "pub_time": "12:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "통신",
+      "title": "민주당 정보통신특위 , 제 2 차 회의 개최 … AI 해킹 · 첨단기기 시험 부정행위 대응 논의",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5abGhDdXpzcjBwYTlpX2tEd0NhRVFtOS1fTW1mVXZPazh2MGRjWDBlLXEtNnpXblRkMkdRcjh3eE83R0Zkajc1a0JBN1pOc2VHZzhCT3ExeWY4QVVFUEhjeVlfMDdsbkZtUUpR?oc=5",
+      "source": "내외통신",
+      "pub_time": "12:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "12월 18일 소매 금시세, 순금 한 돈 살 때 66만4300원·팔 때 59만3900원",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMWxRczY3aWpZZndubGRKNXBvdFJ3UVZkREcyRjJCQ2dqQzRVWFZCX2lweTBneGZmb1NuMWJDRy1EcUFGQzR2TFM5cFVYVm4tcGRzVnJOY2s1aUtPd1Z3OVBhVGZMQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "12:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "지역 안보 현안 공유 협력강화 4분기 통합방위협의회 개최",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZb3dSX3UxaWZFZnBVZ1JFcDNxLVRIZzhuQzgzM0dCQ2F6Y0lGMy1oWVpRMTlkaGZLN3RfM1dnN0hpNE1mLWhTQW4zZWxHS2l4bC1FY3dwRVBod1laYTdMWkFMNGQ?oc=5",
+      "source": "중도일보",
+      "pub_time": "12:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "中, 로봇에 개별 디지털 신원 부여…내년에 국가표준 시행",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92OW41OFVwbkljS2t0SkVqVzMwSFBaVEtSa3FjMmotN2kyQ0hRdEhoR05DX2doSnh1Rk1WYml1WnFkUC1Ud1Y5bjVBRERIekVTLTFWY3QxZWtrUkRiZkdGZg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "日 기준금리 1.5%로 인상…31년 만에 최고 수준",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Pb19ObC1UeVBoTEU2S1VId2pwUXpFZG1ocElzVENTOG1PS0lxTElpb0hQUEVZYnl4b0VqZ3BQMnBxaTl2ZE1zd0MtS2dQZ29GOUFLdGZtME9Fa2NlNFIzby1wOGpJb3ZIbURHenF5WEl2N0k?oc=5",
+      "source": "마켓인",
+      "pub_time": "12:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "미 의회, 트럼프 대통령의 ‘엡스타인 파일’ 법안 거부권 무효화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UM1pSRHdJX2JEUFdTZzhWM2ZEYjFfSnJjcjV0S2J4VTVKN1RKYm9DTGdlc0hLN0F6cmVNUnBJcEJnbENaNFJFbnNqbGk4UzNMWTA0SEhZOVROUzgxNGRiRVhDZ00tVEZRQVE?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "12:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "건강관리기술 상장기업 2026년 12월 브랜드평판...루닛, 씨어스, 쓰리빌리언 順",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BcmIwdnVLYTNsWFpZc3B6dmZFUWNjRDZySjhjZnhkRGtJc0t2bUk4X2I1MmdtZkV3SDIyaDVuWm9qSGUzUnA4WFE4eW1XcGhxTmx2Q1ltcnFvOXJrLUJxRkhzclFnaE0wcmoyRlBEbXYtdw?oc=5",
+      "source": "에너지신문",
+      "pub_time": "12:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "국내 겨울 당일치기 여행지 BEST 4｜코스·교통·지역상품권·지자체 이벤트·겨울 제철 먹거리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Lb19UUFRhRnRKTkRUczJuNTdmNHVCNnM2Z2tOaDRBcU5VNUdIOFEtZ3AyMl9DVzNla3lmbGVtZjg1UGlFSmxYaXA4dG1fX19LSC1BajlB?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "pub_time": "12:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "[위기 속 기회 K건설]네덜란드 신규 원전 기본설계…웨스팅하우스 손잡고 유럽 두드리는 현대건설",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dmFpWDROX3ltLUd6eGhWZHlMN0czNUJ6alIzUVF3Z0R2VEZ6T1ktZ3Y4Y1poWjNzVF9nVnN4TGdjOU1WV1lEek1YWUhuaFlzblgtWWtTbzZVaUFCVVNEcA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "“AI 해킹, AI로 대응”…정부, 사이버보안 범정부 대책 발표",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ad1VxNWdRNmQwalh5OUJobjRVLWVHTnZycmtET0hDMGJZVTNONUtoeElnbG1uOFA2Und5Yzh2T1ZTaUVzQ2ZpbEczcWJSRmJsZXQwQ1VUYjU0b3Zsdk1HZHI1LXFBQQ?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "12:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "BOB, 2027년 3월 체인 운영 종료…토큰은 이더리움 이전",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cXNDaDU4RWR5ZjBOLUtHQ3JqSnNFVDZCMV82enppVjFhVkhRVnZVV0RKbFFZNlZyOWluc3A3a3U1Z3IwNVdrdll1RXNYMjNrUXI4Sl9OMi1CUEXSAWBBVV95cUxPZTBXa3J2ZmRXV2VOQUg4NzZ4RnJobnlVM0NXMXJEWUhpYWJnWmNCSmVFTHdfaGpqcEdZTExQUE9hX0VpS0dxeENwU3ByMm1FYk8yZnRuUXJNdVZQQk0wVGo?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwVUF4S2lkZ09NV2xaWWVybGhKeFBJTlFzLTBaa0VkRUgxQk9JRGpRUHJzMDNyclRvdHJYcURnY2hmLWEzMHhmRzliTUU2U25JdkQwZ042NjZZbXA4?oc=5",
+      "source": "오토뷰",
+      "pub_time": "12:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "외교 호평에도 인사 역풍…李 지지율 31%, 민주 32%·국힘 33%",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqeDNfR2VhSDRJQ1VBOElob3dlX2g0Q0VSbFBHRHdwZmg4Sk9tWUhUSVc1aEFvYVBJNUN3SERHWGp1bHJQQXVpeFZMNTV2b3d0cGlydF9nNzFVdjRnOWFqbkJDLUdJUWdWb28zcmc4UdIBc0FVX3lxTE5MaVJBa2dmdTVKU2NxTUpJeXdiTFRZZmE3bGFqdFp2Ui02YWJmeGNydktuZTA4azN1cE9WZGFLU3BmZVJOVTZqU0pQcTZLNEp0eUJZVkd5bGx3MEZ4VXkxOTdkS1dnOXh6YTFuWE5WMDdOaVE?oc=5",
+      "source": "데일리한국",
+      "pub_time": "12:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "한전, 고영향AI 시범인증 획득… 에너지AI 안전·신뢰성 확보 선도",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03bXJPQ1RUellFYTctd1dDWUliUEJNdmoycGV2YzZEN3VLNzB1QlNheDEtRWo5Rm4tal9EMTQxZEdibGoyM054UXdpdEc0Z1A3VFZBM1V4dlpfeElfX2w5NG94QnFvYnNRZE11MzdxQXVsQQ?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "12:26",
+      "round_step": 3
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90X0k2SWdrSEtyRXFMWnlrZ29VeHdXVUlMczkyam1EUnNCdzdWLW1NbU8zeXE4YzcyanJLSVA5MUUxSlFpSVlJZm91Q3VDRDFidlc4bGFaRW5KZWx4ejAtOA?oc=5",
+      "source": "NSP통신",
+      "pub_time": "12:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "엔지틴, 화장품 원료용 성장인자 FGF1 대량 생산 체계 구축",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnQVJ4bFkyZzlzVVFLcTRJYTlpSlFtVjB0T1JRN09RbjRXQnNtR3VZN3VmSXo4Q2RIRUhQNVp3WGx0Y3FVWmlHengtYldaWEd3ZngzUG9ZYTRhUEZxM3VDb2NJMEU2NGk2UHRwUi15MlQwUFdoTGNXUENR?oc=5",
+      "source": "약업신문",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CamtKYnExMnNhRzVkd21zSUozYkE4c0hQUWdIQ1EzaHJyU1EwRndYY2c3dDlMVndnNk5KZEtYT3FGRWEwdW10MzhaRnZLZ1M0RW5ackp1b1I1STNMMW5FeWRRUUZZczlrMEE?oc=5",
+      "source": "한겨레",
+      "pub_time": "12:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 위협, 금융권 `약한 고리` 파고든다…당국 `보안은 생존 자원, 기본기·복원력 갖춰야`",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xUXV5aXFzclh2cTR6c3FUY095d2NNaC0xX05yM2E3MjdQeEthek9nY0RUbFpDWkJZM0VvT1NSTDVZQl9DN1g4c1o3cVpUMjhXZUcxNFpzZmMzdk1XUlpNX2tB?oc=5",
+      "source": "매일신문",
+      "pub_time": "12:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "우미건설, 구리갈매·서울 상봉·면목으로 주택사업 확대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKR0tzeUt2YVE2SmxZLVFWWDZhYjRiWHBBWHJNaDI2Vi0waXdITlJUNlNMZDF5OGRVek1EaXJfMVdsZ0oyWjdwS1dUdEFadTQtTVVkS1FPeVpLNExGNmdRUHdOX1dRak11anfSAW5BVV95cUxOUVRDWWJRRzBxN2g4WGpVNFNqLWthM3NDY0poak5QbVlsMGdpbU40MExVSWNCV1o1eDRsZWtKQ0hCQzFiYXJDd1ZXQ0dWLUpCOW1kbnlNaElEa1U0bTdDcFE3bEJ4SEw1eUgxQUtsZw?oc=5",
+      "source": "지피코리아",
+      "pub_time": "12:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "제주 첫 AI 데이터센터 문 열어…지역 산업 인공지능 전환 지원",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTU0hSVk5GOEwtbnpxN0E0cDRyTkwtTlNuWFRXbU9rN0pqQnczNmJoeVBRNy13WnlhcHBjZk5mS2ExSmFoSmpEcHRRT1c5YTlRdW1UXzJSWjZpZ0RORXc?oc=5",
+      "source": "제주팟닷컴",
+      "pub_time": "12:29",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "\"보건의 미래, AI와 융합하다\"…대전보건대, 미래 헬스케어 인재 양성에 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENTl4SXd2THFHM2N6czVYVjJQVTF0cVZqejFmUnNfWVBENWFUdE45LU81QTF0YkRYMlUteTRsTTk1amxlbVF1TUtTSkpqYzBZNi1fOVFGN2tsQWvSAVZBVV95cUxOalhURExvYmlGZmRQYnRYN3N2ZDV4MEZ6V053M2lvOUFqQkxoQ2tHcFZvZFR1cENJamIxNjN4TFM3dE4teHVmb1hLdWd4Mkt5SkNweE1lZw?oc=5",
+      "source": "더팩트",
+      "pub_time": "12:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "李대통령, 페루 해군기지 찾아 HD현중 지원...\"방산·조선협력 확대\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSng0am9xb0hmZXdJZ21OX3RIakZ3Q0xfNnhlaDBiUGlDQnBudXhOSEtZNWdpTER3ZEIzUVpEU3V0eEYxeE5XQkJfX0ZqYnlaU3gwUUtaLTJLZXhTSmlOYi03MjY1Unh1RzN3ODgwaE1zLW84?oc=5",
+      "source": "조세일보",
+      "pub_time": "12:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버·카카오도 AI 에이전트 참전…플랫폼 경쟁력 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xQVVWOEIyblFVQVd4R19TNnU5RXFWcmZlQnVXR093a0RhQnF5M29renA3UThFdTZtS0kwel9BTXFhUUp4S1hxMlo0eGNiWm5sbmk1em5zMzItUdIBVEFVX3lxTE9rNlBGM0ItRGdfNmdEckJVUE0xY3M0blFVanFXOEpwU2k1amdqdWVnNXlIUkFBeWJMQmVGTHdSSUNuZ0hBTXE1T01NNHc4WkdLNmxkeg?oc=5",
+      "source": "더팩트",
+      "pub_time": "12:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "나주시, 2027년 사용후 배터리 성능평가 제도 대응 종합관리센터 유치 나서",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhalJmSEZrMmZDLURHM0h0bGZVMU92d1FNZFByd2hQdTAyQ2F4VHFoR2dTeHROZlZTWk5NbmJUSVRIcVpKRTNULVhCUFJ2dUFyQ3R5NzR4VGRFRTZhTWZyckV4aDFwQi1ibXpJQWtR?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "pub_time": "12:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "에임드바이오 ‘삼성·SK 협업’ ADC 항암제 美 임상 1상 승인",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xMVI4eUdjbVRGdy1Cc2hGbTdOZ0NCcm5ZUTEyMFVpSHpUeDBnMzg2YlF2ekp6UWE2cVJRM2xkSlJWSElTUl8zcENoYjIyQ2V4ODR0MEk2VC1zT0lYSlNPNjRKMkptWjU5OENZNXV3?oc=5",
+      "source": "팜이데일리",
+      "pub_time": "12:28",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "개정 의료분쟁조정법, 필수의료 사법리스크 완화 ‘역부족’ 지적",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrSE5OSGNEOXEzck5XVzR0emF5VFRfc2l0cGZJcmx6WUVJNzRQUDQzblI5U29HdzlEM0Z2MG5PTy11Q3JIX3VtQ09WNnF2RjI5RXE2NEs1bXNMVXUzUE1vbmdQaE52eDQ?oc=5",
+      "source": "의약뉴스",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "마을강사 15명, 생성형 AI 교육 수료",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iRmFIS1NnVzhwOHg0V09oUUlwSUVncGw3N3RMWGo4MzRSZEZNUWxvNTNXQllFSHhDb2JKajhEZlJHd3RfWGxsNXZCMGdoRzlTSlU0dm4wLWZ6MWlYLUpF?oc=5",
+      "source": "완주신문",
+      "pub_time": "12:22",
+      "round_step": 3
     }
   ]
 }
