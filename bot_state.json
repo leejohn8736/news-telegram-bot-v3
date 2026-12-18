@@ -617,6 +617,238 @@
       "source": "주간동아",
       "pub_time": "07:00",
       "round_step": 5
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "[사진] 이재명 대통령과 도널드 트럼프 대통령",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55Z2Z1Mk8ybGR0RGNkMC1GUkNjMlNPeDVlX1pFTFJtZzQ5Vmh6VmRkemxJTzJyZ3k3aGxBTjg2WU1VQVp4NFBhWkNuZzlKVXJ6RVpLOFJ6d1BHNjFJ?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "07:01",
+      "round_step": 6
+    },
+    {
+      "keyword": "남북",
+      "title": "[속보]트럼프 “김정은과 회담, 내년 조율할 것…남북 간 대화는 전무”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hNjIxRzdhX3MtbjRIQUE2Z0NsNTB2NWlLSXp0TnJtTzNBYTNYbUJmVFBBZTBPdUlHS2NmQWhMRlFKZGt4dmh4X1BWakZUNDZP?oc=5",
+      "source": "문화일보",
+      "pub_time": "07:24",
+      "round_step": 6
+    },
+    {
+      "keyword": "주식",
+      "title": "지금이 증시 바닥이라면…어떤 주식을 사야할까[주末머니]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XNnYyemZESENXeVR1dVNLMTJnLUtNMjlKMkJxamhadUpHbHV1NVBCYmExelpoVUV6QWgzSGVDWHhZMmFUWFFDU25CRlVScWh6QnNRU1NWYnR1UVFNV2JLVA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 이틀째 급등 뒤 숨고르기 속 혼조…WTI 0.32%↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43SFBiandfVDhxTEZ5NXdVd3NOWG1tamdDZk91NzJYeXRBbXd0QzBlZG9neUVZOFFjNE1DLVI2X1lRVDNTaU1vbnRTNE1KcEdSLVZRSmJERFIydkc2Wkg5Y1pVY2lzbm1vaXpxcDltUDc?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "07:14",
+      "round_step": 6
+    },
+    {
+      "keyword": "인공지능",
+      "title": "수원특례시 인공지능(AI) 정책, 시민 일상 속으로…2027년 추진 방향 논의 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XTG1pSmYtdXpEZDlpRFBkVHhoTFltb1diS1hmRkNOc2ZJdGpUMWhIQXZ4eG12UGtqZ0t3TXJ0YV9Va1lIcXpQdzBhaw?oc=5",
+      "source": "더코리아",
+      "pub_time": "07:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "’병목 파괴자’ 삼성전자 UFS 5.0이 연 온디바이스 AI 시대 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLelowemNKNWN5TmFIWXowRWpVNXhnaW45Tjl6MkFnX041TkRIdnJPdGlJTXJJMUpnWVJ5TlQwVzYwbDAxb2R0SXBDb01GZzBLNGxnRGxSYnFPUUNCbHVZQ0RTckVGeUtIbVFKVkxqcl8?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:13",
+      "round_step": 6
+    },
+    {
+      "keyword": "통신",
+      "title": "KT 박윤영, 조직재편에 엔비디아 맞손…'AX·통신' 두마리 토끼 정조준",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtdVhFWXVLMGhYamUwYTBMNnZlNGNzUURxUDE4SXpvaTZfel84QjR4aU9CUFBQSFlXR2dUNWNkOWZJWndVWjBqOUJaUFRSN1E0QzQxTVJTaXdJbmpNUXRHX3BBY1BjOWlvSkZOMTZlaDA?oc=5",
+      "source": "신아일보",
+      "pub_time": "07:10",
+      "round_step": 6
+    },
+    {
+      "keyword": "여행",
+      "title": "\"매머드 사냥하고 돌로 도구 만들고\"…금강따라 떠나는 구석기 시간여행[아이GO]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaUxQLXI0QVRmb21WUkFHNmlMZURZZmtTRFFQM3hjaGZBYkFlQ0FibFlUUTkwcDVPZmJtZ0w0TXNSYU1yMzdSNHdQNm5rZDBZaC1rNmdZRUhjUWpqdkxGRE8zVkVrZWxYU3lDME54bGF4N1pMLTM4TF9RVEpXZHlQXw?oc=5",
+      "source": "이데일리",
+      "pub_time": "07:07",
+      "round_step": 6
+    },
+    {
+      "keyword": "비트코인",
+      "title": "텍사스, 비트코인(BTC) 채굴·AI 데이터센터에 월별 전력망 요금…15년 최소납부 도입",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtMFZsZ1NlT2pZMGZKeGVXYnUyLUtwdzBuTUE4NGtHVnY5ckNyaEpwdDNudVNRa1dpRmcwYXV2TUhqNUZORktJUEU4d0lPbjRhVjFMaXVqWnN6VkE2RThvZnhRZnhPQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "07:19",
+      "round_step": 6
+    },
+    {
+      "keyword": "바이오",
+      "title": "[인터뷰] 하재영 아리바이오 부사장… K-바이오 현주소 “오너들 결단 필요한 시점”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMzZwQ3Jxc243bFRPQU94N1FKSWpQR3VJR2Y2RHVCZXppN2FTYW1YWWRiZXRldjFJbmpXVG1DSVltcWFIR1k4M2toczhSZkdabU5sb1dDTk82X2syQTRRTmNXY2oyOW9NYnZkN3Rn?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "07:30",
+      "round_step": 6
+    },
+    {
+      "keyword": "방산",
+      "title": "李대통령 “페루와 잠수함 공동건조… 방산·광물 전방위 협력”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qM1RXN2pmeXJUdm1xVGx4ZF9BSDJMMld2VWVPNUxUeHQzSEpmOGcycGN2MDNBZzhBOTE4NXRzRzZQRnQ4MlNwM0pwTWhLT1JI?oc=5",
+      "source": "문화일보",
+      "pub_time": "07:21",
+      "round_step": 6
+    },
+    {
+      "keyword": "부동산",
+      "title": "서울 전역·경기 12곳 토허구역 6개월 연장…수도권 부동산 규제 유지",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BZFBuVDB4bkItOXdKTVpySTFkc2o2QTRmMGo4LTdMcHAzeUJwYV9HLVJzWTNERGo2MHkybGJmMG04TDBDUFVVQUo1eWkxc0JxUV9HOGtPX0hKVkY4c01IMTRqaU42cGY5aURPQg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "07:01",
+      "round_step": 6
+    },
+    {
+      "keyword": "안보",
+      "title": "네 번째 마주 앉은 한미 정상…李 \"경제·안보 협력\" 트럼프 \"주한미군 합의점 찾아야\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KT2RUamltUmM4NThYMk1wQ0E4YjlZaXBhZUU3eXR3ZWQ2dG83RVk4Tkk3V2EtOWdBREhsaTRhSEM2TnBPYTFiUkdYdW5wSFM2WENmb1ZKdHcydnJm?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "07:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "해킹",
+      "title": "[OTT레이더] 독해진 브레인 해킹 가족의 복수…쿠팡플레이 `가족계획2`",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kb09vOU5yRVFaaTlhbDY3UlAwWi1oRGItaXpjaXlERXZndEYyTlIyWFUwN2pSVmxwMGlybEE4Nk9aNjlWYl9ZdUV5X2ZlQy1xdm9XRTBrdVJrRnlwUndJaVVjZnA?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "07:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "“젠슨 황 불륜 사임 후 엔비디아 매일 샀다”…주식 투자 비결 공개한 아이돌",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NeTdYNjJKX3VLRGFUMnluNk5sYnR4WE1kX29kY0M4TlFBVWk3T09NbHVScTAtU0hqSHVobWhBY25kc1BPeFJwR2I2aHRteXhHQWRWZg?oc=5",
+      "source": "매일경제",
+      "pub_time": "07:18",
+      "round_step": 6
+    },
+    {
+      "keyword": "반도체",
+      "title": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우려 부각",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWSXl5cjd3Z3dMZW10bXJuOS14d0w5NFpsSjJKeDFDZ0J4TVRQUDl3MktzcllJTEtjUkFPTWJmVzkxNTk5SHJFS1lHbUQ3cDFjbzVnME05YmJ0dDkxeE9EeGprSXctdw?oc=5",
+      "source": "제민일보",
+      "pub_time": "07:23",
+      "round_step": 6
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qWFROSVFmeFB2U0ZPcTBFYWtOdHAtb1hzMS1FLXpfYlk5QkFYWDg4Zk5lUWFuanhxT043bE5yTVZEU0dEZ1N1YzZRdUZwY1hQWlZYZ0ZJeG9WdmvSAWBBVV95cUxNWmp0QnBMU2RkbTRtckZ3OEx5aEdIekxvZ2hSZXhWTy1CRFVpNzctZ2tzWnp1b3gxdm51UHdNVkpaMno3SG53bFZLQjhyemtkSDJQR2RqQzBaZFhZRFpMRGo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "07:13",
+      "round_step": 6
+    },
+    {
+      "keyword": "AI",
+      "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NExDUzBodlJTYlRqY1doVHZJVF9zZVNqWXM4VXJLRDl2R0tFYnVKTGswTzZQR2ZJc0J0WEkwWHNySGpqclp1clNQVlNncDktbjJfQmd2ampQaFNhWW1fT0pLZmhQU1BzOEE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "07:27",
+      "round_step": 6
+    },
+    {
+      "keyword": "금",
+      "title": "비앤비(BNB) 체인, 홍콩금거래소 실물 금 온체인 품는다…24시간 거래·담보대출 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UT1NEblE3Tlk1WDJ2MEJrMkFZSHpVTWROTUtUTFk0dWxVTWdUUHFqVmtucnRjOUxHeVNBSV93RWF1ekpQSFJUR09KWGM1Z1ZfNmswNjFnZ2tIbE1IX3lyYzV6QTNUT2s?oc=5",
+      "source": "제민일보",
+      "pub_time": "07:10",
+      "round_step": 6
+    },
+    {
+      "keyword": "상장",
+      "title": "Bragg Gaming, Nasdaq 자진 상장폐지 앞두고 주가 요건 미달 통지",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lTFZ5ekRGNVQyWmVsWnJFa3U3WUpKZVktUFV1M0ZjdnJaSVRUNVFyUjYzNEpmcWFCODVCMGFEUnlHZFpjUTBSaHRZU21JTGVpOVNWTmF6QXhCckM0QW53Y0NfdzV5ak11bE9zUDZONlU?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:05",
+      "round_step": 6
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95Z2RWM2x0b2JfRWcxclBldzFXaHBjTXRKWkFWUGR0Mm5YZmFiajBHZVNqclhoVkxMcXFoUTEyNWJrVnkzRTFzbGxudXJob2ZFYWF3RVZ2d3ZKMWZ6bU0wYjkxUTQzbGJBYVpBeHZFYy0?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "07:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "게임",
+      "title": "게임특위 출신 문체장관 탄생…'진흥책 나올까' 업계 기대감",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GcDF5ZldZTFJQY2J0RWwxZm9UV2dJYzZiTlhNcGNqbkpBVlktUk00VFo5MlZEYnYyUmZOdDBnYzBwclluR3JieXhBUnVTQTNtNDY3M2dYYkpVLWfSAWBBVV95cUxOeVlDcGo5Rjk0ZmY4aF9SNlp0RHdDOUllQjNadF9jcGlyRVctaUFVMF94MHRZUFFpM1dzN09ZU0VZWlVmNEswUUEzQUU3MlUwMnRGSXJPMzdOTVFuY2djc1E?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "07:01",
+      "round_step": 6
+    },
+    {
+      "keyword": "보안",
+      "title": "포스코이앤씨도 해킹…건설업계 고객정보 보안 ‘비상’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ORHpnaVNiSndfVGZlM3NlcjZlMUFFd01tb3Y3S2NPT3RmYWp6dlRaQVpncGxCZEVHX2tYM1NOWWI2WmY3RXFmNGlqMUVUNEN6QXA2azAzSnphaHI2emthM1NTVzdURHBKRzE4Vg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "07:29",
+      "round_step": 6
+    },
+    {
+      "keyword": "남북",
+      "title": "[속보] 李대통령, `남북 정상간 대화 있나` 트럼프 질문에 `전혀요`",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDRWZJLUNlY0ZzWWF6eF9VRnJDaTZJbnNQdm5ocTdqUmxBd0x5MEVQT1BEdWMxYTZhT09rR1ZNMERBZmgtZUVPVzRVSndxRHhfQlp6VGFHMkJHSDJ5VElRT05B?oc=5",
+      "source": "매일신문",
+      "pub_time": "07:16",
+      "round_step": 6
+    },
+    {
+      "keyword": "여행",
+      "title": "광양시 파노라마 워크, 여행 전문지 새해 첫 표지 장식 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XMEVtbmtsZTUxRUtMbEcwVzBRMnllN1BUQUJuR21DRkNDQVBrYmhFQnV3OHJxeVRIVGozM251Q3luRGdDTE90Y2k1MA?oc=5",
+      "source": "더코리아",
+      "pub_time": "07:02",
+      "round_step": 6
+    },
+    {
+      "keyword": "안보",
+      "title": "경북도, 일본 안보전략 '독도 영유권 주장' 항의…\"즉각 철회하라\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54V1VuQnJnalJ6bjZvcFh4cm1LNDlteXRGS1hmVDA5elY3Z3BmSm54UEw4YWVfWkl5WUNOWjVSSGJiTWs3OFM3V0dmTFZpZWR4STV1NVMyZXluOER1?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "07:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "반도체",
+      "title": "Stellantis NV, 반도체 비용 상승에 1월 미국 차값 인상 계획 - 블룸버그",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TMmkxZkNfZ0JQdkViZ0pSMWR4QTZEYWJ6OXlUT1ZhUVMteVVNZHI0ODVDM3hkRzhCMEpZOVdnd1d0Vi1MSVFQX1A2TzI3LS1SNmdpTG5jZGZtWXFQaFNhdTlFVGI2NFpIWWtiM3pWdUE?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:18",
+      "round_step": 6
+    },
+    {
+      "keyword": "AI",
+      "title": "차지훈 대사, 유엔 AI 거버넌스 협의 주재…900명 참석",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OLVZORkN3MmJHc1M2dmVyZTM3OXJ1YWNkeW1NZmwyVDJOUVh3S2x0UDdoVmFvdWFVOU41TlY2cGlWNy16VkVpSE9VSzE4VEdvOEk0OWxTaVBqRDhLeGw5TkdqOF9lTGhhM2hYSndvZEMta2M?oc=5",
+      "source": "마켓인",
+      "pub_time": "07:15",
+      "round_step": 6
+    },
+    {
+      "keyword": "금리",
+      "title": "미국 국채금리가 내렸는데 나스닥도 하락한 이유는 뭘까?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTR6blZWVGlDeFI3UEl5YmxCblYzUDhUUVgydG56RVdWXzVId0lKTGE4X1NLcFpXcDgtV3VzOHlCVURPQnpITDViSTY4M0dnQkVHVDhOX0hieXBMcDVRZkpWcDhYRlN3Wk1lS3VITVQ5dy10S3hBak9LS0lMeGNkWm1RUV8tbU5CclREVFRBeG0?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "07:03",
+      "round_step": 6
     }
   ]
 }
