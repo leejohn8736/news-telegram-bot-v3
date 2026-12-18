@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -961,6 +961,246 @@
       "source": "MBC 뉴스",
       "pub_time": "09:36",
       "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 온양 후공정 로봇 추가 투입…HBM 팹 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Y1FuVm5EbVBQNEZ0QjI3NldyVURCSUVyZWl1NnNPcW1McTdMclU3RUZqN3JxUWpNd3UtMjlUd000VlV6MW1nSzRrSDVQV1RjanYtNHVzRFMwNHFGWVVQeVZLdVljTDJs?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "10:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "한국환경보전원, 화학안전 전문인력 308명 배출…산업현장 안전관리 역량 강화",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00RnZFUjJ0dkVNekx6aDVhblQ3a2R2N1M1bV9rMTVSNEdON0d1a2R6TUVNVWNiaHM3SWZya3ZSVS00LXZmQ1pvc3RJM0lQMjVwRVU4Z2xrcUo3cDJsMFlSUVllODNXUlJRYVFTWlRrZVdKdw?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "10:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 ‘더 뉴 싼타페’ 가솔린 3856만원, 하브 4314만원부터",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TN0pFcHFXZUNWS0dzcFp2R05RaUE5YjJ5NWhYeDgta0tvWGtXR0JEQVB1ODUzQUZaUE9kcjZjRTFJNTBRUlYtM1BEUUhqbFdZd2lHMDdB?oc=5",
+      "source": "중앙일보",
+      "pub_time": "10:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "남북",
+      "title": "남북6축 고속도로 함안 연장, 국가계획 반영 ‘쾌거’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pbjlCWGo3dzhSYmo3Tmx3YnB3MWp1VlU4NUV0dDRzZlNMUnJHeUdyMWhBc3RtdHZhcEFrN0JWLXQtcUR3Wk9BeF9Vd01TZkJvZlM2czFMQ2o0ZFNycEN0RFJxbFdzLXhWXzZHdWFR?oc=5",
+      "source": "영남신문",
+      "pub_time": "10:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "2차전지",
+      "title": "외국인, 코스피서 10거래일간 12.9조 순매도…반도체 팔고 2차전지·바이오 담았다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8ybUxET2QybUxmRTZScnpMRXo1ZTlsLTZXLXpHLWFYZmhwaUY2VV9lMmFZRHFQalloMEstdDd4R0w1Znp5dXg5SlVrcEJfYmZ4bWlOa3hPUGY3ZFU3N0hIeEZxX1M1RWZ5ZUZV?oc=5",
+      "source": "뉴스인",
+      "pub_time": "10:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "지난해 부동산서비스업 매출 212조원…사업체·종사자 모두 줄어",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15SzdSQmRoYTZqQWxTejF5b3NyUmQxTVplNTlCN2NKWUhKTE9VcTgxYjdfeElwVGZ1MGJRWDJTTnh3UDgwZFljOFFzY3FCck9NR28wT1FXdnh1WXJOeHB6YVU1TUphUWxNTVpWbHZOVEJYdw?oc=5",
+      "source": "한겨레",
+      "pub_time": "10:21",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "美 반도체주 급등에도 코스피 약보합…삼성전자·SK하이닉스 혼조",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82bWZDQjd3aGJyNzFKVkVrbzFuWUxRblRVZ1pwazR6ZTVPMFNRTF9lRS0xekNGRTFqX3JvRjZDbkFxWkQwQTA4ckd3VmpNRV9naVR5amVHUVBNZlNocWF0NzJiVUQzQ3pkaVJKRHFpS0E2TlM0bzhuNllB?oc=5",
+      "source": "서울신문",
+      "pub_time": "10:13",
+      "round_step": 5
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "KB국민은행, 시니어 대상 헬스케어 서비스 출시",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kR3dLY2stTE9VVGVBQUMzMXpaelRkdEp1eDQtVDZxT2pCYVdXQktacVNvVjNtTVhPSm4zQ0dBT0xDX1Rnd05remw0Q1VtbTBERXZDZGRVMVpjd1g1?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "10:26",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "동반위, 방산·온라인플랫폼 상생평가 발표…한화시스템·땡겨요·네이버 두각",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KOGFnNFZaTm5aN0VoaHRkYjh5NVQzUm5TeEJrWS1uMjRBNWtlVDFtcUtiN3BobnFKMG94UTY5STVjRHV6Q0QtVUg4aEg4M1o4R1lYWjBsVXRMbThaaGc5RXpXeWY?oc=5",
+      "source": "매일일보",
+      "pub_time": "10:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jM2xlUTZXcU51dU9UX3BvSVNnLXdScnkzdU8wLWxiUnRXWndORWw4R1h6ZHY4cnlJNVhJT0NZcFhsSG1Sd2FLSVFhdENsN1NWVGtka0ZmNk0wOW0zWlAxWVU2WVQ1ZUFDaC1peTZLMWRDNFnSAXhBVV95cUxPeFg5a1RZZXp4WFpMaWJCZU56dFNCZXBfaDVmYmIzS2xUVjRZcnNGdmZRc0lQdW5WYXVDbllTYnczTnlZcjZOYmFMMDk5bGtuUVhscjBpaVllRnZqd0ZiT0VWdmFtLTFOMkhiZWFBQ0o3WkxqT0x3a0o?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "모다모다, 다이소 흥행돌풍… '2026 뷰티 어워즈' 2관왕",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPcG1nV2c3WnpXWU5ubXV0a2ZnS1JVcFBMSHVjaVI3cElpb002R0tMUktEaEw4RGlsbXZkTTZGYUxYRlNIVnZxQkxZVUZvS3Vta0JKdkdXYUtJQnFmTkhCOV9zMA?oc=5",
+      "source": "보건신문",
+      "pub_time": "10:24",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "LG전자, ‘피지컬 AI’ 공동연구센터 세운다…로봇 원천기술 확보 속도",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WZ1R1R21tS3FudjF4d0NjV0wwOHQxWVhZWE1HUF9OT05iaUE2NXBZRllsUXZscHNQcmlTeHg2ZlFfTXItbUliajBCT3NVRGVKdW9VQW5MMVJsRUpDVDV6MXpR?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "10:26",
+      "round_step": 5
+    },
+    {
+      "keyword": "기아차",
+      "title": "유럽車에 빗장 푸는 인도…\"현대·기아차, 안방 경쟁 격화에 유럽 수출 기회\"",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQzJwLUV5bGgtb2NFYjVSYlh2dlFBVjNhQngzakRXQlBYRjdEQjlTbVo3cEpTczZHZzJ3QTF2MFc1NTJrdUJBTjQxTkY0dVBxdEsweTJ5TFNKY2JRVm9qSFJwb2Y4eFdjSjFmTXBXLXdzUTJ1OGs0U3JQMy1ycnE3RkJvSHVlOWlmOFIxNjlfQWRKQ19XUUNIanRjOWFHekVZdm5qVVJwdnZfTkozakNQcDcwcGNBR1BpM1FXVWU4ZlJnQTdQMXI2ekxUcjlNMXRRaDRwZGh2RGk3TkNpM0xLTWI5TFJ5YWg5bngzd0t6ZkE4cEJxdEdESkRvWHN4Z21uMDF4bF9RbTh6aU5DNDRGQkhqQ2RnSFVaNG81emhEMFlJQnM?oc=5",
+      "source": "데일리안",
+      "pub_time": "10:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbmhFLXVIWFRHWlNtY2FTS1RRNUFDajN6akJYLUZ2RkR3ZkVaZDZUdWJISlp4S1ZXNm5jd0d2b0p3aVgzczlUTXVVV2NmNjlLWVJkUlRUejI0THZEbUNEXzUzOGMwOUln0gFuQVVfeXFMUG5xODluX1I2UXhwMTJqM0JOdW42cHgzZ1J2U1VoMVlkMEdDQkVuMzRUQ3M0bHZmc1Rycm4yMmR4N2FfVEtQOWlRT1BrMnFMSTVLX3c1TUl1OHA3LVcydGU0NHBpZklCTlBmUWlQU3c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:27",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "한미반도체, 국내외 사회공헌 단체 12곳에 1억3000만원 기부",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1aU1xMGs3VXUzM2lwN3RGRGdFUE8tV1ViZW85ZldLVU1uaGphbl9aeER0RlNJc1dtWjVKcDhXM2NuZW1QRVQtOHNfXzUwUFBoSWhHaXNR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:22",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "한·페루 조선산업 협력 강화…내년 상반기 FTA 공동위 개최",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aenF4aXVqSVljRktmTFk5MEQ2ZGNaYWkxQlU2WlpZeVhGNkh0NS1ab21kekVEUml1a0RfT2YwRHdkQTNhMVUxQ3dheGloRi01bnNrTDV3X0hkQ1h2MFFV?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "달러와 금은 왜 따로 움직이나…美 연은이 내놓은 답은",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cDRhT3ZRblZRazFHa2tSOW03RzYwcmg0SUVON1Y0WElqSXNjbkdqVzNrMnBiNDRlOXIweEJCZmQ5YVRvc2QxUnFVb0lCZWtzU1k2aWktTnM3QUxsZVpXNE5GcGFTcEZqRHBhcXdTYTTSAXRBVV95cUxORXlEQWh4dUFBNXJvTEpibXdma1pwVkZsVmg1OG5iWnVnLXMyX1ZNcXZabm5Da3AzR3NHZUZyZE9iMkhRQzBvbkdtNF96SzVxWTY1WEZGb0F1RFF0YzBMVlRxeVl2ZlhNYnZpakVlWVg3ak5JVw?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "10:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "전남광주통합특별시, 자율주행 시대 택시업계와 상생의 길 연다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GX2YyR3BEbWNGU0g0VDVic2F6YmZtZW45dDFRMEJiWHJlZVFncExYWnJra1hrY05rYy16OEI2aUQ0Sk1lOHBLSHVIYVEwSjRmeVpEWkcwNkNTV3o5SGpabHNuV08?oc=5",
+      "source": "매일일보",
+      "pub_time": "10:21",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "러트닉 \"엔비디아 특혜 없었다\"…안도한 월가, 주가 12% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jLTIxc0N4cVVYXzdLNUJZSUFlNFFhM0MtM1FjekFGQ3RJb3hEZG5tYnhUZUl4MWxTdi00bnNUTVo0QjhZTDBfaE9MSWVVSGlVN0wxQWxCN3N1eTJYOE1UYdIBeEFVX3lxTE5PSWsxdThNcEhNZ2NFQkV2MkdjUmdISlNWX19tZFNnTFdiTjI2U0JtNHl4alV0emo5QTZvUEppdU9LdFR2SFJPSmZ1THNnSWVPQllaZ09VaHF2aTVaT1k3bFNGX1ZUakcxLVR2YlZTMmlHaFdGUk02Qw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "10:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "파나셀바이오텍, 줄기세포 연구 기반 화장품 사업 확대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LUTF6TjBQdEVzV0tjejdWVXUwVWZrRVBFQV8tYTBJSHE1eTRDUDR0WndFdWV5Q1RjUWZ5UDB1Wm1rdmE3RDNGSlhZams4Z1J2VUNYYUFjNGJTdmh2MVExWEJOZlgtcFVRaHc?oc=5",
+      "source": "의학신문",
+      "pub_time": "10:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "주언채 정다운의료재단 이사장, 세브란스 심장혈관병원에 1억원 기부",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GSWtGZDI2Y3p3aTZGdzZ4a3FLdGFxOEFJbllZTXdfZzNsNS1aTUpudjBjRkotUGRYNjdqdEhoLVM0UnBtVC1LbGU1WHBKMkhlY003bFhuVjJKOV9jQ0VXQkx3?oc=5",
+      "source": "이코노미스트",
+      "pub_time": "10:27",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "[현장에서] 원전 0기부터 13기까지? 공론화는 답을 냈나",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pVEJlUXF4OVZYSFU2YldodDRmOXAxVVZJS0t6dUVOX0IzNWJBTm5VMGpnTnZvTUJRTlhPMWZkME00SF82V29Ia2dyMEdBTXVHeDczVmJVempVRVhmU0hwd0dUZ3NpbEx4ZHp0enl5bGMyUQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "10:21",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "한국사회보장정보원, 국산 AI 반도체로 복지 사각지대 줄인다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ScmdkMDFvYmZ1dnZkZzFkemRTOGZ0eWhMX0lFZ01iSGplUHhzNmpDQXc0Vkg5LXRrSHJZbWx4WHFlMlBxdG5FNWFiNDFCX2VVRktEMHRqY2RTeW1LSUgxTHFKRUtwcXp3?oc=5",
+      "source": "Queen 이코노미퀸",
+      "pub_time": "10:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "LG전자, 서울대와 중장기 산학협력…피지컬 AI 핵심 기술 경쟁력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GQTVDNko5eERmRGNIVHVjM3FESEswdU1BYlFlQXhOTzNyOWJvMXRRVktHbWlSMWNrNzVoTG84NEo1RW5QWkY4MzNoMzB2TVhaMU45bW1qanVzMkN1Ui1nLWNBYXJqWTg?oc=5",
+      "source": "아이티비즈",
+      "pub_time": "10:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "석유관리원 대전세종충남본부, 차량연료 기증 공로 감사패",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zUEFQcjQ0VndfRUlxZzV1Z2QzUEs2NUI1UEpHTWJsRUhTREdMeWFoYnZ2djZyZ1Z3OVpFVUExYU9fMW9vTzY1UkZMTWJaa3pqY2U5SzljUkh5VkJCQy1ScWF2OA?oc=5",
+      "source": "국토일보",
+      "pub_time": "10:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "압타바이오, 신장질환 신약 '아이수지낙시브' 미국 특허 등록…세계 최대 시장 독점권 확보",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSVkxbXRNYkRMVHlBWmdZczl1QV90aTB4dExkankzdUczdlpVU0RzM0o5Tk41RmcyRmcyTkNCSkZFX284MzZmMlE2bkh0MkRCN3BzRmJuQmZJb0tOLTZHZWl4YjJzaVl2eHdSNDlsV2JpM2g5MUZkbFEwMktOSE5Lemp6ZjdWMklTVHpWOVJsbWFHejQ?oc=5",
+      "source": "약업신문",
+      "pub_time": "10:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "한화운용, 유럽 증시에 ETF 2종 상장",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQm1kSVphNmZLZ0xRdS1EbTQxUk9vdkZRZzRnWW9feEVYaWxtTGNNeklVd3UyVmNNZVhETnFGcHk4TEI4YzhnN1BvXzAzdzVqNi1JUHNWY0ZLVVE2UWd1T1VQX0c1UTZMMFdTYWVVUjfSAXRBVV95cUxPVjJfNEp2LTVLTC01NFZHczZxZU14MzlaOE51QUdzMWwxWDJBeFQwWWF2MUUtQjBLTUlvaWpoeFJQQi1faUJFazJNNldEYnRaVS0ySVlHdzB4MmJNRFM2NzZaRTYxNTUycFZUYTlHejV1dFJUXw?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "10:24",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "[AI스토리] IPO 앞둔 오픈AI, 챗GPT·코덱스 한도 통합에 역풍…항의글 3300건 넘어",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FUlIxcURkeFFxWFlmN0hyQ2Q4bXlfVVF5MFptd3ppTnlKNkhRLUJEV24zWFM4TV9Hb0QweW9ZclZSVDUzOUJya2NDU1ZxWkZCc1RidERIVnFMQ2dHZ1RVTm9FM2lHdVdWRG5GSkFiLWxPclVuQXhv?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "10:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "파주시, ‘재난예방 인공지능(AI) 시스템’ 구축",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83RUNxakVyY0JySVdBanhQZm1XR3BzS3BqOENUellMcWEtd0pPcVhrUEVHVzZFbjY0SkhTZXdBbUNTTjN1VjZtVHZndlIyMlI5NUlBaGpmSHhJd2J4ZldESXlFOFkwdkFI?oc=5",
+      "source": "뉴스피크",
+      "pub_time": "10:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "경남도, 정부에 우주항공·방산 동남권 1호 메가특구 지정 건의",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpMHJ3dTJnVDVNUlFvSTM4SmdwMWxBR2EyRnV3bWxCRENGcUJ2VzI0ZGxVVjhlWG9iYnZzNHlVNmF4MmMwUXNrWUNXOHlIT1VlX0REWFF2dFVzSTJwNVRURW9EdzRHWlB2a2c?oc=5",
+      "source": "경남도민일보",
+      "pub_time": "10:26",
+      "round_step": 5
     }
   ]
 }
