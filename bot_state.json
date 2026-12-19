@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -689,6 +689,150 @@
       "source": "동방일보",
       "pub_time": "15:36",
       "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "한미, 무역적자 해소 협의…안보 논의 가속 당부",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55LXhfMDRNRXQwSmZtM3Itak9JMGxxMmFFbFJUTEhsRk82dWpMZ2NTMUdKdU1DVTlxTTVUbWZRZC0zWnJDd2pQWUtMeE5aMWc4YldMVDk5NlNMUXdDN3dRWWF5VUFkUzNEeE40NC0ydkZ2Q1Bv?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "16:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nWlFTQ2dtSVcxT1dodmR4SDVneGhNSFp6N0dJR09ld1VrNzlMM25ZT2R3aXpNOEpHLXVsbS0wbndXdjEyMHVHc1YyZWVoRDNGMDdfZGdVZUY0Zw?oc=5",
+      "source": "한국경제",
+      "pub_time": "16:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "정희용, 미래대응기금 주식 투자 비판…“나랏돈으로 ‘빚투’”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FSDg0VzRBcWJUYWZuemlybVNxa3k1QXVqRGF2YzNqNGlIcUpkdHQ2R0VoLVZib1p4ZXRmXzBXb3ktcW96dXhnZjJ2dlZCWU5lQ2RqQjAtbkdXT0o1aldVRW1wYUNhNi1zMXo2dQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "16:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5",
+      "source": "한겨레",
+      "pub_time": "16:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "지구-달 38만㎞ 레이저로 잇는다…달 궤도 통신위성 2029년 발사",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00SzBpN1lEN0l0Tl9xS3ZwWHFwc3NId09KQUZ2R2hEYXlrV054RUtHUnRZRXlpNXFYOEtiQUhSejVDQ2MwQ2pjRi1xQVBMNWN0M3VKZWxzSU1NeEUyZjZCMFhDN3RqLVY5?oc=5",
+      "source": "공감신문",
+      "pub_time": "16:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "신동화 구리시장, 토평2지구 토지주 집회 현장 방문...보상·재정착 대책 협의 약속",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oNjNpLUhWYWRDd1lPLUZWejNHWVdYUXRIMXBnZThTem5DZkJ0dHFXZzIybWlkeTFRRVRwZWNZZ0R0SWVxekh5M1pZek9LaFRYY2ZaWGtLdmlmLU01bUtSSVNQZkxLT3Vm?oc=5",
+      "source": "경인매일",
+      "pub_time": "16:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "남북",
+      "title": "홍익표 신임 통일부 장관 “남북 긴장 완화부터”...국힘 “임명 강행” 비판",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsNV9WSDNZZUZGTFBPSnpOUXVidnpEbkJZdTVWY2h0Q1ZjNUhFNXFENTVKQmNDTDlLb3pQWE81OEM0M1AzblhEVUNrVTRqbDM1VTVSQjA5VFBsb1hHOFlkaFdra2ZDMlU?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "16:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "[인터뷰] '던전앤파이터' 박종민 디렉터 \"게임 서사 전면 리뉴얼도 검토\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tV25qN2VNaUUtM01mOHpEemtoZnNHemw1V3dTT0pvRW5tZGlzTUpqZjh6V1EtNm83M1FNclVURDJBS0pJWDNtYV9PNEJja0lLVFE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "16:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 개발진, 양자 대응 개정안 '웨이스톤' 공개…'트립와이어' 뺐다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnTVBweFFYS09vRjUtaWRqQVZURVdWR2luN09LR1pfbTBGQWZWakFRZ0JWODFqTUFHaXFUam1weGFGbEtJdHBidkR0N0l0NWxSM2Y5UXBYVUdzTlJyNTNacWJEaldqOFk?oc=5",
+      "source": "제민일보",
+      "pub_time": "16:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "미래엔서해에너지, 홍성 도시가스 배관 손상 긴급 대응…공급 중단 없이 복구 진행",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yUGlrSjIzZkg2emV5OFJQMG4zUU1xN3FBb2lEczlnYWRXT25WSFdSY3FKS0RZX1dmanF5dU9GeDVubThwazk4YThYZ3JhTmZ4ajJLWlBRVFZ3SjhnOHZHZzgwNWt1WF80alUyeWZTekFDdw?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "16:13",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVVpnZDVGQjVsQlNtbE5xM0E1TE5pMzBrVEJ1OXpTOWc5TkdMXzlobnVQTW5OYUFiRXVfc0JHMkYxdU1BbENsckdkTjllRHd6VFhCT3czWF9xZU1tRVV1UUdBcDkwb0VnYWc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "16:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "금 1돈 살 때 69만6000원…2027년 온스당 5000달러 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wNkZHLTJYUElzbjhiWmVRT3FDTnkzWHZxVUJPbnlLQndBdTh6dmoxcXluSjB4VDFjYmxoM3pZWTdHM2FOdWtjbWI2bmswNXl1alF1NFhEdXZudWRYYURDWXc5MnNSQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "16:26",
+      "round_step": 5
+    },
+    {
+      "keyword": "데이터 센터",
+      "title": "해상 부유식 데이터 센터: AI의 에너지 수요를 충족하는 새로운 방향.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSnpHcGZwZ1V4d0dMYkJQcDN1UUVXaWxhbVhhcWFLZ0lMR05YX011bUd3Yy1zZC1sN2F4NmhZRVpjWUgtSm1telQ5NTVNR1ozT1kweTNfZFRRZjZZdkd5SjQ2ek5fd09CaldkQmhkc1Bxb1hzY2k5Z1NuR1o0UGRsMDAxR2hKU0p2WTJiU1VKMGdlODVrbDhyakJ5RUZGYVo0OFZHVWtzX2M?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "16:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "프리즘｜독재자의 아들과 ‘마약전쟁’의 딸…필리핀판 화무십일홍",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56R2hGQUx5QmhmZ2ItcW5HWlpfRnJaaG5KQ1BJUkd6NVZ2VVg4VlJma2pjd0V5UURoVXhlY1JLLW5jTkIxcWtkT1dPYTZZSmM4M01uMDUtQlNXTHQxS0UtWERpbXFBQUx4TXc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "16:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 해킹에 뚫린 4대 은행…외부 연동망 보안에 '비상등'",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sR2FXUXRndGtwcVN5X0ZZMndzY0xIQjB5ckRpblc0U0t3Wm9WWnAxZm1Pcm9rYTFiZDdJeU80UjlFSkxqeXhrRHJHcGpNakxDTWhJ?oc=5",
+      "source": "경제타임스",
+      "pub_time": "16:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "한미, 2시간 회담서 안보협상 재개…트럼프 ‘청구서’ 비싸졌다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ZFpsRVpVSHdacC01ZzN0NlJ5ZC1MY2tRUlVxYWU0S0NzSVpGcTVlZW1WeHhjNjZ0VHhxbWRSTkFvRjNuSGtPRmVkQzF3LXMtZ1V2YUZR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "16:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 반도체 100개 中에 빼돌려…대만 폭스콘 자회사 직원 12명 구속",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tU1dzcEVielctVHdyTzdTMFMtUzV2ZkZEWkpydUNDMi1ocU5hQXdlRzZwellZTXpZalBacG9xWXpSWTR4dXlYbU51UngzSE5kVXBOZUl4QUhpeHUzZWc?oc=5",
+      "source": "뉴스1",
+      "pub_time": "16:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "허용한 AI 행동도 멈출 수 있어야 한다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10aDB4M2h5NGMyVnRaNS0zczBrZFFQWmFydmdBZXpwNVR3dzJRdHA2SE1QVVBqbFpta1hncEwteVFucU44MHpZUTUxbVhLamczWTUyOGpB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "16:08",
+      "round_step": 5
     }
   ]
 }
