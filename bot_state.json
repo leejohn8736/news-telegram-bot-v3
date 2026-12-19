@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "SK하이닉스",
@@ -233,6 +233,150 @@
       "source": "블록미디어",
       "pub_time": "05:45",
       "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "[법조 인사이드] 서빙 로봇이 뜨거운 국물 쏟았다… 누가 배상해야 하나",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLU8xdnFEMzRHa2taSDFmNXIybnoxYldxOGlDV0xpa3VDMDBhQTB3TGM4S1o2YWtkSkNEMmxGelRwRTl5OTlPSl9HeWJSV01OTTZPQks0VUNuclViZ19QeUgxaklOMWxrRXhld0JqNmZxMHVTZ1hMZUVRQ1Rrc2hoMFdoMNIBlwFBVV95cUxNZWtFMVplYzhMTXlKMHhGYWhxV2FueW9rcDhEQnBVZ3c0aFhKWkwxMlpycTA5SmpBX3pydUdHU0dUSXIxcTR5T0R6LXlLOXc2bzd0WFVXdEE2RVFBSXZwQkRNUEptSVJ2RnQtSGRrZXlrV0ZzalBRLU9nR3VIeWZhQkZmd0lzRFBLR3NFcGRwTUtGX2wyNC1J?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "06:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"해킹 한 번에 식탁 안전 위협\"…식품업계, 사이버 보안 비상등",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lTUV5THlkYkZFWWRSczdmdWtDUFh2MWhndlFQT01yTXN4WGg3YkxvOEpUbTNUNTNXUU1mTjZNNEFtcldRMkU2TnpoLTg2VUVEY1hNUkcwSVJaTDDSAWBBVV95cUxOS0J1OUt3U1UzV1R6SVBuanROZVFvNncweVJIblR4ZWFJTkE0WExvRDl6SVdaTlhHYWM0c3ZySGQzcUMzU3RJZmJfTklnN3NnUlFyT3pwQ1VFdjE2RXh4NEg?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "트럼프 \"무역적자·안보 부담 불공정\"...李대통령 \"국방비 GDP 3.5% 목표\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNzhlbmxHQTZnNm9fTUVwNEU3UkJ5elBXdTZkNDNyMFJCN05mRk9QMmhwXzAyTHhESEpiMjlzaENqbDI2ZGJJamk0a2Fib1YyWWpuX1BkMXdlVnN6QlhIMER4bjZESmR3d2syeNIBckFVX3lxTFA2QVQyQzhYQXNHYWpaOUtiSXF0b0UzRVJnV0xGdEdia0NTOHZ1MFZaQ1ZGbTFsclZzanNDWWo4NThVcnA3TEtseDNHcl85SDU1c0VEcTRuS2VzSmNudC1fNzRrNXhCeklNZTBvZ1UwbHpTQQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[오전 브리핑] 비트코인 6,412만원…코인베이스 고객 정보 노출",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPNnVZSXlXVVBHcmh1alZvRERKSnR1WnpsNG5JQ1NBXzE2QU5zLWRoV3ZDTUZNNW15QmhjcWk4bHI3STQwR3BpT1l3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 2조 중국 공장, 1559억 원에 7번째 매각 공고",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSFpCWXJocV9DY3h6Q2lVYkxWMVlMNGVucXZDV2FabDBYWHFtVTJ5V2psSU9YVUlnZF92MWlER3FJVTNFd1Foc2tfbjFNTzZlSmhNYzRnN3hodzFXVm5fM280Y1VjekZyaXdMcW9xbUdOTHg0NTNiNlBwTnJGMGFfRFJ3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "올해 신규 ETF 키워드 '국내·반도체'→'미국·채권혼합'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMXd1TFRRNFI2YmJfeFJFLWZvZHAydEVWTldCQ1hxeWxBcnlnYUU2TkJsRXpwN2Y5dkVYRzR0YUdqVk9ndmNPTEh5eEs4aFUxMlpQVGgtY3BZNlHSAWBBVV95cUxOd25qM2VVTVZ5b3hPbE1uaTVZWmdicUhaaWlJeUQyNzFFNWhhMUxWOUFqYVE2X2xWTDdDcXA0bFpqLXlhSzlTM0d2RXVHVGZtcFJMSGhGYjlhUFlUNzJPeW0?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 젠슨 황 재선임 후폭풍…미 상원, 백악관 개입 경위 추궁",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZVVZUDdaSkZxVF9HVDBKLU1RM0lZQTlsdjR0Y2NKZUwyQUxlVE1RUUJQeWVwZGROVTBMYlNmdEsyZGU5a09idEpaVzNtak5NQ2pBLWRCU1dEajRnR3BRcERfNXRRVms?oc=5",
+      "source": "제민일보",
+      "pub_time": "06:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 18일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaEpFS3dJNlJjMHY0TDZXcjVJX3NuU3Rzak81V0h3OEZlbGJRUzNXNFdleFppYXh6cXUzaTBQdXc4R3JCc2prTVpvbEY5NjBSMVNMVWFiVTdpVTRpSWJrYTJTbWQ2SExUdFE?oc=5",
+      "source": "금강일보",
+      "pub_time": "06:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "앵글로아메리칸 칠레 로스브론세스 구리광산 10일 조업중단…수도 물길 오염에 비상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZnZyTERTZkNaWGs0OS1aN3l2YU1wWVpyakRzMGtEb21vMW93Rk1KZ19VVW04ci1DQWJRUkNhYlhMUFJNSjU3NXVtb0hxSHoydUZlVHJJeVBoY3pDTWhYWWRjYnAwN1k?oc=5",
+      "source": "제민일보",
+      "pub_time": "06:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "에이펙스 클린 에너지, 텍사스·미시간 청정에너지 사업에 7천억 원 넘는 PF 조달",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Hbi1UTGdyOHB3NTVhYVh0VGRYNGpyTGN0WEJLMElHMkk4VmNHc0tfNV9rS1hUWEtyUlhId2VSYXlFa1FUeE9zLWhR?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "06:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "[토큰명언] \"물타기는 대부분 구덩이를 더 깊게 판다\" ㅡ Day 215",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3YUVvRmo1UW9GSlc2cVFubURTd2x0R01WYlR6NFBoeFM2OGxPMWRPVU5JTnc5aDE3alpuUk1aNHBtMUdVQVE1LUg1XzV2MTBHOWZCdXNvQUzSAV5BVV95cUxNQUM2Qk83NTFoc1dicEhhTlFYWU5JUFB0SWp0RXhVQVQ5V1lkNkx3WUZCQlNGLW1HUXNsRjkzWHBaSXdxNjBZaEh6b3FyNGhEMFR5TUY3eVdvS3EzdEtn?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "06:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 성능 경쟁, ‘메모리 효율’로 겨룬다…‘KV 캐시’란?",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zR01hSWwwb19GTVlLVGpKR2x0a3hXSHFrNk0zVDlvR1dIdHFab3JneWRlZFRvQVRnSzhrQ0FhcjFOaFRPZDNuTHBzUHNzck1zWWNZZ1VEdGR2Sy16c3YybDhB?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "[이주의 상장ETF] 데이터센터·코스닥·은행채·회사채·나스닥·메모리·S&P500·코어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mRURndF81Y2pIbUY0a0xxYU1QUENGMzNxLU43aFdqSFZBODk4RUZDWDVXYllUbVRiZVFOR3hkXy1VanRPX3RCYXJMMUJmc0phUGdyR3oySHFTN1hLdWVCYUpfb3Jya3AwcUlvZk9PT0bSAXRBVV95cUxOOF9uOXo5c0J6SXV4TGQxR0dDcmNiWlBRNndNNWdoQWNEMGFMMHNfQmRqZS16TjB5cnVuaURRSzVmUmxJT2ZRODg5WnFEbVY0ZEVBSXpwakR6MWl0STFfQ3lucG1CNFZ6bUdWQ1BsNWRKcWhQVQ?oc=5",
+      "source": "IT조선",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "“한국 너무 좋다”던 호주 17세의 졸업여행…서울 숙소 화재에 열흘 넘게 의식불명",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1idk1NMXRZZ3lBWGJlTHhSMWQ0VGR0YUxRX29UZ25VcENxZndXSzI4Tkp0NV9vaDU3WVNkaXhpODlJa3dzV0tDMHBFR3VyTmplSjZTQl9vcVl1UDdLT2QwTUYyTXVPdnVFbnVnSkVB?oc=5",
+      "source": "데일리25",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공 직원들, 합병 뒤 불이익 10가지 불만 제기",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2UUFSZE90SERYOVlrbkhOaVNfRWl4RTJfdVdsQnFzYXdqNExfaVZJclRoblEwaWZ6ZkdoQldMVWJxaDRjYk1WYXpfaGlWc19BelpteUZvbTZRQnRpaGwydWs2SGpZYVd1eVY4cEJ1RDZnRzA?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "‘반도체 폭등’이 쏘아 올린 청구서… 소프트뱅크, 주권 AI로 투자 확대",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdVJNNU5OWEpydEktaEhid215bzdyRk56VEhWY01sMVdodnN5U0lwMENaRmpob09KLVJZM2pGRWFtVl9SMGRYRDZ0Y1lqVXZHSFM1N1dQa3RuaWVkQzI3WjZkMm52cUp1UzhGbnR3azlnNXdXSkNMU25IdERQa0VxdUFB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "알리바바, AI 모델 300억 위안 돌파… 신형 모델 ‘해피완’ 흥행에 목표 3개월 당겨",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSE1oaGZKck5LQkR4LWNnbnB0MTlDUVVrUEJwcnVPVkhQQkxjVHlWVGpTRko1RlBwQzJmNmtGZTRpT3VGUjZISHBHLTU5V2NCUlNkWkZyaEJjbHo5a2o5V2ZUVXVfU0xLNnlJMVItVmdSOE5yS3JsbTBxYi1iMFZ3bUpn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "[이주의 상장코인] 비앤비·퀀트·낫코인·밈코인·젠레이어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRFFFVG41R0M0dmttUDk3TFdpYzF2NFloeWg1NVpjeVBBUUZWM2tIWXhKV3ZQMGVQMnhucnZiZ2IzREFwM1VVLWxFdnZJd0FkUjRuRk1BLXNSUDM4dGRSc3BvMXQ5T3pNbUZzTWE0U0rSAXRBVV95cUxNbUVhMThjVUFpWjdIWFlmcVBkMlhONnB6amlVaWp3YTVGZWd1bVhyczFSRENpVUJsYVJQdWxtdFhJZ3plSHByOFJnU2M5NUNPQVcycE40VHl0ZFhiSU0tZW9WMXlrRU91dy1iZ2h1eThFNmFQdQ?oc=5",
+      "source": "IT조선",
+      "pub_time": "06:20",
+      "round_step": 4
     }
   ]
 }
