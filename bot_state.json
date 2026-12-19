@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "조선",
@@ -289,6 +289,150 @@
       "source": "뉴스홈(newshome)",
       "pub_time": "17:40",
       "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "a16z 마틴 카사도 \"AI 보안 대재앙, 두려워할 필요 없다\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16T3pVTkN0U1ZocVJUMEk5d0VLd3lXaTc1STJyZzlvSHRmRm1uTEdqbTh0aC1tNVZoM2dDQW1iWUlKdHh2ejlLVnZ0aVctNVdpNWtuUjRTRkM5bWY2QURiM09ySXQ5a216NXRITlJYTnE4MkE?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "18:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "[주식핵심 체크포인트] 점점 상승속도는 빨라질 것 (feat, 주말시장점검)",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcXVDNXBSTmtEVjY2SXpaZHU1VVJsTVZhOGxvdTYyTGJYYzVTOEEzUk5hbmRGT1AtUXc2eUp6ZVhtWVpOU09uYmFZU3ltUGdqalNueWtxX0xXaEV0MFMtX2Z3M1hadTZwTHlDc0lQY3BySy1yZUZCWVVtQU1zOVZodmdPbG9QUQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "18:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xNzRWb0YyLXE2NHA1UF9SQi1tdV84bDRmanpGLXdXc2p4NU5xWTFEYlhzOW5lWE53SGJWWjhxNFowcGdTVmFuUURmSFNsTHF0d3RyRXQwR2xHUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "패션업계 ‘경량화’, 백화점 ‘물량 공세’…패딩 전쟁 스타트",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UnF6OHBxbmVvemY5dkdwQjd5TXdPbFdmaG5KWlppMC1zV004QTdOM0hYVXpnRnFsalVHNEFyQUE3NEJRTlFXeTl4MVQ2Nnc1aHJiSjE3dDE2TndMUmJXeA?oc=5",
+      "source": "시사1",
+      "pub_time": "18:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "논산시, 육군항공학교와 손잡고 회전익기 MRO 특화산단 조성 속도",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5Vnl0WC1SUUxBLWR6WFhhLVF4ZkgzMDlnQ2hhbGRPUnpYNGVRN2VwX2s1blBnQXljc2I1THRNWEl6QlUxN3JEWXJfcUVPOHVjYjFKZl9qNkpjamk5X2xwREg2OE5MaVltQ2psTGdnTkRqVzg?oc=5",
+      "source": "충남일보",
+      "pub_time": "18:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "경북전문대, 영주세무서 직원 대상 생성형 AI 실무교육 진행",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WDI2eXFqeTJTRWZmaWVFbU0xaEpJZ0NVTXBSaThKeS13elFJdDNZNjJ0UFY3WEZmTjc0UlY5V2dMeHNGT0hHLU5zcXEyOTBTSDllMFJn?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "18:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹 새만금 AI 데이터센터 내년 3월 착공",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMWxqWnNQaUdzRVFhcnZneGcteHQtaDNRRThTdkRXdUM2OEJPOFN6Xy1yNzJvSUl2cmpUOWZwZjFCZTVyc0NfcHBNZ203REwzNmVGVnBDdnQ2MUFUS1g4X18xaXM0WjA?oc=5",
+      "source": "국토교통신문",
+      "pub_time": "18:17",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "與, 이 대통령 강금실·홍익표 임명에 \"외교·안보 라인 진용 갖춰져\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SaUxEYmxGb1ExWEJsS1JhMV9VdVdlWnp1cmZJdTdNbWJyVEhUS0xuUHMwb0N6QW5Wd2VBRURNUDBheU1ha3ZOajc4SFpvcWpHZl9MakJMaXQzOWZrbUdJZQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "12월 19일 카카오페이 퀴즈타임 정답, 유니클로 빈칸은 ‘스웨터’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EM08yczRoaE5SeVd1cl9ocXB1Q2ZreWJ5TXFnZHBkRlk4UzhKSHF3Q2lDT2ZacU5mc0JBcEVIaXZkYVQ2c3ZyRkxrMFVuUVFYblRMSHllZ1BwaDVNeklzY1ZDcFZFQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "18:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkZkJSdHNDd1NvZFJyN3UtenYtb25CRlN5b0Z2aEJpMTM5aTFrU3Nnd3RnYTM3OUhsWnF4d2RmMFJCdmdNREYtbUR0eEF6YTU4UHc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "18:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[모덱서스 M&A] 삼성의 반도체 빅딜…텐스토렌트·엘리얀·아비세나 주목 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2U3MlFzeWc3WW9nYVZrWHFYYUtJTzlOdHN5NFh6NE1BNVZpYy1BQkdqc3JyQWdIR21UUVlBVUMxdEhUZ1VpRzJuNTh6RTJlc211YmZlN2VnSlRwUGVoZVhwVWFROWlZRVEtcEV2RWJ4Wl8tNWVEZUhIcmFKeGpFTFl4VTNxUjJ4cEl1VDI1RQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "18:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "한미 무역 불균형 해소에 미국산 에너지 수입 확대…알래스카 LNG는 이견",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvOVJXR3J2Z3JaVVNfS19VUUNwSXZUcWNCSFpMSFVQbnVPM3liYjNTVE9pT0thWmVQN3pEUmkxUWwxNkNaQUpwel9qV2ozdlZIdllxWWM0aWJ5ZEhDSVVJWmRUZEtCSGxzTWtjMXVISjg?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "18:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "폭스콘 공장에서 엔비디아 AI 칩 약 100개가 도난당했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRno4VlZpOVh5d2htSFFRdjNKOV96SEx0TW45TUF2a0pIOXo2OUZsLXRDU3VfR1RjZG1ZRW90bGxMLVIzQTFwMEtTNll0bGMxOHhTcmVOS2k5WVZTTGJYX0MxVm5lMFJMeFgwMDFRN3V4eDZaYUZMeDJQdUczU1IwVDgyVkhMeWM?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "18:29",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "HONOR X9e Pro: 11,000mAh 배터리, 8.08mm의 슬림한 디자인, IP69K 방수/방진 등급, 10,000니트 디스플레이, 가격은 1,649만 VND부터.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRk9TQkxwdHR2YVJDYkFSZElXeTlUaGxoTWUxam9tNTJIeDhKb09jY0xRYkI3QTk1WF9Ub0t0VEJHakRkU05CazNjeTlaUWc0WVZyTFVqMmFEZnpnSWpaeGRicWtFeWlHS21Jc1YyUExwTDhNRk5kaElnQ1lwaWh0aGRLTmY4WlJOWEZpWWV3QjFCTUdNQzg2QXZsNFlLOGZ1aTZVRzBFSWpIU1ZpdWNEbm9QQXNmdmRTWnc?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "18:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "15년 전 선수단을 구해준 '은인' 아시아나항공… 국내 한 스포츠 구단의 뭉클한 작별 인사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aUS1aellnS2twazNwbE9VQTBQT3J1WXZJYlEtNm9XcHZZNU81Y0xMOEtySmdJTGpENHZOT3ZhUHQ0N1c0YXpFYUVxLTJwYlVEb0ZHZXlR?oc=5",
+      "source": "위키트리",
+      "pub_time": "18:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "카이로스 파워, 구글에 전력 공급할 50MW 원전 터빈 확보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qSFNqd2E4OXJ4NURLc09fRkx4Y011TWE0N0FUcUJVWlFXOHQ0cU5leFFHU3ozWmFsNmNFS2RrNGZ5Q2lHQVAwMElQSDlmZG9hYWdDYWE1Vkd4WDRXSWkzNFlObVE?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "18:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[한미정상회담] 미국 측 ‘무역적자’ 문제에 방점…청와대 “반도체·미국산 에너지 구매 등 폭넓게 논의”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41ZUFhczEwU0JTU1NXR3QyMDVyZmkxMEM4RGs0TVdxZndwa2hTS3RITUJGa0dsZFB5U1RYb2lTV1hPb0dnT01FcjFqcUs3Sm9GMGpab3JmLUZYb3JkY05DYjFESWtqX2s?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "18:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "트럼프 대통령이 엔비디아를 둘러싼 두 장관 간의 분쟁을 '중재'했다.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjM4a25wdlhGVWxFdGMzZEFkNDhNTDZGS2lFQXR4NkNMbExrY0pTeThHNHhLZjREUzlpVG14VjNXN19Xd25qQ2NtNnBmcGk0aDk1TDdLbk9wdF93UEZDS09HWEpDTC16UGJmaUFQa1NreFBwYlM5SzE3VzMyYkZfM2RaNXFwNE1JajNmTkRkbjVWU2c5?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "18:29",
+      "round_step": 3
     }
   ]
 }
