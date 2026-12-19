@@ -1,5 +1,142 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "AI",
+      "title": "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QLUJYUnk0bkpjNnUtTVp2QU1pUzJjT0V4YnVkZTNNWVNFQ09wVFptNEZGa2p3VDBOa29XczFyZ0NUOFNYY0dfZXpQeXNNN0hIODYtZVNJOHhwT1VIaWtCMWIxSzE5MVFldlFDWEJGelllc0hv?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "pub_time": "14:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가, 유조선 피격과 원유재고 감소 등 영항 반등",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OUZRYXh5LXRHMTdOc1d6TEpYQ2RLb1JaZ1RKUTRfMm1fMnFxTXhOM1J3NXNuakZQNDdqLTdNNVBwM3lsMkUxV0FOUWdZVHd3SVdYckVYVENMWnBWd2lsdg?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "14:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "남북",
+      "title": "트럼프 “남북 정상 대화할 수 있길 바란다”…남북직접 소통 지지",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tWUdteFc2R2ttM1NoeHlPNHZpQy1KeEloM0Qtc3loNk1rbTBjZ1QweTQ5TVZRWlItZW4zaGV0Uk9BZldjR0lGUlRONnBRdEdHS3o5MTZn?oc=5",
+      "source": "매일경제",
+      "pub_time": "14:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 증설, 누가 결정하고 누가 책임지는가",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Obml4RG84RnE4MUxsd24xbmNJQXc0cWJycEptY1F5RTNHMnFxZ2pGOVJOVFVBYzROaF83elJEMDFIalFNdlRSTElzRWJUd0JZVXhuS0FkMTlQbWVMd1hJ?oc=5",
+      "source": "가톨릭프레스",
+      "pub_time": "14:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "장거리 커플 중간지점 여행 어디로…천안 엣스테이에서 보내는 여유로운 1박 2일",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HN2l0SzdLVExFSXB1X0pRTkJLakRDUVdENldDYVoxN1F4NjNLY3QtX25GNUt2dnAtZUFFbHhGeHpNU002MUxFTG5UYkowQQ?oc=5",
+      "source": "한국IT산업뉴스",
+      "pub_time": "14:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "'굿파트너2' 장나라X김혜윤, '법무법인 제우스'와의 전쟁",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcVF4b0d6NFF0WUlLdXU3ZDNaMWd6c3hRQjJWM3lMYTFNeU43d3dhQXZiUmVWd2QwdXV1aFVDUndxTy1nZnM5MUlsSjd5Z2RIY3k5ZksySkFKb3BBT0VwcmJfVm0?oc=5",
+      "source": "bnt뉴스",
+      "pub_time": "14:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "경남도, 미래항공산업 선도한다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTmpVN3NUNnFOeWcza3VRODBrMHNhNVAxVnhnNXJtQ1BVTXJRRmJteHlVY3BFeldnZmdIazlQSWFkNzhwTUROQVV4RDM5a1R3eEdnejZvb0NJSUJpY0FtWFNkOWVIYzVpOUxEQWhUVljSAXRBVV95cUxNN1BseXFlS0tOUktMeXJnakU4MUxqZ2VLSmZxOU44eW1TSEo2eHFYcGE4WXlXUkhYLUFCNUY0LVBONGdXMWRXNUtId3l5eVdwRnZBR05WZXc4M1o5R0Y1aFc0WTlrQkFneFFLVU1DVm01Y3lPbQ?oc=5",
+      "source": "포인트데일리",
+      "pub_time": "14:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "[속보] 李대통령, 트럼프 만나 “핵잠 등 안보현안 진전 가속화”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMWhwallabWlzc1IzcTVjMTQ5ZTFKNkV1WVlzN2s2OExmck1lTnF0SS03Sm43cnJiblJwU2s0TVBBUGJkbXlLSzBjOU04aGZl?oc=5",
+      "source": "문화일보",
+      "pub_time": "14:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "김제시, 필드로봇 중심 피지컬 AI 산업 육성 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jb2lpdHFST0QxWmt1aWQ1WlJXUC1GS3p1bG5FX0ltaDMzdUlKZGI2bGdNWlgyWnRJMmF0TVc4SW56Z2o2dXNmRWVyX1pBNndEb2d5TUtwcUtHd9IBWEFVX3lxTE5PeElGbElySm16QmRfNnhWTjFwc0VPZDk3YzYzNFNkbHV6QU5xeFJDNVBOT3VtakZHZXNaWm85TF8zQVByRGFKR0E4cHlwbGpsY2l0dkpqeVk?oc=5",
+      "source": "아주경제",
+      "pub_time": "14:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "중국은 인공지능을 이용해 오염 유발 차량을 감시한다.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNC10THRFcGEyME4zSWJRVGFHZWF4bmtDZ1BlWElGSVMwbDRyWlFfd1NKNGtfemN4S1RPdmJIUzdVSHExSzQ1Yk52UzhkWW1vZ1E4NUc2d2hpSk5SaGI3SDE0dC1lZS00UmFlTDBCZVR4V1BRU29wSHBWQ25tXzJsaDctMA?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "14:28",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "이창섭, 알고보니 주식 고수였다..\"손해 안봐, 하이닉스 단타로 벌어\"",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbU5JR04zMHdLMWtiU1NjOWZVUmpjTFoxUGdEc2dLTW83d0I5a2NOYjFBcEVjT2lCUGI0NGhvR3k0aVRXLVRScGwtYkk0SFdIZzNnYjlGdDRpQlEzU2NHR0tKS1RKa2VBYjE2MUNaUjhZNWRJOFVwbXhIc2xxNElVclhlNUtRTXA5cVcwMlYyTFBJOGfSAacBQVVfeXFMUHBwcnRPLTRKeHZUS2FId2NkN1pfUGJJc3Q4WGVkTGI1d1JxTzJ0VFlfQ29DOTJ0aXBpNGxxY0FsXzVVRUk4aWtoMlBKTl82NnM2WWR5cERBOUtvTU12SDRnaHZ0YVR5Zkp6VDd1QldTb3puRlljdXB0YTdJZ3FFV1luUUVtNUEwS2hlV0w5TWRSNnc4X09ETm1RMjUxNFdCUFZVRGZFRGc?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "14:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "바로팜, 약국 전용 제품·특화 ‘K-뷰티 약국’ 키운다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rNGdMcXBidi1GS09YWkd2enN4TlluYnB6b19TZjREUjZBZXptU3ZhLTdRTl9iQmMxekUzWVNPcVFxNHVaSjZqNUFiTGFxQVQ0RWdOZHNzU2ZsSnQwSGxyVDR6QW9vMWloeW9N?oc=5",
+      "source": "한국의약통신",
+      "pub_time": "14:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "'카우몰' 첫 방송, 에스쿱스·원이 보드게임 대결",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qWnlTd3Y1ZnVvaWkwRDZ5TlpSTnduUWJoaWRZeE0yMlo3NDhraC1uZ3pnMmxvcjZ1aFdQUmt4QTZScEt2ajh5eW5RR09RZXBaLS1ibHpOT1FFTGhsaHhlNFkyc3Z3MGVfWTQ4REs5c1BmUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "14:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "미국 비트코인 현물 ETF, 하루새 1260만달러 순유입",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FaTlDN3pGY0k2SEp5TDV5NDEwb2RxYmw1WmtZclB0ZllrWHRPNW1DZjVmbzFlYXFxdDhDMDlKekFVUmF6SjhWckJQZFBBYTNmX0F1YW5uZzJZN2E0ZU1sbF9RQVJpTjVQYVNFdll4OGpsUQ?oc=5",
+      "source": "디지털애셋",
+      "pub_time": "14:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "남북",
+      "title": "홍익표 \"작더라도 남북 긴장 낮추고 신뢰 쌓는 일부터 시작\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40bkR6bGd4d0NCZ3NJRE1MdWVmMEJmTkdSblZNcnpabFl2ZEZEQWZwYW1CejIxZzlYak9XUTU2Z1VpNEptVjBEVXJOenhJQ21STlRBT2NzTTI2bS1ISFNOMdIBeEFVX3lxTE5RdWZrU1BLdjZJRzZhRU93Y2VEOHZCNU1Qbk9xS2ppN2hhWmFDd0hyYjlFT2t3NU0wcHFrM0c5TjBMYXo1aXhTNldxY2R1Z2xNRnVpbE5rNkhQcWkyU1lXZm1yUm9hTWl1NVh0Z3p0b29tdDRKOThEUQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "14:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "핵잠 꺼낸 李, 무역적자 꺼낸 트럼프…위성락 안보실장 \"계속 협의\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vR1MzZERzNUR5TndCT1htMzJ0NEEwaDMtR0hGNkZoRktXUmF4RE9yMDNiQmZTNWl4UjduS0V0Mzc0VFk2TE9PUDd6alplUUJNN2J0dlRyd3NUdHpmNVBfTjZ2dUdNSzJkQlVFeTEzMNIBc0FVX3lxTE5RUGJVanhkSGEtZTAwSmJSX0x5VmpMOVZTQkxsXzZZLUR6SFdzeVRFY3RqbllqMFJYWUlyaFdhTDM3N2x5RXN3QVhiZjdUVlluODU2Y3k1RE1xOFR6Q0JoeVdFTlNlTWlRT2t4a1BRYWRMRWs?oc=5",
+      "source": "뉴스웍스",
+      "pub_time": "14:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "부산시, 해운대수목원 파크골프장 대상 인공지능 음성·채팅 예약 서비스 시범 운영",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QZlE5dWZCYkN1ejd3Q2VwZ2tYQ3dvZGMtNlRqRnVGZUpfSV95S1d3cHVydHZHRTVYRlVDZ0tIeUJ2UUVaSXAzTW5vQ3hZMUdyLUhjS3YtVG1CbzU4RF9xUl91cw?oc=5",
+      "source": "환경포커스",
+      "pub_time": "14:06",
+      "round_step": 1
+    }
+  ]
 }
