@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -121,6 +121,246 @@
       "source": "YTN",
       "pub_time": "07:43",
       "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "SEC, 호가 규칙 2개 폐지…토큰 주식 바로 열리나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oaEswdFMtX01qQ3o2cWl0dGZ2RkY3RWI0bktvdU80cTREZGJJS2NtU3JsaW1DRkJLVWwtaWMxbUZrRFpDSy13U2VR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘의금시세] 금값시세 한 돈 69만원…국제금값 반등 변수는 미국 물가",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90WE8zZDM0WDFMMGRncW9VUnA0MGFMS2tUdmhXdXhaWldWYjR0bHgtekc5TXh6YVlXdDkwMEVDRS1yT0VsZDJpSUNSWDI0dGxYeE44bTg0R0dPcFE0WWUyS0dRN292emhOaEZBM0NURlQ1QQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "\"세르비아 대폭발 배후는 러시아\"...유럽으로 번지는 '그림자전쟁'",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NTGQwSkJ2c242aUc4RUxzLTgwZU4wYmtDMHJYbElianRjRXJpLWlqZExkMTA0a3VlckNLZjlhLUt6LU1PVEtqNkpwWDZHSzdHZVlIbXQ1Q2xwRmNtdnc?oc=5",
+      "source": "YTN",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 확보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PdTkxX0hlQjRCc2lud2lCR0ZRRnloSGNfeFhEcTBkUmxhQjBmLUVVSjJZaEROZDl4UHZIWnBuaEV1SnlLa29qVEI0Qk4tS19keUtFWjd2VTRabXlFdExPSHkxbFU3XzliOWpV0gFvQVVfeXFMT2NUT05GNEh1NTFmOUJJOFpHeWQ3dU04eHVnbV9uLTlYaTFaM19NSUNSMTlZVGt0OWtJeW05cU85RmsxcG1FbjJwckdrY3JWX3FEM1FTUHBYd0RvenRmeGd1VTFyUUZQTFYwRktsWDdB?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "현대차증권, 연말 인증샷 이벤트…발달장애인 예술가 작품 굿즈 증정",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zbGFSUE5lYzk5RDVjWWFsLXlDTlZ3OTFYcUlsdzV6Z2p5azlLSEZtZmpNWnBBWGo3QVpmb3NnR2wzM1pHdWNqRm5kajdPYXkzdUE3TjZuMGIwTWV5Q3FJTkJiTHUwTl9U?oc=5",
+      "source": "FETV",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO 파워] 한국지네틱바이오팜, 인삼열매에 건 승부수…기술 성과는 매출로 확인돼야",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93Mjg3QzhBc0dETzhyWE1JY0RQVzBEelhWRW5lRWc3N2gxa3dNMDNGNC1fSU9RVFA4LUlfM1RoXzd5RENCendXSlV6VUZlX3E3WGdfUlY1cUFZbHliZzhuRWNlVGFkTlFMdnBlcXJ4VQ?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "베트남 의약국 소급 승인 거부된 지아 히 수입 화장품 리콜 명령",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdWw5eEk2OGFVSTd4b0QwWUZNZXdHY3RVWHRPbnZVdFpOQVNnZkVtZ0xCUmQ1MGZ2SUFScVcyUEphcHBNTFl1Wm9haDZCRWpvcUN0c3pfbGl5XzU1T01jN3FEa1dkR0tIbkFGQ05ZRVlRSjhCNzhvdWlwZVlYVXJRdEl3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "\"한국은 뷰티 실리콘밸리\"…세계 1위 로레알도 K뷰티서 답 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ya2llSVkxQmdjalRla09VX2Z4Y2tUejgxVHNUN1ZVc0Y2SFFIQnB5aFlmWVBzRUh1UUlwQ1pCWk41aWd3cllvTE5HSmpGYzB2UFJfSl9NY25kRVJ5LXJn?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "맥쿼리 “삼성전자·SK하이닉스 PER 2배…실적 하향 폭이 관건”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PQ3YySjF1LUdUNDMwaFk2LU40Z1RETlItZXlWWlpMSFNlalZLUG1mZUdZcXNIN05zVFhuYzQyWXJBa1Y1T05UWjJ5MWQxZ2ZHODAtYg?oc=5",
+      "source": "이투데이",
+      "pub_time": "08:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "김용건·박정수, 55년 우정으로 떠난 브뤼셀 여행",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kUUZmdVdzb2lqYWp4NVVRV1hlY2hNTkQxeFhJMEQzNDRIWmZFaDVEUWFDNnZRTFl3OGF3by14SXVlMnVBODJrSUVEZw?oc=5",
+      "source": "재경일보",
+      "pub_time": "08:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "수혜",
+      "title": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQ1lFY1lVbU9kYlZfNjlfVGJUZUc1dFFfcWl5T2themNINEo0dkNGaDRNQ2JRZ1NMZEwwY2JXNjRQS3lqNl9TZ3lYWFppc1ZSZDlMS2xTMkppNldIc280RFJtOGVwalNJelVBLTd5MnY?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "경북도, 글로컬대학 350억 원 반도체·피지컬 AI 인재 양성에 투입…구미 첨단산업 연계 주목",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ScmxIS1V0OTBZZS01RVJpUlk3cmZ0UG5mb3NOR3dvU0x0U2JPdm1mbUI0V2p2R0VZRlRyYTd5NUVkeHlQdXJyQndhcXhBMjNPOGx3dERjMGxvOVpnV2ZpMlVFZmtiYjc3RUl3?oc=5",
+      "source": "미디어디펜스",
+      "pub_time": "08:29",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 다음은 신의 지능인가",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teGtpOTExZEJXeG1BQ2hQZ1JXRzFLVUwwMnF2MU9xSGlDTjhIN2V0RjBRU1RNUk1pcjdPMzJNanNIVm94Ty1VUWJ3WkN6VUJWT0IzZGVMT0tpbFNWTEw5SmFB?oc=5",
+      "source": "일요시사",
+      "pub_time": "08:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "생산 거점마저 흔들…현대차·기아, 中 자동차 공세에 고전",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTTRfT0U3eUtFdXdSTWlxbHVaSXdsYWhCUUJjVTYyd1U1TDlTeWJVVXVoN3RxNzlHMnNIZWR4NEpvZEdnY2ZvbzYtakRYUmo5UlhlVE01WU0ta2ZlNUtPT0dsU2Y?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "코웨이, 테라솔 최대 24개월 렌탈료 반값…가정용 의료기기 접점 확대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nc204aWxTU2JtVHlZTXprT19fblRfU2tGd0xydkNpM1VacmcxQ1V3d1Fwbi1vUWgxWU1YSFFmQUFSRUNYVEpiSFppVnFvTGgxcXFTWmJHaEgwbzFBRG1kRkN0UGVuME0xT09n0gFvQVVfeXFMUGxhZkVGa1M4c3cyWWNkaFd0emc4X0ZWSFlOOEY0N291dGd4dUczNTlvRk1ES2htLXdTRkRFdkJzVWROT19SaXJkLU5naE9ObWJ1Q21fZ3JJR0RwSEFBNzRzY2J5eUkzcExTTFRsLXlz?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "입덧으로 15kg 빠진 아내, 게임만 하는 남편에 눈물 (결혼 지옥)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xWU16Ukp3TTZ1S1RSYWRWQ3lxbVBMMUdjd29SQnlYUjcyVHpRcmdocm9BSEVVRUlvd3NlenhNRFM4Z2dUUHlSZnlsTEJia0FiVFdtaVdlOGZWaVVsVVc2YUxCUjN1bUMwaWJ6cEFR?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러 도달 확률 93%…하루 새 20%p↑",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZTmVSRERJMlhoNGoxN2tCekpnRDdaYzNyQ1Rub1Y2OWVMc3JTUm01STZJSHFRVjBTdGllT2Q1cW1xdmlxRThrWDJB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 노트북 GPU 210MHz 고정 버그, 무료 도구로 해결",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlYXZXQ1JveWFNVVVrQlZmUnhfWWhOWEZrRjh3T2VGLUtEdEstemVKRF9xTFB4RlFsd3JlOFhPWUVpLTE0OFNObnFPcGkxN2E4YVMxUTMyXzFfalpFZWx4RG1PQUFGMGdKUGNXbUlWQWY?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "코트라 \"불가리아 원전 추가 설계 계약에 韓기업 공급망 진입 준비해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82QmJ5VU1LcE9NTXdzZHdRaUxCVUJtUWlWR1JRUzZLTG1jMXJTdFVHdDhZdUpyRlpmT0tuLUhxWGVVcWs5MEFLYkdocW5zQUlfclRjVDJ6WjJKNkVBbHc?oc=5",
+      "source": "더구루",
+      "pub_time": "08:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "종합부동산세 과세대상 기준 공제금액과 주택수 판정 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DdHhQN21DOG5yUDNsb09valRfdzBaOU9NNlNDOXpfeUVoZ1M3YjAyRS0wNHZtdHhBRkU1Q3RlUF84SFFpRHB3Y2FfQQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "08:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "일본 ‘안보 3문서 개정안’ 발표…북·중·러, 다카이치 정권 규탄",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zQzN1am9kdXJnSDV2Q1NZSTdKT3lqQ20yREZDdHZZbDRsTjZlYnN3RHh1d2VpZEJQaEhNdTZZaEw2Qnc?oc=5",
+      "source": "자주시보",
+      "pub_time": "08:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "스마트워치 배터리가 추운 날 빨리 닳는 이유와 대처법",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6eFlHSkQ0U2E0Z2VfdzZUR0N5d3lENy1nWW1vaFVWbkJhc1N1eWctTlNiMkZSRzVMNk9LX0tQVWxtQTlDdDZPQ1dNc2tkY2ZpOE9PQlZMb014NWN4SThvMEdYZG82SFZ4VkZpYnhvUjg?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "[자율주행 시대 ③] 실증차 3000대 시대…데이터 넘어 상용화가 승부처",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DaVVhbDlKOHYtSVVRS21fME9rM2JBajBmeXpybVNFblFJc2pSRWVSSEtQNUdpZzZIS0xsTWVxMGw4WklsNllOckIxUlpRSnJwZVplVjhLbnVMRDRGLVN4YzRLM1BXa2tDQTVySA?oc=5",
+      "source": "뉴시안",
+      "pub_time": "08:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "차트 1위 곡에 전투 장면까지…문화계 덮친 AI 파도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56MV9Dc0I4bGMybTkxU3ZpMi1MXzg3SDBFeWV2T3FvWnkzMmpwVTNBREZkdnNjbUJDd09NZG85TE1qd1BMTkFLZUtNWEs0aXdwRDBVMGRSS0FqZDDSAWBBVV95cUxQN2puM2NiZFVtTWhPQjBiZ0ZuN3JKd1Q3WEJmWENGVERtYk52Ul94dkVBVGpvZ2I4amtuTE9FalQ1dVZ2T05lcDhGaHVkckZ5NHBoNGZIRlhONkdieWZra1Q?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "경북 22개 시군 에너지 담당자 한자리에, 햇빛소득마을 확산·AI 활용법 익혔다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5teklja1RwS2pRRHpSX0R0XzA1Q0RSdDNmbG50TG44dmpvclEtdV9rZkg2Y3Z4Zm9XZ3ViNkRuWHhNSjBZR0Z4ZTBPZlRhY0NzWmlreGpXLVdKWjlEcnlhVGM0UzMxS0ZFSERPbVdB?oc=5",
+      "source": "서프라이즈뉴스",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "‘사랑이 온다’ 배윤규, 조선 시대 남편 변신",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aNUxDYkozNzZNMTN3VHU3RUlWV2FVVTU1NTRaUEZNUms1ejV0aGU5aXg3Mk9QVWhRcEdUbFR4RnVEYW5YQmdZNF95SWVIN3RDMElPcHJLYzYwQWZYNUlxSURjRmx2NlYtRjl3N2ROMXJFUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 정부와 탄소 제거 '맞손'… 기술 개발 기업에 20억 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52dU5INGtxZjlrWFZWMzNCOEFrc2laUy1Nb3pZSWFod0g1eEY5MzdqX1BwcDhpdkRBQTUzVWNhbjRONjZpTTR4NXZJVFVGRUtyWldTV0xsS3hsRzdvbDBKaG5RVVhsbkl6ZWlJ0gFvQVVfeXFMTlZuRGRSal9wTExyZlpNNXN5R1pWeEtoUHZHbWRwbXd0c1RnTXVhV3BiZGl4dkZQYUtYZ1VodWdMTzlSd0VIVzdTODV3VUc4V1lDZlVSenp4elQ4MUF2NF9HQkQzaDVXWlJjb1VrS1JN?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "서학개미 이달 1위 엔비디아…미국 주식 3조여원 순매수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56SU5ocWRHOVdJdFd4NmxKU2NUZWkxT21kTGg0bkcxbkhDdGU5QUJWXy1acHV1ZVBVeDJ2M1ZtZmRHZkw1ZEtVM1dReGRQUnpNSnJkVVE4RVhDVFFVb3NWR2FFakRHS1p5?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "08:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[기획: 화면 전쟁의 새 전선] 모니터 패널 1위 삼성 QD-OLED, TV에선 LG·중국과 맞붙었다",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWJkMXNFdmt0eGw4S3lsWnVEZE5oUGRwY1kxdkl4eEhfY1c3QUlWcWhFZlFqaXZIV2Y1V1dRYUV6eVRrb0pKLWRmQXZfblFzblJqT1Q3d1VRcmJZUUt6dVVjUDdqcDZITXVDNXhZZWtrN3pMdjYyYURBWW1jVk9vS0FGdDdMYTRI?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "경상북도, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUQ3UyVnBXdHJFQXZhR2IzclYzT2hWYVN5X19iLUhxQmJqbF9GNTdacXhoaU1rRUN2OE5jaUZ0NTRZLVE4MndsaGdMa3psSy1JYVBJ?oc=5",
+      "source": "CBN뉴스",
+      "pub_time": "08:21",
+      "round_step": 2
     }
   ]
 }
