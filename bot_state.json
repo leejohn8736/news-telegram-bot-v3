@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -209,6 +209,150 @@
       "source": "스페셜타임스",
       "pub_time": "20:49",
       "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 임원 232명 인사…완성차 기술 경쟁력·미래 신사업 실행력 강화",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBVkdOalhSRGcwdmdYZmRTa2NRam5FenIwQ2tPT0RDMzBoOHplYTEtRjY3djlfUkdpR3ZQSE1KT29HUkw3Y1dqZUF2NkRab24wOFYzZDFsX2xDMUxhU2JMOXF0Sjg0cjV4bXZxdzhmNUVlZw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "21:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "1255회 로또당첨번호조회, 자동 10게임·경기 4게임",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BZ0ZlZ0JhV2N5XzI3VEFHVGU4QXdxR3J4MWl2Z0ZzV3BwV0ZjaTlmSUpsOFN5WGhXZFZsM09rME84d3UzVFhScTlHaU1lOGZwMmNRQ0RONnFqYnBaSVNaV3VLaU5WUmhoMzJ3aXBvTWdnUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "21:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "[오피니언] 힘과 거래의 국제질서, 한국 외교의 생존 전략",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zRGYzT19mdnlza3BYWW1neHlkZVZmS1o2Z2RPLTZ6V1VFYW1WUkVjdUdhQ0RhUDJRaE81SGhWY24zc284bkQtYXpCYlBhY2E4NHBVV3RXYXBCZFRvU1AwYVhkZE5BWmlHUi1YVVROdkE?oc=5",
+      "source": "Korea IT Times",
+      "pub_time": "21:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "세종대 산업대학원 부동산AI융합학과, 빌딩온부동산중개㈜ 기부금 전달식 개최",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04YVhZdlpTaUUweU4zQm05aDJhWHlibVZjX0hXVkVfUVZLVUF3VFFfVXVTUF92M2h1YW9yS1hpakNYRGFTNnY2aGwzYmFqMTRRWE9KQlA3ZmFqWmlJNTZtVUVncktXQUVoLWc?oc=5",
+      "source": "뉴스티앤티",
+      "pub_time": "21:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "이란 해상환적 감시 강화 등에 12월18일 국제유가 상승",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSTkdlMS1IOFlKWXNxQ2J3UU01S3EzVi11TmEwSlJYbTk1NDFDRmZJaVNQcU9KT1p5VkNQY0pWZXlQWUZJR1ZiX0Z1R1VJUjVJSHN5eVF1U3czY0FWNE9zTFhBVVd2LVlkbDdFTjBEVUFEdw?oc=5",
+      "source": "에너지신문",
+      "pub_time": "21:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "美 금 ETF 수요 437t, 금괴·금화 전년비 25.2% 감소",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UazFXTThjQTgwT3RiWC1XYmhjaG5ORWh2ZWl1S1RwaEpDNWYzZHpISnl2Z1V3ZTRuLUM1QWhhZ2xrWWFpNURUbk1QczdMaWVaLWQtQ0NWRdIBXEFVX3lxTFB2bFJQSkVGMVBGdnI3OFB5N0VaUU91ZzZ5Ui1maWUwd1YydUdhLUFvcWtaYjVSeVJRMkFmaTdYS1ZjQVlxRmZaLWJYVS1WTVk3UFJoLTU5OVhsT1RP?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "21:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "한국장학재단 ‘AI 온이음’, 청소년 안전한 AI 활용환경 성과 인정",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EN3NVSDJqUjJoZE5QdmJFV3N6dDAyQl9jN0txbjRTRHk3RGFfZE5LRm5hYUN2YlptMXhLd0VPZHVDaHgxeWdnM2JaY2tuYmxKQ2J6dERacXE?oc=5",
+      "source": "경북신문",
+      "pub_time": "21:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "조선업계, 공정거래 사전 예방에 힘준다…삼성重·한화엔진 나란히 AA",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzOElsWmZEZjRNMGlsVWFGcmQxWjg3b25MdXZpanJEa2NfM1VWeDlBaUdsMnBWZ19NUTljNHN2VWlMQVhEdnJvNEVmTGp4TllaVEtlMQ?oc=5",
+      "source": "더글로벌기빙뉴스",
+      "pub_time": "21:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 칩 100개 생산라인에서 사라졌다…수사선은 홍콩과 중국 본토로",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wOXJaVGZfRnpSUDJPWThpM3ZUbTVEVm9POGVfQ2M2VUNlSU9ZOUhoNWZCTnRwX3VlNkczcW9tLUJSUGRWTzJBTVowZFI5X2RsY0w2cnFoTUM5ZVpRN3BkRVBCV1lVUQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "“핵잠수함 등 안보협의 속도 내자” 공감대는 성과",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTQ3ZJRG9MZ0VCOEgtam1sdUFhcnVrc1BJVC1MSExGa0xqQ0k1VzVrZk41Q3NIdHRVZzNhSXctekNwbkVpbUVQM1NsR2duRi1rUUI0V1N1VkV6NXE5QVhEZG03ZWhYQQ?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "21:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[서학개미 레이더] 비트코인 4만 7,177달러, 3%대 뛰었다…PCE 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54SHU5M3d3ckRGN1kxdDJDNm1MLTJsWUwxLVZhRExxSHFVVUE5aTdYVDlqUzUzT1hrWFMzZmlaRGxmM2hFeUFsMjdn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "[카카오] 카카오, 이모티콘 연말결산 공개…카카오페이, 참여형 금융교육 도서 출간…카카오톡 11차 정기 업데이트",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1seW1iaG5OT2M2WlF6cm9zblZuNUk3WTJXN2VnU1pqbGQ0TlR5M3JNeGVlSzUxSmNvckRCRGVBenBsWU56WktSd1UxQm92RWFVUEJPRjJMVDdpdFZkR09pWWNRaTVVcGY0VXNKdUhEZF9Sdw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "21:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "횡성군, G온돌봄 의료복지사회적협동조합 창립총회 기념식 개최",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaN3lwc0htOHFWZkY4aE40VVdNRE9wVFMyMERMcDNnR0NteE9ZQkkxLTdyU3luS1VIREdKOXVqRUZtci1pRXhxN2kyb24xRHRqc3ZmWm9UUi1rQjdEc3pXSk5idl9ZLWphanJrZEZZc3RqZHdS?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "pub_time": "21:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "제주항공 참사 유가족, 항철위 조사 자료 보완 요청",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUm1EVmVfaXlhMVU0M21TR1ZvbDBLcXJXSE9LSmg2RXhsZHNuTXNqUTVGUHlSUHQ0UjRjR0h6ZU1JTm5DNkRWUWlHQ3lSVUJTcWsxQ25JMWpjQzZheFZEOA?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "21:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "외교전략정보본부장, 美 후커 차관과 북핵 공조 등 논의",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CZUZxM2tGRzBKb1NjVjVVRTNuLUppNWtpUW4wNEI2MTJpQlI0M3Y1UU9mLUJNNzVvVlM5RlBjRzlRVkJnbWh3ZV96cktYeEdYVTl4SkxnNzlQOWtuWXVOenotbGhZaVR1TExN?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "21:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "세종대 부동산AI융합학과, ㈜더스마트컴퍼니와 산학협력 MOU 체결",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wam56RXByLXlDNE5sVVFWZ2R1Rk90WmJBVkJjdm93aERveHJ5N2ZqZVNJemdmWkpqQXF2MHBqOTBqYmJCSXBVa0ZET3JGUjlFdlZsdm84cHV6d3ItUEtmUTVlanBDazFGR3c?oc=5",
+      "source": "뉴스티앤티",
+      "pub_time": "21:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 18일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaEpFS3dJNlJjMHY0TDZXcjVJX3NuU3Rzak81V0h3OEZlbGJRUzNXNFdleFppYXh6cXUzaTBQdXc4R3JCc2prTVpvbEY5NjBSMVNMVWFiVTdpVTRpSWJrYTJTbWQ2SExUdFE?oc=5",
+      "source": "금강일보",
+      "pub_time": "21:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "게이트, 비트코인 선물 ETF 연동 계약 23일 정산…나스닥·반도체는 21일",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaDZQZmJmaDdCWGpXZjYwNEMxTHJmUTh4TUdQdXM3LUM4cmJubzJISlZIRHp2S2kwTXNkQmhXdVdDM09zMFh3aGdKRmR3NGJScEtLREVXMHJOaFRYT21DSzdyQkJFeVE?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:07",
+      "round_step": 3
     }
   ]
 }
