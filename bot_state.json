@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -353,6 +353,94 @@
       "source": "제민일보",
       "pub_time": "21:07",
       "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 '4만7128달러' +5.97%…이더리움 +8.61%·솔라나 +9.03% 동반 상승",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iXzFUaEVSM2tHMjVHd1dERXhtMVpONEJNbVpHYlZwZ0g4WGp5dHFGU0RKOHFGMVFkRTZibXFtbC1QWHJHa1VqanVfNXY5anpJU3ViYUpiaHowWGpqVGp1Wmx6WXVaMHFBb0NyczhjbGlQUzQ?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "21:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "與 “한미 경제·안보 협력 진전”… 주한미군 발언엔 유감 표명",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mLXRybFJScDV5dXFaQTc1dnZ3dVlyd2ZWMkFpa05VUmZIQW1fbk9FZzNUcHFnNU9FMlZDNngtbGJBUmUzV0hzYjVXM0tVeFUyQkxFNHBfMHpNd0NpYzJpYlJMczgxNGdEdmc?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "아시아나-정치인 이철승 그리고 광주·전남 반도체",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3VkdsaXQwMHMwSHFRNTE4N1BfRl9jRS0xWWphN2V4OVF3UUxGck90NG1OSGJwRGp0Y2VFSFE5eUlkQQ?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "21:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO파워] 마이다스아이티, 실적과 경쟁력 다음 과제는?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41RlI0VTl2V1VmemZiaDA4UExQbmQ0bGwtYzVGZXh1Y2xQZkhVWDBkbWdaSHBTVXFzQ3JOeUI2WW1zeUxZNFhZWXpSa01aOUZvVmxvbEE4b0xoLWpFekJuYWRoYW5UUG91MWtWWFFKNA?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "21:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRjM5bHAxc1VQZFk3Wld0ekVWUEhQOTlOM2NBVHpuZmJyWFlWeHEzRHdRNjhLTDF1dF8zcElIQVJuWWNCclFVTHluQjJ3eEFuVkY2LTk2cU8wRTlWcmJCRi1aZ0JiU1FiRXA1ag?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "21:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "베트남 여행 11개월 만에 2155만 명 돌파…한국인 366만 명, 달라진 동남아 관광시장",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWI0a0FUeXFQWGNIenFEUmY0b2FMLUtBOG1PbDNtc3hhOG45aTlXWE5WTURhR0hYZlVxcDBqV1E3VGtwQ0dMRWpZS1l6WDdCX0Zic3Jaa3A2cUhWbXBPNXpBMkJsMHk1eXJaR3R4LXRnOEFvNXN0cnRnSG44TUdEU2tNT3M?oc=5",
+      "source": "여행레저신문",
+      "pub_time": "22:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "특집｜EU, 전쟁과 평화의 경계…푸틴, 나토를 시험하다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaVVRRFBtT25kalJYczJJS0tiUmJNaE11dy12WWwzYkZESjNwWkVyNzFBMHBDancxeDZ6T3BwQUVzdWJzQXFaNGI3ekc2ajdFME0zb09PTFFUVExVdWpyM3pWV3E3OVRteFE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "리나트레이딩 리쥬에이지, K-뷰티 피부 자극 시험 결과는 어떻게 확인할까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tUmRCd1dNVDF6TW1SVFVrYzNVbjhBb3FDVXFwVVRkY0lSb2FRVHZOYjZJRk5tMGhjNER5Q05rZVVJVW1ZZkVCdFRR?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "21:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "구본영 충남 정무부지사, 중국 웬민다오 부회장 접견…한중 지방외교 협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vcDFfLUhIRzdoX1hacFJqN21GRklSQ25aSGYtRXp6aFR4OHBlQllsSWJTZi1QNjQ1bkV6UjNvUVc0REN4N0JGVUdySU93Q2R4Zk5R?oc=5",
+      "source": "아산데일리",
+      "pub_time": "21:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "한 남성이 통신 매장에 난입해 여성 직원을 칼로 공격했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbkE5cnZHZm9xSHY3ZGhYaUFna1JDZmZsU0c3TU84NlhpbDRuX3B1REZoVVJhcVJndEFkendEMG5BWWJDYmtmckxxTTlDVUVRTXhXeS1ZSkM3WExWeDlTS3cwdFB6T2xwR24ydmROTWc3SElzRjVFU0VuVldsRXFWWDVnR3lzdDJlOHctYmJpUQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "[미중 갈등] 러트닉 미 상무장관 중국 겨냥 ‘반도체 속에 GPS 기능 넣겠다’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KbkRvNnRkNHJMdS1hLWpfLWszcFozTVBMRlZuWVRMQVJkdmZPNW1ERDR6ZXY1MjlZZjdFT0JtNXRtQ3k0T2xqb0tnOHFCVS1jRGJZOEphTngzQXoxdExrWEl1azhxQkpFLWI0LQ?oc=5",
+      "source": "https://www.climatepol.com/",
+      "pub_time": "21:41",
+      "round_step": 4
     }
   ]
 }
