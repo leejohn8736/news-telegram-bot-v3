@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "SK하이닉스",
@@ -57,6 +57,78 @@
       "source": "www.sisaworld.kr",
       "pub_time": "04:38",
       "round_step": 1
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGpfR21vbkt3R2UwbmdvZWNJX3BrRlAtTkJYdGQ5SG84aVVJUzRyNTJmZHRoVnNEYkNDN1RudURaUkR3eDItd0xPalhGWlhTRE1JNmZUd3Fpel9vZ3lLOXU4Y2IwRW1DYlFvTmJRRmc2akFBYmtSeTJZS19UX1oyVQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "李대통령, 미국과 안보 협의 물꼬…무역적자 숙제 안고 귀국길",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZmoyd09mNFZfN2QxVjZYNTlDS1VNSTBzVzRKbU1KWUZudHppd1lDcmt1QkNocmVmc1Q2bTJ2VXVNWTR5dWZ1dnc2UzZaVHU5SlpMaGphVEtTelE?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95ZXpHQjNKZFR0QWNwb1JuQVE4VlBoeVBGeGlZblZ6N2VqWmxxQlhVVHFnMnZPN2hZVFNadzhVb2tQU0ZEU3NXNm9sUzYzQXBFYkkxUGFIMUw?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "유엔 AI 거버넌스 논의에 세계 각계 900여명 참여…韓 공동의장",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSQm9iTFNKRUlpRThNU29rUTNOQktrZjd0YkRpdkVfRDFEQUM3WHpNb0lHVUVKaUphQTBsTWV6ZjBqSk1aTHhKOFhwQURuV0VIMDNycm5jMHJhNDjSAWBBVV95cUxNNGFrR01Wb2E2VU5yVDAxal9MUEhhbElVRXhLZzZ5M3Z3VmZzZ0ZpZ25OLWx4WUlSekZXVWZQVEp5dllObGlRUWdtZWJENk1vZ1RxdkxuXzdiYmQ1UzZUVjQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[모닝 뉴스브리핑] 비트코인 약 2만달러 하락 外",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aa25mQS1ZNGNub1N4OXZCZzlDWE1BMnJudmxub19hZXZNVTFaZGlRR2RSRk5nN3l4QWNCMWFocTZheG5OOW9vcFNLRFRUcXhFS25CTExGOTPSAV5BVV95cUxQek90eXNPQUN5dkhLWFFxbnBtU3hqS3Rpa3ZlaXc3NE9iNEFGZ09vTmFBQ0E2ZkI1ZXoxTWpmLTUwZ25fV1RMTmhDSGdlRXhOYnk0SWxybkRJckRJNzJB?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "TOPCon 태양전지 은 93% 줄인 니켈·구리 도금",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNUS1PejlaU2RsZHpTZXNhYlp0bnJmS1JiZ21FZ2V5VTZ1LUlza21hWUNpTEJQODRJYkttdXF0YW95VE1pcTlHa0JtenNNMVlNTmhuZnhWb1lsNWlHeno4M1hGZTF3QQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "05:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "안보 협상 미루더니 '무역적자' 꺼낸 트럼프…마러라고 회담 득실은? [청와대+]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUVJHZ2dpaThYaUJ3Q2d6MU5BZjduZmVkb0pvMlJVdXNkRE15WTB3RnF6N0l6RzJkMER2b0k2UVpsYkdJSGJQaGFVeDFPTWhoVDZBWUlPV19pelF1SVRYVQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "윌리엄스 뉴욕 연은 총재 “AI수요-물가압력, 추가 금리인상 필요할 수도”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jdDI3QkxyRXlnaVIyYVYyWGhkM2xqaEFkN1lUUkIyOEpVRzd3aFZXVkI0emNUdk5aUGc4Q2NlOThiZVhvai11aTFBYndJQlFUclNfd0Y0NWJ3a1lLNXZ4bnJNQjZzZksw?oc=5",
+      "source": "아세안익스프레스",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 46,891달러, 이더리움 1,543달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAySnBjaVhlcDBLa1BGbFY1cGRCWUlhM3BKQ1QteUxsd3dvSDZNYXBQS1l5eVFLSDJnd2h0OGZyZEttN2o1QXpvUGZKbVg1bXdaWDVwc1ZlQmfSAV5BVV95cUxPMWUwZWZydi12WkFIY0RyaEhYcXZCdlhxb1JjY1hlWGRZdnBXcHRjNkNIOUJuX2t4VUY3SFIzYkxzZExaUUFxZDhaM1QzQ2l1SzhEVHR6bUpkWmdOQTFn?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:01",
+      "round_step": 2
     }
   ]
 }
