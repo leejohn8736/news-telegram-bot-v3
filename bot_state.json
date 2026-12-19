@@ -1,5 +1,86 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "보안",
+      "title": "톤 기반 대출 프로토콜 에바, 보안 사고로 운영 일시 중단",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zNXRVdzIxSzhIRFZXLVdLeE5iUVFjWFlva0dlU3l2cFFWTFlydnVvNzFuS2xFeTBxdHdnbm5XVDJKNng0cndqY253Qi1MNDI1?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 일본 하늘길 넓힌다···하네다·나고야·고베 신규 취항",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TSEd2MnRrZGdPMDFBdFJhaVlGYl9GRi1OeDlUWXBjNlRLQzVHcGgycUVEUmc4RU5Od1VkeGUwYXNDdG1NUkhTSkdaY2xPZnpLdGs5elZ3YkY?oc=5",
+      "source": "경북신문",
+      "pub_time": "20:26",
+      "round_step": 1
+    },
+    {
+      "keyword": "남북",
+      "title": "\"내년 김정은과 회담할 듯\"…남북 대화도 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SZFNmNWpPVkpWTGw0SjNaSEVxZGxIa0ZYdFp5MFVUYWdlenk4Z25jTzRhZjQxR3p2cDJxWHZ3Tjl2MGVBN1psSW5ac3hfVVZqbWgwandIM3ZzS0NmM1ltY29sVHh4amNacmfSAWZBVV95cUxQU1doOFdjamVPM1gxYldCMmlIdFRpeTR4SHU2aWFZbUFkamhQenoyXzJ2UlJHNU5nZnY5cmE2ZmYzZ1kzTUhuYnp5cGZqYUR4Nm4xN3dpQjdSc2tYUU55R2ZSUV9xVWc?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "20:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "곶에 파도 에너지가 모이는 건 해저 지형의 굴절 때문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4QjVmbGEyaHdkSlZGcHJGb2hUOGg5U0VKZ3Z1bldpN09tNFVTSVB5RGVWS3hTekZueWIyemtlWUQ2Q2NwMDFyclgyWVg1T2R5M3dkcGtjUlBrWjk3U21qWWRTTU5lZw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "20:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "어느 전시회 ‘아프리카 미술여행’, 따뜻하고 친근한 모습의 추미애 경기도지사 조우",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WUlM3SEFhYkVXUGp0Tk9SczRqS0lOSXI5bzBFMXlRWTFXWW9OU0RIbG1jc0I2N2Y1emVzME1MN0JPTk1sZHNYLUlBRDA1ZFJ0RDB2Z1N5VElabnp6MkJndXlyeDliOU0ybG54cG13?oc=5",
+      "source": "아트코리아방송",
+      "pub_time": "20:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "인천시, 앰코테크놀로지코리아 송도에 반도체 테스트동 준공",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjbXBZVzBScHF5cndFUmdIc0tMUzY4MVFQcE4zei1pQTZlbmpFWm5uc05EUU1Sc3g4NHphWWlXanJ6SDZ4MU5xeTlOQU1Fb0VKakh3TGc5ZFJkMnFFWjB2aE5YeFo2S0hzMl9v?oc=5",
+      "source": "일간투데이",
+      "pub_time": "20:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qcGJXZzJuREhBdzNvVERLbHJxZmg5aUlhS21Sb2RPMXljLVIwaUdRNmVyWnRJWGt2bmF2NXotaGU3Ym9ESllCTVE5NjE3VVRnMDYyUWVnVVNlYkx5dHpvczRZdEEtX0J1QlE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "20:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "서울·경기도 모델서 답 찾는 호찌민… 교통망 확장이 부동산 지도 바꾼다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zUlg4d2RkUHNubzVRWVR2X0wwdnBfemRWVTV4NkpvcE9GTFduejZ2Ql8zMEUyN0xVZ3o3SlBDd2REa1ZrVnNGWQ?oc=5",
+      "source": "씬짜오베트남",
+      "pub_time": "20:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[투자/반도체] LG이노텍, 베트남 하이퐁에 FC-BGA 1조2천억원 투자…AI 반도체 기판 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UYjRCempTUDJHQWtTdG93QWxwb2RjWmRldTNIbTJ0Vm5HS092YUllc0pIaEpPOHZzYXhEQzhNQ0lSTGlvSkFVaDAzNnhIY1lrUnRtSU1XWUU3VVdXOVkybFVCMGR2S0hXTGxkUkhxX2o?oc=5",
+      "source": "굿모닝베트남미디어",
+      "pub_time": "20:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zMDFkNkdTXzhmQ2UwR1J6YTNwSk1NeXM2aGQ2WFptZk8yT1lrbmtacmRFeXdFMkdKMVRfZGIyTHRCX0YyMG1iWGtUZW5INk95dmRIcmhXOEFRYzNTd1JpaUpFMElqMjAwS0E?oc=5",
+      "source": "AI타임스",
+      "pub_time": "20:21",
+      "round_step": 1
+    }
+  ]
 }
