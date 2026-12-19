@@ -1,5 +1,126 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "보안",
+      "title": "금융권, 양자컴퓨터 위협에 공동 대응…23일 양자보안 간담회",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jZVhxOXdXcnQzV0thZnZUSDJBb0x3SmplOXktazd2VkU1ckFKN2FsbzZKOFpWSnZkSDBnZ24zX2lsSXdJZTFJbWliaGk0Tm9EMjlNU25RbWgxNTFIb1VwbGM3UjJkMTNN?oc=5",
+      "source": "공감신문",
+      "pub_time": "07:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "[IT돋보기] 카카오도 AI 비서 경쟁 가세⋯조만간 카톡서 시범 운영",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrdE40bE16d0dYeEhQSHF4REduZDVlVXkzTzdtcFYzbG1takMxQ3hZZ1Nod0xHVmxWQ1Jid25QNG96b1JxNFFfU19scVo?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "맥글론, 2027년 비트코인 1만 달러 폭락 전망 재강조",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkg0Z0N3Q2F6Z2o0WW55VVk5Wmp5VjF0OUFjZFB2b3lXNU5Yd1VRZnRZcE1vN3k0UXZXWnE4NnBGRXNWQXBpbUItRWlha3FjYmhNX0pHYThTSHd2WDRUY2FpeEw0QXNiQnRBWVFKMVkydHZzNHZwdC1KZ1FLTXpfZldWSUVBVnZocG1PaW42MzZpbHFnd2tsWDZieE9hanBIczRmS2JwVTJRRVZiQl9ueG1UdHZ3dw?oc=5",
+      "source": "Bitcoin News",
+      "pub_time": "07:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZZ1A5TWZIeTNnYVBMenZtMlgyZG5TOU1GMnNMTnVKX0s1MC1OLXNuLUc0WE9wdWRrSjNTclVFRHRIUkZSeFJ0MEdyOEdhRlZyQjl3cTh2M0xXR0R3WUdaMUtoQQ?oc=5",
+      "source": "더구루",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "“미국 정보당국, 세르비아 방산공장 폭발 배후는 러시아 군 정보기관”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HaEhzb0pSRWQzUkg2eFdwM0d0dXNRUmtEQWJsamNXTVlJYWxzVGtLYnpHQjRjcGRyTmxWejN4bjlpb0hLUUVuU2ZhRnBkSjVuT0xNODVySEgtdnc?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "07:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "산업이 외교가 되고, 수출이 협상이 됐다…'K산업' 앞세운 경제외교 명암",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LZjZ6UFZFZERyZEJqMl91OTlfaDQyRFJyZ2M4cC1oRjVvcWVUUlVVV0dLUmVWT1pIRGFKT29KZGgyUGxIdHg3WTNPNVlHZlAzaFRCQ2h6eTZrNUdTMzRJbHhobjZNUGprdkNKMllIejQ?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "07:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Z3FweGVzbE1Mc25IdXJzQzZHUEdUbW9xTURvYzc1QTg1Q1VzMzgtOXAyY3dtbk9ubEFNU2p1MWZYajhkd2RYUWhXbmNxT1FIX0lianJuNUNWTUhGN1lTZ0FNYk9OM3BfbVE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "07:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "한화에너지, 이탈리아서 800MWh 규모 ESS 프로젝트 2건 매각",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50THlqT2lfb3QtLUpaYTktTDRXclphSkVfNjlBOGlLdlI4UU1OOVB3Q3Z2X3RJMlIwRzhQTllXWlZFX1BxNERLbmRqVzNBMkpYUTBSMW9ROXlHdEFCVVltT21ndw?oc=5",
+      "source": "더구루",
+      "pub_time": "07:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[글로벌 주간 브리핑] 중동은 다시 불안, 미국은 빗장…반도체 호황에도 드리운 먹구름",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jaXZ2YkRmUUNJUjRDNmx6Y3hCcnk1bTVGaWp6Q1o3T1duYXgteEtMQnFZemppN0NWRVNFalh5bkpRcnNjNVdRREJnMng4Q1hTNzV5OEFJTEZiNVBGOW9Tbi16U3RjNjBMdHc?oc=5",
+      "source": "월요신문",
+      "pub_time": "07:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "에이피알 4%대 하락…화장품주 대체로 약세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QQWtOQm42Yk9qaUdvbGg1cUNwVy11NG1ILTRVQ0xRbURfV184OEE4T0RRZUFJZFBfQWY4dTZ6blA3VWMwXzdoV1BPckdvY05pRnRzOGNLTDlhMGxjWWFtTl8yUHRaRm1m?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 인상 충격 9개월 뒤 최대…내년 봄이 두렵다[고금리 경고등]③",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FNzVrTHJNNFZaaldQZFhFZ3NBSUlybk4tVVc3bHZkb2ZiWGxNdkZEeGN0MlBlNUphM21yNkYxTHRiaG5xNEJkOENHT1FGQ2tTVDkxcnk4S0hNM0hHNUJkaWZ3?oc=5",
+      "source": "뉴스1",
+      "pub_time": "07:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "美 최고 성능 AI, 연구 활용 제한…우리가 프론티어 AI를 가져야 하는 이유[김현아의 IT세상읽기]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzlqRDZGbzFzUUhRNU94LVpDbUZqVlZJYmVvZkt1VzY0RFI1UVZnNzV1S1dsN2h2ZnplYnNhcHZ4YmxoMXEweUh0LVgyRjRyNmRrOW1lREhVVTBJN2FNWDRGMk1OYXhqNVJVaDdEblZyVmlmdF92Z3ZxczRaM05rSg?oc=5",
+      "source": "이데일리",
+      "pub_time": "07:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "260년 전 조선시대 '핼리혜성' 기록물, 세계기록유산 재도전",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaY3hCektVTGt6cnlxb29uRUJHUFI5TDhpV0RDcWFvOERZXzd4c3FrZWZGc0NnekJMc2UxRFJoVWR0UDlQX0pyTEQtd25jN3Y0SGNpOWZmempIRW9sOHJNcHRn?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "07:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "2027년 비트코인 역풍·순풍 10가지",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVTFsQnIxV0RkWWRXZjZFd3psaVE2bXk4Yll0LXgwTkpIUWhBT2doTGNpYkp2ZURSQ3I4dDR3ZUctM2VENzc2OXFXZXRoV2UtUnB0VmNGRmxSWS14MVpMcktYS2t0cDB2MGRjR0J1dXdnTjJiRDBSWHZSeXg5UTNOUURYNGFlUQ?oc=5",
+      "source": "Bitcoin News",
+      "pub_time": "07:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "\"미국 항공청, 일부 항공관제 AI로 대체 추진...관제사 비상 시 개입\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zT05BVWlRQ09JakU1MENKVmlfMUF6RG9ZbjJ0UU91eGNZUURKclNwX0VMbTU4dEFGMWE3MmdwUVM2c1F5SHZtUVlEdGlqREdRTmh1Y29XSjRnWGlLX3c?oc=5",
+      "source": "YTN",
+      "pub_time": "07:43",
+      "round_step": 1
+    }
+  ]
 }
