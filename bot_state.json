@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "조선",
@@ -513,6 +513,142 @@
       "source": "경남신문",
       "pub_time": "18:36",
       "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tc0d6Q2xrWEtwb1N5N3F6bllMZ1hiNVliN1JEXzl4UE1Va25VU2Q3QWRlRDV3eUs5dDlIdFpmUlZiam1ORTNkZ2tmOUNudS1qYXNwLWNUSXItQ2N0a2hUNjdiWnJCcnI2X2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 용인 반도체 클러스터 방류수 관리 강화…지역과 상생협력",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSktVbTBLTnNPNzQ1VUpjV2NDUmZ5eEdVU3dNTGsxQXFnakptX3ppNWMydGl6YVRUSGwzVld3R3FHenJVbU1JR2lxVHNHTWpNZkwxWl9HSVY5aV9KYmh0dHgwS3M1SG84bG9z?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "19:08",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 평가손실 538조원…장기 보유자마저 흔들리는 가상자산 시장",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0weEdiVXdISDRPZ0RpTVRsV2R0cTR3eGxYYjB4T01TSXlCQjhNRmwtVFhFdEZGOVBCMUYxNTg2aVdfOHpIT1BtVmhldW1WTzc5NHJ2V1lwalQ0ckZpWWlFX3ZpQzI?oc=5",
+      "source": "www.ppss.kr",
+      "pub_time": "19:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인천광역시교육청, 인공지능 시대 학생 맞춤형 진로·진학 상담 방향 모색",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KNDVJT0todjJTRjBuLV9ueFM3ZHQtYWRFNVV0TnlrQVpaMURqZy1iaEFFNjByWDFseXozZ0c4ZEpvZFdDMjdpOUlNRHV0SU1KbGs1RlAzWmdfS2Y0TUg0Rm40cDZXN1BEdlFj?oc=5",
+      "source": "일간투데이",
+      "pub_time": "19:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "솔라나 보유 포워드 인더스트리즈, 50억 달러 증권 등록 변경서 제출",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sT2xRX0FERGdjazc1emJEVGQzd3BXTzFod05SUGxnTlpBZlRwdnpZbGdJaTN2ckxEMmlqYTZ4QzZLb1dVMzNZaFBmMk5vWXJaUVBKR19UZlBCNXlYUk9UVURfd3BiSTA?oc=5",
+      "source": "제민일보",
+      "pub_time": "19:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "[제약바이오 IPO 가시밭길] 다산제약, 몸집 키우기 딜레마…‘출혈 영업’ 감행 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSE1GUk51NVZFTXpHaWhoNjZpNXpXZm9WZUM4SnQzOEJKRkM5UVlnTW1Nak1Jazc0QWxpQ1YxOGhiVGIzbHhSaFFlZ1JCZG10YWh4blY4aUZLY0hnc0xmRzVjQ2x3cmdsWEZZa1JRTHdORHhwQ0w1eGt6VGJSSDlxbGR1ZTFNM25ibHNHRVVETQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "19:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "\"관리 불가 인정하고 교육체계 바꿔야\"...AI가 수능에 던진 과제",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RSHdHUjVUMHZRdW5ja3dETUkxYjJSbUlfajNtcFZDc09SUWg3T0VoeHJjcy1LczBuSEkzSmJidG1OVHJyaHpaYk5uS1VlTk0wMzFtMndyUWkxWmN6TVE?oc=5",
+      "source": "YTN",
+      "pub_time": "19:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "[사이버 보안] 정부, 해킹 범죄 처벌 대폭 강화…일반 해킹 최대 징역 10년·주요시설은 20년",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOek1SSGF0SGdCeC1kLW5SaTJUbm04VEFOeFgxMHhOVmJucVRMaTFWZjN1RldNUXJwS2dqZjItRmpxYVA2U0J3b2x3YUdrejFmZHZKcDF1dGJKZWk0SkxkeWtvR0pzckhheEtEaDFVeFQ?oc=5",
+      "source": "전국뉴스",
+      "pub_time": "19:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "성수동에 베팅한 '국민타자' 이승엽…빌딩 가치 1100억 '홈런' [집코노미-핫!부동산]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MM0ttNmllY2NTZXZNOWRLeDVjRlhYbjBtbjUxVmFDYW5scEZCbmR2a0hQS0lnMW1Td1c1T1gyYnpFdnpweVVjX0NXQ19KTXB2NmJadkNUVS0zQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "화웨이 디지털 파워 아시아•태평양, 업계 최초 Full-SiC 올인원 가정용 에너지 시스템 LUTERRA™ S2 출시",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kX1hMREdnNGNBZkdmN1hOMG0tbTlHbDhkTVZiUDZyZmRtc01zSVZoZEU3cDh4cVVzYUxXWEgwSDMzUHhOczRQQUxBeDlTNjRZLTdVMEpR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "19:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "[금리·물가 예측] 러시아 ‘인하 문’ 닫았다…2월 동결 65%, 7%p↑",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uM1FXamlSR1ZsYUlsTF9NMFpOZllqRnZKWVdzMUVhS0pQV3Qyem9HNXNGYnZ5dXQ0Z1BwaXJ3OEZYS2hRVkFSLWFB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인 반도체, 충주댐이라는 수자원 기반",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aQkdBa2tuSGZCaFJFQmh1c3lpelhHY1YzRmJmSFlSZkMtWXFwcUJQSUxRdlJUZU94S3cyRkRqSG1rM1hNUjJKbjI4aWFpbGVXcHFic2QyejNYbUhPNFFPZ1gxRWNrXzJ4?oc=5",
+      "source": "광교신문",
+      "pub_time": "19:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "12월 19일 금 가격: 세계 금 가격 2% 하락, 국내 금 가격도 하락세.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJScTU5Yk42anQ4ZnNUVFpiWmpFdXp1emJRc1haTlYzSkM3NGdxUkx1dEp3VzJKejhCNnFnSTVKMU9Nd1lkMjN0dzgwSzVGQzZUYXpWNHBDeW1tQ2E3U3IzTUtuanRJUXVyamNIX1RNNHBnb3dFNFJ3S2sxWmYzb2F4ZlFhRktjbVZBQzZIak1tWDJMbWc?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "19:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 4만 달러 하락 확률 22%…하루 새 21%p 낮아져",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJQUZ2bVhQWmhOWnJtVHhhQWZkVjFxVjFiR1lvNFh6LUhLa1NuaGRzRWZpcXl6UVVRdUpyN0NNQ0VTeGJHMHRJV1RR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:02",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인천광역시교육청, 인공지능 시대 자녀교육을 위한 학부모 아카데미 운영",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVFg2cEFySElLckJ4UkhVVFBReVhGRWlQcWVoM01odnBLZVowdHBmQ2s2cGlxQTNPTC1HVnlIUFZ2bXZTLTlqR0dwWFBPMFhGczN1RWdLOGdLT29HbUpmYlpMUzRoenZ5RFJn?oc=5",
+      "source": "일간투데이",
+      "pub_time": "19:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI상보] '마레이 트리플더블' LG, KT 101-90 제압…시즌 첫 4연승",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pUmVzSnkwU1lvUUczci1WdzNHdUdyY0xFWWlmM1piXzF2SE9pOEhWbjlJcVkzNHVKQVRWa2UtbDY4WEpSQld3T09qLTVIN01TTVRSOTRLc3YydDNX?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "19:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "코인베이스 “해킹당하지 않았다”⋯외부 업체 보안 사고",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52T29YTG9NaWR3S1d3UlRiUHI1SmhJcUlrY1NKTi03UDZ3NzFoemU5Q3M2YUhsbjNTT2VqcXVxdTFrc1JnUTFtV1c3bFUxVDlfMENUcDRBX0I?oc=5",
+      "source": "블록미디어",
+      "pub_time": "19:05",
+      "round_step": 5
     }
   ]
 }
