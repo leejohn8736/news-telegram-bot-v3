@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -585,6 +585,222 @@
       "source": "더팩트",
       "pub_time": "09:08",
       "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "내주 인터엑스 등 4개사 코스닥 상장…3곳 공모가 희망 범위 하회",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFZNVlZDM0RfT29DR1BsX3p0YXZUOVBjb2pvejA0ZjFMV1g4a1pRMWdsaWlwVUhrcHlqdXBlS19sOGo5T0NoQmVsaXlxLVFsNXFUbEN1MmpRUHVOMXI4NkFGRzM?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "[엄브렐라] 지투지바이오, 기술이전 호재에 15% 급등…\"선급금 규모·CB 풋옵션 따져봐야\" By 알파경제 alphabiz",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yMVFBRGlETmpQQ0VrMmlPXzZQUV9kWUx3SVlDbDhhOEZ2bWxyOXVvbDdTcTdYNmx1U3RWR1hfU2ZjeXZWRmRQMEZXemJtbkppSnZncm5Fc0JFenVXcW4tQnMtV1JISDNxMkcwaF9GSXY?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "09:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[동정] 오하입, 2026 무신사 뷰티 어워즈 수상",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPN0YzSjItcGFIbXUxczNDb2l5Z1ZPXzhldTE3cnAwa29ZN1BfUDFZbk5CUlRQQUFrR185Sno5NmRseVBRSDZxdF9MSDVleV83a1pheHlYRVFIeV9xYlRWNFlqcmpqajBpMVNB?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "09:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 노선 다른 쿡 연준 이사 정조준…트럼프 \"해임하고 싶다\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DNExEN21HdVF0SUtCQUF0dXJNdk92ZFE1R0llSXRlNU82TnotMDFHbU1sV1A0UFpKYXJIeTI2eFZNNlpET0JjN3pDZ0hiOEhoN3Jfcy1SVGdoblFRX1N4ZWNuNnh6dFRGdktHWkVVVQ?oc=5",
+      "source": "조세일보",
+      "pub_time": "09:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "여수시, 반도체·AI 데이터센터·신재생에너지로 산업 체질 대전환",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxRnFYVnNtLVotUTlsVTZyM2V2anNXTjRhVGpQTGZmUWltMjhLak16VTRqTVhXV3ZfeURHOG95a1pueThsR21xc29rWjBPUFktSEtEZEVxdThabVZnLWlTUVE3MzFwZFdZc1E?oc=5",
+      "source": "여수넷통뉴스",
+      "pub_time": "09:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 'Project N GT'로 커스터머 GT 레이싱 진출",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jdS1fOXp6VU5BS1BISlBZLVBVZS1iNFpwMGtSZ0M2YmxFemtHTDhZSVdsRTdDU2dXYldBMUtqU1N0WHFpXzlrZTBFRnU4U0MwbFRZQ3E2emFUekUyN1IzZVRXZEFzMlRfMnlB?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "09:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "EDF, 프랑스 신규 원전 6기 건설에 120억 유로 규모 토목공사 계약 체결",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeDVUR0QzOXB6blJhem1PSlR1bElQQzJkQ05WX2pDMkdyWndBNHpCb2dIcy1aandPSzZNa05qMGtsY0xqRUVMUXZ2UWJIQmJ5Sm51bXhmVzdlZldBdG5PeVlBNHlsWXBB?oc=5",
+      "source": "www.2news.co.kr",
+      "pub_time": "09:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "中도 시험 부정행위와 전쟁…“안경 쓴 수험생 모두 검사”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RRDNWZE1na1VNQmpFcUlQaENUTzc4TW12QnhacGM3dGQwTm1WYzVFSHNQdWNqc0FtX3Jaa3JCRHIwTjFtUHZhMjZkbnBsYnlG?oc=5",
+      "source": "문화일보",
+      "pub_time": "09:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "RWE·토탈에너지스, 네덜란드 795MW 오렌지윈드 해상풍력 기초 53기 조기 설치 완료",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40SklPTTl2b2c3MDg4X0NNdzVxY0hFVUpnSmhrd0YyQk04azZ5TnpoeE9HNkdVdzFGd3VjWW1tRF9WaGZ0X1hxMGctQ1MwTnAxSUhwM2RzSzhQVDlPa1IwRkFYYjFJeUp0?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "09:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "“젠슨 황 사임 후 엔비디아 매일 사들여”…주식투자 성공비법 공개한 아이돌",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclNJamEtUklMNTktOXdvMEZ5NnRSSkJWNWVoa2tsNUZ6TkgxdlR0WUhOV19QaEl0eGE1TkVPeXl4SElLZWVFUW5Ya0haSnp3Ym9LMy01Q3VUZnJfeGVQVDMxLWExVE4zUlVZVU9WdWhaUl9fUXZlNGpfWm93TExxSXZTcC1rTVV6UU1OMzcxTWNPMlpIX2stcjZNeHBjaGIzTDlrV2NybjEzUFd4aGNlYlp1NzBfTEYtaUxhc1F4MVRvNm5kUDZfWVQ2QkRzRzNxZTBPcHFZdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "09:57",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "북, 조선노동당 중앙위원회 제9기 제3차 전원회의 확대회의 시작",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5KbjcxRWEwUDByQVBoeUxGNlREc19JV0dQeEZKQjZPV0ZLRktKWUw1eFNUaUpMUUg2MnFUaUI0SUJIaGs?oc=5",
+      "source": "자주시보",
+      "pub_time": "09:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "서울대와 피지컬 AI 공동연구센터 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQjhHQWhVaWxCMS1jUUgydTU5N01DdEtycFZ2Nzl1cVBzRkJ0VGpwTzJyekw4SW5DSS1neVpDam9LTmVtdFlOS3VfRkVWWUVxWmFINEt3?oc=5",
+      "source": "인천타임스",
+      "pub_time": "09:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "아리스타 네트웍스 이사 Giancarlo, 약 100만 달러어치 주식 매도",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6WnFXbTNFLWcyM3BObUgxY0daVmlKZlBWbUdUMVE1Mm9lYi1LMVF0SS1lOV9MRWx3cG5RN1J0bllUNG9SSlZ2Ylk4Nm4yTUlJa05wd2hUMDhoSGVGdmVzVTI2STJTdTBnanJjSEFuYS1mNWZSdmVXMzJBcw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "09:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 금값 한 달째 제자리걸음…순금 한돈 69만6000원",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XV3NaRkR3T1JxWUZQQ3VXcmgteTJLMXZGSllSam0wRk9JTFRNRndnRURrTUVEZGVrMzJYYlZDdzdPV05VODExcG1BWGE3QTVtM1Jhenc4TTdMMGlaZlU2NTNWQ0d4d0J5?oc=5",
+      "source": "키즈맘",
+      "pub_time": "09:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "\"여행도 집콕도 다 좋아\"…카드업계가 준비한 '연말 선물'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ldmxHaGd5eFRjeWtrRGxIb0xoU3NVVjRzS2pWNDJlb19TcE5BOERSd3J0UVdiN0hLM2V4amJjRzJacGt4TVlKMVhTX3NhLUtzRWNNVEREWEwtT2RHaUVURA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "10:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "샘 알트먼, 기본소득 대신 AI 토큰 지급 구상 제시",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55eS1fUDZmVWx2LTJBRFVVb1VYNDk5ZVdRWTNhMWcwbzBnYS1seEM3T1czSHFBUVNzeFRIX3VwZm5nT3VTcGYxaXdNdF9iX1ZQVElGc3djb2F2NHNlODJPTVdJdlZ0bkt6MDdfRUY3TXRuVEU?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "09:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[취재수첩] AI 놓고 불붙은 한심한 논쟁",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wRWRVejZLS0w0QzVxMDJzd2tOWFJqUW1SU3FsZ3BGZHpoUW1QWHZkMmJZU1FjWVFaQWdOVERaUXpNbFRBY2M3R1lhOG1vSzdKd0w0azFCdnN2elVHbmdGM0xR?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "10:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "강원랜드, 남춘천중서 ‘사행성 게임·과몰입 예방 교육’ 전개",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zcExNdk8xOWFjS0J4ZXRxMktKQ1VSLU1ERHlWZkRUV29lZ0VKSUNPUzlSNlpMSEZBNWkzUkQwSWh0aUNSeG95aXU5dDkzRmdrMEI2MTFOY1N2c00?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "09:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[줌인] 삼성전자, 갤럭시 워치에서 링까지…'질병 조기 감지'로 확장하는 헬스케어",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlRkhJNDJIbXM3ZnhjNC1uQm45dXZsTEtsMV9iZmpUNjh2QXk5anJTLVMxUTQyWnlCdi05Uk9HMUxaMTUwR21zWTdEWHQ4SXI2YVBzUXNBVzZBbzJHT05UQWpyc3BZSDJp?oc=5",
+      "source": "데일리팝",
+      "pub_time": "09:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "배리웨이 ‘퍼프샷’, 2026 무신사 뷰티 어워즈 웰니스 부문 1위",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2UjJUWERQMS1UYlV6dFFhVlp1T1JGdVViam9iU0tqSnV5WTdRU0J0dGZ2cnNUaGJERjMzTVZNaHU4b3JmZ0VIN0hhelg2QTYzSzZRQ05pS2ZDYm5FYzVHX0NOMFViWkZiNDBvSw?oc=5",
+      "source": "뉴스탭",
+      "pub_time": "09:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "세계 금값, 금리 상승 압력에 급락 후 3,650달러 회복",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOV2JEREVWQjJoUml2R2tRZzE4V2pQeUl3dGJPa05heDVLeWIxVDc0S0tQQTktY0xKSDZ6WVl4UkMxeFJzU1IxeDVGSTFjeUdqMEFER1UzMTgzU3Z2SG5oT0M1a090cGxhVXQxc0ttNHg?oc=5",
+      "source": "굿모닝베트남미디어",
+      "pub_time": "09:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체 11% 뛸 때 코스피 1.7%…외국인 11일째 '팔자'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ReGxROFlCWkJvQzdBMXFpbGhmZGJ2UDcyWmxDVTlMTzRaaWZVWnNOMFFKa1JkaklBaFpURkEzNEx3dkdfd1RuMDJDUVgxaFJyMV9Oa1ZlX21oUUhyNTlMcDlMTUVpeXR3aW1j?oc=5",
+      "source": "ISSUE ON (이슈온)",
+      "pub_time": "09:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "SP 에너지 네트웍스, 스코틀랜드 2억 파운드 규모 레드쇼 변전소 착공… 2030년 2GW 재생에너지 연계",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DZWotREloaTI1aUFId1V5bmI0ZU5yQVhTY0dEbG5ZT2pkQnhCYTZyazFwdFF1Y19jU0VLcVZaM0xORFBfNVNHWUpkOFYxdWU1T1dvTEstWFRpMnM0ZktlelBBRXEzcHJk?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "09:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아, 中 반도체 우회 이용 차단…최종 고객 추적",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUDRTT04xTlo5NTVpNFc4VDBIOVFkVnlLZG1WVnZYbk1Fa3RDWUpReXpUWG9ZaVdnZGYxaDA3TlBWX005R0paZTJzQlFnNkxPQ0tsanYyWDY4T1VYS2ZSYjQ4dThCVFN1cXNnaQ?oc=5",
+      "source": "스페셜경제",
+      "pub_time": "09:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "'육상 전설' 칼 루이스 \"IOC의 무상금 원칙, 시대착오적\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vSW9yVmZCc3ZvbXJjNGpNQTVHVW9RMTQxd3prRXhWQ0ZUX1JjZjdvMUtnMTlUNmpkdzJla0lwX25aVExKOUNocmhHdjdYaFd3TDFJVi1xZHJRNmfSAWBBVV95cUxPUkwzZlB1TUFOMno5U1V6OVYtLXQtTWNxc1FiTWpiYTlHRElONC1nQWZMMGpOM3ZaUWVoR0pmRVJkMFFPZWFQenhBQjZDZTVoYVk1b3Fwc0FGeWdHQmV4MzQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "09:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "종로구, 무인 체력측정·안부전화... AI 구정 추진한다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BV3oycUw5WFpyUGRHVF9oM0VySVlYaG4ta1VWdEgzN3RuaXpLWmxzanhsc2IzTGlPRVFod2hCNVNwclhxMG8zTm1BR2p0bUJjVmJhME1IOC1WMXBEa01YU2FuOXNCWXJX?oc=5",
+      "source": "오늘의한국",
+      "pub_time": "09:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 갤럭시 Z Fold8 자급제 살펴보기",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ILU93VFpLd1c0T2hncEo0NmFZeUd1aENGRFd3WnByRWdRNlpXOXk1a2MySkxqV2Z6ZkZCZ1ZQWEhwcnptVTZaSjNYdw?oc=5",
+      "source": "재경일보",
+      "pub_time": "09:43",
+      "round_step": 4
     }
   ]
 }
