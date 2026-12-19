@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "조선",
@@ -433,6 +433,86 @@
       "source": "Vietnam.vn",
       "pub_time": "18:29",
       "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI상보] '박지수 맹활약' KB, 신한은행 80-77 제압…공동 선두 도약",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lQkVhdGk3VEFEMXJPX0tGMnNOMlpsS04yZEVES2xnRHQ0SFo4NHNXdG1oQjBRUlY5UHVrUHlGZVV6WUt5ZFpCNV9CamtZUG9CVVpVZTJqYW1rVEYw?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "18:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성·SK 240조 대미 반도체 투자…한미 무역 불균형 해소 카드로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPQ1JmQW1mR0xLVTNPd3JlNENtTnY2U0NESFZ4ejNrN0tuMDd4UEN1SXlkQ0R5anNGVGFTR1Z3SEg5bWc2aVoxX3JuZ1JzMUdDZ0lUWGVlcEMyOEVKQWI2MG1ELWx5U1Jq?oc=5",
+      "source": "www.ebn.co.kr",
+      "pub_time": "18:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] \"비트코인, 14일째 평균 매입가 하회…여전히 조정 국면\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MVnBJSlpVOWg4SFZmbDZ4QkMyWHNvMkZ6WTUtNDRNWW9zd3hTOExHbEdPYkVIdGdHMHpxYzJUTW5lM1RPYVQ0ZmhfYWpBWTFV?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"왜 저런 집을 사냐\" 비웃음 샀는데…임하룡 '125억 잭팟' [집코노미-핫!부동산]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzaF9mV19KUTVuaEJoRjVCaVoxRTdubS1Sa0I1Nk95LTJnWW1Bb2hwdW5BX1lzamhvQ3JXNElnWUhxR1V5eU15ckRkUnhEOTloTjNJWGRlQjk3dw?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "민주, 강금실·홍익표 임명에 \"외교, 안보 라인 진용 갖춰져\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1VjR5NHU2czRDaWJTclNrOHNNTmJqWDdRYXdoSklFenRnb2J3VUExalI0b1QxbDdoNzNENEwteS1YR2p1OFhZS3hsbmgyOV9YOXZsRFlwNWVjNmRTNjNvSlNpLXRrSkFNcVE?oc=5",
+      "source": "월요신문",
+      "pub_time": "18:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "철강",
+      "title": "인천 제물포구 철강기업 2년간 위기대응…중소·중견기업 최대 15억원 신규대출 이차보전",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBZUmlxczhFZmxNckdSUk01dldlVXFVYWN3RU0tSWE0TzdlTVJtU0xDc0UzM1lqRXJ3SUMtTXBpQzlpM2M?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "18:43",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "베르디의 오페라 ‘리골레토’, 조선으로 오다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PR29QY2J0Z0hzX0RWV0k3bDVaVUxfa0QwUmZzTTVYamNHVTFrQUVDZHZCTVY3Yzh3N1pHcGtPUUFVUUlzbnY0TUhBVTF1bXQ2bmdJNGVVMWlvaWtFY0dtdFpXMVFDQ2lYUzlSTFhUbDdmY1Nr?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "18:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "외교·안보 진용 완성 vs 막 가자는 것인가…강금실·홍익표 임명에 여야 반응 상반",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CMUJBYmloWEV0S2VPMEh0dm1uR24wMkdCM0F2ODFiaTc1TktRdkk5SC04MDBhRHFSY0hLYUltY0c4b0ZMSUM4X09pOHJ1TC1zZEZIaTRvUFFOd9IBWEFVX3lxTE1HNW9qeUZFbHE3U3Etb0J4cjhEc1REa1ZSQWJ3cU8xeTVVX0M3eTRNSnlkSFNBVDBOS0tiRTVtQW85VGpaVVAwUWVHZzRONFk5b0RFX21Vci0?oc=5",
+      "source": "아주경제",
+      "pub_time": "18:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "화웨이 디지털 파워 아시아•태평양, 업계 최초 Full-SiC 올인원 가정용 에너지 시스템 LUTERRA™ S2 출시",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVnUyWHFyLXNnUzZyVkNsTFI2QXBWeFh2OHV1al82MnZmR3paNlRBVEJJb1pnTUNsNFJiVW93VnBULXVnb3QyanppS3hfeXlmUDFveUZCTnhpMU0?oc=5",
+      "source": "ACROFAN",
+      "pub_time": "19:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "국립창원대 장한결, 베트남 이어 인도서 AI 대회 수상",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWGgwdnZGWVE1Y05tRy1UNWlNTHp0VXJkcTBZSmd2d0h2MTA1N0JEQXlpMkRUUmYtR2lndzJrR0gydXVnRU5aSUlvTi0yUmNYM3JmSUFnWjVTZw?oc=5",
+      "source": "경남신문",
+      "pub_time": "18:36",
+      "round_step": 4
     }
   ]
 }
