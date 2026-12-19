@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -433,6 +433,158 @@
       "source": "코인리더스",
       "pub_time": "11:33",
       "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 없는 싱가포르의 전기화 혁명…아시아 에너지·금융 패권을 노린다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXdENWczFrcjZ3RjR1R3M1ZUUwRE1LdkdCQW8zR2JIMkxtcGhpVEtaQTYzY2QzSWFLcXVOblR6ODBhWlBKVVJjdHdDRjA4VzhxLTVUNXlUeHUxTjQwbzg4ZUtaZFNnQno1OXNvTg?oc=5",
+      "source": "https://www.climatepol.com/",
+      "pub_time": "12:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "조선왕릉의 역사와 한강의 수변 풍경을 느낄 구리 가볼 만한 곳",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcUxza092anZhUUt2QS1wcFVnSzBtTWdYUzNlV0l4eVN1SWs4OUdkZ0JzSldlNlhUcUtTa3lQNHp2UU1YeElsOXpzUzZIS2QzbUZHTC1jM1J2RXJKZXJucmtsbDFBYzJCQld4Ukt1ZzJPZw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "pub_time": "12:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 AI 인프라 투자에 빚 늘었다…韓 반도체 수출에도 변수",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xbk1hSDJVLUhrVFJEYnA2NERwMlBJdDVSWFRPTDZLRFRlVGRubkM4b3AzYndJRWFNMERSNXVRU0ZwOVJh?oc=5",
+      "source": "산업일보",
+      "pub_time": "12:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오사이토젠, 한국 자회사 바이오사이토젠 코리아 설립",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NSUNEeEhMeHJTeUhGcnRHTkVCTzdKVXlWZDlKU3psblQ4Tnh5VWxwTk1EeW9SZENkSVYtZGdWLVU0THBwZ1R4c3hFMGxPUXpOLThjR05iMA?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "12:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "한수원 원전 AI ‘하이누리’, 국제표준 인증 획득",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tb2xSYWlwUnIwNGJjWjNBR1lPZVZDNFpQQkQ4bHRhNm9XbzlRM3FfNzhub2N6THF1Ulo4Uld0amdGajhzZ2x5RFhMTkxadVptVzl0ZFNxN0tBUmVUM2UtRUVzZXM?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "12:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "이재명 대통령, 강금실 국정원장·홍익표 통일장관 임명…2기 외교·안보라인 출범",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kcnJURGF3SnUzaktUWVhzUFM4MzhzVlZFSkh2d1BfOXEtcXdtbFFXcGxWZHpneW5hODZYb2s1VkNPaGZvWElULVZhZElZcGx0VmJfcThCcUoycU9hS2JQS2pYT1g?oc=5",
+      "source": "https://www.ppss.kr/",
+      "pub_time": "12:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[11월 티몰 뷰티 트렌드 리포트 종합] 중국 뷰티 소비 공식 변화…'피부 리페어·안티에이징' 부상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LLU9QUXdPTEQ0SkhzeExUM3A2RWJBTnNzdGQxbUFwakdvQVR3NzNfUUlyN1p3TzM5TnRpbEgweExqZ2x0REtjTTAyaFIyS0VmNy0wc3dRbmRuODA1QTNEOWdIYWZ4S0tRenc?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "12:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "트럼프 “내년 김정은과 회동 잡힐 듯…남북 대화 없다면 언제나 위험”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjczZTUG5OMEdCbVZvVFo5N0NBeUhjczZqZHlCdGVxdkRZUmVhemNGcS16OVJWOUo2bk9qMjFxZzF5aThrWUlPMkV1SXJWN3h5UW1YTFROSlkzT0NDa0pLRTFaTkNoQ1E5ZlE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "텝스 홈페이지 해킹, 생년월일·전화번호 등 유출…임시 폐쇄",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaW83ODBiUXEzZTdnZ1pFbGcyTzZjSExaNnptSURqRGF1cjh3SVBwaTktMDlfUldETGE1TmZveEhQMUNwdXU2bUdXcXJ1UUtUd3R5N0pNMEo0UQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "12:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "김희준 카카오페이손보 기술부문장, '올해의 CIO상' 금융 부문 수상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Td2xMSFZHQ1Q3amM3OHRlUkdVcW9tMGxvVmU1Z2tLQlBEZldCUEJBMjVmMVMzZVlWZXlJZzQ5WHZ4bnIyanlNSUtORHBjMVJUT2xtWGpHT21VU0V2SE40YmhSa2xGejRPcUE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "12:28",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "여행 가방 확장 지퍼는 폭보다 깊이를 늘린다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YNlBHWldHRnJFblVjTUhwbWsxZktUSjFDdjRGTml6cy1tSGRSMHdvT0ZPRE1hb0VRSzBmTnJDWWNXX1ZmejBWNllhT0RxVTNKWWhRdmwtNm4wWW1MVjJ0UWRHa3Nydw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "12:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "[속보] 한미정상, 군함 건조 포함 조선 협력 의지 재확인",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MZjFtUFVxYnl4cUlQd2VuZ0pIc21EX3BxeG1HR3loWm5kWG16N2dCQWlEUm5LU2ZDaThqbU9LNjFfc2I4LWU5VGZiSkwxbEpDdUF1emtHV2dwWDBvZVVRZnZHT2lHa1Y4UjA3VnBOZHZlUQ?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "12:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "컨스텔레이션 에너지 임원, 보통주 18,828주 매도 예정…시장가치 약 515만 달러",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QjVxV3Y1bXJKLXBFeFhfZFFreEstT1E2aTI3NXlqc2Z3N0duSXhPaWsxTlhxUldoQ2ZZQUhpNVVvd3lwOERvcEJaQVB2SVRMeEFDUTdvQjBmc1prUzZFNEFhRmNXdkxnS0JQOQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "12:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "춤추는 로봇에 오목 대결까지…ACC서 만나는 미래 기술",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFBPc2ZyUVo3MGJqbUhmVXB1MmkxaHM0SjZPUVpTdXcyMXhLbEdMU1lvQUZJOEkxajZDWUJYTV9NWmhBRkhnMnRfQldWbmRRRGpQVVBDVzZzS1dVOGdOeFhmbElLeFF0T3c?oc=5",
+      "source": "광주드림",
+      "pub_time": "12:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리·비철금속주 혼조…고려아연·풍산 상승, 현대비앤지스틸 2%대 내림",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RaGJtWUZZMUFSVE56NGczUThjRF9Fb3owQ1Q0Y3QtdzRWWjFKaUdsY2hxcDFiZ05MVzF0cnFCY0dham1PU2dfdHZNRm9ORVZ6c2VqbXNuRVdTeURGLUJVd0tLZThza1J1?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "앰코테크놀로지코리아, 인천 송도에 반도체 테스트동 준공...2027년 양산 목표",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSzVpZHZJTkJMcm02UGdvNl9pTDFRaXBJNGdoMXlLUG9jYkVqY2luWWhaNk10NzNiTmZrajVWVzdfT2ItMkRtZWZESTUxMUI4Rm1DYWZaLUptWjZldjEyNVE4US03RFVaYS1vM013?oc=5",
+      "source": "중부일보",
+      "pub_time": "12:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오솔루션, 카티로이드 美 임상 1/2상 재도전",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uZW5HMGxqWVVsOWpKR3lwQzZ4S1Eyay05WENwdC1WZmtKRDFHbWw5bVpyY0JnalVrQTdRZTJfT2sySHFkWmZDY1gzZVJnbTJIUkZpTnE4RlZLa0JvUjNVMmpNNERtU3g3TkhuNGZ3WkNrZw?oc=5",
+      "source": "메디코파마",
+      "pub_time": "12:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "셀바스AI, 해경 AI 조난신고 시스템 음성인식 기술 개발",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WLW5hekRhdUNnWTFQT0lqWlZ5c2hXNXI3V0tiQmRvaVpzNFEzb2t2dkF1Yk8zNzZWaDEzS2V1Y3JpSjIzUkI1Y1BVbUFPX3dfUEk1Q1U4bw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "12:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "[속보] 靑 \"한미 정상, 군함 포함 조선 협력 의지 재확인\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DdzA1UERnUGUybERuMU9DcG1GV3NDQ0pYY0dtTEViS3F5ZnhDaUVGWmZvdjJEWkVfRkVjMUVpMDFXWmxOUTYtNC1Ec1diVEdTbnlUcjVhQ1plUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "12:22",
+      "round_step": 3
     }
   ]
 }
