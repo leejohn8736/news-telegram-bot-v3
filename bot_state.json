@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -241,6 +241,198 @@
       "source": "Vietnam.vn",
       "pub_time": "11:03",
       "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95Tk9ib0hRdkMtSS1uUXlXTkZDVnUzZUNia0Z5eGFvcGg2bDM1a0xzbEpCSk9ibTRVcjgxRVNtemJDb3ZjbGFVR1R4MHBmeGpmdXc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "11:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "신혼부부 주말여행 어디로 갈까…천안 엣스테이에서 만나는 둘만의 프라이빗 료칸",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1kWGRtQ2xHcGNObU5ZSU0zTk5RM0VMMTVLRFlzU2Z2dW9UYmdUb2ZoVFl1TUU4NVpIdkI5a0d3bEFMSHM?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "11:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "경기도, AI디지털배움터 통해 도민 AI 역량 강화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02d3Z4X1BVSUtLYWgyWEh3WGNaWXBXaEpycDRJdlh1dWZDbUN1Wk42SGcyN01adDhmY1drZ2VCSGtreEc2emtDNm9OZk9sa1pMUmZHbDVpT3p0azNoenQtWWZWejQ4TzJy?oc=5",
+      "source": "환경일보",
+      "pub_time": "11:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81aHRTSGFSZURPTEI5TkF0bnF4Z3Y3d01jVDFUQnNVeFpRYjNyM1lkaHlVWnBFX3dScVJndmNpbVMyR0gtdVFBb1ZYSGdodkdObFMtSEJ1cHpPaXVEdWpYRVhKWXdDMlE?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "11:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "잇단 해킹·개인정보 유출에 정부 종합대책…CEO 책임 강화·해킹 처벌 최대 징역 20년 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LdmRBQ00wQXhabjJwSEVSQ2czdmFKZ2l3dTliZ3EzMEhZNHBLRnNNV19QYld3Q3pnLXdDbVZjZmJ6NUxzX3dkOWlLak5HNFJydnFwUENSNFVRcjBtcVBZaVhUamI?oc=5",
+      "source": "https://www.ppss.kr/",
+      "pub_time": "11:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "제주항공 참사 2주기 앞두고…사고 조사 설명회 해 넘길 듯",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3o5YWtLT3dONUdSVXRqLWt2WjFnOFdQT0N4STlCZnVnNmRVcE03RlUxWlpDeUY4Vk1MTFFWbFAwS3hGcUVfME9ZbEVXQklHenBLdkM5UTlodUNyRWM2QVFUa3QyWlo1OG1vOUFJTExxUVo3Z0lFbGNXVEtRSC1aMg?oc=5",
+      "source": "이데일리",
+      "pub_time": "11:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "김현종 전쟁기념사업회장, ‘안보보험’ 관점에서 대한민국 안보의 과거·현재·미래 조명",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SVzVGSnVPU2pwY1prOXdYNDFpRkpCWm55aTdWVHpPTG1iUUZkUHVNWmRSRnlSMzZZQzE4MjVDbEJYS3JvYmJfVjFaODFkcnlQ?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "12월 19일 금시세, 순금 한 돈 살 때 69만5000원·팔 때 60만6000원",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NeHVXMlFiQkJkbjFZWUtCUy1STW0yemdnX3E0TnlUa3JIM2YzS0FGdXlHa1VVUHZWOG1QaGJaUmY0MmYtZW8yRzRSaEhnczZ1ZHZrdjlmRTVrbU5qY0FsWmpxMmp2Zw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "11:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "美, 주식↔토큰주식 실시간 전환 허용…불리시 내년초부터 24시간 바뀌준다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDZjbG5QSGtDZVdtUmpYck02VURBUUpZNlpqdDZWVkppLUNhNzhoWVFKSEdQOHJ0X28wYkhyUVd0R0g5RUJnTEdYeHFhbFNmV2pZX2RlckRLdnROYWk1VGcwTmktdFI0ZXZGUzBuYWs0WTUtZ291cTkzVDdMT3REcQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "11:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "미국 법원 기각 거부... SK하이닉스 D램 소송 2건, 아직 ‘사실확인’ 단계",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0ptSy1LeVRmOUdILUtRYVk5bGlTZ3BTLURWRVBJRTNtLWM0UlVUOWJFQ0szWl9taWt3YW00NDhEQkcxMmdsdHJWdzYyTVFfcDRRNGhNMlBXeUNUcFpndFJUdlJyWmZ1VDY0ZjNOam81YllrbElIVHNpWHdjeHd3eFlR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "11:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "아이브 신곡 첫 무대가 게임 대회 결승장…대중문화로 영역 넓히는 e스포츠",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xb0FvUkZ2d3laWksxU2lZdENsd0dQZGJGcjdfQy1sbDZCaW9EWEJvYmVienYwWlRhbmNuYXZhOWNRN3ZVRFl3elg3RQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "11:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "[프라이버시·보안] 시그널 사장 ‘AI 에이전트에 메신저 사생활 무너질 수도’",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RMU14eHB5Zk5KenJfYnZYRlNqaFp0Yk5TeHJJMHBQNHFqMUpaVzE3VHlkMGhKT2ZzY3J6cmxpUkJ0WUtDb3dlaDhn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "11:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "에코프로, 이차전지 넘어 반도체로...성장축 넓힌다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5feHNiSXJEYXhteVg4YjVQcGtTNnl5bGg0SFJINUV1dXVHdGdFQnhaUFMxVVdUV2x0WXo1QWpkUjRaLWtUVFNYQmtqeXdHbHJZVzF4YndjTEFDZw?oc=5",
+      "source": "경북매일",
+      "pub_time": "11:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "북한 해커가 훔친 11조 원, 총성 없는 전쟁에 대한민국은 준비되어 있는가",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HMlBxUDBMZm5yV0kwMmlpbVRBSkdKWmhyRmtZbkl1cHRkOEdjeXlPamxraU9CNVQtUnZYRkZvejYzZFE5M19jRHhGR3lhNVJxVVZpLThiSEl2Q1NCRm9UeG9R?oc=5",
+      "source": "시사매거진",
+      "pub_time": "11:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "전고체배터리주 약세…삼성SDI 1% 가까이 내림, SK이노베이션 1%대 상승",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hQW9JQnVTb2dRakJlUGw4OFNUbHdURnIxLUVsR3h2emFCcXlOTXFNang2S0cxaGdhY2ExWl9YcGRtMVdpbTVqa1hOLTNQYjVUa2VEOGJULVlDMDU3Z3FXQWtxdHp6a0Vo?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "11:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "버틴 사람이 제일 많이 잃었다…비트코인 ‘물린 돈’ 535조 어쩌나",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTUJPcFhzb1RTUlliVkRSTkJ2VDZ5UWdGWFVVcE9WdmpoN28wZUtNQy1aTE92WGZqNjZIUVRHVkhOU0pDcFRDUFV2WEpfOWdwenF2bEpBV3h1UlB1clA1bnUzdGxOVmNmU1VodU12NnJsMnBFU3AtMFlNa3dpUjJCYQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "11:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "［한미정상회담］\"남북 정상 대화 바란다\"는 트럼프…남북관계 돌파구 될까",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12d1M4OTNoUVBpSmFiZVhvOVVhZFBZTHp6MWZJWFg1U0dHNVdHWVV4WkwwUmw1NTMzVklHRmJuUTdvX19QWkxYcWstS1JvMkJxTW52b2RGaXFrUjTSAWBBVV95cUxOSFBrbmd0a3ZHLW9pdno4Z1JJOU1mMHdfcUdSZktxOEQ0M3V6cGVfclVpR0RXVXJydTV5MkRBSElqVDhGYm05MG5yWC0zT0pPeDRvM0U2QmxjbjhEcW5qUVk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "11:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "[현대코퍼레이션50년-13]미주 지역 철강·철구조물 시장 진출",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVOFRIbWVtTUhMaERGU1Q2bmp4UF9vYjAtWE51aDdyVVFCMW4ycndYMUdRYmowRGo3UlVlV2FQR2d3Qi1mdWkzb3hFTjNJbXFpeHJhcjc2a096WVpodXE3VDE3dWZIZTFXdzMzazVCaV8zNk54MnMyNmMtUU4?oc=5",
+      "source": "빅데이터뉴스",
+      "pub_time": "11:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "‘모자무싸’ 박해영 작가, 6개월간 AI 써보니 “AI는 마음의 역동 모른다”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUEZfVTAtVEFwTGlTeUtCTmRtU3Yxb1hoY2FlQ215aG9ZNkplVG5WX05yRWdQbzdLR0hVMFB0d3hLLXVWQ1h2Mnp1WHFUNWIxTnRDVWFpN0dyRmE0MEtjTV9lSnZEdUNfdXlnTU5OSEQ?oc=5",
+      "source": "미디어오늘",
+      "pub_time": "11:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "금 가격은 세계적으로나 국내적으로나 하락했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQWdVU2F4VkM0NE91aUVBc2N6YlN3eTFKdzlFMEhFWEZUbmhqOVhya2xkeUZJbFBZLVNQYlBmM25RbmZoZ0lYRlFrbEJqMFcxWmFsWXB6bnZlOThfTkFhbkt0U2o5NmdSeEtMVE5VcE9jVHM?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "11:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "‘친게임’ 강유정 문체부 장관 취임...게임업계, 산업 진흥책 기대감",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WT3JmMGd5a1RoQ1hKdUZHeVhvbWxpcXBVVVpyUmZzX2JFdEtEeWY2SGJYQTNWWXNUczlRM2dZVDlyeWRRVVlhQlYtWVJ5R0RBWG9nNXVmNGpCeVZBbS1PZzZQUTAzRms?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "11:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "“증시 반등땐 다시 반도체?”…반토막 난 삼전닉스 노리는 개미들, 이게 맞나?",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BQUc4SWZHZE1QRUpXYVJTalp6dHI2bW8zSVE1QkJUWFltNDVqOEdHWlk4MEV6SEl0MDVpb1cyOTVsOFF6SVZoYktLUzV0QQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "이튼, 북미·인도 하이브리드 배터리 차단 장치(BDU) 신규 공급 계약 2건 수주",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MZnZkN3A4SWZ6Q0t5VTZoRk1ob2xFVUxEdGhHdWZoTWxNTml2d3VhMWtHTmR6YjQzMGJPSkxpN0lRb0dNeXREbkZtUHAzVVVwdlBwc3lZYVU3WmV2R3BuYzJUTnVUZld5?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "11:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) 日 1.5% 인상 버텼다…뇌관은 선물?",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83M2k5cndITlhkRmhoS09jcE1LMTJZcmc0eU9yanI3Yy1adVV0Z2FGRjZTZ3hQYUdQakNXbnF4RG9SQW1uLWxDSnF3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "11:33",
+      "round_step": 2
     }
   ]
 }
