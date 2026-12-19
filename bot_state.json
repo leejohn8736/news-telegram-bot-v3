@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -441,6 +441,118 @@
       "source": "https://www.climatepol.com/",
       "pub_time": "21:41",
       "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94VEt1VS1YcGM1X0lxWlFYVVN2N0puNzJubzdnck03cDl2OFlaR2NPN09Gby04VmJidVIyMGlOWW5JWGhjVUlNRXpSOTgzQnpnLUI1djdWX0hXb0tWZmw1REFESzJZN3dvUnhBRg?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "22:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "[사설]청문보고서 없는 외교·안보 라인 임명, 협치 실종이 남긴 숙제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qX0hGdklJTzZwbGZkQTVySDQ0XzVpWXJtZ0JhcXQ3Nk91WW83WWRUUG9aVjU1U2ozUkh4dkhBUFRfd2x1OW43M19zV0p2OGg0dFhNN1FkVTBzUWxSbzduS08wUFBuRUdGNVE?oc=5",
+      "source": "데일리저널",
+      "pub_time": "22:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "이정재, 20년 피부 질환 고백하며 화장품 출시",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wMmhvemxjUVkwenh0VWc5SWdwSm9BTmdEMmoyM3BlVE9KN1hvTEM2VHA0WXp2NVZsOFBqOVpiWVBBRmxGakRVS21acw?oc=5",
+      "source": "재경일보",
+      "pub_time": "22:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "'비짓부산' 올해 564만명 방문…웹어워드 여행·관광 부문 2년 연속 대상",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LN3U2aGgxWURFV3E2aEZ3OXBueHNOdlh6SDY5MDBXQ2hoWVNmNDhpTHJWejdfNmtiWUZQYXdTV2dYSUllNThOTzRpdE1VQXUzejVYdEs5NlEtempSdXFOemZ3?oc=5",
+      "source": "시사매거진",
+      "pub_time": "22:01",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "TSMC, 텍사스에 226억 달러 2나노 반도체 공장 짓는다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAza0o5MGlaY2VaRjFyb1pyMWVJSzJqQlpmczlrMkZTOXIzWWxVeWFWU0xsQm1XSWJvaXJ3UENCam54OWZESnB6UTZIV0hIZEZKdUVGcjNiWGFISFVFaG9nSl9zYjI?oc=5",
+      "source": "베타뉴스",
+      "pub_time": "22:27",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "토큰화 머니마켓펀드, 11월 30억달러(약 4조원) 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWWlJRXA5a1cxemNsaDB5R3R3M3pvend2WDVqdkVRNGtQTmJ1clpWX1R1OEEyUzNTeWNvUi1UVFBvbERHZXc3TmFkQVViSS1ndTBTUllaSWttOFRWejZjNdIBZkFVX3lxTE9RVG9PVUpCb1c2RUViWUNndzFXbHdXRWhEdzk1T0Izc3lTVHR1SV84NzJoUnhqWFB4VzdpUWI5el9GNEVIbUpwRWtQazZKOTZqLUU2dnluMDU1UWpWbzNoVmZNLUJ6UQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "22:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "김포시의회 박세진 의원, 김포FC 횡령금 추징보전·관리 책임 규명 촉구…인건비 비중 72.5% 점검",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rWlRWX0lONFVpaG9DS2QwbkZkQnRja0daWVBnR194VFIyZFZ5eTVBT0Z1Tlc2VUlLVVpQR2lsU2lLV1lkMG92X1NLZ2xMUGdhbF90aUdTaS10TThCWlh3?oc=5",
+      "source": "자치의정브리핑",
+      "pub_time": "22:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "中 출하 멈춘 엔비디아, 주가는 12% 급등…왜 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVM4b1N0Qk54eklIOUZvSnhORGJfTlZ1bXNBcThTSUFIN0hrZjNselpZbFZibTRkMEVXTkFjYkVYWl9HZEZ4UnJNRGc5Vy1UenNUUDVHNDJtWnZhT3o3SG9IbkcxNGVRTDJpWkRXcTV0NFA2Y3k1eUU3a0VkNWNtaEVnT3QtenlrUDMyS1RCMA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "22:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "회담 전부터 압박한 트럼프...\"안보 협의는 가속화\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSjFwbTJWTDRsLUZHYUxDZURLM0Y4aUczZkt3dldPUmowNTZYOC1IdmFSbEIybm1SNm9IS1c0YVRWeERVZ1owTkpBYm1SNWN1MWllaDVZUFlUYV9GMnc?oc=5",
+      "source": "YTN",
+      "pub_time": "22:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 평가손실 4,000억 달러, 2022년 약세장 정점의 두 배…장기 보유자 몫",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zZ3RMaDJHWWlmY0h5UkpaLUNzbW95eFZDei1BeUZVT2I4THk4RzgtY29XR0RURi1CaVdZbnJ6Q2xiaEpPVmtyN0JTTUIxcTJyZjBVOEt3?oc=5",
+      "source": "위키트리",
+      "pub_time": "22:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "휴네시온, AI 파운데이션 기반 의료 네트워크 위협탐지 플랫폼 공동 개발",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZU1BqVVhBVGpJZnkycnNUeENpTnJsQjRiTVJqWUJfb2pvQmtNMmFNTVd2MVVyNnZCTWpOYkRIUjFlc0JoenBNR2I5MjNJMDk4ejZYNmRB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "이정재 피부 질환 고백…직접 화장품 개발 나서",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VR3o5amZmaVFsNVlQWUdtWkdJblhEOTNucWYwSHJKV2pYLXNZS0pQT0x2WGFReU1ZOWlfQU42Yko3SEo0U0FKdDVtSQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "22:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] \"비트코인 급등, 숏커버링 때문…6만달러까지 반등 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WRmhHU01DX21qNW1ySWVPRlZzSDNzV05qZFh4azc1WTJuQTBOUWlySWZJQ283ZnZxYmtrQUZDNU90Q1NnZ1laVXpTWEVMYjlx?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:02",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "원주시, 정부 바이오 거점클러스터 도전…첨단의료기기 메카 노린다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zUUQ0ZzdMb3pLRkFjMEJjcXEwRjRPN2VFYU9oV1VfRVRnRi1JcUJiUl9IYlZCcE5BMmR5czJVY01KdHR0T0ZrMklaNmRIb1dEdGVwUjhHY0NBMVVzWFRqS0xFSHQwYkYt?oc=5",
+      "source": "강원신문",
+      "pub_time": "22:02",
+      "round_step": 5
     }
   ]
 }
