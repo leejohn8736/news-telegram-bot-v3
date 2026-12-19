@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "SK하이닉스",
@@ -129,6 +129,110 @@
       "source": "토큰포스트",
       "pub_time": "05:01",
       "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[WHO뉴스] \"부동산 먹튀 아니다\" 홈플러스 인수 선언한 신철승 더와이즈 회장은?",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwNWRmUW1LNGRnQk5NbXVIMkJSNTg3bTlkWVNJRTlrTndyZTNaSy1oVVZuTnpfaG1NQzRqWVpFVFFiSkhYMlA4dG5UY0RVSWVUbDBRM0cwUnBobXBuMTNN?oc=5",
+      "source": "저스트 이코노믹스",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tb3dXS19OSGJMY2RRVHVkTXBTY1VCQlpLZFFZekpyU0hLN3BrYS1JZzY5aUNiZGlqWHRrX01LVDAzWVFjamQwOW5XYUxka3JIaV90Ug?oc=5",
+      "source": "매일경제",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "수혜",
+      "title": "정년연장 첫 수혜 대상 11만명, 10년 뒤엔 60만명 넘긴다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Vb3ZTN2NsX25YRmxvQk16TTFmWnVuNS1WTlZSUkw1QlNPbDNGYXZrcG5wZmxSTWluc3VWanNWVkIwaW4tT21tc21SZ1dvRVh2eWhWWTFmRWk4U3c?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "4대 은행 뚫리고 행안부 `AI 실험실`도 해킹…멈추지 않는 보안 사고",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mRENVN2dFWll5SXdnd1JxZ2JDaG84TW5QUUppSjJHWXpkYTcxeUg1RG1Kb3lWd3BHTmgyQUtxTGd4ZThEQVJpbElIVWMzOEw5TTRhVWxxUUpTZ2h0eml5SUhtNVg?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "\"행복한 출근길에 투자합니다\"…토스증권의 색다른 사회공헌",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOVTNzUi0xQkZ5LXN1c0JGd3JUQkk4eGZEdEFScE9fbi1HTkNESE5BT09QYmo4NERjaTZQVzFtUlFzbF96M0pvMkJ4OGdsZVpuMnBLQTNFOElCZUoxM2F3SjZTZml3N0M4X2JIbWowdTVSX1JaZGlORmVXbE9tVURZN3lKLXJTazBDNGZfTVRnQ2o3cHhWZU8zT3RiWVE2VFZMcWtHNi1WSDRVUTNWbktmZ2RmbFlESEZUTHd5OU5rT2ZOMnItbkgzV0N2M0lZdlBmQWpISGFnQ1BOZHh4TTRfYWRkQkMxSDJDOHp2T0VDSDdjZXp6c05GYklGd3lhQVlmVUMxV1JSeFIySTB1anhDYTlVS1Z2MjV6cmVqUUc1U2pCempaRklQMDZtLVM3UQ?oc=5",
+      "source": "데일리안",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTa2pMY1Y0YjRvRTh5QzVGNWI4amk0NjBVSTJ5NjJndnVyNnI2VExZei02SUVUQ19oMElPUURZYjNyM2o2OVFEWndUS0JpRGoyYVVzVExzZHk?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[인공지능 줌인] \"불륜 사실과 집주소를 몇 시간 만에”…흥신소보다 빠르고 싼 AI",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCcy0zOW5hc3A0SDFPZVJkSGt5ZlpCUXRZdmhQeXNrT3B3VFFIb0pQTTliemF0UHhzVXpsRTZfTjZ0Z2lmU01lSDFsNFRHeG1KM1JXWnFRQk40UkZYckJEeEhHamNndHZfNXNrZDJhdXY?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "05:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "조선 목가구 경첩의 나비·박쥐 문양에 담긴 뜻",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OZ0ZnWTFzRE41S0pjOU1Uei1nLW8wbHhVQy1USERTQ2ppdmZjWGNmSkZKY0c5ZDkyNERaYUxEU3g4bTRpdGptY2lvcy1sTVV0WlZaMVNkNDR2MDdMMjVIdkF0eHhTUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "05:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "LS에코에너지 베트남을 유럽 초고압케이블 전진기지로, 이상호 '계열사 공동영업' 승부수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TejlGUFlIV3MyOTV5UktySE82VTRmUDhVRnAyQmF4M01TZ0dZcXY2OVhzdkxTQ2xiWjF1VVhoLWdVTmxBWEo3TC1fM2I0TVhsWmZVcGI4ZGR2Zm9PdklaNzJuVFNUMWF6SUUwQ2k1UmE3Nmc?oc=5",
+      "source": "비즈니스포스트",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "‘형님의 굴욕’…현대차, 내수 시장서 기아에 추월 위기",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QYWMyUThKZnJWbFZIcjdYU29odDBvUUNjNElocUpHVXlQNllDT0VoUkVDQmlRdWhDdC1rQ1JxU0gxV2xwdXNmXzlkVFgzMXlnUmRpOWtTODh6eVJ0TnBaTkpLTQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 프리즘] 과잉 투자·수익성 악화 덫에 걸린 중국 AI…경제 논리 삼킨 미중 기술 경쟁의 위험",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrT2dEYUdwV1RPVlBLZ3VBMEdtR1QwaFRQMGJXcnloOUl6OFFuT2M2RlhpZVN2OUpzd3JyTG90MWR6QUoxOWdnVG9jVkpNMVljN0VCdkxxLW9za2dORjRYQzMyWVFxWjhvaG1xZnpJekM?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "맥글론 “S&P500 20% 하락세 길어지면 비트코인 1만달러 가능”(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yTWxmaVExeUhkQkxSbDAtZ1JZZHdxa2FwaTJ1ZUNIWDAwVzJ3RVlSSTJ1VHdsX0Q0OWN3MURuczYwUjlPY05INl8zSzNxZXRKUVhrM2MzV3M?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:45",
+      "round_step": 3
     }
   ]
 }
