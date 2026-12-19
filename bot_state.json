@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "조선",
@@ -161,6 +161,134 @@
       "source": "뉴스1",
       "pub_time": "17:02",
       "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[에너지이슈] 전력연맹-전력노조 \"재원 대책 없는 차등요금제 안돼\"...한전 제21차 이사회 점거농성, 이사회는 결국 부결",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yU0FuLU9zS2tCbEtpUDNlcC1Oc0JoZ21lcWh5MGN2YVF0RXVMOUhEYmF1SkdMdXRhVUJFbXZqbkZNSzNjWG10SG1yTG5hQ1hfNENqbkxsOGNPZkpRcUVaS0hPTWN6Wnc?oc=5",
+      "source": "산경e뉴스",
+      "pub_time": "17:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hV0RXYkFmWEhxMFZlVWphQWU2MnZwUU5yZDhLMXFGb3lUa1hLY1l1b2ktdW42WVFrTVktSnB6bDZzNmppR3RlU2ZKZDhwZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "17:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 관련 기업들이 공급 차질 위험을 우려하는 이유는 다음과 같습니다.",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkpqRVYtaDRGOTJ3NkZVWHRFcjBMaDZXLUVzOVZvUUQwZUVZSkcxM25uYUo0dENOcXEzOWlSTGZQeDJ6U2RTWEV1WXNGM2xWRzRsc0NjRXJtQmFycjBieHFUWElhYk9Ock9EckFYcmhXTUNmVnZ1cXhiQWF1OWZFVTREa1BiNnJseVF6SEdLbktFRTMxNXZBQ1pB?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "17:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "[기자수첩] 중국은 로봇을 찍어내고 미국은 지능을 키운다…한국은 무엇을 하고 있나",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ISGtMM3JRMTI5RkJuWEZXTU56bDBtWmVpWFhES053YW1FbFNDLWFHRnpKVGIxSHp1Q3hmdkc0U1NUMW5PS3JYbTljVW0?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "17:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "박진한 전남광주특별시의원, 지역 맞춤형 공공동물의료체계 구축 본격화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzNTFoS3lYeHloRE9heG5sVmE0VmF6UXlMTVFMRVVNOUlGU3hXR1ZkUTdTeGItYnFmM0QzMVVwTkxuc2ZWenZGdS00WWhaUzZ3TDM5aWptUUVMcW1DMWtfWjBVTGw3b1YxS3BB?oc=5",
+      "source": "뉴스펫",
+      "pub_time": "17:44",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMWRudUNnOXJ1VGtUVmEyRjdWWnFBQzZnZ3BrbE9RN3YwQmZUZkV3cExURUNwS0tDRWdFY2p1bEpSOHJ3NEJDaEJvdmV6bkt0ZjBUMlRxOXV5TW1MUmNvQ2JFNF81UXZVUUNyR1FsTQ?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "17:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "저스틴 선 \"전 재산 코인으로 보유...트론서 주식 토큰 출시\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MUnVMRDRHNmJpMy0xZklKenhkQ2hjdF9qT2IyeW1KSGhNOHltbkgwWk85ZjM4eVk3dnQ0UFpMWkJiUEJvTTRrV1ctSV9SNDc3SEFHcVViVnM3M09jZkdxTXYybmdJcS1VcW04dHZnMmlsdw?oc=5",
+      "source": "디지털애셋",
+      "pub_time": "17:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 18일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaEpFS3dJNlJjMHY0TDZXcjVJX3NuU3Rzak81V0h3OEZlbGJRUzNXNFdleFppYXh6cXUzaTBQdXc4R3JCc2prTVpvbEY5NjBSMVNMVWFiVTdpVTRpSWJrYTJTbWQ2SExUdFE?oc=5",
+      "source": "금강일보",
+      "pub_time": "17:59",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "민주당, 강금실·홍익표 임명 환영…외교·안보 진용 완성 평가",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SR1FwdkVLaFlvak1UOHNSUUZmOUVvNGRjS094YWd1a2ludmVEVlhoUXVLakdISF9vZDJCSDZiWERieExtcllMd01yOS16SVNsaXhiSQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "17:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5",
+      "source": "보안뉴스",
+      "pub_time": "17:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "민주, 李대통령 강금실·홍익표 임명에 \"외교·안보 진용 갖춰\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMXFYTngzMFowVVJUSFIzRk9VNjFpM1psRkNWcV9uYUxiaHhocDdtcTdra2ZjM0ZDQUYyZUxBUnduOVZoOG1kUzBYQUF4Ni1UbUdVT1hSallvQQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "17:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "광주대 대학원 뷰티미용학과 김수지 박사, ‘신진학술상’ > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1yVlcxLXFHbC0wQTBnaFNuY3J1bnpZbE8weWRUeHNNcVJxSXdMcnJ4QXBZa0FmMDVzaG5MY1NpT0ZJRnFv?oc=5",
+      "source": "더코리아",
+      "pub_time": "17:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "경북 포항시, K-로봇 산업 중심도시 도약…한국로봇융합연구원 펜타시티 이전 추진",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hVl9wWDhwV01ZS1hKM3B1dnFSbDFJZ2FGZjNibTVyeXhTbmpLUVhNd1hFWTJCLVc4MUxCQnR5MzItLVhiZjc4U0ViNHBJUUxacmNhWFZlNXdsd2puTVE?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "17:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "제주 청년, AI 시대의 진로와 일자리, 그리고 미래를 묻다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NeFhiSVpoMVU2aERXWmNvUHdIUmtsd1ZIcEhUYkRoUkpTb3RkaW5aY3JhYTNWVzlMNGpDNnIwbUtsejc3OGFIa3NpQ1BIRERxblBETjlrZUZDdkt1REhVWUNkeXhYaWdwUGxiRWhVVDhfT0U?oc=5",
+      "source": "헤드라인제주",
+      "pub_time": "17:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "與, 강금실·홍익표 임명에 “외교·안보 라인 진용 갖춰져”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzc3ZBZlpjamU0ajRJYjJZYmpHNnBkeXk0WFVheG1Bb3VWV3RNNHQ1MTlPbWpsNFRQdWgzbzlFZ3pPVnZEd2pJd2phUmFlNVpJUHhqcGl5QjJMVGUxRWNYMllaTmt5QXNHNzhKSXFR?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "17:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "[심층] 충남도, 중국 지방외교 보폭 넓힌다…친선 교류 넘어 경제·산업 협력으로",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VQmlfMGxJck9IVFBVeGxfMzFkMkFsX1hVdmtEQ3c2anlQWWxkVjRXOGkySmRrZGgxN3V1T1RBNG81NWpBc2hLa3YxT2tRMDdUcWFPTDZHeHJNQTNXU0tWQUdkSGtVZTROSkxhaS13?oc=5",
+      "source": "뉴스홈(newshome)",
+      "pub_time": "17:40",
+      "round_step": 2
     }
   ]
 }
