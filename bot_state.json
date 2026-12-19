@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "SK하이닉스",
@@ -377,6 +377,102 @@
       "source": "IT조선",
       "pub_time": "06:20",
       "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HTkhFTTFHSC1SVktsTU5yencxZHVSRm1HMEZ5NFdnRlVPdGZ4ejVPQXl4TTZ4X2xrazVnRVJHa0lRMnN0bkxjaTBPVXRFVDY1VXI4dU8tQ3MtR1BOa3c?oc=5",
+      "source": "YTN",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "브라질서 BYD에 밀린 현대차…중국차 공세에 해외 거점 흔들",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yWVlIZTkwbEZxZTJfd19FRVVwTU80dERvMk9mNDJrSEF1ODRubjBvN0R4NEpHYjNVa1ljTmlYUFR5SENPSlBHNVZsWQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "06:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "[겨울엔 이거지] 손 녹이고 한파 막는 '석유화학'…핫팩·패딩·발열내의 속 숨은 기술",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVHk2THhKYy1wZXJadzFUMXhjQTVNZWZ0VHRuVXl0aTVXcllLOU44MHAzcXhQSWs2c3J5UUJla25LUHhTX3JGckd0TGRfbnVVeVJ4eEdDSlYxblRWNmVBaV8yXzFqMWF4TGI3OHZDMHdhSWhFUXdyOEdMQ0ZDbTBqVWQzanItdUVXYV9YSXlWaEJ3RTM5Y2oyVTQ4ZC1qbkNicW5fRFZ1aDhvMU91aWFGaDZpMVFaNmQtVjZUN3hBNmt0MzZyZ3doYy1EZnY3QmRCWFRDeFBkMElBVHpTdl9ZRGlueVFNRm5kSWpsOHRQb0x0LW1hdzhyQVA1YU92TGxqazlRRVA4R3c1bGtE?oc=5",
+      "source": "데일리안",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 기술력까지 입증",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ1gtaVNoU25yeU9EQzRnMmFHSXJ1ci0tUUJKWTNNTGxJZXhoYUVtS3JUdnBrcWlQOVA2UE5QT3lhNFV1bzhXZFBFdE5oV0NyaVl2bi1lSEREcTI4end6RmJpZkFwMGctX3MzZHBrQjdGaEt4YmxQQTFadHd6QmpCNUJCWC0?oc=5",
+      "source": "경기도뉴스포털",
+      "pub_time": "06:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "매입하고 소각하고···연말 증권사 자사주 행보 분주",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pTXd5cUdmNEFEZklET0x1Q0hkMUotX0xxb2xzc1BjOFZhejdmMjZxOXkxQUpHV2F0dEN0SmxjbnlOczlrNHRtVVZFWGNTcXNHVzM3U2xKM0pJVFM3alBWTUpXZUpDcE5peUE?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "06:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "軍 '로봇개' 입찰 3파전 예고…라이온로보틱스, 현대로템·LIG에 도전장",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80SUJHRlZVTlkwRDJhR1E4aTdXelZjT2t2NVZxMEZjdkRURU5wcXZLcjhleHhyVXdsVkJuM0xrN2hETWROSmVVZg?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 이사회, 의회에 서한...\"젠슨 황 복귀, 어쩔 수 없었다\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NV2VvRWYtT25kZ1BwQV8tSmk3YW9LNDViUU9VSzdNd1VLM2VGZFNrR29aaWdNTm9SMEUwbGNDT01sdG9TRDZSbFRRV1hBU3k3REdmLWFzYkVEUFJQOFE?oc=5",
+      "source": "YTN",
+      "pub_time": "06:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 많이 쓴 美 업종, 생산성 증가속도 6%p 더 빨랐다⋯고용·임금엔 아직 변화 없어",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xVWhVSENCOXR0MjdUZW5VY2Z1SElON0l2djZWejRnUEZIV05UMVFHczMtUmhDSHhkSzRXVkpZR2xWRWllX0JRSg?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "대만 반도체 우회 수출 조사 착수…미국, 12개 기업·개인 무역 제한",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Q0ZkSTJpa3c3WVozY20xUU9ISDN1Mk51Vnh1WEMzWVpVQ3dhRlk3dGI5UzI0TkY2NV81Q1NIbVZKQ0xMWHl5a0FsVGFqTVRncC1wR2VIeGsyakxscENTRXJOUy13RHc?oc=5",
+      "source": "제민일보",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "\"로봇도 옷 입는 시대\"…패션업계, '로봇 전용 슈트' 선점 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSGw3T3JUZHlUeHVDY3VqZlFJV2V6bDB2U2xTSDBLZnJTb3FpMjlZdWRrOGJpMm9BRlRZeHFNejcxM3RUZk9GTFgzekxNMmF2VzZpdzhfd2p3OE3SAWBBVV95cUxNcXh3LTJmaWxyeEJaLWFqZTVhZ2p2Ymp5aE9ZZWZval92RzFzWEE3STFCUUlrQXkxa0l0Z0dVLWpkTVhEZTlQTGFVajhDVWZtZmw3QzlxZXFFajhBajJ6Uk0?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "중국 AI 베끼기에 칼 빼 든 앤트로픽...\"미중 기술 격차 반년~1년\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fekdpXzJqNmRtaTItbXpiVmViRG1YUlpmWlExREhoQVdsTVJmVS1oajZfdXZnME9UUDBURHE2UTVKT3ZiTHl0THVKSER0SnpkMWpNd1FOQ3czM00tRWc?oc=5",
+      "source": "YTN",
+      "pub_time": "06:53",
+      "round_step": 5
     }
   ]
 }
