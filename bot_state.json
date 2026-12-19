@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -513,6 +513,182 @@
       "source": "한국경제",
       "pub_time": "15:04",
       "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "커피 한 잔에 금·은 경품 응모까지…커피베이, 게임 연계 이벤트 진행 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnkybmpEdTFaN04ya00wNzBYOWx3YkpJVUVpOXh3VDZNUW5fbVhCOXBfMW8yOXJpeVdjS0hSNXhmb1hTUUotdXJyYTFGT1NGMHVjeklXdWhhWmo5d3o5QzUzMzR5bmdiQWZLR0hnNlpuUVlPWVFhR1phbEdqTlE2UW1MS1N4NEJhX25UVGNR?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "15:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "오늘 금 가격(12월 19일 오후): 소폭 하락.",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CVTgyVFBMUHB1NFF4dXNTX08xQzB3SHhSRDFLU0E1T0pSdmdkYnktdnhmakR4LWJ2V28yWEhzd0VjTGFjOWkwQVc0akpwZTFVbXRNX0Z5NUJrbjZjQWdoaVlHWXR3WGxpenhRd3prRno?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "15:57",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "고점 대비 64% 폭락한 비트코인…투자자 평가손실 4000억달러 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaYVg0ZUNvVEhlVnhVZzZjUFV0aEdSUjl6OVplWktuaTExQ0tZeU5sTjNVd2RBMXhma3ZHSk4tXzdCZndrVWgxc0EzQWN4QjJqZTgwdTY5MnJuSVlTVlhoVg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "15:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "민주노총 총파업 30년…“AI와 싸울 때”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNE1BQlpiS2w2d2NjYjRPRVh6eE9iVVN0RXZyY3VCYVdsVDFmb1JidzdsZHFSc3I5UjdWOVVsbklleFNpd2dpQmhkclVlZlVMVVl4ck5vSzhEUkczMUowbnlmQlRJUmd3Vm9YOWlxWQ?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "15:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착공",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eEtkLXBNNGpCakI2OFBDOU5NNFNydGpmajVGdmhFdkpSY1dLeERMWVRXSmZ2RUNJMlhwTTNvZ1BtZDExZ0RISXdGdkw3VlljOVZ4Vnd4STI5WGwwUDMyeXA2X3BRVkhZWGw2RUZyWmpRUQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "15:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "[적중! 대박 예감] '해외 원전 추가 수주 기대주' 월요일에 선택할 이 종목은?",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY2c4ZzllZlBMdUIwX09mZVFqOU9PbE5HRnJoUzF5MTdfcEh6dlgyMjNDZmE4VVNIcHVJX25xVTdqTlF0dWYwblFkQWJYOGxqWE52aTU4TzlnQ29jbW15bXhTVVFpVEJR0gFuQVVfeXFMTUh2VmI4bWJxeURMdFRQS2FMN0czd294ZkR0am9jMHJlUm1CVHBmT090OWVzOXdweHdFYy1NTEFqRFVXRUlaa19YYUVKVEFoQW9xeEc3YXU3ZEp4NDYwT1J1Z0xrZ2RqWXAyQUItb2c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "일흔 엄마와 쉰 딸의 세계여행…‘우리, 거기도 가 볼래?’ [2026년 여행플러스 선정 ‘올해의 여행책’]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kaUotcGJyWEJxbW1mLWYyc1ZickNtanVKQ3dOeGs2NENtT0VsdnRmLTdad0FQbjBrS2RwTG9MWW91VzlqZEhxVWNodnRTTHAwNERfRw?oc=5",
+      "source": "매일경제",
+      "pub_time": "15:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란 전쟁에 걸프 경제 회복 위협…미국, 석유 제재 강화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qV1pyd0NCYWJRQ0kzeWVabnl4c3puQmJ6QkVRLTNJMjdjSTc1aDAxT2RCSTVHOEZqUHY5a1dMSUVZZE1vRU1JNk9qZ1hxdzNMQ2YzUlNzUS1PcVRYVjdZOW5sV3JWR09nNXc?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "15:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[주제발표문 요약] K-바이오·푸드·뷰티의 글로벌 도약을 위한 FDA 규제 대응 지원체계의 법제화",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9hRVFIR2tVUzYxV1RMLXE5eXVPQ0NDdEU3X1lOOWpDVEV0ZzFJaGtSV0RJZGYwVmg4dUw2YUQ3eVFETEk?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "15:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "한미 정상, 조선 협력 확대에 공감대…李대통령 핵잠·원자력 협의 가속 당부",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGSHFvVElxekF4NU0zWUdBWXJnUUtBX1g4eHFoNVM5QU5JLTk5U1N6WjZRNWxhVVltalg5SXJkeEpLTzNGQ1hRajFZUGV5WFZpSl8wcXE3a0pueTU1NjRRal9R?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "15:48",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "국민의힘, 이 대통령 한미정상회담에 “실용 외교의 허상 적나라하게 드러냈다”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZdWMwNjZPV0xURG1saUotNldQenZnMkJXN2pCQjhwblh6V0R3YjM1SzFTZ1JVZUNIX0JkOUFqdEM5NElPYnlQZDZyQTh6ekRPQlgyTFR3?oc=5",
+      "source": "위키트리",
+      "pub_time": "15:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "한미 정상, 핵잠 등 안보현안 본격 논의 공감…지지부진했던 안보협의 속도 내나[한미 정상회담]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Vnd0VmVyMU1kWlFCdU8taTg3X0k1eG5BeWIyQ1dtdlc3d0JxTHpHd0kzVEM1YjZtendFQW9UNXA0b0hBdVF4cG1yZ0J6Qkpfa0FQYi1VYS0tbXl4YnpDYtIBeEFVX3lxTE15NTA5V1N6ZzRPeDd1bEQ2Q2pOaVdUbUE0NlMxWTRvWTFBV3I5VHVLN1RETkJLbjJHUWFRZlpqMGdlR25CSFBXeGo0Sld0MXZCNktSd1FpRjV5amlzQ0F4bnFLN3R6RFlmLUpqa2Vpd0U4T2JtOWlSdg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "15:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "텝스 홈페이지 해킹으로 생년월일 등 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TVExjemhaZTVNZEEyTjhBQm1DYzNlWEVaS3U2RU9EUEJBNjJmUmNRd1ZsQmFoVkVOSDEzbG5HUnpFeUh1SlJjOHhmaThveTJSeXgwcWdJUktZdUhqb1NSVFFubG8xQTJ6UUxB0gFwQVVfeXFMTVJzeUIzUVc1d3JZczZ5NkF0b3lLeFhwSm9hdkJpTzFWWTdsamxtY2U2WWRwODRNcENEMXV3Q3oyTml6SE1nTXE1UmdOLV9qd2NJdFB4Mi02X2VCU05Rak1BME1ZVHN5cFlZYXdXWFRIdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "미국, AI 반도체 유출 관여 일본 기업 3곳 제재 명단에 올려",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80R2FlSjR2Mm9vbXFISU1PZkc5YWpLZVBmbDNXbHlNVW5DdkRweFpTN3JyWEc3d3dhalRFdWlPMmhTODBBcUJHUGRVWQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "15:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"새 스마트폰에 중고 반도체가?\"…메모리 품귀에 달라지는 제조 전략",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tYmJnZ25UZlN4RTZ5YjNPVlhYZEp4LV9hZG5tRy02ZVdPZk5YRHJYRjdjRWZNZHQ5cHRieUdNVzRHMTVxX0ZSR2xpYm9YYTJaMWp6YlVjaUgyT2FUVzA0d1dB?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "15:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "[비즈투데이] 트리니티항공, 연말 '트리니티 산타' 진행",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNUc2RzZBcFAzWjhxZzQ2NXRQMzFKal81RkVNTU9SSXZKX2VtckJkYmhBQkZUMWZyUk1sSGx2UUZ1b2R3M0UyY1ZzUl9Jb2tkRElmYXNZRHpQRGRQaGQwS3Bsc3lZNVNfUWRZb1BR?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "15:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "씨티 리서치: 금은 암호화폐 하락을 헤지하기에 이상적인 도구가 아니다",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2LVN5QWEtdjJhbEVLd2d0VjhrbzljZjJjbWFMZHR5UkYyOWJENkJuQzRWSUpvdXpTVkpLVmp1R3ZUa2tZbTRDaDAzd1pqSXFfdGlWck1WXzBuLWJJNGc4Y2xfSFJ3amJsY1dZb2hkTGtlVTN4NzZkaDhWYjBqOEk?oc=5",
+      "source": "PANews",
+      "pub_time": "15:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "대구 동구의회, 의정활동에 AI 활용…자체 지침 마련",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EdTNoQ3FQTkF6UnlJNnB0YmlDRG9leHpLQWY5eUVJREF4ZTFCenJXMXBWVHdvOHhiR2FoVTZTZFJYNDktMXBRbG9ad1R5dmM3VDNwTDRPeHotZw?oc=5",
+      "source": "경북매일",
+      "pub_time": "15:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[주간 국제 심층] 세계질서 뒤흔든 격동의 일주일…미·중 패권경쟁부터 전쟁·군사위기까지",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2NEdjdEdrTzRkT2plenRBZ1JRWTZNOUpHX3NPeWdobDBRYUpaQlFsRldjQWhJamcyWWhQSzFOVGM5cHhpMlhLMWZ1OFEwNmFLNEJVdV9yZmJKV1VsYXA0RkRaN3RxRVNlcWc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "15:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "김광연(IT조선 차장)씨 외조모상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFTXBRZUU4ZlM5U1E3TlRlcmx5cnNrWHJMMk1yaTQ1a0pza2xDbzZoRWVKcktoOERGTUU4YjNGLUxnNTRURmZMU0FfdG1ZTEFzYXp3d2R6bUQ4eG1vdzd0aF90dE1IZGlTOXc?oc=5",
+      "source": "전파신문",
+      "pub_time": "15:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "국힘, 한미정상회담 맹비판…“천문학적 청구서에 안보 불안, 실용외교 허상 드러나”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYck5Ic3lrRHFxdU14bHFNdEVDcUNkdkpadFdrN1dqYVBHWURsckVZQnFHeGlLWnF0VEhqNWxYc05aX05keVQxcFp6QnB4NnlGWFNnTQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "15:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "3사 통합 LCC도 뜬다…2차 재편 앞둔 항공시장",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaanVGbk90Zl9KWUJjbWdHRjM5TmROYm5YeUsxbEx6X1NmeWlrWGx3TDNuX0FZTFVEYVNzT1hzekhrX2VPNWptRjROZjZaREdfS3RZOUhzd0JKd0xFaXY0X3NWWUQ0T2x1Smc0dWR6eHA3Y2s?oc=5",
+      "source": "동방일보",
+      "pub_time": "15:36",
+      "round_step": 4
     }
   ]
 }
