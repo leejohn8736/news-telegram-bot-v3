@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -81,6 +81,134 @@
       "source": "AI타임스",
       "pub_time": "20:21",
       "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "저스틴 선 \"전 재산 코인으로 보유...트론서 주식 토큰 출시\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MUnVMRDRHNmJpMy0xZklKenhkQ2hjdF9qT2IyeW1KSGhNOHltbkgwWk85ZjM4eVk3dnQ0UFpMWkJiUEJvTTRrV1ctSV9SNDc3SEFHcVViVnM3M09jZkdxTXYybmdJcS1VcW04dHZnMmlsdw?oc=5",
+      "source": "디지털애셋",
+      "pub_time": "20:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "바이낸스, 금·은·반도체 선물 추가",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNnFJb01lYVdOTkUwU0lQYjQ3cmRqUWs3MmJpYzBRYjRBS1B3bU1kOEJvVktvNzBkaFZ2eFJfQmFNWDVOVnNLM21TQmNEc0dkQVZaYlo4VGQwckR0aHU1cmp3M1FfdUp0N3B1cTdaOW1oN1U?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "20:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "강소라, ‘지구마불4’ 후반전 새 여행 파트너 합류",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PWTFSckV2MGw1Rmx2VVc4Y2p0ZzRvZ2h4c2VFOTJxNmg0UXB0Y1VjZDZBWFZVRWM3ZmZLTG80VU83NzhMMFBNaUFBRQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "20:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 새만금 AI데이터센터 투자 10조원으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PTTFWbWFHRThaY2szTTlyX2p5ak9VMkdEbU1tYmFLbFBRcndZWm0xZ2RmbWpQNnF5T3pCTThNTzFYWkhUdkZ0QmsxTXl5ZThXT2dxNTdFV0xXcUNjMjFhc2M5Mk1BeGc1RFpsX1ZfMkR2MHF3bkln?oc=5",
+      "source": "AMEET MEDIA",
+      "pub_time": "20:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공 독점 깨려 탄생한 아시아나… 38년 만에 한 지붕 아래로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmd0dGQmZCNmQtaS03MmVySEtHNjR0S3VpMk9sS0JKWjhpN1Vub3ZVQ3lYcHRmTkREQ0RuX1kyaDZGeXA4U3RDbVVDOFdnTnVMejF1TU1xRTBDQlNBRFptZE1nZ2lXTDVG?oc=5",
+      "source": "금강일보",
+      "pub_time": "20:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "'체험'의 던페, '추억'의 로아온…각양각색 킨텍스 게임쇼",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHJlTnZPaGRkYVBqaUtsMnZhWDdTQVdjckRzdHVESGV2bDBjRnU0WF9ReXA0UFVkb1dWRTFaQW13eUs4VlBJZmFoRFNpZXdRMG82Wjg4MmpyX0JQV294b3BPMUVPR0FHdWc?oc=5",
+      "source": "월요신문",
+      "pub_time": "20:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "한·미 정상회담에 여당 “핵잠·원자력·조선 등 경제·안보 협력 구체화”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwd9IBX0FVX3lxTFBLUzlNVHZ2YUMzWEt6SGxNM1pCYWg4OW5FalY3TFBuaERXdWpGVUFZMlhEQlRocFFWaUZlUHdoVjNtU1RJaFhFdlJVNm10eVlHU2JIRzJHNDFoeXpSeHAw?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 레이어2 밥(BOB), 오는 3월 자체 블록체인 운영 종료",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzRGVtVXRJVE9OaWkzRFhxWUp5QkFGNjVqRXZJMFZvMnd1VzM0UmJCOFNlZkUxbktJWXI1S01GWlRRbXBYV2ZiVk8yWk1RS3B2?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "또다시 찾아온 ‘딸기 전쟁’…올해 시작이 더 빨라진 이유",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yYzN1Q2VOZUpXTy1UeEdiTFgzc3NwTEVxcWgzY0hqMk9kb1hUTnZjRkYzVXhYZXNXSEkwcWh5bkw1SXdaWE93NlB5bTVYUkhPbGFyT2FB?oc=5",
+      "source": "매일경제",
+      "pub_time": "20:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "“콩팥병·의료격차, 국가가 챙긴다”",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sYlUzQWxzY1BJLUg5am9PUUlhYm5lM1E0U0JwRWhvNGlFbmtXZWFQUTZDSk94bHY4U29CNU5udUlMYWFPOGZoaHhhZ1duRzQyX2JHNHZqTWtXREN5MTAyQzFaZ0tVc0JyaFl4NFRzWmdSV1VfSlM0TVd6dlI5QQ?oc=5",
+      "source": "산청인터넷신문",
+      "pub_time": "20:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "충남 첫 AI 데이터센터 착공…당진에 3조3150억원 투입",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TDI2MG1TM0daWFJnT0lsdUJaVTVQcF9ubnMya0FCbUJyOUQ1cno4alliVXU1TU5POVFJXzJWMmhuZHR1NVppamdobjdXSzRaWVJfbktONmtrTk54TS0tT2RlUkloZ29PaGhUbzUzWkxaZw?oc=5",
+      "source": "에너지신문",
+      "pub_time": "20:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 아레나 종합격투기대회 ZFN 05 시합 결과 (제10경기 종료)",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EWjFmQjZyN3BaR1JnT2R2ekdRT3Mwb250c0tZNF95TnVFZlRlU1I4OGZOcHR1Tk81dWp1ZVpPQU1QZHpzX0E?oc=5",
+      "source": "매일경제",
+      "pub_time": "20:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "아이겐레이어 개발사, 암호화폐 사업 줄이고 AI 올인...토큰 신규 발행도 중단 추진",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JLUwwSmZoODA1MldieVNvMUwxQi1vZHVfMkFwS3RHWFVsaFlraVhYZDlxaFpHT1lSTWpuVk9FSk9JS29faEVRZjNzeGl3THNNT2VqOGZ6Vm53eGh4bUJRTWQ2MUlyNnNJSkVEaXdBbEFOZWc?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "20:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "“엔믹스 설윤·해원이랑 같이 일본 가시죠”…이스타항공의 계산된 마케팅",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WbGhRSWg1S3pUWmJndHY2WFgweTV2LUNjYkV0VWxvQmpiTWl6WHY4U29xSTBjSXFVTTIxLUMwS0hZbXA0MGNKS202RDlRb1htbkd0d1pR?oc=5",
+      "source": "매일경제",
+      "pub_time": "20:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "[현장] \"아, 로아 원래 낭만 있는 게임이었지\"…라이브로 되살린 '로스트아크 감성'",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUTFaLWw2RFA3cm1oS0xYOUt1c1NYNklWUEw1enF2U2JDUjZPaVpBZlBsUk1sSU04OVlST0NKcGFoVUdiRFhDNzdkMXozc0xHTV9ocXZIdjBqOXRhb2dacXpicW9EeGFNUzlxWWJUNUh2WmZ5ZkI0Z0VjeU8waFpTY1BEcmRnNkZsejRjLWt6ZlZrY1J5NkZGU3dEbXJ3bFFuT3k0WXpfN0VZcUszbmVaUjJoWG5CQUwxSXJOcVMwTUdjRTJtdEpmV3RhNXhMZkxBRVZfRkdReGFtdmVvQlo1bTkyMzJkLURGU3JwdUw4a2dScGluRS15emNUSjBhTDZGRl9SUVA0WDBpM2hMN2c?oc=5",
+      "source": "데일리안",
+      "pub_time": "20:42",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "민주당, 한미정상회담 평가…핵잠·원자력·조선 협력 구체화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OTER6SzN4VjlJWTU1czZjMWJ2Z1lBODhkVEh3M3hNWjVWc2hoM2lZUlQ1cE1NY2x1bjhxa1FJOS12anVPenJ4aVJRU3NJSFVJcEl3c3ZxT005NG1zUGJCVGRoVGMtX0R4emh4WE50YndFZ0k?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "20:49",
+      "round_step": 2
     }
   ]
 }
