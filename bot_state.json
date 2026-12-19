@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -361,6 +361,158 @@
       "source": "톱스타뉴스",
       "pub_time": "14:31",
       "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[미중 관세전쟁] 트럼프 '빅딜' 성과 미미…통상·기술 갈등 지속 전망",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JR1Vkb0hfc0VBRkFUd2ZzRm1yWGQyQ2xZUlBhSmp2YkRreXk5bzlpYVFHZGZwRk5xOGd0V2xtQlRnWlJiUjJTSllmMWoyZG8xd2FiOFVwLXVodU80WGhlLVlzQlVoOE9GMktj?oc=5",
+      "source": "넘버스",
+      "pub_time": "15:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 무역적자 압박, 왜?…靑 \"투자·에너지·반도체로 대처\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdE9kdU1IakFfWl9EUEE3R0hZaWYwc3NEa3ZsRkVOd2NIcjQzM1lNWXIyRnhQbkpmV003bFZ5aDJxOVpJcnExdXRTNjFhZGU4WFVGSnEySEdoUE05ckZUMUtkMnd0bzJZdkdFeNIBckFVX3lxTFBvOTVGakNFQmlBbGczYlBaQmw1d2xuaEdmVWFHM3V5SGFTWUtuczJNUzIweEZpZnBhSjRVTXdtajZ4dDVhS04ydkdkRmJhWnF3c1ByTXRpa1BzVzNsQUNmWkV1VmZ1YXJQZE1UcHdZQWVrdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파...스페이스X 턱밑 추격",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uWTdnMDc5UF9DZXp4WFZBVU1sbmFBSlh6R3FYUGthai1IRVFnVC1hTHpPQnFUMHpCUUxtdmF4NWs0Qk5rY3JDOXpQREpmVnAwOWhKVWVQbjJtQlVJWFE?oc=5",
+      "source": "YTN",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "산업통상부는 석유·가스, 정유, 화학 및 화력 발전 사업에서 허용 가능한 위험 수준에 대한 규정을 통합했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNanBpMjFRQzB0ajhDSU9MRG9maWJCVlBuZ3EwMVNMSXJubzg4N0dYeG9TNWpCcmlNSlpjaHVtU0psV0E4ZkN0Vl95b1lhOVMzT08zTjZuUm5LcjcwRDNqbGZETzRDMmxlek52VmFrN210MUE3MmRLTWNOSnhza3h6WTFVUTNXbVNISW51MjhDeHBjYklKMzkwbzlLNnhMdmZGR3pPcFVoTXVvRWcwN0dxX1kzTWxhd0tjbmRKaWpaU01NX3RaRmtETTJFbG4tMDNfdmVvTDJGSE9yajJf?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "15:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) 숏 털렸다…4만 6,000달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBUVc4TmxUajEwX1owODdCaVhXTnlUTDFteFB2T2pNSkJlNmdVSWVna0VwcmJ3azdRRG1FMkhpTjZQZTJlY2JmeTBB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "국립한국해양대학교, 제1회 해사 사이버보안 인사이트 데이 행사 성공적 개최",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZREQyRG1RRWtfSkhDQXd5N3RhWTFTbXFkdnhQeDF3WGIyTWhoVzEtcU93bUZzcVlqSktSV2d6QzV5RjRqZ3RJeEJXZ1NQdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "15:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "홍익표 통일 \"남북관계 최악...작은 일부터 신뢰 쌓겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDBQdlpSSTlNRDdCbjN5T1FLR2l0ZlhrSlBXUTBCVFEtdW9zTXZPMGFOeFNRMFlKRHh4QkpWN2h1R2s1aW0xeXpFZFFjZHRaYkM2d0RocXBTX0dBcUtCNDdiT0JpRG0yMVd2Uml6OGxLSzVkSUtlWGJPb2gteHNaTlQ1Ym41U21xUWQ5WTdkWC1qdw?oc=5",
+      "source": "조선일보",
+      "pub_time": "15:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(12월 19일) 금 가격 업데이트: 3,700달러 부근에서 '횡보세'를 보이고 있는 금 가격이 바닥을 찍은 것일까요? 새해에는 지속 가능한 상승 추세가 시작될까요?",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM0ZhRmlrZjczWnFiNUYxWFB3WGM4cHJFNTJPNFpOckxIc2JVdmhlVHpLa3ctSUdQdGtqeUhTYVhZdmp0VmtYTUsyOHk0YUkxZWtIcEc5S1h1a0FXSXpIZUNHTm9pQ3R5SnVTOFpFX19kQlBYUTczZTAzZk9VbmFhQUo0dkhGNWhkWDRYbnRKTFpnS1FSNDRKbHdDOWstSEwwSXlVZF9lNGYwMmwzUzk0LVd4LWJXb3lSVGxQUFgwVzNwcHluTEdGX3JOM2FCZFhBQ2dyRTltTDhrcGdFOTdxcmdB?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "15:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "이재명·트럼프 정상회담…핵추진잠수함·조선협력·무역 현안 논의",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IYjVCbUpDaDUxdkhfWEVDNWs2Y3BGSmNkUk0zbWlCdVE2X1ByUVhpTVozMUluTlIySEhuWXl5SndaRUpnNkUwOTdwTTlyd1MwSVdfNHZ5bExLakJKMmpoa3AzS1hjZ3UzRHpv?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "15:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "카카오게임즈, '우마메' 말",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PSkdrdXhUZEN5OFBabDVKZExJX3ZZclNRYm10MVFiNDhXSnI5SDBsSUdPMmhHTzNIQ3dUSUJRYUdzdVQyTWVBcFlFd3YxQWhFcmVDZURiZDl4cjYzVTMxcTFaWTVTbWVrZ3c?oc=5",
+      "source": "게임뷰",
+      "pub_time": "15:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCd1JqVkhOeUFGX2o2RS16dXZlX3BxZ0V6a2hVMjd1OXN2ZWwyc3hUaXN3SkFqOHJQbFN6Q3Z5YlFpWVVKLURRX0lIR0xlUHBTbGVLcFdYV2xRWkUydHp5SWtTaWg1OFdsU2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "15:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "이 대통령, 트럼프 대통령에게 금빛 드라이버 등 선물",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWXFPOTlER3F2ck5aYXN2Wl9SY0JOU3p4bG1ESmNIVlRKNmV2b2VxVnJmQm9rOUwzVjFzRXd4VUFZMElzZFlGU0g2ME9tRW5J?oc=5",
+      "source": "문화일보",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "[12월 셋째주 자사주매입] 키움증권·멀티캠퍼스 등 자사주 취득",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wYnk5ZEVWdU16M3lDQVBqNU1xbkpKS19sUGZYd3czQUhLTkJHTmJlclhXWlUzbngzMWlOV1pxME1LQ1JVNDYwNVJSR1BaRWVLaFFtVkFDQnJTYWpwRnEtUlBNLU9HQUxDamNPRQ?oc=5",
+      "source": "데이터포커스",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "경기도, 용인 반도체 방류수 55개 기준 강화…SK하이닉스 고삼저수지 우회",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsNzlGWlp1U3lqX3hRck1GODEwWkVLOVAwc0xpUGpYcDBvMUg3a2FTdEJtWlVCUkF4cExPRXlWU3hTMHc?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "15:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "바이낸스 해킹 배후에 北 ‘가짜 스타트업’… 마이마이 통해 엔지니어 접근",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OMnZHT0RfWlZPemU2TWhXa2hTc2hlc0dlajFEWldyU1Bqa0Fyc1J1ZU9LY2psTjVrbVBfWEJ3cjAxSEdpc3U2M25iMmwtNlFYZmVwbnhfc0luMkd2Nnc4YzMtcTdVRVhmdkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "15:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[현장] 던파 ‘제국 전쟁’, 개발진이 밝힌 신규 시즌의 설계 의도",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wcU84TVBDTmgyLUJMT0VTU3pmQ2hIZlVzcHk1Y3FKMjdjdzV6bmxScm1kTHJtUkRhaUZBVXktVVNEY1JMNzJHZmxQYV8tODVaVFQyVEVUUlVkX3kzQWF4RER0MkJiYXhyV3dtZg?oc=5",
+      "source": "경향게임스",
+      "pub_time": "15:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) ETF 74억 달러 털렸다…QQQ 닮았나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qcVI1X2hmM1ZBTmRKWkJJNkUtcGVyZElaSkdZQTA2T3EyT2lwLXhfZFlrcGxfOEJLdnZuUkRaSHM2aEU4dFJ0eVdn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(12월 19일) 금 가격: 세계 금 가격이 추세를 반전시켜 급락했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVVLNU1pQ29ESXp6a3JmMGNwN2lXY3Frb241VFhhZ1EtaDZDWENXcVpBai1GQkd0X2VuLVhTYXkteV96Mk5NVU1tZUpxeHNWWDVKOW5aYWZKQlhHX3lYMV9OUUpSaXRnSjdaemFXT1JFMGhCVlBDSmx0N09ERzRvRjUwNWd0NmdIYUE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "15:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zYThMUmNacjdUM3NtTG1TRktDYzZEdERfVlhyVjdOU2FFZG9ROHM3TkNMWF9aNC1iWFFUUTNQaUtHZGZNNEZiNlg1SWR1UVRTeUZ2Q2ZFM3pqdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "15:04",
+      "round_step": 3
     }
   ]
 }
