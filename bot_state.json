@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -393,6 +393,198 @@
       "source": "아주경제",
       "pub_time": "08:36",
       "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "'게임특위 출신' 강유정 문체장관…게임산업 진흥책 속도 내나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGaFFvelllWmdxUlUxRG5ZNkhlQ1RzMVZObTAxb2NsVkR1U1YwVFFjenBRRm5icjZzRXR1Wm5tOWVxcnNYZlZJOXRkOVJGVGRpU2FRR3pnU2pLNmZ0ZFU5ZVhpMFc?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "한은, 13년 만에 실물 금 매입… 국내 생산 금 350㎏ 사들였다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LbFRTaUo4NUlCSzJWV1JNOUc2Nkdkc2Fwakd5bzdJT0ZDOU80ck1YN29GQ2VnZGU5RG5rMjgzWG5rU3VNZjNCVS1sbDRHZV85MkFVM2FUQ2VWQ191c0hYLTZkb20zeGFQ?oc=5",
+      "source": "금강일보",
+      "pub_time": "09:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "美, 엔비디아 관련 메가스피드 제재 확대...中 AI 반도체 우회 접근 차단",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vYkRTeFRyZU1ZY2Q0MWNkZy0yTnl2R3E4Q1RETnBldnF4VVZvSVFIOU9SNDF3d3VPSlBxNURuc0pnWDFEV3hVX00xSXZyYk5tVmlQd0xGbEFrbFBQaEIwdnZONkFtcEE?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "09:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "서학개미 이달도 美주식 3조원 순매수…엔비디아 1위",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWVNfeE1JNmVCTTBKUDBvQXQ4YXd2VDBwelBMZ1BMLWc3WDhaY3NWenAyYWN0N2JfdzdiWHRWMmIxTUpYVEhQc0NMVW1kTDN5VTdhSzJqeUczQQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "09:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "영국 3분기 태양광 발전량 20% 증가…재생에너지 발전 비중 역대 최고",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TXJsQjB4Ym5xUWk4ZEs2QmphTWRwTDRXV1FjNDNyVGlXYlN4UkVpWVhpdW53dzlNMlhVVW9VeGNpenRfb1JvS0MwTjJONk54cXRaakxvbndiekhDeUtheE8ta2JyOUJ1N0E?oc=5",
+      "source": "AI타임스",
+      "pub_time": "09:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "제약바이오협회-이화여대, AI 신약 인재 키운다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMFVQeWdNNk4tb2xxVjVDd3lwS0lsckxEaGE3MnNBU2ZLWk9fMU13TnRGNEhoQU8xZWNfLTVYM3JJTWFNSHJGNnZZSlJMMkNqa0lLYWVSbHZzZGJXRTZzT0JwLTgzXzdNQTBPOURB?oc=5",
+      "source": "간호사신문",
+      "pub_time": "09:17",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) ETF 이탈…4만 5,680달러 버틸까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VVVRNRy15ZE9YTWdLVDNBZWRxYWN0Yjg2VlpER2Zta2V2VTBJbDUyaFNWZFZrVnFCczZqd0hXOXJ4TW5CM0owaEV3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[K뷰티, 글로벌사우스⑨] AI 뷰티테크, 제품을 넘어 개인 맞춤형 관리로",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtUFFsWlpibFFBd2IxNnZ2M2h4blpfQXkzZ1B5WkRlcVZRSld6bVV2RnhkbG82b2dtTVhtQ2Z6a3NhTThCeXUzdVZmRFRiZXYxQmJuM1pIZms1am1rMnBndWtLamZhZUZkazg4UjVscw?oc=5",
+      "source": "케이트렌디뉴스",
+      "pub_time": "09:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "중국, 2027년 1월부터 '원전 무탄소 전력 인증서' 전국 발급…재생에너지 녹색인증서와 분리 운영",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FNWlyUzloTEhGTlB3d0w0UGt2czFXX19ZZkdoSDhLajNoYmxYUjlNVWFrVUJzR2hSQi1DZ05PY3hONzRFYklDS2J3QlNfYTlGQWVTZ1M3ajNTZWw4clkxTUs2bjA4VXJD?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "09:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVhyZ1dVZHg5LXhTYzUtRzBZbFJmcllpQl85V1l1ejRaeFdiTzVBSnFYY3V5U1RybDctTW1mM0JRMFRtOXJBYnZUQWRHaFhvcWpKeXJkWjdiRVRkeHFzUk5qc0hIdlMxS2lvTDNZMnN3MXVkZVN3UndveUI2MHRnZ3Bn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "09:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "DB증권, 감사인 바꾸고 감사보수 47% 줄였다…회계감사 부실 우려",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LaS13eEt1VXI1RW5jZG9VMHp1YjZDT09acG55SWlQZkVoZTZfUUUzay1sLU5tbjBkZWhIN0pZT25Bb1gxSUV6dlBsNExldkJxNmZxTFRSWGhacVlaQ0xON1pqX1ROV29pcmVv0gFvQVVfeXFMTmI0Y28tUl9hWFNWUktFS0UwYXZieHRxRTlQc3JfQ0J6MFBXWV9kY3hFU0NHMlhaaWhIN2s2VWY4UUNwOGczS3hzaFU1X1ktcXYtdkNMOHBKb1NMOW5qSFlxYk8yLURHU0s4ajdELUkw?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "09:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "'반도체특별시' 전남광주 공간전략 짠다…산단·주거·교통·교육 잇는다",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44dUc0SEdVNmp1NHkwaU5TYWhvQjZocnJNLWNXUkcyZ2g2SE9Kc1lHQUZfZzRtdUNqVV9BNENXNE9iSmM2aFZscVFSd21ydw?oc=5",
+      "source": "전자신문",
+      "pub_time": "09:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "美, ‘젠슨황 내연녀 회사’ 인도네시아 법인 블랙리스트에 추가",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LcG5rMVF2RXZ6S1VXU3c3cUMwQmdKVTZfOWRmem5TWHBZVkNLUTROUEFWUnVvMFk4OHROVEh1OUQ3a0pkNEpWeEdwd2JXY2ZKTHNxdnRB?oc=5",
+      "source": "중앙일보",
+      "pub_time": "09:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "정부, 일본 안보전략 개정 예의주시…\"역내 안보 영향 면밀 분석·대응\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLSlQxaHhrbzRLcnRVclA4Y3FIRXl3T0xCVkZxdDlxN2h6TXRwdjlZWVI2bTQ5YlcxLXJTY2syQW45eHdMZmNyVTQ2V0hBR1Bxc2dTTXMwMUFoU2pBcUFuZURLaXhjdXVT?oc=5",
+      "source": "공감신문",
+      "pub_time": "09:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "충남 첫 AI 데이터센터 당진서 첫 삽…‘AI수도충남’ 시동",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZODd6TmJZMm1pR3FEdl9abXR0V3lyeXhjdHl5b2NlWUtwNk9vaHJCb1FzdjhvQy1yRXhEemV3bnlSVTFIM2h2VTdreU1FWkRabzlPWWZxbVlkU2po?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "09:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "국방 외교에서 민족저항운동의 가치를 증진한다.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnVXTFAwbm1nR1BYc1cwMXlMaTFZR0EtaU1aZ3JVcmZRU1RwWm10NDAxQU1uT1NIU3Z2dUVoZXRMS2doTHo4c2paT1J3T3RUY2hWTkZkdDRjOGNNWGNiaXFBUW9GTW9QQUxEM0xMel9aMXdBMlJ2al8wNlFiNWhkQloxUVUyWFI0Y1doUEJ3TS01VmMySVE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "[시세] 베니스 토큰(VVV) 8% 올라 28.21달러…1월 5일 발행량 감축이 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uWkhtR2FoS3gyejZLTDBhYzF6X0tJcmg4VVBfdDBrMFBxQmt1SzdRc2tTbEtXVnE3dXBQSWxERW5Xem5QNnBxR1BB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "\"그리울 겁니다\"…日 나리타공항, 아시아나항공 마지막 비행 배웅",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UQVBCazdaSlNUSGZHanJ1UGt1cWFLc1Bic0NTbGNoenhVMWRzcldaZ0dZa1BrSWZIa1I2WEJoWkZ0ZjN4TGJXaG9xNjFWd25KQWVXTnFtSUNfQ2hhSW9qbFgwYXA?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "의왕도시공사, 인공지능 기반 경영혁신 성과로 행정안전부 장관상 수상 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90RmczZ1VmTmUzNGJtUDF5TWlsSW85M0pPQU9wdXVSc0Z0ZGZrcUYzRjBRSzJSVTNGZTB1dDI5d0JlVkFRdFBDWGx0cw?oc=5",
+      "source": "더코리아",
+      "pub_time": "09:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "카우몰 첫방, 오너 보드게임 우승",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04NzZkNENxTDJURkFabTYydFZLcV9EZjJmOU9LSy1abjJTanVVeEVzb0p4NW56NDdSMVExR3dlOVEzeUhiVkw2TTc5TTVIdXI0TTlhMG1hQzFCZ3kzTmZONGRjTkw?oc=5",
+      "source": "bnt뉴스",
+      "pub_time": "09:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "SK바이오팜 '세노바메이트' 中 제네릭 허가신청 23건…리팡도 가세",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yVDVuTjBaLVJ0eVJMRUUzMmlCeVF1YkhMaXgxZ0ZLV1FvT3NWelVZSURCT2pSZDdRczl3TzNoN045UzJUQUFKMmUwZWEzRWhsRnozRVVoTkp5ZWZFNzlWUWJXaFVGaVQwVnZaWGFtcDFLUQ?oc=5",
+      "source": "메디코파마",
+      "pub_time": "09:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[서학개미 레이더] 나스닥 2만4,888 사흘째 상승…반도체만 ‘숨 고르기’",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLcGtmRUN6aElEUW1acGs2V09Fdm90Z1luYjdxSE82SFIyVHJ2LUFjclJEY1pPN3NqWmowaW5OS2lRMmxXOW9OMG9R?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "\"오늘 일정입니다\"...약속 전화까지 걸어주는 AI 비서",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aTGlDZnFKamYzd1ZURWpfQ3NzMlZndUkzRWpPNEJRS2N5SFR4Qi16dHZXUDU4M2dWMWItbFhOR1hVN3J4c19kZkhaYUU1UzVNSlRoY2pEYXUxdDFSY0E?oc=5",
+      "source": "YTN",
+      "pub_time": "09:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 부산~하네다 노선 신규 취항…매일 1회 운항",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FdEw1X2xKTFIybVpXRTB0WF8wekVncEpvVDdvT2wxeTdJa1dSMzlLT3lmZGpMMzlxZkEzS3JZLVB2SWJRR1VaT2dOWUVsamxZVFdzZUVXbUFXUdIBVEFVX3lxTE9Oa28xNVFkUDBqZkdBSXduUG1vb3czUVRmenpKS2hUT19wSDJZSnA4bWFqOXNhNlZvQTYzVGVBMVQxcWdyZ3FsY1p1UlVlXzVfeXBKcw?oc=5",
+      "source": "더팩트",
+      "pub_time": "09:08",
+      "round_step": 3
     }
   ]
 }
