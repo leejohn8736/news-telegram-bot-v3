@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "안보",
@@ -249,6 +249,150 @@
       "source": "로봇신문",
       "pub_time": "20:13",
       "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(12월 20일) 금 가격: 세계 금 가격은 이번 주를 온스당 3,660달러 아래로 마감했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlBUTlRUaXdnYUhDMXpxMnMwclNka1YybWtVWWFVNDltSUY3ZEZ0cEpSTEhOT3RWRmNOU3Jod0RUUVFzeW01V1Q0YVlkaU5WQ0tCRVdzd0hVTExxZHE1S0E1QVZvZ0o2VU9qTzAzTkJWX1l6czF5S29zeWI4SjBqSWpCUF83cEVPZTRmRV9EZ1lyeGM5OU9qTw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "핵잠·원자력 논의 동력 살렸지만, ‘안보 청구서’ 불어날 우려",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
+      "source": "한겨레",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "문학과 예술은 인공지능 혁신의 물결에 맞서면서도 그 정체성을 지켜나가고 있다.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1ktbGFtelVaVEctSFhMV3BUaDdBV0Zrb3lUd19UWjctQVY0UjllSFdoSUJGSFJHN3dfZnY5U2c4dUxoMG82akYyZWdsYXVxZ0RkTS1xMEh5U01wN1llU0hjVTFsVjdubjFTRy04NU5rTmEtaWo2R1d0M0RWVjlXaHBfbUlmeS1mVlgtRVZKTlU2ay1MT1pzRjVvekxPUQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "20:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "中 정부, 2년 간 휴머노이드 로봇 '국가 표준' 대대적 수립",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80YUZqN1BDdFNfbXFSaFlNTGpTMWdWR09QdmdwUFhjcVZLVmpnU056TkVNempLX0RndjhTb19rcFVNUFhkSmRyRG5pRHdmU3VvZl9OQVZrZFJybHoyZWduYU52TVRFY1NWOWxNWg?oc=5",
+      "source": "로봇신문",
+      "pub_time": "20:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "삼성전기, 세종사업장서 엔비디아와 신공장 점검...‘루빈’용 기판 샘플 투입식",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BWTNYa1JZd3VCcWJ4R1A5Z2pHaDU2bFBhbXdDenQ2aHQzTHF6ZmpjNkJQTXdBMXN2OXRDVkd3UXpiLWlVLWxjZUdRYXZXN2J5QmhzTmhrWlBFWEtrSkRXN3NWUG5NSVozbzgxUkNPd0g?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "20:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "'던파' 새 시즌 '제국 전쟁', 5·3·3 세트 체계 부활… 파밍 부담은 덜어내",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hRmZfLU1nelFXY2JNdzdvZU9QUDVaV3pSNzF4Q2dHSE5oeURkNy1jSmFNemttSFlFWDU5Snl1SWt4UG9sYkJwX19fcVN4Zk84Vk83REFIQ3ZXaHlEQ2k3cXF5bEYyREs0NzdmcllXVUoteGJpbUpTTzBlWQ?oc=5",
+      "source": "데일리게임",
+      "pub_time": "20:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 원격 진단 서비스 전 차종 확대…정비 대기·재방문 최소화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mdXh4cUZULU42Y3g5cG9RTU80Y2dib3JkNGU4QkVpZllZSm5ELURCRjY4Tnlwek9WekhzWXVlblZPbXBtUGN0dXpLOVNJUXlzOUwtQ2FKYTVEc1FEVkoyTldXclQ3aU9SNjJJ?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "20:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "4대 은행 모두 해킹에 뚫려…정부의 보안 강화 대책 '무색'",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KRDJDd2I0Tzd1UFdlOS1qaEs0UFRCS0d0Mm8tZS1vVGdmc3gyVUsxQVpjelJVNTA0SzBTcTYyNDR2N2k4X0dWQzFHeXlfYjBUb3FrQUpVcEhYVWpHY3I3NEpLenRBUQ?oc=5",
+      "source": "자투리경제",
+      "pub_time": "20:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시민장학회, 대학 장학생 10명에게 장학 증서 수여 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ieFFLWXV6X2JhWFFhM1lsaDZneGlPUG5rMFQ1YzZLa1pWbTNZaTFWSjY1aGF5dzdKWHBnb1FuLTB3TzEyaDZUekdKWQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "20:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 기술력까지 입증",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iTTFINEtkNkZ3Z2dOblJ0MmxVQ2xudTVnS1Brb3l4QWNVejJEc3lwejZ6Ul9CNGtJN0c2MnRDanVKOE5qM3E3Y3pKbFU4dnN4SlJXamQ4OFhacG9ueEZVaDRHaFMzTVctcWp0WA?oc=5",
+      "source": "경기포커스",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "한콘진, 게임 제작 AI 토큰비 300만 원 지원",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xMnNxcWRHUlNQNVBKLTY0S2pGX1BSOHlsVFAwZUc2dkUwZ0lBVVFyOHVUaHFZZldfZ1l6dWllZlg1OHkzM0lNWExYdDIyaGV5Z0lkTU5sM25CVktYNk1kVlZieGZycjjSAWtBVV95cUxOcFVlZTF4Q0lhdWFiT1NWcTJQRkVzMElBLVduSWZ2VldhREQzTFZzelVRdUI3VTkwMHZ2bGkwOEhROVhldVNDOUtwSFVrTjhqU2FabTBjWTVjV1FMcGVMVjNpYXl4emRTYmZ1RQ?oc=5",
+      "source": "게임와이",
+      "pub_time": "20:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 가격 46,600달러: 주간 상승 위해 47,601달러 필요",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcFo2SWZuYXZFcF9ER0FVaTN6M2dwWld5OE5XTnZ1OExjNmtCRHIyVzVCVWtHNXUxZHR1bW85ZjNWOFZ0a0s4RTFIVEI5dGxWOVU1Y3UzNk42U3JaVThEd0psRU1OOHJKem1scVZSMEhqRXhYYTVWYUNBNGNMYjExay1tUC1BVUtFWFNxaXlOOA?oc=5",
+      "source": "FinanceFeeds",
+      "pub_time": "20:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원 해킹으로 임직원 1만7천 명 개인정보 유출…\"원전 제어망은 안전\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00WW5TbWxhWmZVNHczcmFXZlEzTHMxdE1GRTBjVDQzWnByM0xacmFQd2RpdDdES3hLd1BKYnlzZlB6bVhiTlE4WHM5NXVQSkFTYUxkc2VOdzJwOTE2ME03cQ?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "20:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "한수원 해킹에 직원 정보 '탈탈'…\"원전 제어망은 안 뚫려\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lVVF1aEFydl93MUhzV3NRRElRdTF1RDRuYTExRnFhYmhkQXVuVmRRaEw4WXlkcEQ4bEV5WENheG1QbkdhLWZPMlRHSlk3dmxTQ3JLNnRMQTZFOWgtMUhyMzdZVlhzZ19fb1HSAWZBVV95cUxNQk5nLUlSQVlvUV9FTnhlNXNfS2Q2bWp3WmZ6U3lSUG1rVG4xcDAzODBZemVzUTFQeXVPSml3YjZWZmhuTVU3dnN6RlFHZXFGbEVQSlNFMjBGY0d5ZUc1azNNYXI4LVE?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "20:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "주식으로 손해 잘 안 본다…이창섭이 공개한 뜻밖의 투자 원칙",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KSXdpWnlKS25RRVdxMHQ2bWQyYWhrQXZsSXpRMHA4Y2J6SE1hVWpnMzFXeDBDOWZLdUlwb2xPcUh6dzNHaDFvWEFxSWRrQU9HTHRZTk53?oc=5",
+      "source": "위키트리",
+      "pub_time": "20:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "日 피에조소닉, 달 탐사 기술 적용한 자율이동 로봇 개발",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZlBUSXZJem95dUVZLUFKUTRSQ29EQ0JyNGQ5bEtQRUF4LV9FUXpucnVzdlJHYjdvMTJQMXlzMW1tVDBvRE91OXVLdFY3Q3h2NWEzQ3Rld1pZcVhTN3h3S1BMeUo4Ni16dXZnQg?oc=5",
+      "source": "로봇신문",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[포토] “용인 반도체 물 공급 정당 보상을” 피켓 든 여주시민들",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4cjJjM3FqNzJtMFBib05JWVRwZlQ1OGpoYWF4RnJFZkVKTHAtMllZLVFhYllUX3pIb01OVHdDVDlDUUpxMTJ0amZyZTExQjVXZ0E?oc=5",
+      "source": "경인일보",
+      "pub_time": "20:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[서학개미 레이더] 비트코인 ETF 9억 달러 털렸다…주간 마감 분수령",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3dkJWS0dlZi1pM2puZGVjZVJZUEIwMHR0YVN5X0dtaFBvU3o0U3lrMVFaenVkX0Z0OTZBdUc5NFpwMTlMRjFoOFZn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:47",
+      "round_step": 3
     }
   ]
 }
