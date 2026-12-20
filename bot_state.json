@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "여행",
@@ -697,6 +697,238 @@
       "source": "비즈니스포스트",
       "pub_time": "11:35",
       "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "전남광주시, 국정원 사이버보안 실태평가 전국 1위 - 보도자료 | 기사",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CYkxlNjdxTjBqenhoZ09OOHNOSGFtZXB4djVvU3lCY29icEFOejdwQmFDVXJDc1prSkFyY0o4b2NzZXVuM04xaUJtQ3QzSndzZEtQUXB1aG56MGk3UDRz?oc=5",
+      "source": "더팩트",
+      "pub_time": "12:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "후임 없고, 미래도 걱정…“젠슨황 복귀 어쩔 수 없었다” 엔비디아 이사회가 밝힌 이유",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uTVdLZUNCMndLZTFPS2d3eFlOYzN4Y1FvOHBPeGNyYzZ1TDhkT0tPMWVrU1ZTMDZTOHhaMlZfYzR1bDI2bVF2SW5FaDZSakNqdi1KVHVSdw?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "12:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "\"곧 상장될 코인 싸게 판다\"…28억 가로챈 20대 징역 6년",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aQktNaHBDSlpzN3FCU2JkYnNLNnhidlBDNGRHbUdHSFAyaDdIcUcyQ2VIWWtaaEpZLTQ4a1dsWUxyX0gyaWR4azBLT0dMZHVHZnNYbg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "12:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "증권사 앱 ‘고수 따라 사기’ 제동… 다른 투자자 매매 내역 지연 공개",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2RtR0daSUxCeHhIb0VPMFd3TjZUVDJnZTlDQ1lOOVRKaWYzMjJDcXNhOGJKODN3cjlJZVNhbUFkc1lKYk9OUFFUdzctZExQeG9WdnlnQ2tEckVPWHRQTVI5eXV2d21LQ29CR1prNzNTc2lVUV9PZl9xcVJCQlNHcXJxN3dOMWwt0gGcAUFVX3lxTE9yaDgxWDFzZ0s1T0ZObmpyZ0pUZWVwcjZYOFc3dHVBYkhKX0lRN1YzUHdLTFduYU5KV1lJZ1djZ2F5bUdnUnAyZDR1a0VIZU1xbDFldzBoN0l0LUliRUMwQmxKYVhFSks5QWZ4VHhZNUJzbTg3U094NnNtX0V6eEFvY1hLa0lKeG12Q1BSaV8yLUJ3TEVPWEQwUDd1dw?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "12:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "고급 의류도 집에서 관리...삼성전자, CES사 ‘비스포크 AI 콤보’ 신제품 공개",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4VUFrNjZZcGlGb3NPczRlNGpXRVNyZkRxdlVRME0tS3E5MWN3VjJYUUNBQVRkTDg4TmVRTHdSelRqYjRQeGJXbG82b1lJWFByb0xTbXNPV1JRYlRyTldjaWw5eUdZOWhCVk9Vck1qaGhrWkHSAXdBVV95cUxQUGlCeW94WEUwUDZZM0xiZ2V0OWkya1hONXY1Y3hvVnR4RGtHQkp6Qi1tY0tKUTc4NWlmaGp4NXZLVEdDV2NTV3QzYzVRY2hURVI3S1dvSzZEWjNha3dSbGx6eUxjajJsdGlNZlgwcW1EVmg0eDRwOA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "12:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "한국 이동통신 세계 1위...아시아 유일 톱10",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SS1cxSC1UNWFMeFk1MEI0MHFXWG1rTHg5b1U3emdTa2JFb0htQjVvUnJwbTFNQWt1WG05bzZSZmtxem9UVHRHMVdvQXJSZ0d1MkNKMDFB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "12:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "청주대·충북도, AI 항공·방산 핵심기술 확보 모색",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRcG1uS0dKZFZfT3hYdnRvMllGZHhEa1hGMFFVTTZCZGVoN0lPNC11N0M4bkZ5NjYtYzdISTl2Y0ZnUmZ6TU82aXZpbGg4WFRLLVpnR3FkdWN1UUpDaGZIX3pkU2Q1dWkxUVZB?oc=5",
+      "source": "청주일보",
+      "pub_time": "12:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(12월 20일) 금 가격 업데이트: 금 가격이 3,700달러 지지선을 하향 돌파하며 월가에서 큰 폭의 하락세를 보였고, 금의 회복력이 새로운 도전에 직면했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHhJS3Y1R3h3T0E0Njd2R05ScVQ1OHhIVG9vWDZ4cW9rZVd5RE9haUlvTVM5RTVhRjA0emhDYzNNYU9EMElBWlUtUFlYbkxvaE1hOFNCSmJIbzZYMllHemEtc25NYS1WcHg1c0xGVHEtQzl0d0NvbjNmMDU5aEhRaWJtUEtkSFprdnlFbUtNUDl4MlVfNVNWdmxab2ktUGVjSEpIRjFvdzFiak1jdjk2T3hQbUUzX1paYjE2TVJUX2t0U0RCNEJROElyYjVyQ2I1QnlWVnk0NWtoZVd5MmN1SnMwNVExVXlKOHpGWUNzRVJMLVBa?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "서울AI디지털배움터, 7186개 과정 2만시간 교육…12만명 수강",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aQk5HdlNVWlY5UHV6bHZkSDVMUnhSZ0JvQTJHMWFHQzhvRVlidjBhLTdTQ3BiVXVER1ZNa3NPTG1TVTJvQ0I4Z0FiSEhMdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "12:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "선전 52층 쇼룸과 화창베이 골목 사이에서 본 피지컬 AI",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PUXp6V1c5ZEw0OWVQd2NzeFhZT2duaEpkZEs0OVFJR3EzUUxwSEJINkRFcFQzY21CeXVfQ3R1dklIMzdzUWFheFFJWS1yeXdLVFhvVGxZeF9LdDFxMFhOZ2lScElaR01TMm5JVEVmbV9QSEI5UzBR0gF0QVVfeXFMTURWWnIxN3YyQzg4RkZzZExTQXJkR2tsYlZSNjM5cklqck5yamNRTktJdG8wUTJhaFQ1R2ptRjg0THdsUks4R3pHRUIyN0xyaVphMHRIZEM5dUNUUUlpM2Qzdzg2aVBwaVhfM1Z3cnRSNGxkRmU?oc=5",
+      "source": "OhmyNews",
+      "pub_time": "12:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "코오롱, 한미 정상 골프 회동 기념품 트럼프 대통령에 전달",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sbWE5b1YyRlVEbWRSeWgwNWRNYmhPY3NtR2xtdnFTVDNwcjlvNGlpb1VyM09iYjhZNm1CRkZOYjJLOTJpVXFBanBjVlZST1pFU2RwU29fUDRyTDBRU21RN09XS3diSi0wU3VaTmtsM0Q?oc=5",
+      "source": "신아일보",
+      "pub_time": "12:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오포트, 자사주 4.4% 소각…설립 이후 첫 배당 추진",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PbDVWQzZJWWUwVS0xV2dQRE92eUNZY2dmYkpVaW1DWjNJUTctcEhLRloxbFhjUGhURlpMRGZuUFV3SVFKVFJ4VEkxQTY3R2R2SUo2UHlHOVNtektxNkpDTk9NVnFIYURl0gFsQVVfeXFMTWZNVmVjOVB5cWNYX18xT3RoMkxLcUFQY0ZSZ2FnSmFJdkY3SFpZNkIxQlRqa2R5WFFkZjJtc0U3LUdEX1JlUDU2NmZCTy1aZDJwcWg0eER5ZGk5cEkwWWhOUEZyTkF0UE1fcTJk?oc=5",
+      "source": "블로터",
+      "pub_time": "12:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "LG이노텍, CES 2027서 로봇·자율주행 솔루션 공개…피지컬 AI 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HdTU0LU50M2tGeEJPSVVaaGNUWFQ1TjFTSHJibi1GVXpQM21ZOWx4Rnltd1Npa1M1UnphUDRhZmFKUDlrcEtGcVVuSXdQc3oyZmp3YUVyY0xtOVd5cjI2TDVwMVNKUEJPaUN3aVAzbzJ6N0XSAXdBVV95cUxPOEY5d0hpZ3J6WUZVOHhWR25oUE9uTzZzNlR6cXFqTFBjN1BYd2VtMFFOdkRsREJCNlRMVDAtSDJTRU5UUno2a0pDNG5jZXpINjdfNkk5M3FEdW11Tm1lel96a0hQc1VmMGF6OEtIc1NkLVRQRldYVQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "12:27",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "[한미 정상회담]“무역적자 900억달러” 청구서…韓, 반도체 신규 투자·美 에너지 구매 제시",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ya0dzTS1jLXBFV2FiUFp1WFd3cldCLVVYd1hiVXczVFRaUWtwcml5SWlUTzdTaDFkRHNfaWdCa3lsc2NwSUM0Sk5QSjJsUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "12:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[오후 시세브리핑] 암호화폐 시장 약세… 비트코인 46,573달러, 이더리움 1,547달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12cVV5Z0dzZ3V5NE9zR2pPSnY4WEZwYklzWDd2c2NhNVg3akwzY2UxQTdrcmtIYWhsWXpycDJ5TGt2UDV4a3l6LVFaZ2F6SUZsZXNjSjFjNkbSAV5BVV95cUxQbXREMkw2RVlpcFVTN0NtNW1ILUkxTG9ST0JnRG4tWjlxdkxMaFM4SzNQb1BqMGhmWWRoN0h2UTBqaXhoZTFuVUdGeGJUQWJOTlcxTHZUQWY4MUZxaUZn?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "12:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "안성시, SK하이닉스 방류수 상생협약 체결…고삼저수지 우회관로 설치",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvWE4tdm9zc2RWa3lpeXhMMTE4NGVmWlBDWkRDQTFoS3FycUh2b2w5UzZlQ2pDN2JsbG9QcjRxYmF5US1oOFU2Rkl3ck82OWlIRGxoa001RUpoWE9kX1hnZXFjX29Td203Q2ljMDZBdVM?oc=5",
+      "source": "신아일보",
+      "pub_time": "12:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 D2SF, ‘크리스틴컴퍼니’에 후속 투자",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96Rm56aGtnWEZybmNoMkpPbzZxSldvbU5VTXJkR2k2Mjh2SzVEV3FUQmw2a0R5RFAtVFZfUnVWNTdQbW04TDhaTnR0WUhWRDVrbVNGQXVWZjlMTUtDeERKNmNGS1I5MjQ?oc=5",
+      "source": "BI KOREA",
+      "pub_time": "12:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMzkyYzZzdVZpM1Fwa2hPOGtpb050dS16SndVTGY0LS1nLUtVTnQ2U2d2UERnQ2pDNnRKWkNsSGR4M010MEdCcURVbXljNVVoM1JnMFhlbk0?oc=5",
+      "source": "경북신문",
+      "pub_time": "12:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "밖에선 탄핵 대치, 안에선 징계 전쟁",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UY28yaXhXQlcyaHdfM3VWNzlKTmNMMkN0bWV6MEtubVNzbU50aFdSSS1rRmJid2h6ZFVfa0Y4SlNSUGoxYVptUFJHRXptRVladUJYbVZjMVhrZnA3RXE1MWgxTkk?oc=5",
+      "source": "매일일보",
+      "pub_time": "12:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "미 FDA 화장품 등록 146만건…K-뷰티, '등록=승인' 착각 말아야",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGc0ZrOEFuSThzZy1YYzJma3lHaGljSm5UMXhXd2w1Q2xIRGhZdm5zZXNaeUw2bE5TNnRxT3FOaG01bVN0Vk5PenBMb1FJWmJoNmlSME1DbjR0YVF5dzBkX0VGWW5aTllHRFVB?oc=5",
+      "source": "헬스경향",
+      "pub_time": "12:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "아내 입덧으로 15kg 빠졌는데, 남편은 게임만…충격 일화 공개 (결혼지옥)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIMUY5Q3R3anJ2QndUT1Y0V3JTR0lWTGtNeVJRczRldUp3d2lVSjlWTXpxVHRPTGZ1bEVMLXJpMWJNejBKazNYVnR3WWlWZ25kZTloVktVbTQ3X0k?oc=5",
+      "source": "일간스포츠",
+      "pub_time": "12:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "서대문구, 장애인전용주차구역 위반 과태료 카카오톡 전자고지 도입",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTURJbHhUb1U4TEI4aTRUNUIyZ3Z2bVdXMmZZRG9kcjlSd3dWaVpLRHdXak1qTzRCVm1aZS1TTTRmXy05R0JzTUpNQjlXR2o3UHVGVGViQ1JXaHNXWEp1SEJGX1FXZ0wwVGEwVVdPT0htcGc?oc=5",
+      "source": "배리어프리뉴스",
+      "pub_time": "12:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "충남도, 항공사진으로 재선충병 피해 파악…방제 지원",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pdEdzTkhYaU56TG1pR0Zjb2lCZVpPcmdaR3RNcF9HT3BicXltdWxSZWpTREp1U1VGY2JjLUpkRXFiX0VNcHA2VGlFNEdqcUhac05tLWJuTEUzdmvSAWBBVV95cUxNSnRPRU9lS1J2Y3BsTkFKLVZFazI1cjRwbUhQM3FJQVRQMXZTbmFtd05hZVlkQTdnMndoNWVCRXQ5V2ZCVG5LLU44RUkwV21fN2I0dDRzeUJXNVc1WmI3bGM?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "12:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "충돌시험부터 해킹 보안까지···자동차 안전 최전선 가보니",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wZm5lS09kUDdxVlVXQmZRU3dLMkFGTXUzWnlvSFZPYk12cXpXQXI2dFNBTmduWldERlh1WVFjd19jOVRmTm1vZlJDLXVSQnFUQ1EyS01EVUlSY3pjRUtPaGxkWW0zclEwdkE?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "12:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 울·등산복 관리 더한 ‘비스포크 AI 콤보’ 신제품 공개",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzc01tVVBJS1F5TDZZc25OdzY5b2hpN3UzalZ1c2NuaFVQT0FWUXpJYmZOMnRBR25BZWtmdFUtcWpRa3hBeEYxcThtNmF5Q3M2R2VOandIOEJUN19MM29iNTdWNXpXU3drWThMallTYWlGUXFW?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "12:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "충남 당진 3조 규모 AI 데이터센터 착공",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYVBIOVpqbWRfWnFYMDdhTkdYbktYODhkMkNfdkQxdmxOdGQwWGRnZkRfWXZBTHc1bTZ5TmhiSDFPa1ctQkhtNXBrQXhtdUdURzd4MVFaVEJlLUNMZXNLQ0ZLd04yUkl0eVp6c21Bd9IBc0FVX3lxTE51UkZxUm5QU0s0bkNCTXV5WU9VWTRnQ25PM0cxVXRRVzlhdl9ONVZfUFVyMjZTbG1VLW1pNHNHaHVsMEw0SUh6VlAzT1M4b0ZxZEdxZlJycWJ3S3h0ajZXVE1wSmVNT2JzeXZLaWhEZEdsdlE?oc=5",
+      "source": "대전일보",
+      "pub_time": "12:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "아파트 배달 오토바이 출입 갈등…'로봇도 대안'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tU2RZQUtQbFRtSEpuRkM3Q0RsUC1veDhBazlUOXM3VGNUdGJ2WkZlN25QdEQtNmZCMjRoNERVMldnSzZiSXBZSVhDWjMxakVoZTNVQVV6cG9nZVNTbkhrZw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "12:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남광주통합특별시-의회-교육청, “반도체 성공” 한뜻 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1panR1UEhQLXFQb2JuQ0NvUk9TU0NXSDFmNk1vWHUzTXphc2g0cFAwcVktQkVDU0pnTnl0dHlhY3lvUHk0ZHJ5c0Jzdw?oc=5",
+      "source": "더코리아",
+      "pub_time": "12:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "경기도·안성시·SK하이닉스, 용인 반도체클러스터 방류수 ‘세계 최고 수준’ 수질관리 협약 체결",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ITnRaYzRXcy14N0I3dC04VEtzU082eXJWbVU0ejUyOG83QVZWb1JiNUxzZWlLODBZa19hZ2pDN2JiaDRUdEhFRVV3bm4?oc=5",
+      "source": "모닝투데이",
+      "pub_time": "12:10",
+      "round_step": 4
     }
   ]
 }
