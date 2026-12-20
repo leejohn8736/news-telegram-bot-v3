@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "안보",
@@ -393,6 +393,182 @@
       "source": "코인리더스",
       "pub_time": "20:47",
       "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "[2026년 12월호] 전편, 그 이상의 속편 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkFleHhjX3p2eG80YThvT3VtcGpQUTRVTkxwNVNQdDhRVWQwSmlvUXRmV0NHQVNXOGdPVEhsdHNCbzNGS3BCdk92bHROSTBoVi1QMzFvLWhHeldsY1hJbktFeWt4XzY4azBVbEdPUFhlbGxWVmVvMFAyWnlfRDFMNS1ESUxmaENiVWktNHNxQQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "MON·XPL·SOSO 등 토큰 다음 주 언락…Monad 규모 최대",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nTHhLc1Z0R29OZVkwVFJDcXZobFNKWDRleUxSM0JHeXNkd09VZWNSLTZDUVBrbmo2cjA5NTE5YWVSRXNTM3ZJWExQVGlaNTg5VUxxc2N3STJqWHo4aEVLcWo0RGQzRXE2ZWNCN0NLd3lzTFVCdDBJREZhMFd2UUE?oc=5",
+      "source": "PANews",
+      "pub_time": "21:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "“새로운 기회” “창작물 인증”…‘AI 시대’ 변화하는 게임업계",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFSDAxN3c5R0lhcHhOOVBpUzZEdjB0eU9nRHRDd3NUNnFiSjhGaWp5TldDZW5pN2Uzanp0OTkyUi1vRzhybUpKd2w0UFpUSUVjdWRCVld0d1U0Z9IBX0FVX3lxTE4xSkhscHNsWDB4UU1DaV9XVl9aeU1nTUtFMi1GMzZEU05xeEVGMUJpQ1o4RTVDT3d0VFQxQWQ2OTM0djJlUzROTG96dmJRNFhYek5IZWNoZldjUU84SzFJ?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 원격 진단 17개 전 승용 차종 확대… 정비 예약 연간 370만대로",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkOHpzcDBWQllqYVBreGo3UGJ3b081YThjdnJpU25rZDUyV2x4bDR6NWEtOHZuXzdCVmdIV2g5UEgtb3VQampqMi0xSmFHd1FTNXBMaE8yc2hRNk5CZnZ3R0UzOUFpNEdqWURucmZORlQ?oc=5",
+      "source": "비즈트리뷴",
+      "pub_time": "21:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스에 또 청신호…내년 D램 시장 사상 첫 1조달러 전망",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRajFRMUR4cWFiY2tvMzd0T3BITHgtZHUwZGI5dWZjcHNOeWFkVmRacDFjc2EwNEZ5cUxCTWl1VnA5MHFXRTBnWGxydUg0bWNWVm84RzJBQU5JLVlhUGlkVjZMeFZXWHpOdW9HdmRn?oc=5",
+      "source": "데일리25",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "원주지역 의료서비스 개선 기대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5RjA3SDNHNU1qeUdSZWZjZ3lUQUN5MkNyMW8zTjV0R3QxS3NZV2J4S3FTNXFfMFByOVBuclVhZUFPb09hN1Z2bk9Pa1RjSjhwcFVWQmdvWV9KYTRRazdWaEJEbXA?oc=5",
+      "source": "G1방송",
+      "pub_time": "21:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "中 베이징 휴머노이드 로봇 혁신센터, 산업용 휴머노이드 ‘톈이 3.0’ 공개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2N3NVaUtTUDBoc3ZaUy1fSExhd0JWN2VFXzVWRXlhUVBhRU45blBJbmJYR0NtcFY3YWRjMHowQ1NDVHVkb01NdmIwYi1JUUJ0ajNjZE1oN3Y2NmRITm5EazNyUzJxalNFQlJ4ZQ?oc=5",
+      "source": "로봇신문",
+      "pub_time": "21:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "최성원 고양시의원 발의 ‘항공우주산업 육성 조례안’ 본회의 통과",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DaGFwMXRNV3FLSXhnLVZid1M0LWc0azRXdWdMNmd0bjRZX2hCMnVuUVBlVG5FNjJGSUtpODJaSGZoWGZLX3FGcXEwdmZSVkpEM3p0SjRFQnNBWVBieTNKcGc3OEtIODVSUlNZ?oc=5",
+      "source": "CNB뉴스",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "던파, 선계 3년 접고 아라드로… ‘제국 전쟁’ 1월 28일 막 오른다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQXBLWkhWUnVIY1lWbXc0bEkzQnc0d3hIZ2tsUWdodEJfTFUzeVI1bU9YNy16SGx3b3M2RkE2dWNjTDdGdTNwOWJjNmpjZTE1OVVKWXJQb0tyQ1BYc1BxdDlGMDhJWW5SUnc?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO 레이더] 와이디생명과학, 진단사업 기반 위에 신약 개발 승부수",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4akpadUctVDdBSHk5bm01cW1aV2RSNzg5RGpWRjVuODFhc2ZCWFJOTG0wWkNYR3MzNUZnV3JXUnN3OTJjc1lzdTZzbUttV2h0dl9xdnN4SjdkTzN0NXJ1bWZuRDktbWxHbkFMaGhJWQ?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "음성군, 충북 반도체 클러스터 지정 공동 건의",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kc3lKN21GbGMwSjRlcVFaQnRlV0tEcXM0bXVuWlBNWWZRelZ2Q09uNlVNR2RXQ1VPcXF1cVFaMGpWcnNRRVRKWEJqbnduOXF2bldTX2NzOE95bmJHZU1yQ2JTTDJ5bG5TdU90dHN4dng?oc=5",
+      "source": "충청일보",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "“원전 폭발 40분 전, 아시아나가 왔다”…HL안양의 애틋한 인사",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3SzdmLXFBemRMQWhlMVFNUVF3YXR5ZEI2WUprUEM1YVRnOTZfb0ZKZU1tSHB0cEhIU19MOVdQa1pCSDRQMHVwUmVoLUJwdG0wOHVpYk81OU1JbjUtTnJRTEE0eldTdGxEX2w3NW1rSmRBdw?oc=5",
+      "source": "한겨레",
+      "pub_time": "21:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "파쇄 문서 복원하고 비번 맞히고…AI 막을 방패가 없다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzdkdnRkFwTEJLSmc1ZEpPaGxCYzdueUtBcE43ak83T2JxV1NwcWFoVE1BakZTTk80cHVvRmFHaXI3MGRjQUZKVUV2dGtYZFBfWlE1UnQ1UzlpZ9IBX0FVX3lxTFBQUUdXTVZwdlFYWjhWbDF2eWdGalRheENfYnFHcTR1Vy1ySDBkc1AtMlVLTXlCTGhTU25ZOE5TUjdaZk5Gcl93U3lxMlRsaEJBa2ZqZTl0WEZGN1V6cGZZ?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유공사 베트남 15-1 원유 추가 발견…광업 연장 첫 결실",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQaEVvSFJFZllSLXozaGVhM2tZWXc2YkUtTmkycUZoZXk3bVZWT3RSVk1SdnoxdGlvLV85YTRjc2NYVUlteFBnZGkyOVZWSVNSaUpxaUdaSWtLTXg2ZmV4a0FCRzhyY1lzeGZLXw?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "21:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "한국거래소, AI·반도체·채권 ETF 8종 상장...1206종목으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8td2Z2OGxTdHh0TGVjdTdSWjAxNlRPYmtWU2hiaUNvY3l4S3N5cWVKaWM1dU81TEc3amotVGFERGRvSVRSN2FOYlpmNXZkWjMzcjJTNUwwSlB4VkJZOVN3YldnVDltLUxlYndWeTRZZWx5dTTSAXdBVV95cUxQOWxaRkxxRUlBdUMwNVdJaS1CaU8xaWtDQXNSTmpIa0lOYkRSSE1XaDNHb3NxamtmV3c4YUZMbjlfb2pfM1hzeGhzcHpLV09BbGFBc0paN25aaHhseXB2d0ZRUWpKMUZqQmh3Z0JyWUtPdHNrZkhPcw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "울진군, 상수도 미공급 42개 마을 수도시설 전기·통신요금 지원",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MktDbzNlczJJQjNkb3d4U2taV09DR3FRc0V2M3E5LU5SNlViYU5TSVJGZ19hUzRiMHdZeF9jdjF2VkJFVFNVc211Y210Qnl5aHRNUGZvTVF1QQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "21:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "구리문화재단, 이영란 작가 자연주의 체험전 ‘가루나무모래흙’ 개막",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZM25KMThWUmV6NjFsbEhTb2RTLXo5UFduYnVkU05rVFVBUnB2eFJNUm5uOVVIeThEbUpocEM5ODNoSmU4OWlFalJ1UVhZZFR5djliNW4zakhqOWxfcjZUSkw0cnBkSGthZHBF?oc=5",
+      "source": "팔당유역신문",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "한컴위드, AI 지속 인증 기술 성능 검증… 제로트러스트 보안 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EcjI0X3JSUEFFcDhDY2FIUGQzckxMOFNGNHhibGcwTnFuOHhWemhPcDNHQ0w0YmJ1bzNoNFlCVk9iRHhqVHJYVlVrUG9JU1NSWFdQZHozRWZGOFlGUGxuaWhwb0VyOC13cWdkdTd5UkE?oc=5",
+      "source": "비즈트리뷴",
+      "pub_time": "21:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "D램값 상승세 둔화···삼성전자·SK하이닉스 실적 변수는 출하량",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LWnd6aGN2d21udmR4SGpsS1NTMnBjZ0lUYU9taEFkSXFPQkVTMWxqZy1PTVlnOElkUzJ5MFdFNEl4Z1hQa293VFpjVmdaSlA5V2VQekpqVXFqbktKOUZiMEwwbkUzM3FDUHc?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "21:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "문혁수의 LG이노텍, 휴머노이드 손바닥 카메라·지능형 로봇 손 CES서 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jSXJOLVZtTy0xN05wX2NXZ1NYZ0VhUldxVW9oVzFDQVVRV0dkaWRKQmpMMkZxNG9ESDZ0MVdMbzhpOTFmUk9xQk56dlIxZVYyMEtlbWlYbUx5bFo3NU9fRl8yOXN4eGc?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "논산시, 항공학교, 회전익기 특화산단 조성 '맞손'",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MSUVBdy1HTENHdGpaVFRsRUdQdnRwWEFpbWNjUEhwdGM2NXhaVDNUbS11WVBfSTB5bnRFaDB6OUVid1ZFMXFPdGpIbVJnRXM1V255VTZSaHhvcHpRVl9lYXRnd3ZZalZ2THcxbUFaMzY?oc=5",
+      "source": "충청일보",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "“중국과 기술 격차 길어야 1년” …‘AI 베끼기’ 막아선 앤트로픽",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uTVYzYVdsZDhLSHlZMHlYYThfdGM4UjBoWS1uckswQXlvaXNlZGhIUHZuS2Z0S281ZWJFV2s0c3ZYc0R2TnQ4RVZoT2swYlBQZFZFdVdyaTJsQdIBX0FVX3lxTFBWc0NiUVJMVkV3eGFOa1pZN0J6dkdac19JM2RjZjZMeGQtRkpnQXRaSjM0aXZVb2dFUTV0SE1HWWF1akptRW5odTJjcG9Bc0NDWmZmQXJmbDVMcGR1Yno0?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:06",
+      "round_step": 4
     }
   ]
 }
