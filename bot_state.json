@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -537,6 +537,246 @@
       "source": "동행일보",
       "pub_time": "08:36",
       "round_step": 3
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "엔비디아 이사회, 美 의회에 젠슨황 복귀 내막 공개 \"밴스측 접촉\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CWG15XzFieEhmVXE4eEZ3aHlvYUZrTktQQURHYXlScXJfQnlNTmNVRksySmhZSFRzVkdJaXRUZ1pFV0RoUGZ5WWIzRVhUSGpKcEp2UnRGYV9XbDhfZ001WnJ0c2k1V0kx0gFuQVVfeXFMT2NOb1Uxb01qVDgxODJsTE9UR0llWW84dmEzYVJ1SGRCQURCX3FYbkxCMkdfQjREaHkwM0dOVnZDbE5DcnhNZGRWOWJYMXlfZERSWlJXRmx1alBKdmhlbm5aWFlCbjBHbmEtN24wbFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "09:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "현대건설, 파푸아뉴기니 초대형 LNG 플랜트 수주…글로벌 에너지 영토 확장",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CTTZwWnBsdUM5VnJySnkxOUw2bFpvUXRwLWR0aHFNVUN6T0NrUVJVbHVfejFFLUVoUUh4eUlnT2lSYnUyUHBCb1B6dVY3YkEzWkppN0tObHl3MGZ3Z3Zuc1VMWHg?oc=5",
+      "source": "매일일보",
+      "pub_time": "09:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "K뷰티는 왜 한국에서 성장했나…화장대와 미용실에서 시작된 산업혁명 [K뷰티의 미래②]",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XQzVaRHJxTWNKblBlSkcxOG82TnBWc0ZkVGQ4MFRUaEJmOWZOcENERjg2VmRxTlVuSVRCZDFzNEJxNE1RRWxxeEtnOHZqMXlxVTZkaWFVeHNQU2w0SnBRREV2ZFhYbDN0d2dpZm1NMA?oc=5",
+      "source": "케이트렌디뉴스",
+      "pub_time": "09:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "K-방산 지평 확대·핵잠 논의 속도…李대통령, 5박9일 순방 후 귀국",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FVlV4dTloQ3dJWnBRSDRJRFE2UGQ2SG52ZVFwY0g1ZHkwVl9pdklwUk1ycXVDdDNDTEhLVVNRdTlmZ1BDVVVpOUpTTnZwemVrMnRKcGxSd2ZXNnpGUGpWNHZYT2VrcG9NVFhBRdIBckFVX3lxTE9VYVR3TnRFYWdfQk1wNkh6dk53dUU0ZGJ0U0YzbzZKWlJHTVN6TlZTRGxqZ0ZsNUwzLWRoRmUwVHVpM1llLTF4RWl4X2thejlFcVdISXp3OWxRWDZYSjhEUTI3MnQwSzJ4elowaFZmdHJfdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "09:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "제주 마을여행 '카름스테이' 5년…주민사업체 378개로 성장",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0TWFkeDd6THpzOTR1Ulozai01Q184TlZWM1psTmJVcjluSkpzM3ByWlJNNzYtZmdTNXBVeUNIY1hJdmJpdWk3NVB2TUxhaXlJbUEwVjFXdXlhdHPSAWBBVV95cUxQVmswTFJBTkd3MTZJSk8xU09xN0luWnoyaDlOUnJaTXFNUlpjMlpyb3FWNWVEZmoxOXkxOFU0YWJiTWtEMzQxM25sSHVISGVVSFhKVHFRSmstRk1DRWQwOEQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "09:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "BIS \"스테이블코인, 송금·틈새결제 그쳐…토큰화자산 결제는 주로 은행예금\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaDJXT2hxN0Nub05RZnh1LVU1MlpzUjNtQU9lS1B5SUk0N2JkYU95OGdKMHF6ZTdLazN1R3UzYzlxUjBWSzM4bnVhb2pzUFU4ajlPQUhiTm5mTC03NmU0a3d5WTBMYzNhR0gwcEVVbW1VcDZPT25EU0l2V243UTFzbw?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "LG이노텍, CES 2027서 피지컬 AI 솔루션 공개…로봇·자율주행 공략",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfSENGRWs3ak1Ddy13enZZRWRwek96bzhaLVpMM1VOSkN5UUY5UFNGa1E4RDNPNEVIUFRsVnVlbF9QTldyR0ZLTnhFTUtiSktPX205ZQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "09:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "충남도, 항공사진 활용해 소나무재선충병 예찰·방제 지원",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DWVZ3N1UtTHkzTmE3clZsN0lCTGp5ODk4MDllaEkzeHZMY2kyMlNKYXNsRU91RG9lOE5yWVdFS0laa1c5SURlSDVlOE9RTW5mVTk0YVphcGNiVmE5NURKVUt0QlBrVmVndXZLZ1hBWF9ibUnSAXdBVV95cUxPYmJuRXAzRm5heGJjWHloZ0ZFUDFMa0ZZc1VwWWsxTGNoZUUxZDBQc1RjQ3p6b0txWUdEUWcyX2lWa2tlMy1ERnlrMFRiMl9VWllNOVRIcnJoazB0eGU0Y2YzaUY0R0M4MFR5X0VGRGxCNVQwckl0SQ?oc=5",
+      "source": "뉴스프리존",
+      "pub_time": "09:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 내년 전 승용 차종에 원격 진단 적용…정비소 방문 전 부품까지 준비",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JVGxZbGJ5VERGdzhiMXJQVUpvejFLdk9EUWVuZUlocFg4Sm9ETEVlamJ4cWlQWTJ6REZ4ekd4ZG03YjY3b3ZaNzJyS1hqeElvdVBFNQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "09:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "양자컴퓨터發 보안 위협에 금융권 공동 대응...암호체계 전환 시동",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UMG5Jb0pwVUczQ1ZRMGhxZU1KSU8zNnhETHJ4bTFIeW90MXA4bXNlR2h4TjF6akpiTDVWNjh1OFloSFpEd2R1VnBhWWlXemNjd2ZzVXh6azJlVGRldklWdWNyU3hUb2M?oc=5",
+      "source": "청년일보",
+      "pub_time": "09:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "산타도 못 피한 관세와의 전쟁…50년 만의 ‘토이플레이션’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOUo2TERFeC12T1dicFE1dzRsVzgyX19uQ2RqTHpZMnQ2ZG4wNHhwcDhFaFJKbEhnVzVXQ1NMcENLX0FyU0l2dVlZbGhaa1V0ajRuaA?oc=5",
+      "source": "JTBC",
+      "pub_time": "09:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "우주항공청, 달 궤도 통신위성 개발 방향 공개",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CU2ZzS2oyclJUV2QyNnQ5NmMxOVVvbGJQUFVRN0U4aEVYSTh0dXJrTVRZSk02aTlPMGtERGNTTVR6RFo5UFF5VHpRRGRiZFRZNXM4YVhOT1FNODFOM0xLRC1JV3hFdVVMeUE?oc=5",
+      "source": "경남도민일보",
+      "pub_time": "09:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "피지컬 AI 경쟁 가속…한국, 제조 강점 넘어 서비스 로봇 키워야",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5CbGFEMER5R09Fb2Vicm11ZEIyaUZWRXA4SFROMFZaemQ3MTNaa1U1cGNicjNFajFRd2k3V0FvTWFROGs?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "09:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "[호주 에너지 전환 리포트]② 석탄발전 폐부지에 배터리로 ‘가상 송전망’ 세운 호주…韓도 시동",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3J1Vm4wSzFob3h3aUotdW9jUlVKZUN3ZDJ2S1ZQcTc2Z005WVNiVGNFeTZFVjNPLTVQc3Izc3hsYWdzUTd1a0hobUVNWnJzeUdPSjNyUkZsOUxfY0ZwYjVnNXg3VlZ6RG5uVWpxVXpYUDdUV2N4WHotLWR4S3h4OTdRTkdFUdIBmgFBVV95cUxQUkJfT1EyRHY4ZXdGWGFFTkhkbHJQY2MtUWg3SGtRRjhEWjh3Vmo2YmY4RFVYRjNMRDM2Y3BUNlBnRmtGTENjQWlmZV94TzBwSHdaMUNoOWdIRmNmekpRUEw3WlIyb2p1Y1pza0xTT1VjLXBydDNXVXkzWnhDVmZsdXdlUzQ2cGhJM05VVVJ5THF4c2s1VGFvN2ZB?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "09:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 4만 7천달러 회복…숏 포지션 청산에 상승세",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU2RMUklwU1o5RXJFTk81RTFHdkxsRWw3NS0zeTFCb185TGcwLVY1d2tNblVSd1dUTnBlRXluSERHalBqSEtkWnZZNjBhZEdjYWo2VGN3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:29",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "[게임 앤 플랫폼] 연말 게임가, 신규 DLC·캐릭터·모드 지원 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90Mm1xX0pmOGhITXJ3QWl2dzhrVURieU9KUjNEQk1iUndrZjhTdVkzUkU0dmFOU3VQcDJCLUpXTTFKTEUxZXRrTkpIWHpWdmRrTjhaLW9LX2NHSW43SU1TSDF2RnZRa3BrSzk4?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "09:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "로봇에 옷 입히는 패션업계",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLQzVMNHVGT1BST1hnem9ENDB6dEZ5ZURqZ2xEbG1kUXQyUWVzWWd4dllKVExZcUY5YVBnTkJlM3NnN1BtVUkwN3NsTTFyZ2R1OTJyNmVwbGcwUHJTN2pXbUhZaXN2QVBZN0pINw?oc=5",
+      "source": "중소기업신문",
+      "pub_time": "09:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 18일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaEpFS3dJNlJjMHY0TDZXcjVJX3NuU3Rzak81V0h3OEZlbGJRUzNXNFdleFppYXh6cXUzaTBQdXc4R3JCc2prTVpvbEY5NjBSMVNMVWFiVTdpVTRpSWJrYTJTbWQ2SExUdFE?oc=5",
+      "source": "금강일보",
+      "pub_time": "09:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도, 시스템반도체 기술개발 지원 성과…참여기업 매출 성장·해외 진출 확대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fTzA4RmZFb2x0bThRTTFHNnRwSTVWLTlmMVhiekZQa1JIMmdYM2MyVXVPYTV1UTZrUnFFYWlNTUtFc1ZqYjIwMlluNWRUYWtNekpwemgtaEdGbElUTTZicU83U2NBYXBUWHU4MF9B?oc=5",
+      "source": "이코노뉴스",
+      "pub_time": "09:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "[조선의 오늘] 세 번째 ‘준공계절’…지방공업제품 76만여 점 한자리에",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iT29wOVIzeHZKUFFpdHJneldmN0Z0MG9RdTE0V3BXS0tjTzFZWlFPQWtUZWRabWdnSmpWdFJXZUlreGg0ZWR1RUdKZ3RiaWh0bVRsSUg4QVY5SzdkVzB5RU5LcjBCSzBmV1lvWXln?oc=5",
+      "source": "현장언론 민플러스",
+      "pub_time": "09:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 고속도로] 클라우드도 무한하지 않다…AI 열풍에 용량 부족 심화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wVXJ4NFE1WmkwVFE5TTVmYUhIU2lYTGI4WFA5cU5heXBuS3dVRTNtNm1UMjRxQXZIYnU5TWNQWmlhYWw3cGNKTmlWLWJGWWlnNWZZaE9B?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:27",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "사이언스 ‘올해의 혁신’에 인공지능 수학 혁명",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uMl9yWWtCOV80WXJmeHlKbWhHTGszVURWcHdoaHVrWGFuelZkbDJUamJWY1RoUDJRdnZSSHFrZTBxX1UyMEFWQURzZ3p0RjZCM2I0Z2dtdWJFU3RqV1UwX1U5am9WclBBZ3habWJKTnEtQQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "09:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"엔비디아 이사회, 젠슨 황 사임 직후 트럼프 행정부와 접촉\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa2twdF9qaFBSYVFZUlRmZXhJc1FsYnFPZWREa013dHBpQXF4VTItOGZKZ0ZaQlpMRmlNb2c4c19RRjJDcGloc0poRS0wWkF5dDFZTFNR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "[영상] 핵에너지 제대로 알기③: 햇빛·바람은 대안이 될 수 있을까? — 최무영 서울대학교 물리천문학부 교수 초청 강연",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QaTlfSnJvbEhyaFU2bk9wVXFIRnhwM0M1VnM2RWxQVTB1SEJ2UHpGZnFCdDlDVVpIeU1qVFZDWkZpa3pa?oc=5",
+      "source": "노동자 연대",
+      "pub_time": "09:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "K푸드·뷰티 수출기업 81% “한류 효과 체감”⋯정부 지원 활용은 6%",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54MnJDTlNWQVl2U2xJUjdKR21QZFJFMjFLaTQxenhBUXBoTlNhQWRCQ0pJdHE3WG9KMm8tU0NOdDF0SmJpUW5VTHVLZEd6MS1udFM2Mw?oc=5",
+      "source": "이투데이",
+      "pub_time": "09:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "광주서 강진까지 반 시간…남도 여행의 새 길 열린다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NY0loWTZxcmh5YVQxOHk5a0NOcXJIdHBFODViY2tOOWd6azhEdWRmenV6RTV3OFdjSUhaTnlySlFwLVdhSFVBR2ZPTXlMbXBaS0d1UzQ2YXpvR3dKOFBuZ3VxUjl3aUNqbWRjdW1FZw?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "09:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "충남도, 재선충병 방제에 피해 현황 항공사진 제작·활용",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9jVjlOemFRaUJvUlQ5cXBLUk1JMXBSZ3hwRGRCYUVCM0JfSmtDc1BGWVlRZVUtLV9jVEJwcmNvMjVDeWdO?oc=5",
+      "source": "광역행정신문",
+      "pub_time": "09:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "[속보] 현대차·기아, 해외 거점서도 中에 밀렸다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Tc1BKUDlvZFgtWk9BNWRvc0dnSnUtdWFNY3lhdF9aT0ROblRxR0Y2YmlzbEM3a0t2eE8tVk1lV0wtY0J0QlZSY2ljNURacjNtc1Yw0gFYQVVfeXFMTTJvWVJvVkJXVGJYUVMxcVI2T0FIOURnRld5VTAyTWhDOVctUW03bDlMUHpQSFhUUTQzZ24xcmZ2aUYxc2hQRl81b2F6ekI1akQwLXpFNVpqSw?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "09:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "부산항 영도크루즈터미널 보안검색시설 확충…대형 크루즈선 입항 증가 대응",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRcXc0WkFqMmZWVTZyV1lLcHprM3F1MFZvcDFBalNaYXdqeEF3UjlGOU1rRUhKU00xMzdUWEZDTWFna2pxVkV6R283dU5SNERtZHM3OGlSWTM0aGRlaktldl95ZXNkbVl6azlZ?oc=5",
+      "source": "해사신문",
+      "pub_time": "09:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) 숏 털렸다…4만 5,000달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wQW1zanpmRkwtZmRLWXh6VHRaSUpKYkRDWXVJdUVIN1BjOWhDMVRGRDdoeWJMamIxRW9Jd3ZQb2ItSl9NRjNiQkRB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:07",
+      "round_step": 4
     }
   ]
 }
