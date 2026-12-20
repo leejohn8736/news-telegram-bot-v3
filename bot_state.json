@@ -1,5 +1,126 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "안보",
+      "title": "호주 국가안보 담당 내무부도 해킹 피해…정부·민간 사이버 위협 확산",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EdWJnUEc4SlBCQUdGT25aTnJMVjk3cm9XNEtzWVA0alFxTnI2d2FLNDAyNWNneHBYVDB0c3N1UHg0Y3lXZExXUjVrOW5uRlpBYkM2LV9Dc05IdG1TSG5DV0tfOU1Qdw?oc=5",
+      "source": "제민일보",
+      "pub_time": "19:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "미래엔서해에너지, 홍성군 배관 손상 복구 완료",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oZGtUSFBLUk94bEh3M1FoT2I5enJYUGpsU2pxaHd6LV9idHBjTWNJbW5CaTluVFpBOWZJQ1lSQURJSU96clJnTFZuUEM3ejV5aVNqZ0k3N0F0MjFEU2FldG5QRQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "19:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원, 직원 정보 일부 유출…원전 제어망은 외부 분리돼 피해 無",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tV2QwSmpuWlBSX0lzNnUwQnpZWU5YdllxUENZQ2RpVWRvWEtEMEl0TzZwWWhsY3VtZlJfR01PaDJ0UFRtTno3WF96SDcwaDV6N2NhT1Z1dnFnNzYzRkQwLQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "19:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "K팝의 인기가 식어도 한국 화장품을 살까 [K뷰티의 미래③]",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HOVhVMUJueFZzR1YtT3U0R3h1aTJDaUxGOE5HdzJPVHFsYVJfTmRDTVFtVHd5RGZuVTRNaU5LZXdLYVJrdVdYc2Q2X0ZqanFGNDNfX0RwWXZXRllwSWJtemFRWW1yREVVTmV5SUhVTQ?oc=5",
+      "source": "케이트렌디뉴스",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "고양시‘글로벌 AI 허브’유치 총력전",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMN2laRzBtMlNDTE1YR3hJRXpWZTZJWHBtcXB2Vmh0Ym9tUFAwM2NvOXpxdS1GODdGR0d4SkNYVU1WMXpqaFVYMU9TNkhWMEpHa085U1R1elVBVDlZXzBubjhyVXVhbm90N1hDMkp0RQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "19:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "PHP로 드러난 AI 시대의 보안 문제",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrWFZ1VUw5a3o5ZHJ2N05MY0Y3TFJCUnQ4czhhLW1ReGxYRkt4Xy14M0tIMU9TY2puRE9aM2szcmVJcmpDd291RmRnaGRrQQ?oc=5",
+      "source": "브런치",
+      "pub_time": "19:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "IPO",
+      "title": "[피지티 IPO] 중국 의존하던 리튬염 국산화…군산에 252억 공모금 투입 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1JvemVlU2lCeTFlRHRqTS1WTVdSYVNKRXR3U0FJcGxCckgyZm1MQjE4T2tPMGw1OXM5NUctTnhBYTBvQ2VWTFFoNll5NkVsNFh4T2JnRkhucHpHSlBJSnZYb3k5RkhFbGU5NFY2UEZCTjg3WU9TWDVVTHJQT1k5R2NtTE1Ia2VLUTMyLXRnQQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "19:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, 연말 맞아 군·소방 관계자 위문 및 격려 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLVWd6UXlqd2FlcFNZUGlTOG5kMVZ5NlZuVE56bGlyUllydUFPZmptZjR3NUZDY2drQUZqRXp4d1Vtem5yTWNQbTRhUQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "19:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "여수시, 인공지능(AI) 종합계획 수립 용역 최종보고회 개최 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yUDhRMXZDM1VrMkluUm83VWJwb2hTc0RJc1A1ajg1OWNURkJHSnZva1ZXdUliakEzYjFwNnpHN0Vqc25uUDVsaGRsRQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "19:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "‘사랑이 온다’ 배윤규, 연애할 땐 직진하더니···결혼 후 ‘조선 시대 남편’ 등극",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZUl5ak04TGl5V0Y4U2NrSnNfQ2VKdlNlVW5tSXgtQVNhc0NnV0t3d2tWeUdPTDVoUkxYV3ZSS3FnN01pVEMxdG1zNmZfRGxkdS1mcjhwMEs5MjhOTVHSAWNBVV95cUxNVFliQTNPRE9MN1prY3N2emRKaTYyLTFYU2g4UDNsNUJXY0pKY29OU1UxM0NLMHgwMkR6UDFjbEM2bkpWWDl2Tm1YT1U2bEtiVG1JcHdxSzlGVHJNVXU3ZEtaRjg?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "19:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "경상북도, 22개 시군 에너지 담당자 한자리에…햇빛소득마을 확산·AI 활용법 익혔다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IdTRzYVdXYnRKbENDaTM5NDV4YXZuWHJlTWtHbjAyeGc4UUxSUUQyajlEWW9Zbmk0WW9vMnBNaWRzZzlKWlVuNXBGTU1MQVA3aW5lOWlvS0gwZnBFMFVVUW5ydHNBblk?oc=5",
+      "source": "국제i저널",
+      "pub_time": "19:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원, 직원 정보 일부 유출…\"원전 제어망은 해킹 불가\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3VHhFbXQzbWNFY29VajBwVnJ5OE9yVHNPRm1JYVU2TVpRcEdQSHl4UzNzOFZrQml1X1Fncng0LUZQVlc4bzBjZjhpYjIzd1c2R05lZnE3Zi1Fd0nSAWBBVV95cUxPTGRmZzdMWlItRlJWUG1HZ2hYTjhHbnV6LTFkcmlaRGxHMGZEVXNIWXFERmVENjFzM1V4Z28zeUNVOElBLUduV2UzTmJ6RTlyUVNQOXFNNEwwc3NOdy1KN0w?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "19:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VakZ1cmVrQ3FGRHdTQU9BOEVmaUdpZXVTd3paeUhHMU1weElqeFQxTEh0eWlIM0R6UEJzbGxyN1hBQzZyeVoybnFxRklacXAtREJYMUJYNUVXZVdaWFNLSXZHWFFPa3BOakE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Um9uYnZxbXVEZnk0Rl8waW5wNjVfcmRYUkUwSnZDUDAzZ3JHV3E5d0kwVEkxNERRZEZkWFh1S0pQZFRrUEFWS0NfR29pQ1lJMjVFMWJRWjk5TUxCcWhKbmRWZVlTVE5uZkRB?oc=5",
+      "source": "뉴스피릿",
+      "pub_time": "19:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "[해양수산칼럼] 조선해양기자재산업 AI 전환, 부산이 길 열어야",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSkpNai12VjR1Y3dYel9tRzQ1VWs0RkNxaFJ6OUpTam93ZEZrYmJCRFJRWnhaZlNwRGRKT29LSVdCVDVTa1dPYkFoTG9xSFFoVlRjMlZTRHBrbFlKNEZEVTdMb1pwOGg4SVZ2XzhUd0xHWEN2RlE5dDV5Ul80aTFXTkh3bmdHb1l4eWFz?oc=5",
+      "source": "국제신문",
+      "pub_time": "19:34",
+      "round_step": 1
+    }
+  ]
 }
