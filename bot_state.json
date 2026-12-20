@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -57,6 +57,174 @@
       "source": "머니투데이",
       "pub_time": "04:41",
       "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[송년기획-2026 되돌아본 구미시] ② 전자산업에서 반도체·방산·AI로…다시 움직이는 구미 경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0SnFiZVV4X05jRWhWb3NvOGpwQmhlSHRvUlFHcVhJbUZsbTRfeUNsSE0ySVlrdjlSWlpEaHZkQ185VFdERXphbTloUzZmVXdWck5iWjlkeXltQdIBWEFVX3lxTE5XWlhsV0t2ZmtPbGZnRFB1VlhlLThERnd3QkFFRWhBZnVMQzI2bTRsa0c4cWZuemp2V2xHOTk4R1p0Y05IT0VHb001ekNKY0g4TWFqRFc0S0c?oc=5",
+      "source": "아주경제",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "LG, 中 가전 공세에 ‘물리 AI’로 승부… CLOiD 로봇 앞세워 도약 예고",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1RYbXpnbjBtZHN4UnRhTmIzVkcybmJlTmJWcUhfaXo4czl5MW13ZmsxSUh2WmFCenZUbThfZXBkcnF4YlhaN3B6SzROR2hwTVZDMnN3T09OTG44cjgzTnlDVU0xT1B4WDVXYnRiTVFHY3VaYUloOUhxbXFSTEVEQmd3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "기업 책임 강화한 사이버보안 대책…국가 대응체계 실효성은 과제",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55ZHMzLTdOMmxRbUxUbUNabWYyU2ZpOVo2ZVdYcGtzM2VObXhCRE1EQjRLeERFYWpUVnNZVHZMTGF0Y25qSi1VUHlJcWpzZG1fclJvZllIbEFVdjY3cy1XczFONGJOODg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "제약바이오에 수혈 나선 그룹사…경영 안정·신약개발 지원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xZVNSYXZVckpYZGdTQnJUUzEtcVBLeElGNWIyM0gwZkh1RlpET3hkV0xURVp5dkZ4d19rclI1RVBFc0pPVUE2MHZ6cTIxQTFybVJlQm54WUhHWnc3S28xV3piWm9HMXByaWdGbmJ1NzQ?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "주식·금·코인·부동산…한국 ‘버핏·린치’가 손사래친 딱 하나",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FUzJVb3RTb3hPRWJ3QkpUTE1KSTRkd0xlLV9hVGNab3Y4cDdCWXlJb2RUSkpLczB5NnM1YTJjamlnLXluS1dLMkJmMGNnNUtwX0txYV9n?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "잔뇨검사 6배 늘었다…의료 AI 새 격전지 된 요양병원",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HWF9BUkFtVm9tTWZON196SzMyTG44bmFMdUxMS1FkTVl0dmtFMDZkUnVMVTB2QVczdDNyNE9fTTNGd0pXRVhNb3g3STNsZ0dtWGhFTnVQQnVtYkFTQ3lnVzYwbS02d2FXWVpvZGY2VlFsXzA?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 중국 반출 의혹, 러트닉 장관 사퇴론으로 번져",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91QVdDTmpqMDRzRkI5cWFfYW9TZlprczkyQklvVnR2Y1hoNDZZQl96UXAwOW9lVS10RThUQ1UtUm5mLXFCUDBYcm9OVQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "고양시‘글로벌 AI 허브’유치 총력전",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMN2laRzBtMlNDTE1YR3hJRXpWZTZJWHBtcXB2Vmh0Ym9tUFAwM2NvOXpxdS1GODdGR0d4SkNYVU1WMXpqaFVYMU9TNkhWMEpHa085U1R1elVBVDlZXzBubjhyVXVhbm90N1hDMkp0RQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "05:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "테슬라 4.6% 뛰고 리비안 6.35% 급등…현대모비스·HL만도·배터리주 주목",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JRkJIc2xmZ251TUtaOUxqS0VVa2NlMjlEb01BQTUteWJGakZZVnd0ZU9BSHp3RjNlbExvTURfR09IREM3ckthMll0em9EU3RDZjZsOFpmcDZzREFQS2xMRE9CeXQ5YUZQWFNxS0d3U2dmQk3SAXdBVV95cUxPVl9UNVktbjZUVkFuTG9sZTNDWnpyWHEtSV9KbUNhM3Uycnk4aG5rdlhrR3FzZ3Axel9oeEF4bXBlRHRZOEIyYXR5MHJ2TDVyQXNpVW9fcldBWThyR2d5LTRQbFVrUDFXWWJ0b3c0Q0NmcWVlSG11UQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "12월 셋째 주 미국 비트코인 ETF 1조 2천억 원 이탈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pOGhScFEzMmFRLU5GcHFxa2pZd0NJaGczWmtkSkc2MW1hdWJzVUc5eXJabHdGRGdHSFNUXzJTQ1djZ1dqanNvaHZPbDJCWFlrTFItWjV6R090VENoUUlRV2ctWHJvZVhVQmg1NA?oc=5",
+      "source": "경향게임스",
+      "pub_time": "05:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "[진단] 해외 원전 실적이냐 수익성 방어냐…대우건설, 체코 재입찰 저울질",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KSGxzaHc2dFRsTGYtWFNseUtEa0VDWFdjV3l5YUZFX3hmMlBacFVMTjdZVExZeHhwT3hGazJZQ0JMTGM4WVRsVlFiNFBtSnZOMzd2WUhpNk1PQnd3MmhKQldFa1VWNEk2Mm02eFZR?oc=5",
+      "source": "이코노미톡뉴스",
+      "pub_time": "05:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "코트라, 내년 수출바우처 949억원 지원…원전·반도체·조선 해외 공급망 진출 확대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUnMyS1ZQZGZ4Qy02a1FkQ1drUVdtZXE1WGZvMWZMektKamFRZEI2UEdNaWFzdDNLZUZaN3Z2LVp1S09qckl4d3R5LV9ibmtfbjdqeWJQdlF0a0VkM2luQ1VLbXpzRzFzNmp5Y2pib20tUQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 시대 맞춰 행정문서 작성방식 혁신",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkaTY4RjducWJlbV9jd0JldUR1RDBDX1VBY2hmZlVVam1ZWXk4ZEt4VGM3NWtibGVHaXVqM0ZpOHNpYWFoVmlITGU3NDkxcVN4bmtLWEE2ak16MGpfSnpyZU1KWUM3eWhsOERtbQ?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "04화 [미션에세이]혼자 공연보기 혼자 카페가기 혼자 여행하기",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EOHozLUpnSzZCWndya3dwRk9PbE5jbWxTbThHdV9VZVg0bFM3S3dPTFpvTHVjX0VBZGhSbGM3ekU0NmVrSXhKdXFXYnRUb2cyUFRB?oc=5",
+      "source": "브런치",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "MS 나델라 CEO \"사이버 보안용 AI 원가에 제공해야\"…해킹 위협 경고",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wTjI2LTljR3phOWVrb1VNdTl3UWs0clVUT19pVW5uWWlCQkdYWGhqSlNuclZCSFNCSlN1Z0prRXQ1V2ptMlp4VGdZeGJNWlBEaUcxVmpKaFJ6TzJ1SUtsc3Z2WTNUQUE?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "'주한미군 철수' 카드 꺼낸 트럼프…美 안보에도 부메랑",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aWGVVa19Mem95M3dzZEtpaGNUYzNRcDktdXl4azAxTDZzcnhaenAxam9Md3gtQ0hERzIzYTdIWlFTdkRZOFlTcjhFSV9CNTJtUnJn0gFYQVVfeXFMTjF2MFZhS2xMa2JJT3ZyazVUbzFVYzZwcGRwRW9LT215UzJ0WmxKM3QtV2tWWlZjVTM2dUpLTGJCNkNQWm9FaHNNTDlRdFFOb3Z2ek9FQ0c4RQ?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "‘세종부동산포털’ 전국 지적·공간정보 경진대회 1위",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtSGpMbUN0NWxZWUxjZXNlanRnZWtVNkgxdmZjRWlwcVE0MXVCOFVuWU5RQnhlaDZTbFNtSU1lSWliR2FaVVFCNjEtRW41RW1FMUtYZHVuYXg3Tnk2cWJiZi1uX3FxN000OV9ReQ?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "보안용 AI가 해킹 무기로…\"아텍스, 60개국 290여 기관 해킹\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpSThtMWptRldqa0Q4MmJDZmJOQnRIX0pZTnVNS01BVGxtTDU3QnlOQWNHTXVOU2NfYURIeVNyTWo0a3dCc1Z1MlloY2d4TkR5cTJ3YlE5c0dONEU5WjVRR9IBeEFVX3lxTFA1cVdScDZkVzlDUTMxa2hpakZGU24zZnNka1pXSWk2X2RTdUtzLTlHQ3EtMHZkRVNGZVlQMkJhbTFRa3FEZkF1WjFJVE02ZE5QdnRKZVJfQU5oRXBQNjNBbloyLXFoWmxJNk81OG43R2pBc3hxM19jUw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 46,857달러, 이더리움 1,555달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUy1kS1RLamE5bEF1QjBEa3g2QkZUSDdVdVQ2Tk5wcGpKQXZQOWpRU05fNGkwRkZlSFdEYU8tVnhFLUpQRW8xeTVjNDR6TmRoMFFfYjhTV2zSAV5BVV95cUxPei1fQU9nRnpSWWlCUXc5bzRBc2pmQmNiYWM5ajUwX2ZzX0ZDbUR1OHVyZm5aSFd3N1FaOVI2eG1QNzlSd3VDNWR0TGx3VTBrQ0JmUEM2eGxtYTd6WUlR?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원 1만7천명 개인정보 유출…원전 제어망은 이상 없어",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETDhjOFhXM2NQaGgzNGY1aTgxaW43c05QeEFBUUdUUlpRTG1UZXdWRUg0TmZkbVI5WXM4MFJ2SkstTWx1clZ4YUgyYzhMV2xCY2xOV25ROVVLMUtjZ3Zma2J5M2Y?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "보안용 AI가 해킹 무기로…글로벌 금융권 해킹 비상",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wT1hTRmRFUFlQSERCWXk3UEVPWUtkNlJCeWtiZ2U5YWRZbHU2bG5Sb0hKaVI1V3lKYVotSF9oRTZ0NHhyOUJacU9COHFIWFVDblEw0gFYQVVfeXFMTWxEQ0d4bW9Jcmo0N0YwWEYwX2hWTUVZaEJkRVFlUFQ2YnJ1NGhrN2ZFZjJDeWwwa0NWUjVwdllvNlhIdkRBM05SeVdYc0tXTEtZMHQyX2RoYg?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "05:08",
+      "round_step": 2
     }
   ]
 }
