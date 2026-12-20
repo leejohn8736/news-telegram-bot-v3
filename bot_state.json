@@ -1,5 +1,102 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "게임",
+      "title": "인디게임 축제 넘어 창작자 성장 플랫폼으로…비버?玔봉?진화",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPajIxaHdSY2dwb0VUaEZQOV9pbk5ZNmhrUmVjMnpWbjU2Um0zaVByU19qRGltOHBhSS1zbTBoMnYtblcydjJJeWc1MkJqSlBtZkhFd2JkQXpiLXRiQTAwckRLbVVZSWNiOEpETTJkZzZaSEVVLTlvTG5PSzlhWWdMaDgwbTM?oc=5",
+      "source": "스포츠조선",
+      "pub_time": "22:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "금주의 로봇 캘린더(2026. 12. 21~ 12. 27)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CanI4VXlxRlJ4MFZkZ0V5MVlkZUtCYTJfel9WLXZFTld3NEFJaHhKNzZwX09wZmZQbUFtT0lQRzVtbTZiaDVuMWljWk0zTWtxUjFycnFqLUV0TDNwVkRQaGRndkhlOGhhSG51aQ?oc=5",
+      "source": "로봇신문",
+      "pub_time": "22:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "외교전략정보본부장, 앨리슨 후커(Allison Hooker) 미 정무차관 면담",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12dkVsUmNQZEFmYV8wb2lZSEpGQm1lWjZIbzVQTmY4NHpTcURGbUlVNHV4MFlEUE1BTFR5bDNlRXB0MktBT0NYZFhpUnF6OUcyc002YzVRYlRIcS16VXp5QTJDWmNsVHhaaWFV?oc=5",
+      "source": "뉴스데일리",
+      "pub_time": "22:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "[중국 여행] 설산부터 붉은 협곡까지…세 가지 색으로 즐기는 산시성 겨울",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GLUZGYVh2bi1lYU95QzFjZ0VxZTVvR0NGNXMwcHh2N3hpTnB4VEhnV0NxQ05HUlhVQVcycVgzRnB6VEtXMEFpUjNqRUdvWmR5MVBicllONkJ5N2xjamNlcHJrMFpYQQ?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "22:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "스트레이트｜107조 번 삼성전자…보상 밖의 아이들과 하청의 죽음",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wLWE0U240THZLNjJ3VjRXa1h2bEp6bzkyakpuaENDNWhfVlV3Y0tob0N3d1JxRkpVa2ZHXzFuamUzU1RUWDlzckQ1cHJEdVdNRE9ORDJudFgwdkhXZGZ4YVlxRGZrbjRIaHc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "22:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "아산시의회 김은아 의원, “아산시 주도의 에너지 정책” 촉구",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Wlp4dVlCaTNLRnRhU3JQcG5vS1V6VlY0blR0MUtTRlpKX2pVYklod0tvTDl5ODRROXJMUXNrMGFhUWxVQk5RTmpoc3pXclZYWHVha0wzdDZ3OU9ZTS1RWGdNSlRFTUxONlQ0UQ?oc=5",
+      "source": "충청뉴스",
+      "pub_time": "22:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50LWdYbHRPZ2MxTDBaN2JlTmFVYVlDS2ladHY3NTI5VWluak51R2lyNGxCNy1HbXJ0dXhvOW5BVXZnbG4tWGtfVzl0a01EYVZJN1A0RFFIQVkydVFsQlNIMg?oc=5",
+      "source": "경기경제신문",
+      "pub_time": "22:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "화학 산업을 발전시키면서 자립도를 강화한다.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUdZeF9MMTIxaW5lLW8yNnVyZDBCMlBHR0N1Y1ZveHlkR3d2UFoyQnFWVE4tYy1TZklLcmQyN3BfaGhCUm5XRE5lRlJrUHdVbVRBMjlQR0ljOURPQ3VsOFd2ZkNaTmt4TDYwN0pxMGZJM2V4WXZ0YzQyREVwVVJfQ1V6MUtvTVNFTVJacDB2cmxYdjhU?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "22:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "[Tech Insight] \"AI 보안 벤치마크, 엉뚱한 쪽만 평가하고 있다\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzZjRPREhMVzdrdXdhcnVWSFJxZUF4Z0R5OF9KYURLeVp6VHlPNVhjY1dCbU9ublc3a2ZvWmYzZDNWQ3MtbGkwSXhTcERCeXlxSWk0TDUyTHc4b2l6UDBlakN4c3d5X1FDTU9IMXZlQTRkLTg?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "22:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO레이더] 대동모빌리티, 신사업 확장 속 실적 부담…모회사 위기까지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FNjh1eEZhYk9XZ21nQzN2WHJyNjk1bzVOY2VzeDNPWkJsTzBqMWVKZFMxaUY3RmpyLWpqeVloa01KWkU1SldFRnloVnk5dWVGSWwweGsydWRKZmwwTkUxS0tMOE1JeE03a0tnZG02UQ?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "22:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "한국뷰티산업무역협회, 화장품산업 네트워크 확대·차세대 경영인 육성 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZHZEWmIzR2ZIcVRqYmo4dzUxLWU0c0Jmd2d2Z19nWHNlZ3ZXZjZIQTZMLU5uazZJUlo4dzJvZU40YzVyNFU3YUdaX2dFN3phbHhwRkxIWU5rWVY1c29TMjZPZw?oc=5",
+      "source": "코스인코리아닷컴",
+      "pub_time": "22:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "고양시, 시민 10만 서명 안고 '글로벌 AI 허브' 유치위 출범",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkVUdXc2stVmk0eGVDRG9pLTFQcjA4VmJHNGwxb3FsUVRSYnpsamw3aVl6U2FHUEktQTFKVFJocTdSV3Y1dVNrbEdGcXRZTWVva1BsZUxheWpjcmUwWm9KQ2FwcTN3QVR5UnUwRw?oc=5",
+      "source": "알티케이뉴스",
+      "pub_time": "22:45",
+      "round_step": 1
+    }
+  ]
 }
