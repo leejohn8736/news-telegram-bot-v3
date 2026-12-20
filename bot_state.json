@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "안보",
@@ -121,6 +121,134 @@
       "source": "국제신문",
       "pub_time": "19:34",
       "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "“‘동네 배터리’가 번 돈으로 취약층 전기료 할인” [심층기획]",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NRTQ0eS1wUEduX1UxbVY5dUM0YXR0UXppa3F0WFZ6eE11RzU4UXVDM3Q1NnhUbzN6UEpvYlNiaTRFNXBibmlKWGU3Yk41c3ljeGxBUUpJUUc?oc=5",
+      "source": "세계일보",
+      "pub_time": "20:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "게임으로 소통하고 AI로 즐기고… 이모저모 [2026 오산 e스포츠 페스타]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vd2JlZmpNWWNFREpzYkhrQWVHVENMLXQwb1dtNVptcHVUTTFoSXV1TGdRQ25UVVhMZXpGdTdNYmpQVGZOVGtfazlFWXowNEZibnc?oc=5",
+      "source": "경인일보",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[이번 연말 시즌 여행을 더 편리하게 만들어 줄 최고의 기기들] 장거리 비행이나 로드트립은 스트레스와 피로를 동반하기 마련이지만, 적절한 기기와 액세서리를 갖추면 여행의 편안함과 편리함을 크게",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBSNmR0bHFYM3lWd1k4em4wYnp1a1NnazhNNW9BV2xEQ3NzbnpBeGdrZG02RVctTm9vNVJaVmZJb18?oc=5",
+      "source": "AI넷",
+      "pub_time": "20:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "㈜경원솔라에너지, 배곧2동 취약계층 위한 단백질셰이크 후원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tT2JJQzRGMlNmZFBMQjhDLXlLX3hZeFhSd1V3c2x0TkNZU3RhWWo0aE1adEhnNnBMdnFIVkZ1TThiN3B3WTZOb1lnS2dCX0FNcnp1d1FZY25jb0R3aGRrazl4VWtJWHRNR1c4d3RR?oc=5",
+      "source": "영남신문",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "용인 처인구보건소, 경기도 재난의료대응 '우수기관'…전국 경연 도상훈련 우수상도",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tNUtrUmFMV0dVRDA2cHNqUkxRekFaU1NDeDhQbXJDVUNOcFM3WEhjSDhMLU03X0l6U1dtRGZFUVN3QW1zTENVWlBNclJlaEg1b2pZ?oc=5",
+      "source": "유스연합",
+      "pub_time": "20:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "서해논단｜한은의 독립은 금리의 문제이지 주소의 문제가 아니다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53V3diZmhra040eW44QTBFMmVwZVN0eE1LMTdoQm92MWN3UTR5TzVxRlN5WFhONjlJWkNkSVljbUhqVXpwRHE4cjFQUEZ3QmU2UGtEVTJldmFFeVJ3a01xaUprMUtDeEpiNXc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "20:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "정읍시, 인공지능 활용 ‘시비처방 분석’ 운영",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qdGRwMTJBTzBidGwtZ2VlcE5WSGFtYU4yRk54NXJtVWR4Y21BZVFtLUU2aWtoTEhVWW55VmI4Y3padV96RXpyMXdPOThOWGdTaUIzTDhaeW43ei1NNE1iMlhxTUs3Zw?oc=5",
+      "source": "전민일보",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "금리 인상에 AI 보안 공포까지…비트코인 덮친 악재, 알트코인도 줄줄이 추락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTk16N2xhVWlUd05VOHdZX0gzT2U1eXh1VllfdGd0aFJVcVF2bnBIcUM0VWZIZjl4ZVo5M0RDd1lLWC13WldMNmN3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "中 엑스스퀘어로봇, 본체없는 데이터 수집 시스템 발표",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WVW9hRzlrazcya2RsZy1VRHIyNm5HbTNkQURtZzdkU1RXUHFPQTVFMEdsVlNTNURiMEdQYUM3M2M0NlNHaDZIT1dvZ2dseUF5aHVqS3hlQUVOcE5CM1Z3a2dPSFRFUmZYenpNUA?oc=5",
+      "source": "로봇신문",
+      "pub_time": "20:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "2조4천억 투입 현대차 中 창저우공장, 매각가 1500억에도 매수자 못 찾아",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03c3lDeUU4ZDR5MHdxRWdZNndlcEEyTEpITWRSTW1GMVhyUktZUHgzR2NLcnp0Mk9JdzJtUEp3YVM5YkdSWC1JcDc3WExXXzV1d2NfZWFWdnNtcUtzel9ZTWVEUndaeDdZV1JvRDdpWQ?oc=5",
+      "source": "엠투데이",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "12화 Ch11. 프랑스 사람들은 주식을 안 하는 걸까",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92dUhiMndyeEp4bFlmR1djWTN4NVFsbk1yQTZWUGRFdUZIYUp1WmhPZWdoOGFmZEMyS1VYelFWYUNwb3E3?oc=5",
+      "source": "브런치",
+      "pub_time": "20:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "김민석 “반도체 초과세수 활용, 국민소득 높일 특단 대책 필요”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3JJVVVnYThGQ1liN2RUaldSb1U4WmVwclQyZzJ0bVdOMTdhOUkya2RrNVNteGtMS0k1R1lwdmxfd0MxYS1iRENjMklXcmlTUmdGOXVR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "미분양 늪에 수주절벽…부동산 PF 부실화 경고등",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50TmE0ckNCNWdPN3Y3YVdBR3R4bEVuSTNVcnJlX2QwQ21BMWRQejg3Y1FZMndIMFR1bWZvQ3hHd1ZBd3BVQ05kdFdlWEwyX01DdGdIYzRpWkVLeWpFeXJsSVdtMnBQYjBjNDQ4LU41UQ?oc=5",
+      "source": "경북일보",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[이용근교수 웹툰] 지도 밖 골목에서 만난 진짜 여행",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XOVAzNE1HYmlhNnZrc2U1bml0NmQ1OEtFb0wyelJsUXdmT0tHWUo2TDNMOG5xWUlRQmI0cVl6YzBSWkV3NXNmYVA2UmlJZjY4ZWdR?oc=5",
+      "source": "유스연합",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인의 구원자에서 시장의 뇌관으로? 스트래티지에 불거진 지급불능 위험",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuNWVfQXVaOW9IR3FEc0VFWFo0YkloOUZvY3FSVHhQbEludzFsd091eFo4UWgzMzIweTVVeUJUYlk1blBwdWFlQ213?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "외부 모션캡처 없이 탁구 치는 휴머노이드 로봇 개발",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yTnRHUERSVXJfOTVPX245enRZSHBuRFc1VlM0YzV2MDFEVjVURWVDNi0yeGhnUTdRSzlfdnZMSlVhaW1GNENmNEtsT0ZLanhIc1BmQVhQXzlfcGNZd0FKUUVkcEJPQTlGa3psMA?oc=5",
+      "source": "로봇신문",
+      "pub_time": "20:13",
+      "round_step": 2
     }
   ]
 }
