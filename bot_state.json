@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "게임",
@@ -97,6 +97,118 @@
       "source": "알티케이뉴스",
       "pub_time": "22:45",
       "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "코트라, 내년 수출바우처 949억원 지원…원전·반도체·조선 해외 공급망 진출 확대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUnMyS1ZQZGZ4Qy02a1FkQ1drUVdtZXE1WGZvMWZMektKamFRZEI2UEdNaWFzdDNLZUZaN3Z2LVp1S09qckl4d3R5LV9ibmtfbjdqeWJQdlF0a0VkM2luQ1VLbXpzRzFzNmp5Y2pib20tUQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "23:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "고양시‘글로벌 AI 허브’유치 총력전",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMN2laRzBtMlNDTE1YR3hJRXpWZTZJWHBtcXB2Vmh0Ym9tUFAwM2NvOXpxdS1GODdGR0d4SkNYVU1WMXpqaFVYMU9TNkhWMEpHa085U1R1elVBVDlZXzBubjhyVXVhbm90N1hDMkp0RQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "23:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "새울원전 노사, 전통시장 장보기 행사 개최",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YdFpWcHBLNFNhaFN0azRUVGNSd3piM3ZJMzFZRU8wTTNRcU5IWFRUaDY3THgycVd4Wlo1YzJsZmpPRHdTYzU0QUgtRGpXOG92LUxvRHVPZWhaQUdzXzFuNWQ2V0FfS1JFYVAybQ?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "23:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "주식·금·코인 동반 상승 끝났다…현금 부족에 투자 위축 우려",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcFp0Ri1kNkJYSVhjb1RGODE0WjZJZ3NQeW8xdVlXNmlvVDVOZTRrQWh4ME16YTZHQlhxSzZsZk16bjBfdTJscFZZUkVYYlBoUW5kSjNDSVZ2NV9aZXdZYdIBeEFVX3lxTFBHN2RxVkJZOVFtUTRXVnl3TnVYUy16VzQxSkIwYmdUZFEzclMxNFFZbVQxc1RLd19oTDIwQzBOdmEybWd4LWdiTG1zZno5N2xYZkVFWG9pQnFCdFdfY1lhU3J6d1VtTUdzOWJtTzh1eHBnQ0ZfZHpYTg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "23:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "PHP로 드러난 AI 시대의 보안 문제",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrWFZ1VUw5a3o5ZHJ2N05MY0Y3TFJCUnQ4czhhLW1ReGxYRkt4Xy14M0tIMU9TY2puRE9aM2szcmVJcmpDd291RmRnaGRrQQ?oc=5",
+      "source": "브런치",
+      "pub_time": "23:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "대구 동구, 2026년 대구시 에너지절약 구군 평가 최우수상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nNTF0T29LLUwyVC1SeE81aFV1UVhEVjhKejN2b0JscmdHUWVKaWFSRWE1d1Q0OTh2eFR3SXpkcG1JSjV4UTBNZ0JfOTRZcERkYmdYOWxuOG9VWjVBNVJFekJpbw?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "23:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[중국 주하이 여행] 황실 정원을 주하이에서 만나다…원명신원의 시간 여행",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOd2V6MHFMaFl3bVFOQ0xSMElQQWZKSHg0YXJGejk3UDZyVW5CTTN6SVg1ZTV4eEJFN3ZFQXh1ZlpSRUgtbHg4T29ndmNuWmFrU0hVMXR2ZWtXWDBYQXNrR3FHV21tZw?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "23:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "청주대, 충북도와 항공·방산 모빌리티 전략회의 진행... 반도체·이차전지 연계 방안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiODF1MDk0Zm1WdHFyMC1Tem1WYTVVbWUwOUt5TUFEbmt2U2MtZzVJZ3VPd2l1bllIZTdicmt6ZlZmQQ?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "23:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "나주 금성산 정상, 언제 시민 품으로?",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9iNmluY1ZCci1vN2w4SW9XRFNSZ0NMal9lemVvZlBEOWgxaWJfNmZKbzkzTVBrNG9oN1hYOTJaT1EwOWtx?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "23:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO 레이더] 신세계톰보이, 브랜드의 저력…다시 성장 궤도에 오를까",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lQlBPSjk4RWpjRVZwakZqRmtjbmlmUnBvWjhpd2dSQTIzTjdqX3RXT1pBeTZtZVprZlFDdWU5Z0Y2OExxRTRCVGpwSjFUaEJ6UjJmeENONndGSTE3Y0NLbWdwQ21oUWloaE5RUTI5RQ?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "23:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "석유관리원, 포천·가평서 맞춤형 연말 나눔 실천",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iLUZhSXVMT0xKdjJOVTZBTDg1TjdFQVlvN3V6R1hlVkxkbFVubUVNeE9Kc0pHSlFtODc2Q2xNQjFaWFJpN05NVXotSmpCNUI1OFNGYWJER3RHUnBjYkJpeVlJSDgzTldVU3ROcQ?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "23:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "음성군, AI 일만인재 프로젝트 본격화...3분기까지 4078명 교육",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbW5tdUZiOXF0eWpvMG96eERXbHBXRWFhTXlERDJmQ3BXbnlMel9tYWQwNVFYdEhvUURQYjB3QWsweXdhaXFBTWhuMVNDX1hFRklwYm56MXZaQS1JdVdxY1hnenFmVGQ5?oc=5",
+      "source": "음성뉴스",
+      "pub_time": "23:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "AdvancedMD, 보안 우려로 시스템 중단…의료진 6만 5000명 처방·기록 마비",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YdEI1TV9YeWNnREQyRXNCY1ZZWTdieTJhejFEZE9KLTdEaGF6eXRFTXExbU5ETmZTVURHN3c4aFJxSkVob0tHUk1mbTZ4TUxDejJDbmZB?oc=5",
+      "source": "위키트리",
+      "pub_time": "23:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "유로존 11월 물가 3.7%…에너지·서비스가 상승분 3.07%p 차지",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rVXVzS29XbmhPUGh0WU45Zkstd1J1cW15SEVDTEtBejZrd3A4MEQ4VkVmbmN6em05UU1tb2tOX0hZOHRyQmROOTF6TzZIRjB6RmtqOE9VVG84YkI4YXBTMmNDWU9YSTA?oc=5",
+      "source": "제민일보",
+      "pub_time": "23:14",
+      "round_step": 2
     }
   ]
 }
