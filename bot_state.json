@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "인공지능",
@@ -937,6 +937,150 @@
       "source": "뉴스1",
       "pub_time": "18:00",
       "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "\"울산, 석유화학·車산업 전환 따른 국가 지원 확대를\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wY0tKOTRhYVB2OXE0ZXRKNTBFYm14VjhKVklkMTJMa2dLVmFjS0ctWDRkWmFtR2dLWFg5MURWNFhfUF9vcWwzVV9TOHRuV2dXc3hjd25fS2lSam1ZSjZ6bUluc2Z1Zw?oc=5",
+      "source": "울산제일일보",
+      "pub_time": "18:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "실손의료보험료 내년 8~9% 오를듯",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11R2VRNVRTWUszT0lxVzNBdWRVMEtCX2VxV3ZUVmU5d0xxMUVTWUVSR01IdGhjdy1QeTVfR2tqVEg4b3hzWktDN0dpemdROVlneEE?oc=5",
+      "source": "경인일보",
+      "pub_time": "18:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "CES 2027 로봇 참가사 674곳…휴머노이드·로보택시 '실전 경쟁' 막 오른다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ieGowMGY3LUprUXhOWXliN0FfZzMtNEVidEJMdGNuU2RiQUUzbVdBbDlOdHVNck14QUdaX1dYcTJWeXNJQWE4SU8xLUpFRXZnZlhqQzVYZVh1YzVEc3J3MGJSMkY0Y29jZUhlMDR1UQ?oc=5",
+      "source": "마켓잉크",
+      "pub_time": "18:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XTk5hYnZzSjhPYmZxc0NHeHRYdHVGR1N3NEFjOGJNZUdvSVZrSkEwWVNRWVZkZHhGT3dZTlZvUVM4VThsMlpnTlF6X1Faa1hRRTI3RlBCbnFhSURJV3JlZlg3RlA2SGRrbHc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "\"호구 외교·굴종 외교\"...얻은 것 없이 청구서만 쌓인 한미 정상회담",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfcG12SlpkZEc2SFVsdzM4Y21FR0dfRGJhX2I3M213dm9xNEdJWHEwTTd0N2V4UGdNLXJqa1BKLUcwUlhlYzZUQ3prX0t3N3RTd0tYakJPMUNhZ3JoYlV2dC1R?oc=5",
+      "source": "시사매거진",
+      "pub_time": "18:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "17화 겨울방주의 칼럼-347(여행의 여운)",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45RmRDaTUxM01LUGpLdUxXTzh0QXMtMHlOSWE4ZG9IVkVTaE93SktzbzFpOFV4MG1ucWlxazlaWXdlZ3JBQi0w?oc=5",
+      "source": "브런치",
+      "pub_time": "18:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 내년 모든 차종에 '원격 진단' 확대 적용",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YWFgxUFlYb1hjX0cxcEtFbWtKVTZvOE9uMVlwaHFVcTZjYWdRS0FoSU83UHUzY0RjZ3MtY0NuejhFVXRVbDhHU3JNbk9laEQtaHg3VXpSZWlTd3luUFRZUUtJWHZZUQ?oc=5",
+      "source": "울산제일일보",
+      "pub_time": "18:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "브뤼셀, 에너지 효율 낮은 주택에 물가 연동 임대료 인상 불허",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYV3dYLVMzb0hodzNyRGw0d2lXekdYTUlkY2d1REFMclh6clVQalVsWHQ0VFJ1S3BKRTViVHc5Ti1VSkJpR0dBQkhURXc3d09RUVFOWUw1SjVKSW_SAWBBVV95cUxPb1NUaDVneWl6MTZzRURWT054WTVLN0pNUGxkU1lBSkg5Mm9zY1VDMGQtWlZGYmFZQzlIZ0hNVDZuM3JvZXY1cFlNNmRQX2tSMXB6VTRLdWhMUE9jeGdIRDk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "18:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "집에서 ‘세탁소’ 돌린다… 삼성전자, CES 2027서 신모델 공개",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WeTgwbFlEZWxFVUQ4V2ZOazlzQzZPckZ6SkZSNUg4SGJ4RUtBZm1fZDR3MkFacUd6Xzl4d0tjR2hKT0JkRW1aS1ozNjR5WjM5Q3c?oc=5",
+      "source": "경인일보",
+      "pub_time": "18:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 시장 진출 성과",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fSW1aV3pQLXlWTklZcndIRHdmNWcwN0ZLQndBQXdvUktNWF9DQnF5REtvXy1CZkFpUWxkNWlwU0FyWmJxS0RQamFYdWlockJ5Y1dTallNNW9XNGVNVE9WVTlLM3Qzcktk?oc=5",
+      "source": "뉴스피크",
+      "pub_time": "18:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "화승, 기장에 피지컬 AI·로보틱스 거점 첫삽",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTFreWpYZ1psRExTRlp3d001bzdWQXE4ZDYtenpHdnEtRFY4bVNJUVYyZlpSNFNQZEotLWVabVN6OWJldzQtWkwxWjlhZHhsV0hsMk10Y3oxQkhPc3FNaVNmYms1cGNYZjZPTkxPeEhRRUM2U25QQlhCcTZkNUVvSW45Vl9HMWpKR3JHam1oU2ZQTHJMQW5QaQ?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 자동매매 넓히는 증권가…매매 동조화 우려에도 감시체계는 ‘미흡’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lQlU4YzFGWDNHUHhiRHR1T05ONTl6T2ZHQ1VEdDhUcEVkbUxNelZDV3NpU28xcGhEZ2oybFFrYl9PVzFpMXlfY3NZaXZ1WURXYjZnN3hBZFUxRkhNdmFDeE5kbG5pYWpNdWhYWkdR?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "18:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "외국인, 금리 올라도 은행주 팔고 증시 흔들려도 증권주 샀다",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xSU12aVlEb191UmJ1UVBNU0NNV3Q3YlZTRGdvMF9kSWk0QUFBeUtJQ0hLbFVSMF9DSmdXS1AxU3FUU0h5blpjZHpkU2I1TnhqcG5OcXdTR1F0NzJJRGJCV2hTMTRmZkNTX2ZsU2VHYXVmRHJPR2ZLblBOcmJmUQ?oc=5",
+      "source": "서울신문",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, '더 뉴 싼타페' 계약 개시",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CU3o1UXFYaHpRMnVqeEJ3YUFqWUdMVUVCSl91cTV4bWpYMjlIbDItTkt1dlJUQmxiUEwyVWtmU29zeHhFSzIyaENrblRuY2FVLVZxU1ltRmR2eUZoRVIzOEZWQzBCQQ?oc=5",
+      "source": "울산제일일보",
+      "pub_time": "18:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "미래엔서해에너지, 홍성군 배관 손상 신속 복구…도시가스 정상 공급",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84Zzk5cXktX0E3UEtuR005b1ViM0huTjhZRExzbE5ET2dBNWxsc0RocDBPeE9fYTJCTmhNLVBZVmcweWdya09DZjBPY2VJUGNOa0FKNGFCWWY5d1doVHNRRHBlbWI1Nmg5MXB2OHQtZEtDUQ?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "18:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "경북, 포항·구미 연계해 차세대 반도체 육성",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBa1laYkdUY0hHZDNPRGI0TDZlaGNsYUI3aXgxRUo0aC1WdHRjRlc3SHc3NFVaSVc5dUF1djRwY3NOTURQeHljSUdPUkpqYjFTQTNrcm1sRHROUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "경북 글로컬대학 4곳, 중복과제 줄인 350억원 반도체·피지컬 AI에 투입",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVldQRlBFRXZ0RUt0Zi1jdUpTZnhUVWNlTGhQQXkxSnhEMno3a0V1TXZCUEs2WGFaYkdYUl83SFp1MXgxVkhTWGdpMjhCcVJ1anFCa3pqU1FReGxDS21QNHhXZE5fRjN6OU5LdU01blQ1TkN4MXNBc2hiMEVUN00xYQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "18:56",
+      "round_step": 5
     }
   ]
 }
