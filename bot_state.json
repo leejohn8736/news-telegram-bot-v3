@@ -1,5 +1,222 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "여행",
+      "title": "카름스테이' 마을 여행 브랜드로 성장",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lenotcEdXOHQ2b3ZRbC1tRjdTUWdEbGtrbklyNFZOdzJxWGxnd01Na1hWamRNb0IwQVd4S2tXa2hLUkVnOVZ0dzlPR3B3NFltVDdnMG9zRDVzQkd4T2VKSFpldU1LZlBDeEE?oc=5",
+      "source": "한라일보",
+      "pub_time": "10:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "삼성·LG, CES 2027서 혁신 기술 격돌…AI 가전부터 로봇까지",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vWGR5Z1ZKN25nQlVWR1huMmlGMWhCZTVlSDdNYlZkeVJpUHpMdkpWSU1YQ1I3T1ZfaWpPdlIySlB0TGZwby1tdXdQOGNfRkUyN0d0UXZTTlJ6UXBhZldhTWpDOVY?oc=5",
+      "source": "매일일보",
+      "pub_time": "10:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "의성군, 공공의료 우수기관 3년 연속 수상",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyWHN6N0o2R2o2UWJFcS15YWxYSFdHbEx2dzJEcGJWYU1lWFgzX1NaaGRSRm9QdWZyYUJVclhpMUEzNlVEb2RnVDB1SUM4QUhBbWYtT0VRUzM?oc=5",
+      "source": "경북신문",
+      "pub_time": "10:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "경북도, 글로컬대학 4곳에 350억 재투자…\"반도체·피지컬 AI 인재 양성\"",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByakRHbDhfd2FqS0tqVVg3cW9XNXBVbWVLeTU3TDdydW1rMlFLQmc0cVdCMWhDdmtINkUxSU1BNUhINlZxc2pTYzlDOWRzbG10ZEhVV0V6aWcxc0xiYXR3?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "아파트 배달 오토바이 출입 갈등…로봇 배송·수령 구역 대안 부상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxb1Fqd3hUVEV6N3htY2JJanlVakw4SkxkMzgtZWdlUVVNeGVXenhyRWpBX1VINnBfUlFFVVNGelFPZjFBS1Q4cXhPdThXWXEwakF6ZjU5ZEFybGN3V3ltMXBPcU0?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "10:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…의류 관리 기능 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qZ2szTG9aTHBJZW9Kc19SWVJMeDRlYkZULTBoRjVKZElzX2Q5SWJ3T3laMENOMFUzaE5kYmwzc1cxRDlkS3BRbVd2bXkwSlJZdmVIRGpDQ2FiRmdxYWRFRFhwbkNvdw?oc=5",
+      "source": "PRESS9",
+      "pub_time": "10:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체가 벌어온 576조 원, 국민의 지갑은 왜 여전히 가벼운가",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU3R5RFBPTEJ2c0U2RFZla1NIRlVRZmdYQnVyXzNIbk9JM3c2anppVmNPallOVTB2SGJ3ZHVvOS1xMHpZUjJ2azlpT0M3bUNJUkdPLWRVMUNKdnFvWFVlTzJ3?oc=5",
+      "source": "시사매거진",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "샤브샤브부터 탄탄면·디저트까지…올웨이즈샤브 신메뉴 출시 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR1pPcmNmQkpCM2owbGkwY0pmbWF6eU9uWDF4d0JVYXRzWkRUM3lSNWtlZkdUeU1zQ3FiYnJHQnJQZlhBa01pVGl4Yzk5SUlpTmtKU0xSei1QTzZWdDIxb3N6THZmS2pMSWs0QzZTQ0hCN2RzTDBmZXAyYTZ6a041SDhvel9PdllxdjFGamR3?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "10:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "AI 전력난 속 미국 원전 수요 급증…한국 기자재 업체 공급망 진출 기회",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Yll0aFBLMnNIemJuWFBSQmI0OEppQjVIU25Qemt0blBWdUpJN1p5OG54ZVYwUWFTYmlXMWlyVEY4UWN1cGJyQl9ONFM3anJ2WTJRLQ?oc=5",
+      "source": "데일리안",
+      "pub_time": "11:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "파쇄 문서 복원·비밀번호 추론까지…AI 보안 우려 확산",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBValY4NUp3OEtaS0hvM085ZzVSdTh3ZzFOdTZIY2F1aDIycHc3UkY4dGtuVEJrVUJVb05RY0FrdWhzejlMOFpIQUN2RmRhS3lyTTFZa0R6T1g0VTNPTTlWWVQ2UzZQazZZeWNF?oc=5",
+      "source": "애드뉴스인천",
+      "pub_time": "10:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "경북도의회, 일본 국가안보전략 독도 영유권 주장 강력 규탄",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GLURkRUdOZ0JSZVRQRWJuVEJzdzVKSGlLYXN5Zll4U19HSEVSZW9XOG1Tb1ZfMmFuS1VjWlhZeXRQZXBWbGREUUJzTDFHM21LcTU3Y1FqU1BqUGN0azVCbGVzTkpxZ3h0djlpNFdiYmI?oc=5",
+      "source": "신아일보",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "석유관리원, 연말 맞아 지역사회 맞춤형 나눔 실천",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4X0hJY3pnRkRTMmFPd3NMakdYdDEzLW9WR2hMZmRDTzM1eGhBNC1NaGJCbEg5MmwteHpmSE41RjR2STR0YnhHUUMtaHV1ZVlOWk52VW1BWlpTY2hfUEpWaUtoM2lzd2hNU21XcNIBcEFVX3lxTE1zTG5OemY4VVRfUnN5UFl1RGdEWmtTZ2NqMjN6cXYtRks0UUd5cXk0Q1pJeXgtdWd5WWFqMHNQYnpwNU03WkhYN0pfRE04N1RwY09PV2VQUFVsWjc2b0JwaHQwUHhhTXpybU50bHdGMDk?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "pub_time": "10:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "대성에너지, 연말 이웃사랑 성금 1억원 기탁",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SXdrTmk5REtoOTVMMlZVa3pCVjZ5ejZQSkhKWWRBZUk1U2gxSkRQNTh6UTlnWmVGOTczbm9OLVlpdU5oX05TR3pKbmhOcVh6dmRJcDRZdno?oc=5",
+      "source": "경북신문",
+      "pub_time": "10:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "포스코퓨처엠, 글로벌 배터리사와 4200억원 규모 음극재 공급계약",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SeUpFQjcyb3lFM0RiTVJZQkJtUkVnX1U3cjhGS29QZ2RWYmhnTUxkaF9MQlkzakN3NWRKb2JtSVBuUHlXcjViX2xnRnpBNUxkbGRfM1ZWVVRoMDRscTlZWGlHVGt6eXBVcjUwWXdadGw?oc=5",
+      "source": "신아일보",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "李대통령, 미주 순방 마치고 귀국길…G20·정상회담 등 외교 마무리",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12OUU4cHpjM1kzaWtWaExXcEQySWxfUGtyaFVyVGZwdlVtekVfMkVSbUJDeXJOb1AyLWZ1Rlg0TWROOEpWUXpYQXdBblNLZTRWcFJtTA?oc=5",
+      "source": "이투데이",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "정비소 가기 전에 고장 원인 파악..현대차 정비 편의 높인다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QNmktME1NSDgzMVJfb3dEakJhRjVwTmJubUE3RmVVSWNaT0I5MjhldG5yY1MxNXRUNFpQWHgxYURKeE1tYWJrS0thakwwXzlkY3dsd3hxNjVrV0VmU2NJaEc5X1Fpc2xUWFpybdIBckFVX3lxTE5tYVJ0TnZQeW5Fa190RG1FTjVvT1pDUFliY0prQkFObmJ6YVpkUEI0QmhjSlpXYnNrNmJpRVJYaW9uelIzRjRhT3pHbEE5b3llNjVrbHBqU1luZllpNjhWbTl5MWZ6WHZKU1FxR0M5SVktdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 이사회 \"젠슨 황 대체할 적임자 없었다\"…美 의회 압박 고조",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFYjVSa25Celp3Yk92VndXQWp5dlIxYm4zNXdYNmlvUHRWLUFFNHF3V3dvUGxvb1dCQm1QVGFKcDluS1lLRVN5WXlMdVZHUnVhaDhCYUhxY9IBUkFVX3lxTE5jUFFrMmdCRERWMVRHLU5HQXpaaWZzVzVkUE9SV05GaVlIUTVna01uQlEwcmN5VFpSYm9NNV8tTnlDemJkWDBMZmZIT25fSVRfUUE?oc=5",
+      "source": "더팩트",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "수혜",
+      "title": "정년연장 첫 수혜 대상 11만 명…10년 뒤엔 60만 명 넘긴다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWXBhcS1GMGZ5Z1Ytak9OVFN0S3VGTFJPRVRMdXQwM1lUYkVfSUUxTHM5dDVzcF9QalM4Y3RERnhQX3pRRjNaN091VnZ1eW0xS3ZlR2t0Tk5LSXBoMkdlLW9hT3Y4bTBFblE?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "10:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "제주 마을의 일상을 여행으로…'카름스테이' 우수 사업체 4곳 선정",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5T2JHenhrckVMalE5MzRsVnRZbjBWN284MVd3ZHNKVUZOa3kwbmdyRGFxQW5ZQkZ0VDAwQmZvSjd6VDFRS3ZXX1NUdzRDbTdx?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "마이 라이프 재단, 2026년 지역사회 건강 증진 및 의료복지 지원 앞장",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVzRqOHdod1B2c3dyTDhZRVJja3hRR21WTFVYLTJmdHpHdDlBNkluTDRDczRPSWNMV2xqTG1sTHJqVEkxRTJBUndxcGRMb3JLN1prWDlialJFd2JsbHdCdVJTdExWem43dVlIRGx5Y3piQ1VVcUxOcVlEMzFCSmZONzk1djF3SDJsR0l5aU5qZWhaNlZDakR0SnZ3V2djTWtCRE00eGkySlNBcF9oNEVsVGl2a0diNnpkT21jOE85OVVOc0RQcmUxVnVEVE43QQ?oc=5",
+      "source": "Manna 24",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "LG이노텍, CES 2027서 피지컬 AI 핵심 솔루션 40여 종 공개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95ZHE3ZVlxZmZkQzVjUTg2a2lXSmd1UE9HVkhtUHFtNnIxY04tN2hzZGpYSGV6Q1NZMjhmeDRTdDBDUHNBVWRVR0hwLXh3akQ3c3ZVcEdKcXFCbXVjaVVYeThvY1NMQWRWc29teQ?oc=5",
+      "source": "워크투데이",
+      "pub_time": "10:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "10:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "송도 앰코 반도체 테스트동 준공…글로벌 후공정 시장서 ‘인천’ 우뚝",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QaXgzSEdVVldPa2g2bEdBb0F1eHNwcTNCZmVYM2JMRDRvYUY5dno0Wi00MTZXWkJfSDZwaU9rMGswMDlOeHhfXzJwTkw0dDlINEh4T1ZsMzV0Um1QMzBqZS1RNDNMMWtIMDJPVEV3?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "10:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "이재명, 美·페루 순방 마무리…한미관계 복원 발판·통상안보 과제 남겨",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rejBxTThZdjdTcjZQQTJ5d0dtcFFYalg4UFdTVnl1VmFXNTQ0eDZhblFNWEhtQmxUTHFxZ0d2d29oeF83VUwyWjhINDBTc0Zj?oc=5",
+      "source": "문화일보",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "배터리 자립 실패한 유럽…\"韓·中 94% 장악\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EQ3pnbTNoM1hXR3FtSl9VZERSNzl0MXpLVk9sLUVZUTlJNXBLb1VKX0lnQTRDUkVKUXNUSnFpMVZkVHZ2eEFGQjFyVmw1TDFZN1BUQm1n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "나경원, 이재명 ‘헛스윙 외교’ 직격…“골프도 국익도 놓쳐, 대가는 국민 몫”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrS2luczdLNnc4N2FBLXVuYWFTLWx4cktBcERmb1hyZEZSZFBteXNsejdwS1BLR3NiS2JLV2dkd3lpMzRNTTlZYzB5TXFNRWlLNEltMllxbzUyMlZwbko3cGpqWF8?oc=5",
+      "source": "https://www.ppss.kr/",
+      "pub_time": "10:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 정비도 '방문 전 진단'..원격 기술로 고객 대기시간 줄인다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNSDF6aGhOZzVLelp4ekFYRGVsR2VvNTlyNFkwQTM0RDdrRVJnTHZCWmV0V1R5SmRfdWxpQlRRRkNlekY3bE5DYXpZeHRnSWJlcXc?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "10:53",
+      "round_step": 1
+    }
+  ]
 }
