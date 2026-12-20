@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -689,6 +689,246 @@
       "source": "마이데일리",
       "pub_time": "06:36",
       "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2027 중국전망] 양띠해 중국 예상 성장률 4%대 중반, 내수·부동산 회복이 관건",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PX0pvSDViM2FTZXh3N0ZLd090bTZEV1JJeXZMRzBhM29XM2lnSXhxaWxOUjVIZnJwcVlsNlZmS3pBVkVXWGRXaGNlRDZzblFfSlg3U2tzdV93NFNY?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "07:22",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 통과",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xXzVOY2diOHZNMGRBcTlZX3RWalFiZmtmQVBGb0VqaEZVM1NweUszMlE0R3pxZ29taGlYUDd4LTl0QjFzODVvRER4Y2RETElGaVNLZm1EcHpaanVRQmp5WE92dXlwOWE2SEY1c1B30gFzQVVfeXFMT0h4Nm9hNmllSXFXUi1SQnZvNDR4b3JoVUt2NFZsYkh0elA4NnJTQzdKdVFlemNoTVFSWFRSUjFpNFFCZUxTMHVMTzNfbEwyemRnQWtVLWR0cTFlX2lhekwybzV0di1rM2xKMTNXb0tDQVlnbw?oc=5",
+      "source": "한국일보",
+      "pub_time": "07:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "李대통령, 미국·페루 순방 마치고 귀국...외교 성과 구체화·국정 안정 과제",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jaGtVTFJqNGRkdVplQWg0cE05cTY2SWpFcFVHWm9EX1NXVElOUzRsSndVRE9FUkp0VU9pMlF6Q1lzMFI5MWp1Y19UX1plUzBia2FxUmlCUUtfbkpyZ1VtcWM4U2RYLTA?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "07:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "[일본성형외과학회] 로킷헬스케어 \"당뇨발 궤양 약 85% 완전 치유\"上",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHY2JuMjY4SEcwdzBFbDJnMHVwcnkxZzgzenJlWERXT1J0Rk9VcEdtTHVpOENKYkZlWkEtUlJhc18yU1c4bUpBamJYbjZ4ZjNrUlhSSGNMWk9tdHpaT0U1RDZmQnFVQ0thXzRwNXQyWVhsMUlMUjB3?oc=5",
+      "source": "약업신문",
+      "pub_time": "07:06",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 쓰는 맥락, 그 주인은 누구여야 하는가",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxRlJkOE53TWJvNjVHRkV0UG5kVy1YSWJYOGZ5aFZCNHBsRVhqRUJaRU9DbV9HYnE4UGtONXN2cWZROHJwNHVHOXM5NVJaZw?oc=5",
+      "source": "디지털포용뉴스",
+      "pub_time": "07:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "아파트 공용설비 교체비 지원…에너지·관리비 절감 효과까지",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWFI0Sm9NQmRRZ0pPbmh6SFloczZWdlJXWVZ6NGlfa3JuX2ZhcVpSaDJXMXVPdTBKMHNJczhCeWNxM3N0aXpXZmd6aDhYdkh6emVvbW8zV3lnRWd5cXJhdDg4MGwzUGw4?oc=5",
+      "source": "한국아파트신문",
+      "pub_time": "07:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "아시아나항공의 마지막 비행, 우리는 왜 눈물을 흘렸을까",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kWDlSTkd1UngyS0RvY2xrU0lPbW9CVkk5T3dodVkwY1FYVERROFhleTI2aUZQdDc2bDhJSzNIVk43ZWVub1BEc2stekttU3EtazY3eDR0eXNOZDFfMFdrT20zellDSXhv?oc=5",
+      "source": "공감신문",
+      "pub_time": "07:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "유로스타도 해킹 피해…여행일정 등 고객정보 유출 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fLUZBLVFEVXZhZmVlS0RXWHUwaEdOQnJMMnFfY2lxYXhrLVN4cFhsWDdHUkdjbU9TaG0wWE1fT3p0WGk0dFI5RHhUUFBqcGh3Tzcw?oc=5",
+      "source": "뉴스1",
+      "pub_time": "07:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "하나증권 \"현대모비스, 1.6조원 감수하고 램프사업 매각…구조 재편 의지 확인\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94cVEycXdaczVrdm5iOTk4bURfbTVDd1lHR2RUSE9VVGVZYXNEZHVlaWxrQk5MYjhkeDQ2bVZCdlJxX1FiRXJSb1hJZFg4eHAtc3dDNw?oc=5",
+      "source": "이투데이",
+      "pub_time": "07:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오 VX, ‘프렌즈 스크린 퀀텀’으로 캐나다 진출",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51elNta18weDRPUms2M1VCQ1pyaDhQd0ttTUZtVHIzaTJJUm5kLWRDN1gyVlp4QUNJa3hRXzNRSEV6VGgyYy1Sc2EzZmlVUHl2QWNuT2V3?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "07:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhSFRBYVRJRnhnTFhBR29scUh5eDZNMk5Rbk1xU1AtYTZwM05rUE9pc1ZFdU0wUWhvOVhUUklab2JPMUNXSXBINHRCMkF2T2xKWURTbEtlcTJJQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원, 임직원 개인정보 유출...“원전 제어망 피해 없어”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01UkFCMzc5cUZXMG15c0hGSWcwREw0ZEZRcDBhaU9EOUtUZFRXS0ROYUZoeDBzLW1Gb0Y3WlFWR3EwcmU5blc3c0pMVDhoSW1nN093bXliZ3VpbTNpRGhuM2RjZThrNWM?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "07:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "병협 미래한국의료대상, 종병부문 이화성-병원부문 김진호 수상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSTlNVjZPU1M3TFFuU0lxdklCRXN3dnYxOGpZVzdFZWE0ZnM2SnV2ZWc5QjRYVnhEQTZwX2s4d25wUnJES0J3WEpRbjh3UmhLUG5XSTl1cFlFWFhGRFFEQ3pQQTlLWGpoWGxmOA?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "07:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 '4만6454달러' 약보합…이더리움·리플 동반 약세",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wWWE0UnZxT2FVdk5sdzdhYVh6RnpIWDRIWWxjZklHcHc4WUZFeXl5bXpETDdUdXNnTmM5U2NyWEctd1dfUTU3a1VSUDFweFZGNDMzYjJwUGxET19CR2xmVktXeE1pWEc5ZWhmUzdmT2QtNVE?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "07:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라·중국 전기차 74.9% 장악…현대차그룹, LFP·자율주행 투트랙·EREV 반격 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12cnBjcnp6SDdFNVpKYmJEb0VxQjlVZmpPdHdkNTN4c0dpZ0RqY0FHcEpOWG5TUGp3cm1qVS15QmRoMjhnZEFmaUI1SFFEdlhxVEhSMXNuTlU2ZUl6OHZiQXVOWkdndm9TLVZZQU0wMVg?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[국장방향예측] 코스피 1.67%↑ SK하이닉스 1.13%↑",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vdDMtT3JnVFFEekhTUy16MFZ6VF9vNXpxMzNVeC1sZDA2cGJ0V1F0NEc3R2dZS1N3Z25sTE1wN3lweHFWSXg4WHVfX1RUN2RMY1ZvWEZWN3R5a3VGQXJTZ00wQmJCUWZvWlNTaTN0M1V3UQ?oc=5",
+      "source": "디지털애셋",
+      "pub_time": "07:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YdjBnUUtJbDd4Yk0zYV8tZHZUWWZuZ21oUm5KWlhRSEpYTmJFbXNRMUI1VG5CdUlFaWNMQjJHcktaOFFlRnhlM0NmYXE2a1RMejF6cDdpY1lPVmkyR0tfTF82c2J2ZEk?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "07:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "K바이오 기술수출 22조 시대…알테오젠·한미약품 쌍끌이",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qSGVLRTQ1RVN1RjhPd19lVXhIaHc1Q3lWSDJTNHBIS1BHVDczcHZ6SWh0MHE5c25iRThmZXcwczVnZHdhU0R2Z19aNTNzTG9oTlFxZ1NB?oc=5",
+      "source": "데일리팜",
+      "pub_time": "07:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "[천년 한지, 내일을 잇다]조선의 기록부터 현대미술까지…한지의 변신",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84X21ZOUt2eFdlZjZtbmhreTQ1NUFhQXY2eWM2Vk5BLUJVUGRuVjlWRElfY2MzV0pHUlA1c1R0c3lkNkcxWUM5Y1dHbVZjRFVpcVlzb054NEowQmdJVjB5bg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:30",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "[이영기 칼럼] 경첩 하나로 읽는 현대차의 제조 혁신",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByaTl4c3VXRTRsYnZaM1JRa0loTXRudnk0cHJUdEZJM3lQeWlfRGVpMk52STBKb3FHb012bDQwYXl1WDRqQ2xLeFdaZFVuQmhnaTVUTw?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "07:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "(재)군포산업진흥원, ‘웨어러블 로봇 실증센터’ 1단계 성과공유회 개최",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHX09oM19ISTVkUWJ0R2QtTnlZY2V4UUFaS3RtQUZEWXE0UHhFYllQQThiZ1pVVjd2dEFIRzI0dFF2a1RKUmdzeTM0S0x4UmptZGw3Nms4c1JaWHZWOV9kN2V4NEVyYkh0Q2U1ZmNySG5mUE9fLTd6ZUw5RVQ?oc=5",
+      "source": "경기헤럴드",
+      "pub_time": "07:26",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 보안 도구의 역습…'아텍스' 악용해 60개국 290여 기관 겨냥",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNllJLTFvSTFwSnpsRTRlWHllTnpXZVdWc1ZueFVuY1RHWEhtWmpwbGd4cFRmdGZ4MTMzcmkxQVZzS3BhMW43U2QxVGdBaVZrNWFHUXZPTUI3UdIBVEFVX3lxTE5DellPY2N0MGFmY094S3hUUWlCS3F2cEl3SjBQSVJMdzFiSUg0cUUzdjhLVUpBSTNMR3FrWS14Mk5xcF9hdUtUZmVCZDhYT1V2MmlUeg?oc=5",
+      "source": "더팩트",
+      "pub_time": "07:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "세종부동산포털, 전국 39개 사례 제치고 1위",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lVi1fZXZTQVgwOGVQY2ZfNld3ektrXzZCZmRhalFGYXdTQkJqbWtkYTQtbXE1SV9HNkJEN3lDQ3FGaFlMMWdRRXBXYjFmNXBGeE1KYUZveXlNNXZia250NWFRTmlvU1JPUXJkcm5mZw?oc=5",
+      "source": "내외일보",
+      "pub_time": "07:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 호황에도 지갑 닫았다…10월 소매판매 28개월 만에 최대 감소",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY0c2UjBZWURVcFpYQm50RVJ6TXZadUI3ekRlcENpY3ZoMkVfQXQ5NmYzblhWRWkwbXdteG12X0NaT0xQdFhwY2RWSmxPeUY1U2dEUmxTT2I1VmFxcExhdlFONjVFazMwUnBN?oc=5",
+      "source": "일간투데이",
+      "pub_time": "07:06",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "이 대통령, 미국·페루 순방 마치고 귀국…올해 정상외교 마무리",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zZGxIZU5TMVpXWDFoYTl1d1hxX0NZRHRISEVzdXN5OHZBandoTFdOMXFGN0RPV0Ffa3VhQi05OFEzS1J3aGwzcWxFck04MkFrMENncVF1UC10M0k?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "07:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "[일본성형외과학회] 로킷헬스케어, 투석 늦추고 무릎 되살린다…신장·연골 재생 도전下",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3WGdnaVdTaXFrNGxBbTQteFFGUEI1TG1ZZ3JqclRJejZEWTJsTTZLQ3M2NFBiMVVfdVctQzR3MWh6dWdBdTBmMUotR0xlVU85TlJMTGZRX2FiNlkyVTBkeDZsYlNlNmdWYk9BYllBQ1BlaExjVjZGMEhR?oc=5",
+      "source": "약업신문",
+      "pub_time": "07:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "'후보물질 발굴' AI 설계·로봇 합성…'자율실험실' 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SSVN0SDVTN1VZME5aZDFPR0YxMzVBN09DTWJ1Y1JHZXQtLXBJMFRoNHBIN2NiQTMzRklUTTJoTzhYdVlzWGFFMURTVkkyb3J5ODFocFYtNmpMNF9VRWsydk85d2FTQVpBRHFXY0lzVQ?oc=5",
+      "source": "비즈워치",
+      "pub_time": "07:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "성남시, 노후 주택 23세대 “에너지 성능” 개선",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5iQ1MxMmRKc3ozNk9FSG92cFJyaTVwUWluM3dEaVZwNy12SFQ1MmFsdG95RlBtNmtoaEYyTlN1UmdISnc?oc=5",
+      "source": "뉴스팟",
+      "pub_time": "07:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "디아이동일, 타법인 증권취득자금 101억3100만원 제3자배정 유상증자 결정",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rQzdTMFFpSWVGdlYxRk1HMUlOdEFBcE9ma0NRVGFsQ3ozWFAwcksyUk1OVFBENzZyRzdGMUtkeC1ESFR1SVo0azZBb1RKcHBuUno0QndVZDd6Q1ZJR25nSHE3d1dKZTAzQmdibDFKeWg1cHA1WnR0YVpqZw?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "07:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "세일러, 비트코인 추가 매수 암시…스트래티지 246억달러 평가손에도 매집 지속",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzdWI3WU0yNHlNUUgxVFYyV0hzMEYxQ3FOOVVBMzJQVmh5WXJibm5aeERVTWpjSjhZSjk2N1d2YlZCakxaS1pILUpzcXEtTUk2?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "07:11",
+      "round_step": 5
     }
   ]
 }
