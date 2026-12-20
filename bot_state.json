@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "안보",
@@ -569,6 +569,142 @@
       "source": "경향신문",
       "pub_time": "21:06",
       "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "비앤비(BNB) 체인, 새 프라이버시 레이어1 백서 공개…'토큰 추가 발행 없다'",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlV2hSRG5WUXdkNkMzaGFSN09PbG8ydG9hc3Jybk9PcDNzR3U2TkJjYUNhanpJd2tka2cyeFVIeEFzdVE2Znh3bUdublU2VVRwZFVTbmpfVjNQY1pIVUFLMm5TZWZuZ2c?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:30",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 중국사업 장재훈 부회장이 직접 챙긴다..해외 대관은 성 김 사장으로 일원화",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13cEFZZmpwdHZ2Mmk3aTVpdjQ4Nk01cWxYQkRVN0o3TWVkZlkwN2FuR2owZ1BEUUFmQm1CNDM3bXVEM09mOVpXWFZKb1BpX21PY0E?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "21:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도, 용인 반도체 방류수 수질기준 강화…고삼저수지 우회 방류",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40ZEt0Z2Z6dXNxN1dfazNXLVZqS3BqSm9lVk5lYzItbF9JU04tTTY0V3A1TGxkcGVJS2tOaVVOS1FCX0U5LXJRenFrUUNWVjEwNFRma20xNjNTQnpNZnljVlQ4aVlQS3M?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "21:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "中, 로봇에도 ‘디지털 신분증’ 부여한다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KNDdXV3N0VHRKYlZIb19GaFlFdWZSazJNcC1BQWZnckN0X3Bsc1BtSGdqNW4tZUVQOVZXT2toY1ExUGdadVVZcjVsT0JCWTFpZUV4dmpXZi03aFVsbjhFX0Z6a3ZUanJ0MmVsZg?oc=5",
+      "source": "로봇신문",
+      "pub_time": "21:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "'에너지 패권 vs 초한전 격돌' 힘의 충돌 중심에 선 한반도 : 2027 군사·안보 전망 [이종윤의 밀리터리 월드]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tQ3Voc2I1RWRIMGI4cUk4SjhSd2pTYzFtMUszbzFCN0Ewb01QY0V4c0MtUng5dmZ2Ui1MdjI1djFVN1ZWUlNsVGtuUG1fcHp5SFFKU0lWdzJCQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "“6·25전쟁의 기억과 인연, 22개 참전국 교실로 이어지다”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50OWhMZmRkMmRFU3U1ajdNc1RSRWN5ZDVJcGlOWFh6Q2tmb1dhUXMtN1R2WEhBMlVVeDZmM2NxYVRNdEh2S2pfQ0xuUG55V3VJSElzSVFLR1BwTndRZTYya0ptMTRXeThRR1Jr?oc=5",
+      "source": "뉴스데일리",
+      "pub_time": "21:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO레이더] 앤알커뮤니케이션, 영업이익 190% 증가…알뜰폰 다음 성장동력은?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZTIyWVdGN2Jmd1VLOUNaQXp2TFFBU3R3R21aNWE3Nk96WVJfX3o4WmFwMF9JWG4wOEVTbFR6czlPU21kR0ZvTjZMbTAwZW1veHZKaE5qQjJFQ18xUE1TUGY0SURtbWFSWGhHaTVzbw?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "21:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "산업인력공단 NCS 홈피 해킹… 8만839명 주소·전화번호 등 유출",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRHU3NTVoS1pwSzFpM2ZXbEJ5ZFdLU3dLZ2dLMF9EX3lvSWh6SUxSVGlIaTM2dDRrZVcxUG9VODR5Qi14WE1TNldDSU5SUzlvVmx1WGdsdUlOS05kYV8zUzdjcE5tSktLbHV4a3hpcEVLR2FOeGZ6TE00ZjRDaEswTDZhMGNxeHdlaFVvQ1pJQjQ?oc=5",
+      "source": "한국일보",
+      "pub_time": "21:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "키움증권, 4721억 '통 큰 배당'...고배당·책임경영 두 마리 토끼 잡는다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Vck5YX1lyTldMUXRpY2tFWVVwUF8taXc3TFE3ZExqOS1YVkNueE9pRDBMTUoyQWphMUNNYmRyUmQ3OHlUMHBhN0FYYUJYbFZxbFFaZnkyTFhQbnN0ZGRlNzdmWmdxZExrTDRtbGVOSTQxVmfSAXdBVV95cUxPR3FNQTZMVEJvNEc5RVdmcXgwZzRXYmc4dTRvLWlqM2p3d2ZOeVp1cVh6SXNpNTRsQ01lWFVYVEQ4d3dWNkZGMXh5YXoyZW1FUjlvcXQ3bHZhVmhwYmdVSjczaDhxU2tKRXIzdUJwXy04R0lsUnd1dw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "21:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "中 호라이즌 로보틱스, 피지컬 AI 오픈소스 프레임워크 ‘홀로월드’ 공개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MHdhRTBwZzZFNC1zZTM2cW16TDd3NG95b1NPcXprMEN6aTczVWR5VjRxU1RjRldPakNZbWlfNnpxNHkyNk5wVC1yR19VejI2X0hGblgzYnNKVGhGSzBCUVpXT0lFazd5QlA4Yg?oc=5",
+      "source": "로봇신문",
+      "pub_time": "21:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "제주항공, 부산~마닐라 주 5회 운항 개시",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50SWh0cnJZTzdjczVsTjJmSlEwZHJNOTkwUjlnY2RKVkJFM1VDMWVaOW4ydGpCUkZoNktXM25NVlpJVlJtSW9XcUhKNEFFOVRYV0ZVQWVZMFk1SjJGb3FBMjh2S2RDTEptdzFkOG8xQmk?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "동탄서 달리던 승용차 전소…블랙박스 배터리가 불씨였나",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ec2JncGkwZkR6YTg5NlZYNDkxWWlaRTJaMjVKUlNRN29WNFZ1MVE0VF9sUFVldTNXSFl4Zl9JWEhFZVZLcjUteEhrMXlaNnZmNGlVZXBLUVBtd1FWLWczM1VKaHU3Vzd5X1E?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "농·임업 부산물…한전, 바이오가스 실증 플랜트 준공",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fZ1QtNkh5ZVRiMm5QUkk2SFNFTzg4MlVtVV8zLWNXdHRadzBfSG50MUhEUlRKYmd5ejN1alhTcGVZZGhMa1VHU0xpbnBVZnl5aEJjMzlnV1pETjZwQ0pPenBKS3V5SDlyX2dzaQ?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "21:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "별자리를 따라 떠나는 2027년 미국 여행",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KV2Q4RnI5WGM5V0JlQ3ZCdjZjN0c2cmZuVXhjY3IwZEFCTnF2RHV0VWZ5SFNtVS1kWnBzMmdnZXFMZEVld1JoMS1XUURSWDUza0NQazBNOWhOZkVWeDF4Tm5EcjlsY01MR2UzUmplX20?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "'배드민턴판 알파고' 등장했다! 中 세계 챔피언, AI 로봇에 4-21 충격패→듀스 혈투 끝 인간 자존심 지켰다…중국 조회수 8억2000만 폭발",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iNUp3VjFMNWlCMldJendxMThPbGUyblJvYVhTbjliMGFNdThTRW5nejd3bmx3OFlQbE50dDlVNnFkVHdTMDh2bV9UVzRLLXJfU2NzNTNhams3X2VRal9BSzZqVk0wdC0zeGF0ZlNVVVg?oc=5",
+      "source": "SPOTV NEWS",
+      "pub_time": "21:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "‘제주항공 참사’ 유족, 정부 추모식 거부",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iMk9JY1dLaDV1cmNPZlpmTWlJaTM1elZwWlY4QVBCdklSazYxV19pd2RvNktscGY1RmlVc21EdlE1QUpPa2pqbl9PNUlTWGdQQllmQlM5ZXhRZ9IBX0FVX3lxTFBuU0FsNDFEWGpFczRTOUxWZlppRy1jWUJHY1R1YlplN0o2LXg3UjlJWEdCZ1A2dUpjTEoxVk45TUp4azhNXzEwamFJbnBtWFdMRnZoVmZZSkV0Y2JBYm44?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행단신] 남이섬·비짓제주·제주관공",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbjhnMGhnZlNPcnJUNHdud0taVmt0OXpUVlI5TnFIQTR4OU9sOUNoTEhZeHRjY3B2RzU1MUJTNWs5dFVkSk84cTl4dlkwS3NRR2tJYUdCSUJVQllJOHFmMXVVTDdKdk9NOE5jVkxweUc?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:41",
+      "round_step": 5
     }
   ]
 }
