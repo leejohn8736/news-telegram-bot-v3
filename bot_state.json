@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -361,6 +361,182 @@
       "source": "CBN뉴스",
       "pub_time": "08:21",
       "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "청정에너지 금융 크럭스, 1억 달러 시리즈C 투자유치",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyYU4yTS1QY01IOWVZZWw3R1FpUUxCZTVBa1N1Z3hRd2p4QktNWWlEbmtmNlBiUHI3YXU0Q2ItTXhnTU82eUxSdTRHT21sZkU?oc=5",
+      "source": "와우테일",
+      "pub_time": "08:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "K뷰티 세계 2위, 한국은 어떻게 화장품 강국이 됐나 [K뷰티의 미래①]",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BZDNHLTNrUUwza0ZkdGQyZUZxN2ROWTFsWDg4TlpuNWVxbVZyZWFobWgtWXIySlNxRkNQa3E2VnllMVlWT1VLeUg3LVgzaGtRNFozMWdRWm05MXBzSFZ3bzJhb2ZwdG9RTWF1NEJFTQ?oc=5",
+      "source": "케이트렌디뉴스",
+      "pub_time": "08:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "'갓 오브 워: 라우페이', 2027년 PS5 게임 사전 예약 1위 추정",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HQkdRVERMRWFQZmNOTWpzSTAxSkRsbnl3dkxDNXdlSjNsSEktM2trX0ltaG56a2ZFOHZFdVVjaVV1U0N0TkR4ZkdfOWgxQUxXMGpoeWhfNEFmb2pRdGo3NFJQeVYySGJ2d1R5ei1YWm0?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'젠슨 황 복귀' 막전막후…美 행정부 접촉 인정한 엔비디아 이사회",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xWTc4NHhmY1hNb05PVE9mNEF6QXhCNkhnUERzeUhQUXFMZ3RtTHE5U1hQc0ItRFcyTlVWX1BaZ2o3V0RwV1JLTnFKV3JKTTlLSlNmZzFKWGp2dw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 종말론 불붙인 양자컴퓨터…현실은 달랐다",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUFdrYnpncDRFNWhxTUdxR19BcnBQOE9ZbU56b3VHZFc2YUZwWFF6ZC1HalRvcnhraFRwWXg1UVl3azkwN1RvWEFJTnh2dElKX09JVUhRYmVVemY2ekxGYmxoTGNPOHZ1cWFQTFlZZ25MYnJwRzZYMXZ5dUJBZ3NOWlkya25uMDlpY1RVSHVzTldLTWZDenpWMWlJZGk2Vk00Ykl1NmU0WUpPQlpld3ZJZHlITE8xeWRUMlZPUUZwM2tZN1hPSlllYzctN2VSUjdWTm9PZFQtZHdoUnlaUDBtUEU0bGpFajY0MnNjSEVDZXdJbDJKc1Q4azhjdjM3ZUZOTUp1ZTdGeGNBbGtyZ1BIelhoSGswV0dwbnN6RkctX1Fla2U2TzJmcVJvbS00UQ?oc=5",
+      "source": "데일리안",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "국힘, 李대통령 직격 \"굴욕적 들러리 외교…미국에 퍼주기만\" - 정치 | 기사",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NMTlXY0ZZY3B6S21ITXdHVGlSOFRDMEI2SnR5T2U3ZEtpZmtqRjZIUlEtN19vdzZsV1VRQnQtbGJmbFpTSjl3c1o1dVhrNUxvejVDRDNlZ3U?oc=5",
+      "source": "더팩트",
+      "pub_time": "08:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "[포토뉴스]LX공사, 누적 항공 마일리지 활용 따뜻한 나눔 실천",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SYzhmbllmTHpYRDlINDUyT2FPZ2dPS09VSUV6RUFKQlotQ2UyMVNBOHR2bDFZbzBQOGNaUE9vN05wME1SaXNyLUVZUTNwWFo1enpGUzdRVEw2Nm1ZbHU2czBXdWl6RTVTbDlB?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "08:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 충격 9개월 뒤 덮치는데 빚 돌려막는 포용금융 역풍",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZQmRobnBtdWVBdy1mdWtpdHlWNldzRTBtampPSFppSlJqY0cxSEVTX1p1X2lzR2JOWWd6WmZYeU9fekF0ejJZWmtOQ1V5a3VjSWh3cW9pTExvam5Rc2JtZkd0QVRiNnMtbHV3?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "08:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "음성군, 전력반도체 특화단지 육성…충북 반도체 클러스터 지정 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jZi16SjZlaUNxVDEyRWpiLW5wbGVGbE9OajE3MGZKUG5PWS1TZDkyeDhNVG9oWjJ3V0xQMkctUkdzaDZzZ1VpN1BhcXF1UUViZE5BT3JfcWVwQklZYmVMdXZhaXE?oc=5",
+      "source": "중도일보",
+      "pub_time": "08:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "한국석유공사 서산지사, 대산지역 학생들을 위해 장학금 500만 원 기탁",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPb25sQ0tLMlEyMzZXQTdjRlBoaXVTdl96T2x5UTlqSWNaNUE2Q0JncExvQ3F4V1hNM3dFYTdPal9MRWVfbnc0R01xaTlzMkt5VjBFQjBtbnBLYXhSckkzN2tDQjM4aWZVYTlPdg?oc=5",
+      "source": "중도일보",
+      "pub_time": "08:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "수혜",
+      "title": "정년연장 첫 수혜 11만명인데…10년 뒤엔 61만명 된다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mQXREcjAwalNCNnlEaFRNT2J3Ym1teUhFZEhxWk5jSHJQRjJKMzJ5UzlOVGVQdTl4MzE2R0xKTXhJVTlVTFpvNGw4OWFmUlVVVko4S1hR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "08:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행.zip] 관중석 너머 연계 소비 잡는다…인스파이어, 복합리조트 시너지 극대화",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HTVJCVExlUERRQXhTNEhWcFlIM0N0UDl3Y2ZwbkNDdGRydGlyQk5va2Q5S09PTEQ3dXlYWXNvRDI1OTRYUzRrY2tBV1p6eVQ4ckp2VFBBSTlJcVVQdjhTcHNn?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "08:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "2026년 가상자산 해킹 피해 100억 달러 돌파, 북한 연계 대부분",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93VXNxWGRUQ1draGJqV1RXRl83WFJZWnZUbVZoaWlhcmRpVzJQeUx5dHZoWVdTNjdMLWtSeDF4T1J0Um9GZnZCcUp4MS1fMkY4YXFNSXRTYmFkYXVZZEYyZEhMa1hYTjhoeC0wZ2ROZm0?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 사이버공격 넉달새 91배…글로벌 CEO들도 공포",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lN2d0WEI3RjZRVEtIbGxXS3hrZkQ3endkOXdfWnNET2JXX1VUc1J6UjgtLWVnTXdvZ2tONXZvaDZtdlR1YXBtVkI2eXhhTHJYdVMwNGZTZlpvRmR5M2FBYVZuSnVWeWM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "08:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "아내는 입덧에 15kg 빠졌는데…게임한 남편에 장동민 “옆집 아저씨도 안 한다”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LbTZGdlp0ajduMVp0RnFBMUx3OER2ZzNVcU4zMFJ1d2EzTHJETnQ2S0FMT29UTTVhZ3VralFXcXk1UEdSRlBZVTk5Y3NRNGxvemIwSEJPVEE5bFV0WmNlOEhXb3Y4S0J4S0RMVTNR?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "08:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 이사회, 의회 서한서 “젠슨황 복귀 어쩔 수 없었다”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZkxxQkZiRmxmSE5CSlV5UXVWajBTNkVkTFFvT3lXZk96RENSanhwaTEyczB6ajFLaGozUDA1dHptc1pjampkUFN6Y1ZONFhLVXRYLTJpM0dLMzQ3SkHSAWNBVV95cUxPZktWelR3b011SnEwZmxIMGZGNkctNENvSDU1OWE3aDJBVzV6SkNPNXh2dTZhQnlZYlhzaVhOcFNTUmRMcFB4TnNiRTV1NmJRQXU3VEZ4WkVvR0hlYlhTVnIxWnc?oc=5",
+      "source": "채널A",
+      "pub_time": "08:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 팔고 조롱받던 일론 머스크…62.5% 폭락에 달라진 평가",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Nc1M5V3Y3SVo0aVoyVjJ6YlNjSzJvMlJkOFRCU1BaMWpRRDZnOWY1WEZidHNCZmNOektWWlR4bGRtT2lrSDJJaVJR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "미국 항공관제에 인공지능 활용 추진…연방항공청, 안전성 확보가 관건",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qa0xqU2dJelJNMEFQTnA4OVRxOG9TNHNTaGhuOU1zZlVFTFRqN0dLYUtPajczcWpqajNvVk1pTTJ0QVU4Y0R3RFRSVXRCYjZUWjJNaklaZXZmbDlNSHhpQnpSV3hyRGc?oc=5",
+      "source": "제민일보",
+      "pub_time": "08:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "대구시, 액화석유가스 용기 재검사 비용 지원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mcWlqRko0UkZIdTRaZS1OancweVRwVlFKXzRPYUstQ2RNY0hTU2FjMzhwN3Vyd0xwNmdlNDlhNE5CQjkxWmo0NEZJeFYzMm44eUN0dWV6RHB3VUVkSzROSV9lTjM4eTB2am9sZllR?oc=5",
+      "source": "서프라이즈뉴스",
+      "pub_time": "08:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "수혜",
+      "title": "'정년연장 첫 수혜' 11만명...2036년엔 61만명으로 불어난다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYUkVwREFUYUVIRUROY2FkbVZmTlRFaThQT2Rnc2hmNm12SmF3aE1VZkFfZHQtODJxTWJrQmg0eG1kZXB1bURiX1Jpd09kamllZTRSSEZncGpIZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "기업 AI 교육비 급증하는데…성과 측정은 7%뿐",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNjByckJocGxscnRiWnpJemwzcG1zM2I2SmZ3bkx3Slp6UEdqLV81R1BtNFRpV1lUTGVlQWFtMkpTZ0pGZEJteXE1VTBsbmFURGpNOVVFaVRXZmwtZnBJNnlpbWkzekIx?oc=5",
+      "source": "동행일보",
+      "pub_time": "08:36",
+      "round_step": 3
     }
   ]
 }
