@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -489,6 +489,174 @@
       "source": "한국경제",
       "pub_time": "22:40",
       "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "금융보안원, 강화농협 정보보호 평가자료 타 금융사에 오발송 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1g1TlB3Q014Q0dBV3d5ZEE0Q2pBOHVyeG9Ba3lrWVBhdlZGaTREYWxkcTdNOG9TaGN5dmRFa3RReVRjT0ZhOFI5MXdBblY5T0lpakxUYnVaWGlBeTR2UEV0SjMzeEV2aVRjczdjdW9DaEttLVdYdHJmeWFfTmh2MVZMM3BFQk5NLWJXbjRIYw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "23:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "삼성증권, 발행어음형 CMA 이벤트 시즌2 진행",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sQmVTZEFSV2hzcFdMMFB2UnU5c0lfTkh1alJoUTFzZ0FKSkxIR3NqZjlFMktNUEJ6TmNVMVk3cjdPa1dycXVVSndNeThMUjJvS1hMOWxlR0dKYkM1NE83T3IyWFdxQWp0aXdnVllFcDRDMmg2?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "pub_time": "23:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "[산업 HOT 뉴스] 금호석유화학 휴그린, '고단열 이중창'로 겨울철 발코니 확장 시장 공략…“환기·기밀성까지 강화”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81eWlub21BN1Y1QjFlSE80S1hTVXRqNDhva0VqNEV3cEYwOXVLRGxtZXdZT0x3Q2FFRDVNNzNBazdRTlA5eUk3QURaOWxFbjU4OWFPeFFBSjJuTWl3THR0Z1dNa2dSOUhSNlE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "23:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "식량안보의 해법, ‘공공급식’에서 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CU3YteTNXZlZiTjBqcXNZUU95Mmxicm9PdkRTZWllV1hoNFFrbFlySUptUHpWUDhkYzg4Z1Vxam91ZDZUWDQzYUk0ZmdYZVk2RUROSG4yNUFocnkzMHFZZlJIVHk0dm5GQnc?oc=5",
+      "source": "대한급식신문",
+      "pub_time": "23:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "코스모로보틱스, 생애주기별 재활로봇으로 사회공헌…경기도지사 표창",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kTEJ5ODVnWGFyaC1MSFBoWlpfTmlWMXpwaW1IQ0U1b1I0enY4NWpHUDNBTkRkQlZaWlZpNTRVVTBZMW41NnhKS29Ha3E5T2lwX2ZmMUplb1pTYjE3eVRyV1Z6dkNscVg3cmlVMw?oc=5",
+      "source": "로봇신문",
+      "pub_time": "23:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "영광군, 반도체·미래차·에너지로 새 산업지도 그린다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bb3dvUkVTN2RTd1lTMFFWOS1pYmJXXzN3bkR5RW44dl9yMjNTeGZWX2JTVnpybnVRMFRCSDVoczQ2Zl9mN0g3bnpua3BsVFJhX21ZZEtjeUpXMm8?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "23:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "중국 전기차 배터리 불만 거의 60% 급증, 수리 비용 도마 위",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOa0szelVTTXVOU0RXT19DelRuX2sweW1QTE1HaUtnSGNlZDVpQVBjRmgxLUJLT1d6cjlRNWdoVUI5VDJGcGN4Znk5SHBPTmd4eUdpdm1MS2NiRXpXcTEyNnhoQy1FZ0tXS3JxOVBudmxjajNLYnNJSUg4MFlCc29scmFwMzBGMzlGZDJQNVBWTmkyWWFQMXloa0c2a0tsNTZzcHB2anA5eDlNODZmUGl1NkFYdzRZQTR4RGM3aHNtSTlISUh5MDUyR2w3eVpHYktNb2dMVWM3UHJYMzBlUThpbmpNZTFISllLMldvUTV3amhFVHJUX3NiUl9hV3pjV2VnbEVTNHl6WWZ4eVNMQVJENndCbk5TS2Fta1JjN1ZDQ1l5VDROTndIWkowZlBHc3RYaDFRd0RTdXFRaVpIeEtvT3NjTGt4bkVWRDZDRVBSbGVlM2UtYW9oZzFSVE1uM1dGTkk0?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "23:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "넥슨, 2026 던파 페스티벌 성료…신규 시즌 '제국 전쟁' 공개",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMTlHZV9BWTJwWk5PWFpHUGxQY2xPTXVFWkN4aXktaURyby1XQjVUdDBUSVdtWXZFc0FuOWhKSUpfX29rTmJMYjB0Y2dpVnAtUGVma3M4UC0wbXB5dXZ4VVJqZl9tSGZC?oc=5",
+      "source": "IT타임스",
+      "pub_time": "23:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "용인특례시의회, 생성형 AI로 의정 홍보·시민 소통 확대 모색",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aNENFQzN5b3NFSFNhVGQ5dS0xOHFsZUYzcV9GZGpRYWFKSDJPOUVyUVB2QVlRLURoRlBFUlZPRjY4ZFF2S3AtdkFJdy0tZloyM2xuU3BpX2gzNDE4Mmtkc3dWUFA2NWk4VlFhdFB3?oc=5",
+      "source": "뉴스타운",
+      "pub_time": "23:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "경과원-네이버페이, ‘혁신기업 투자유치 활성화’ 맞손",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2OHZLLUtxUG13LUQyM0tmVkZQZVVqYWlQaVFZdEtPWC1WaDBwaU05UnNGWm9aZFZ6eTJJdnl6eW01RlpMNWRodXc1QWIxNUstVk96UE05UVpUdGtfa0dxSkxBVlRIMTBfYUljWFc1OA?oc=5",
+      "source": "기호일보",
+      "pub_time": "23:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "벨기에 국세청·포르투갈 최대 은행도 해킹당해…“현금 챙겨두라”",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdTZNVFROZXJBVWU1RElrNlZrWmZtcGJkeFBsdkZCMTJscFZCbTJmSGdNX0ZXNlZtcjNmTFIzajNFamRmMU9XMkRNM2NuY3hoZFdsQlVOLWxhSWdiSzQtMVViYVFqd0wtTGFlcllfWklnbEFPVDN2b0RIYVM5MTdvMEx3?oc=5",
+      "source": "한겨레",
+      "pub_time": "23:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 시대 신입사원에 가장 필요한 역량은…'AI 활용'보다 '소통·협업'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ta0x4bWktcGJyM2NLd09ibXYzaDlrdDRBQnZzWVBmZUd3bDBkek1Mcjk2aWhVWFdKblFJbnRXaXFWZnFPUDE0TkdTbnhSQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "23:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 주주들, 이사 해임 문턱 완화·로비 지출 공개 요구",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiTDU0ejBTdGRMbTI3c1EwOThXYUN6Vkp6cFJPSTBDRnRFMm5PTmJIODFkdEdCOVBzc2RRSEJFTkVvVGxVRUxDQW5RbV8zdVp2bjVxcFE3Q24?oc=5",
+      "source": "블록미디어",
+      "pub_time": "23:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후·에너지 정책을 경제 관점으로 연구…나루정책연구원 출범",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55OGxVUWhlc1diWU4zMUFsa2lvZWxZTWpBSVdBMFVBXzBIZFhhMnIya0xuNUFzVmN3MVVNeDRxWTFGVXFkb3Z4dnd1S0FqYjEzd29XcFcwTTAtQm1hWkpqWmNZMkVscmUzR2c?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "23:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 양자 공격 대비 업그레이드 추진…기존 서명 유지 놓고 이견",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56S0U4ZDhVMExEUXFEQ0N5ZWlzMGdPUFdwdmZ1ZXFSQ3d6b0ZxaUNWUU9QWUt0SHpwcmRvNklYVkN1QVAyeEpNZTZzb2JqS3lC?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "23:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "현대차증권도 해킹…고객 1.9만명 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QVJuOWhqQlJ4SWJHbEhvdk1fY1lMcWljeng1QmNvREdHTzYwS3RkTzZqaXZxZWdELXduQlRjdHh1bWZsTmlnOXFGRVFzYkZWUm5MMTFfUll3TnVPaGZNdlh4Y2pBb0U?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "23:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "이 대통령, 트럼프와 정상회담 마무리…무역·안보 현안 지속 협의",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDTU9FbW9VRmh2ZW15YUtkeHZ6a3lWZk9ZcGdxVU1WZktFSmRxa19yMEFTaFNDV3VXUU5EOU4yaFhzMkVNWnBianVoMUM5V0gxTEtDcnZlRGxSU29yYmRTWGQwM2tiMENw?oc=5",
+      "source": "여론과뉴스",
+      "pub_time": "23:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버페이·경과원·코드박스, 경기 AI 혁신기업 민간 투자 연계 협약",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RMEdoM2hLNmxLSlRmcldJV1RpVUc3WEJaQzZwNlhGamVIYjdRdFh5UlpiT3pyQ1ptZWlFV0NyUV9OblhBQTRWVU1pUEgyblJKOVlsYW5aTlYyUEZBWmJtQW54MjA?oc=5",
+      "source": "위런치",
+      "pub_time": "23:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 공포에 ‘수술과’로 몰리는 전공의들[횡설수설/신광영]",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GNU0za3pyTUI1QzF1RWJjaXpvV083TXl6N21pNThtbUtzU1lUSkVBaFlvdXp1UnNDM2VoRDlGaU50T2xQM3lpcVd1QjBENE1PeVdsRGQ5ZlJJeW9YXzdBZmNRQ01yTDNQa1djbWRKa25wQ3lKS2fSAWZBVV95cUxPUnM2RTctbEVlRlJpcllpRmpBZ0kzOEhQQ3VkQzQxZEpxVURjSWVlZmNDUFlrSHVUUkwtTmlwelFoLU11Vzd2enktM0xNTEVaT1ktMnVVLWhXSlA5VFVHNlFJNVUzTnc?oc=5",
+      "source": "동아일보",
+      "pub_time": "23:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "한국에너지공단, ‘오래 쓰는 마음’ 전시 개최",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX2JHTlpVUElaUGtNVkFfcG5Wb0x6U3FPcGNGb1g2WUozSnEwOUJlcU9YQkV1NHVCaHdnWmloUENsU1RlbVNpUlp0dGE2cVQzSXRHSFRhc0hPTmF6NUxOX2pxMUJSbllLYkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "23:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "Strategy, 비트코인 1,500개 추가 매입…8주 연속 매수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OZV92Q0pCX3E5NFUyMGlCUXZkakFOaDhnbjE1MURELUNKMXNiQXhuMUg3SkJvb1N3TFhJMVpQaUlSZmFVcEtQQTR0T2VEeS15aEhUN3loMEJxR0RmS3FneE9TR3dPSE5kMEZ1RjhYUzg?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "23:22",
+      "round_step": 4
     }
   ]
 }
