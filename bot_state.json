@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "카카오",
@@ -953,6 +953,150 @@
       "source": "MEDI:GATE NEWS",
       "pub_time": "20:06",
       "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "[증권픽] 한국투자증권, 보건복지부 장관상 수상 外",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FYmdOY3QzUmp5Wkh6TWhfbURrbFBvMXZiT08tSzFtaVdYSGNnTWVKcDkzejZzV2hseE5wOVE3N0h2eWRaVUdXU29XNHpRS3NxM09ZSGRqOWFENXB0aFFzLXJpVWgxcFEzTENjVg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "20:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹 막으려 만든 '아르텍스'의 배신…국내 은행 개인정보까지 털렸다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSGRabFZOekhMOGJzdldKS2hwSDZDUVBDT1F5NzdqekhSZlJSU3c5SEpaSzl0M3lyaExRY2haU29QT2VhRVFMeUVPRmJRMUxkT2k5MkVVTi1Hb25zZXFmVtIBeEFVX3lxTE5uejlaWW9KT1M2WGhybTJVX3BjVUFBbGtQbmtOS0pmdndINnJreFRfd1FXSGVXOXJtUHN1NGJEdnlIdldISEplM3MxVl9lNjgyYVFkZWJSdTlfUlp4U2NlaHkzZTFGc0J4ekNoZkY5UUZYZ20waDhkcA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "20:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "남부발전, 발전연료 수송선박 활용 국내 조선산업 기술 확대 지원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuUjZldWtWSXZDR3BlNWxFcEd2c2hvVUdZLXVYUnBKWGg3MEFnNFFNcWMxdjlDWWVOUXJiemw4cVZtZnRZRjc1UFhFS2NoZlF6dXIxS2cxd0o0VWVqN1VTUjl1czExWHdTNXIzWnpR0gFwQVVfeXFMT0dSaXdJMVR0cnhXcy1BekVSVFJpcWMxT2lwclZ6aW1XWl9DcjM1S3JhOXhvMXpjQ0pGSTY0SG9iVkV3Q0lOOWcxSEMwd01pSVVIYWJhblN3YkJZS0k5T3B6OUNJZzNOUnlJb2Q1aUlUNQ?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "pub_time": "20:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 전망과 미국 현물 ETF 자금 흐름",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEgyMzg1empGdkdVWHdreVp4R2ktd3N6T2hoODRqQ29PNGZtSHA5VmxhUjJyYlF4c1FrSnI3Q2FtYXRldTd6ci0zRmlzZ3VPVmNGa2JIYUxyRzdkdHoxR3lONEt4dnNsS2hncXRKdnVKYVd5b0hYQVg3cTJPOXh3aWE2bnBha3JCRk1N?oc=5",
+      "source": "코리아비즈니스리뷰",
+      "pub_time": "20:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "하나로 의료재단, 안전문화 조성 결실…안전위기관리대상 '최우수상'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Cc1E0SHpxZXl3MGNVdHVkQWpuN25NY2hCQzhOY1RNTWlGcldBZUlCWldvOUc1LW82M1YxcVJsTkcwclhFckZxQWxHbUZhNTBKMkNrWVBJc295V1FCQktlQ1c5ejUyWGRCM2Nr?oc=5",
+      "source": "헬스경향",
+      "pub_time": "20:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "수혜",
+      "title": "[마켓톡스]모간스탠리, 2027년 우주산업 낙관…수혜주 3개 선정",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaU16aDZDekphWjE0b193TEFZb1VKNGtJdjhNNklVSjlBMVVkcXpZbEpsZnQ3T0hWREZXUmlVZVpCbHNBZmpaVWl5Y1ozMG5RNG5waHpLY1ptUlhVQUdnem1YVXc3azN5cEpiWEdlSHJoLTl0Q0VEYVhmZW82VUF4bQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "[미리보는 이데일리 신문] 'AI산업 온도계'구리가 식었다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTRjS0RzR2g2a1RLX1BkYmIySWItaHlWdFJvMmNDTjd6SGFVNElIZFlSZ1I0T3U4VVRaMHZIbHlGVGJmVXZQUFB3RkE0TVg4b2tvQ2hSUEpFTVN6U2F6djljNThZUWh5Zm9OMDczRTYtaXJjUVE4X25zcVRvMkhiVw?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "영국, 우크라이나와 국방 소버린 AI 인프라 구축…군사 데이터 주권 확보 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUjJUNDFJWk9pUVBabVdzbDVpalJTOEI5UEphU0pfQ0Nsc3BrRXJSOWlyZWs5OXRmYy1FYVYwZHBKeTEzSHlmNVBxNTRaZG1YU0N1T1JtZ2h6NHRzNDNBWW1RMDdSYTQ?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "20:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "경남도, 신규·합병 정보통신공사업체 현장 안내 마쳐",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBalpzSFRtSXd5dEVLRHdWNU1jTTdwVEtodWZ3WS1QVGFHUWpnX092ekJmbjFxaG4wVWQyZ2FZd29STVJqR25nU0g2MVRCYXh5VkdDTGpxbDZBSjhESkdWN0JPXzZ1THFOUFl0ZGhvX0M?oc=5",
+      "source": "경찰뉴스24",
+      "pub_time": "20:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "[신소재 신기술(242)] '영원한 화학물질' PFAS, 상온에서 자외선으로 99% 분해",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BX1BZODgtdTBZbDFDa0N0ZUxrR21qQWxjYlUxRlN2Sjhnb2ZvcVlfenZoTERYbmR3cVFYRVFSZ2o3NUNxbk9lSzFjbHZaUTRubFRGTk1DWHMxM1ZGcGp3?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "20:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "KAI, FA-50·무인기 복합비행 성공… 미래 항공전력 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YT3pvaGVrSlQ0RHI1SFh4TFlKM2lNV2dmZ0RtS1hfcDZ2aFV1WllPZEwxbjUzVHI5a0I3dUh1RXBNUVZCSnlBMUhIUl8xbXRfd2ViU1hnRVZDcHFxV1FMd08zdlhyTV9MTUFYamp0WU8?oc=5",
+      "source": "비즈트리뷴",
+      "pub_time": "20:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "ECB 추가 금리 인상 전망에 유로존 국채 금리 상승",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ENTBrTGMzOTBJWlBpdGd2ek1peUpDdDZCWmh4Z1BOZzBXRTZVVldRSW5MTDFiUnByWVFVWkRMNUxzTF9CNUpYT2RkbzNOT193OTdPbHdHZE5tQ0ROdHRxeGJJbzZLcUU2Z0E?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "20:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "도지코인 브리지 공격자, 무담보 토큰 약 290만달러(약 39억원) 매도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nbTR3ZDlncUNZNE5QMWdUNDlWUFhITWVkamhWQU0zc3pmYWJmTTV0ZUN0b3RTbWowT0hTQjBFcmo1eDNkQmk2alFjMUI0QlpDZFI4NjFuSG5hU0nSAWBBVV95cUxQd3VuMUFFa2lUNWdfN3RkWnNwMHVHYW1qV0sxaVFmcHNsbFZuWXBBOElmb0xhejVKYm9HLVY4bFVlZ3FteFVJV1FZVmZWc3M1bUhDOGFNVW1zbWkwRUoyb18?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "20:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "대구백화점 주식처분금지 가처분 취소…일부 법적분쟁 해소",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CRzcyM1pvdi1VbGpoY0puMmlDeE1SRHd4dm9yY240cUR6WXpYRzdXYXlZbnFwMWNEWE56RmRJeEQ1bUl3bnNRUkdGbjhqck12aDJ5UXhhTklCYVNOZUlXb0Flcw?oc=5",
+      "source": "영남일보",
+      "pub_time": "20:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "\"대한민국 이해하기 위해\"…전쟁기념관 찾은 모레노",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmw3b3dHWXVidm9SLWhqd1Q0endYbUJyM3dRbzA2VG1Pd3hOa19RTjlfRUlmbjJDMlVCNTNGZGdyZE1lUmVfNzRTYTFCTnNDVUppbmtwTHhaMXhHeVFVVUxXQTRyRVRnVVN3Ukltamd2RU1wNXgzR0RQZ0wweTVadjFPbGdqamhwR21STDAxa9IBZkFVX3lxTE9NZHo5Q2ZJOExIMkY0UElWdFExcVZzc2twSVpMd1BkTnFJclZWUVF0d0RQX0RwU2h4SHpBUGxEY3VKNUlFclBEN3AydlVPd1ZCa1RtWVBuRmcwdksyaEU5R0FiVGhoQQ?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "20:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "서울에너지공사, 창립 10주년 맞아 지역사회와 온기 나눔",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52ZWxkNUNHZWU4bkk1STlkeVRSWXZRT0JJV0NTd1RJSUJhSFdNN3JTRThvbE9ZUzFSX3dxWnhhRVgzNVlQVm9ENEpVd0Z0TDFsUUhJZGp6ODJBQm43VmJLQTVJeXBJMWsyM2FURTZ30gFwQVVfeXFMT056QklUWmlrU1l1bkFfV2t1WUFyQWtETkxtNThER2J5aDFLaURSRUNSTkYwcFViRXZvaERsb2xoeTMtbXViWkJGQjlsV3g5UThNNXZuRWdQUnpYLWNVcDNyNmt1V3ZHdlo0SkNrTl9VNg?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "pub_time": "20:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "BMO, 2027년 AI 투자 낙관…8개 수혜주 선정",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zQ0s0SkROcTYyWmlCNlBEdkhsYkhGLVRteWw1UkJfbFFNRFhqc0tOXzAzc2JXaFRrdk41RGZGU2lydmk0ZnZvb0JLVWZBTHcwRkc4R0pZXzd3WUxiMzV2OGtEZGEwTS10TVNoMi1CMEJxdFU?oc=5",
+      "source": "마켓인",
+      "pub_time": "20:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RYWxJckY2VzhSclRKWmNLX0xnNkRvS3lySHY3c21DbjIwRGxvWmxzX0RScUpuY2VZZ0E0T2hpVmRyUW1Nc2Y0Z05yUFFqb3J3SnlCVmF5amhYUWvSAWBBVV95cUxPc3NKanhoV2hkS2V3R3F0Z0I3YS0tb2g3TWdlbUZJc1ZVWWZIQnoyZW5tdkJ6SkxDMTZhUS1kM21jY3BwQnZSbWJ3VWl6QWxLY0RVeGlfTk0ycHZpNkhaRWk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:31",
+      "round_step": 5
     }
   ]
 }
