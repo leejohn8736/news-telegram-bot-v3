@@ -1,5 +1,198 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "토큰",
+      "title": "원자재 토큰, 전력·농산물로 확장…이전·상환 조건 제각각",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2NzNrbHNfZHJfOFdfSlVuVHNpMHJlZTlHQXppeUJSXzQ1Vno1V3ZmUFRJNlBBTURYMC1BZ1NFenhESklFZk9oUjVvTmtabHBXRXF1cDRzYWhmWmNmYmtab9IBZkFVX3lxTE5JWXB0U3FGM2cyVjRsZjlwUlBzZUtQRVJzcFMxNnBFTnZSWXhZSm1tZllubXA2T2ZvdDBPamtxemt2VlNiYUxpUW5CNU9lMmJhVjFpdExGMmxsbWp2VEE0SDdBaklkUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "21:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "창녕 옥천사지 고려·조선 건물지 확인",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXa0FYSXFGUDhCQzhQWDU4dDVqYTJta2MzWUV3TW9RbFljUkhleEpfQmNFM3JDdVR1QzdJWW8wekVmMEJkc0NVNkxFcGFqQVV3dTZSZ2VwQUJYbTdwQkV6YmNTMUo3ZWNKYlE?oc=5",
+      "source": "경남매일",
+      "pub_time": "21:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장일",
+      "title": "[특징주] 인터엑스 상장일 58.50% 상승…공모가 하향 딛고 강세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BeGloTWhkZVN1dkV0T0VjS3VqYm16MU0yQ2tGRWNURGt5Uy1RZ28zVUM5Q3FiOGxHTUo0a2NGaGp1X3J0eXNvdGUwTmtraWhNaV9xRFBNYzY5VFVxZk4xRDRrenVuWmdy?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "21:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "닻 올린 2기 안보진용…\"트럼프 제기 무역적자, 안보 영향 없도록\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92YV9wanVIM1hxWG9PUVVsRGRLU0xOaHA3VjlIY1g3TTRMNlM0TWFqNV9WcnIzSFozc1dKeVlKb0I1NnBfd3I1MFFIbkZuN1RtMEFwcUZuVGRGTUUzRVMxR0FreW1QdlE?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "21:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "KAI, AI 탑재 무인기와 FA-50 동반 비행 성공",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMSHlnWjRHUnktdjhHWmxfUC1CcEQ2WGxST1BIQ05nRllfa2FKeUN0all0TmZIdHI5alZ4WGZvekRURG9qZUNqS1VKU3lNOF9PWFd1WUFWLVFETnZIaVpMWE5Yc3hWUQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "21:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "오석송의 메타바이오메드, 주주가치 보호 위해 '176억원 규모' 자사주 공개 매수",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xLVhfNGlSMzBpODdCSnVNS3Bsc29CcVZKQXIxVkd0dlBjaTJ2SXRNVlphR1NoOGp3MUdZY1BUUXJKeXVYUF8zM3B2NWFFWmtHOVV6OEJoWHZ6U1NZa3huRGxlcWkwX2c?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "21:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "구리시보건소, 365일 24시간 재난의료 대응체계 운영…경기도지사 기관 표창",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBONWJ0ODFrUTJRVU1XQk8yUVNyQU5DdWJMemRFNGg0QUZmMlA1SC1kX0VQc1Z3a0g3Yno0VWVJUTB4QlE3NUZ3M0RlX1p5UUxKTzBycWtTVHBqX3JVSTFMYW1DVWpqX09TdUNn?oc=5",
+      "source": "일간투데이",
+      "pub_time": "21:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "[GEO 전문기업 '엑스온' 리서치] 생성형 AI 5종에 기업법무 변호사 추천을 물었더니... 인용 사이트 78%가 겹치지 않았다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3cEF2NmFUMGUyeUNfbTBMM0l0ZWNJc0FIXzZtaDdKM3BaRm5EaFhWSkVicGhTNnFjTHF0a3lZMHU5V2gzM3QxaFRhd1c5aFVWVWtnLVQxeVgwcHl6amtnbU1B?oc=5",
+      "source": "시사매거진",
+      "pub_time": "21:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[초점] 미국 상원 반도체법 가결…삼성·SK하이닉스 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWTVwYkdmb2p3YnlfSFN1QWZsMWtQdllFNE9oNjduWGNRaVVtXzBUT0lsNHZRZGpXY2cydE5WaEUxRDFDeXlMM04wNHVXM1Q1MERrYXI2N2hLbk9zVWNrOU5QczY5QmxP?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "21:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "한국 게임 수입하던 중국, 세계 모바일게임 시장의 강자로",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9USVhpOEJNS0oxTEJZZEhsN3BVYVRuQnNXQVFmS3Fwclp1LXZNWjdyNXRZbC1fRHFHeWtoUXFyOUFmRGF1ZUQ4UTNvY1NQeWlpX3QzSDVn?oc=5",
+      "source": "인터내셔널포커스",
+      "pub_time": "21:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 부산~하네다 매일 운항",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TUjVscDI1dlp2c084Tzhka0sybklBRGpFTTh1b3A5clAteEpJMGFMdzVtdG5PNVlRdWpqb1p3VzNVXzBiTGpFMkV3QzgxQnU1WjlrVV96UE5fZTVQaGNXT0N2Mm05ampZbGZQQ0RwMmU?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "보령시, 수소연료전지산업협회·대우건설과 신재생에너지 산업 육성 협약",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zdHFmSlVJWk5CRWVfUmVGRUI3aUJDdkhHZ2t4WElnOFBlVjNvMXZLWUNxNzN6aXpkSDkySTBSekpHc3JtWnEzZFFDdEE2dTllOHJzMERB?oc=5",
+      "source": "뉴스21 통신",
+      "pub_time": "21:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통과",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZY0t6OXV0WXFTWkVhbmxmU3prS0NaY0xUXzhacEhMVGIyZHczUkx1YUlZTV96b2lYSTdlT1htX2hCLU42ZGVrcno5RDgwMU1YWXc?oc=5",
+      "source": "매일경제",
+      "pub_time": "21:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "안산문화예술의전당, '2026 카카오비즈니스 어워즈’ 채널 임팩트 부문 우수상 수상!",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Kc2R3eDRSUFJMbUR1NW52cHlyMHF5S3VTVkxJaERHUEZ6Z2llQ0RNRmQ5cjNrN0kyRGhMVXJqbnNXeUR4T0FiOUktQXdiLVJkN2U5VnBjTHo5ZzIwYllIVFBMVTZkZTB5U0tDb2RPMmZIS0Vm?oc=5",
+      "source": "경기종합뉴스",
+      "pub_time": "21:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "키움증권, 자립준비청년 대상 무료 법률상담 진행",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyalk4NWh6UmprRUxTUnlGdm5iMjI3eGl4MXA2aDBlNGVOVHF5WF9JNWV0SEVLUzRqTXJBNzZNVzVwbHJ5WmtpUDhqd0NhcDNqZjhBZ0pyZFJvcnZINGZiQXVVZzZYVnJZc0hpcjNxUWg?oc=5",
+      "source": "코리아리포트",
+      "pub_time": "21:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "일본 여행간 한국인 1천 만 명 돌파",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HQXdoX195SkJSMUd1S2FaRHpiWFNQTEdKaWRxNUdibTJ5Wlltb0U4cWNjTzhObGh3VXNZMkdwT0FMR3JtMkplMlhOMlZIczRldmpnWTdoSmhIWVR2UGg3dmNlelM4Y0c1amx2TDBsTG4?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 협력사 간 특수배관 특허분쟁…BKM 잇단 패소",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRVdLUlcxMDhWNlIyd2dGWWRlTUR4MXViazFuS1JaajU1OFYzN1gwQnVuNU1Gem4waEZ6NTlWeXV0cTdZT3Y1RklNOHpIYmlzYVBBUDFR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "21:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "5대 은행 자영업 대출 연체액 2조3천억원 육박…부동산업이 절반 차지",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOFdHSGVQTGlTdXdvM095SDJnb2ZRQXFVanZLTHBXZDMxT0NxSG9KRXBPcVUybXM0aHJtWEtweEhwZ3V2blZ5cHQxSjliVnFyZmF5QklGMlViLWNZVnhVVVBVUXRKYVZq?oc=5",
+      "source": "공감신문",
+      "pub_time": "21:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "김해시 '세계유산 지방외교' 최우수상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CQTRkaEI1dmJucU03M0NoUDlfdTZsZUxGOHEwX2o3eDZ1NTgyc2hLeDQwTkhsaTljRkpNZERSR0x3bF9EQzMyMmxsNFZLX3ZZbVdGYmVrVlloV2FYZkJHSmg4YTJONk55OGc?oc=5",
+      "source": "경남매일",
+      "pub_time": "21:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "용인특례시의회, 생성형 AI로 SNS 의정 홍보 실습…오수정 의원 “시민이 쉽게 접하도록”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85R3ItY0JfVm5XcXNvUVBDdzNJMWV3c01NRGRGXzNBaFlFVHViMWt2by0wWmF2T29IQ2NCTUhSZUlzcDE4OVRJWGEzOW91cl9aMi1PNVJNbFB3VVhFNUJ1WTA0UHdQSDVOVU9XU1laOA?oc=5",
+      "source": "월드장애인사랑뉴스",
+      "pub_time": "21:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "남종섭 의장, 반도체 기업·지역 상생 과제 점검 위한 현장 행보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41LTBOc2ZBdmR4aHA4dzJFaU50blNxNThQWmI4VVVWOGN6V1NsLS1yQTJTTzdQMWI4SGtYT0ZxdGdxWjZ1NXB6c0FjTzc5dlU4SWlRdTNXOVZ1bllNTWd3QVVVbkFvblM4NVE?oc=5",
+      "source": "부천포커스",
+      "pub_time": "21:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "[여행단신] 제주항공·트리니티·제주",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyUUpnNXFxOVlFMVJTdlJIcDFnSXdUdFE2WTBHaXhKRFRualdvLXVqU3BsS0RKRS1udmFjYU1ORzdNS0wtbWxjV0FDVDRVWHh3aE1xT1MxSUdFbDBvNUdFRlBuRzBfM0tqODJBcGlEMno?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 개발…글로벌 결제 겨냥",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZcjBHdFg1ODdmUGtJR1Y5aEpGbnR6MVFxTk5rbmo1dzlJMmhEVmRkaUtsTk4yUk9wWmhseXVYQjFwRFNLbndhSnczMjM0OFVQ?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVZSS0lrZHVKY0t0cElIdkNZcWJnXzdhVFZSTFZPU1pmeUhfLWJiVGhzQWV4elROZmk3amtHUjVDV1BsNFg3NnNUOFRTQnNqZnZoang3TXYxdTF0Q19lRDV5ZFE2alFsRVlzbnJKVE5UdkJ5OVNCdWdnTzNVVlVyQVBoYW84Y0JQbmxXWktINGFhdw?oc=5",
+      "source": "조선일보",
+      "pub_time": "21:31",
+      "round_step": 1
+    }
+  ]
 }
