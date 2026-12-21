@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -361,6 +361,134 @@
       "source": "https://www.sisaworld.kr/",
       "pub_time": "22:10",
       "round_step": 2
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "황해시론｜트럼프 대통령, 그럴 거면 철수하십시오",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wZzF3S25ZREZGNUJVVEV2S3Q2X20wV3ZoNk5OZVNwSTlQWXlhdkRDdEhwQTQ5bmFKSEVBbEI2ZXZxWUJmbXdWTndxMXVkMDgyWE15NE1Gb3JQbWJrOUhoT0x3LTU0U0EyZFE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "22:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "정읍시, 인공지능 활용 지역활동가 양성 나서",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwYTVNWTV4dk1SUGVoSWNTY1Y1MW9RRzBmTGVXUG9HbEgzdVprMVFtSVJ5dTVpSVBkSUpsb3ZZVXRFeFBmYnRJMWFPY1FDcDNIYlo5eE1DYi1JTmxGSDloR0dOalN0UQ?oc=5",
+      "source": "전민일보",
+      "pub_time": "22:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "아이오닉5 배터리 보증기간…전기차 부품은 어디까지 보장되나",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SVnZRWWZkdUMwZnZ2SDRLcW1zR01Xazg2SG9sdi1WeWVrUHhuTnNtWVh4NzRNX0hVOUg2bGxIREVPYThVak5ndGdqejdCclFHRDZBbzA5UE5la1d6X1ZmbFhzM1VkQ0ZxVGJQdXpMQlFscEU?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "22:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "수혜",
+      "title": "달러 제너럴, 불황형 소비 수혜에 고소득층 수요도 증가…투자의견+목표주가 상향-스티펠",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOVk5dFNJOFpZQWdoRlJsbHo1ZWJBUHVKTHU4WjFvUV9EcEM4S0hSSWFrMWUwWlBkOUNnVTQ5bVJIVzlJcmhhV2Z1Rml1QW1Xd2lmQWIzU1c1NjdheXY5YV9hZlRYVUptUDY3ZlNzcTNHYzRQNllUTzZoMmNKaGwxdg?oc=5",
+      "source": "이데일리",
+      "pub_time": "22:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "인스타 AI계정 17배 증가",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXRGtaWE96cW05ZS1YdVB6bm5ISUNqSnRWMmVzOUlZLURkdXlJMnpTMHJGWk9MT1ZDbTdDc1IxX1JmRUhqRmRDQlNUc0lsUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "23:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "IPO",
+      "title": "[IPO 레이더] 한국증권금융, 한국거래소가 최대주주인데 상장할 수 있을까?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00SmtEamUyeDdWR2htU2JiVkd1OGFhdFZzY0FTSWxkeWNiek94OXdMSWhFMzM5Yy1WNVAxcW9HbU5XZ2JUR3NFRG9EQm1jaGIxdndILWJyUTNDX1RoeE9TZVZsam5FNkxleGZjb3NPUQ?oc=5",
+      "source": "프리스탁뉴스",
+      "pub_time": "22:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "한국은행, 13년 10개월 만에 실물 금 매입",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPU1p6c3BVanBZbTRqVXIxOE8tRHJTeDNPV05MOGRVdWlCTm4xZ0JrVjBEbFU3LWtRNVhyTzI1SDllUU1pdk5yOU0tcDZDczU4Vi1weUZoRDJ6Yk5SZ3lnaHJ5ajB2S2Jr?oc=5",
+      "source": "www.facton.co.kr",
+      "pub_time": "22:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "일본인 해외여행, 한국이 최고...日 아이돌 앞세워 K-관광 열기 잇는다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xNjZsbExGSmNJNmVocW82WHA2OS1DTC12dzhsb292V2VzdFlmY3Jzd2FzZVJIT3J1MW96VDdKQWgwa0JPU0x1SlVYMkl0V1dwT25lVFRfeGV1dmtEd0dyeW83SU1jcktONDJJNg?oc=5",
+      "source": "재외동포신문",
+      "pub_time": "22:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "뉴욕증시 개장 전 특징주...엔비디아·오라클·코어위브↑ VS 나이키↓",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95aFZoZURRcjBGZk93WXV1LWRrUGdCRTlKQVFERXdZYm9MbWw3cU8wOUltV1ZRdXdMNmxXZ3UxcjZ0dGN2SU5UMTVjcm9YVUp1ZEJ6WmJNU2pzSUdo?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "22:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "영종 바이오특화단지 45만 평 개발 확정…187개 기업 입주 희망, 2030년 준공 목표",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPc05rdy01TWdSejVEQ0hLaEhvU1RkWEhNMEpCLVJyeDRjNm5rNnpJYWhNOVA2VUN6Y0ZLbTBlNlN0aUtpUExQNl8wQkRyclhpRjJTZzBEWkZOYzNMbHlqcXhyWVFtQmVqRk9GRQ?oc=5",
+      "source": "영종뉴스",
+      "pub_time": "22:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "AX 속도내는 NH투자증권, 카카오 출신 이형주 상무 영입",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pRldaX1hPVFZ1TUxwWXlJSU9VdVpZTFpTMGhkUHFMV0tNSTF2QlRKTkRKMHktdVhCeENxSUN5bjlNbUxPSkcyVnRYV2hzUXZVOXBvcllTMmpkRGd3cEVCMWZ0ZTVXTk9oRE1xRnN5V2lCbzlhQWE4U09CZzE?oc=5",
+      "source": "한국금융신문",
+      "pub_time": "22:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "유럽 세무당국·은행 줄줄이 해킹‥ECB \"현금 챙겨라\"",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aYk9ScE9DamhWQm9HME5ua0JQeXY3SldMMUlYSXNRQ0ZidDg4R0xZWTBXZDQwM01Sc2Z6Z252Q3RvWWJyQmxVbS1Mb3RwQTRWdENhUl8zZGJ6SW52RFlVTUNQRHZpMDJvc3AtUDAzaFFQQWpxVHfSAXZBVV95cUxNeXVxU3NQYTF4YVBYNUtTR0t5Y0R3SUQ4NXpUUmpZSXIxRERUN3FhWjFqOU95R3JrZzJPNk1uZTh5UnZzV3U3aWN3a2d4WDRvZlZPVEIzeXRUYjhjV1R0NEktb29jQmlDYUl5Nko3YzlXMVVtVnVR?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "22:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "스트래티지, 비트코인 8주 연속 매입…평가손실 260억弗",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESWsybDZycDI2VFFfRzZudHNfR1BXNW5YMEtXd2lQLVJYRElzRms0bTUzRHNLZER1R2E4UlFUYlZxM1I2RVIxcjhfVXhRVGFZWHNwb1BoVnlKbzRTMThWTzB1cHZIU0x6VFVMZDFrc3Y?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "22:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlMWxjakR5MzNzazVOZHRVRHUtODBRTUEyVDI4Yi00RmRVcmJlVkkwZE9DWXUteTNHUWNLUFhBbDNOdnlhTjRlNk9qbkVHVDhVWWNLMW1B?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "장애청년들 \"AI 기술 발전, 누구도 배제하지 않아야\"",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxbWxNSzFKN3BUWXlqNVp2dUNGMVpvaGJjX3ZQMTQ3dWV3RllMR1BQVDRvZjg2dVZJaTZ5WkFrZEtoUk9EOVc2aVpmeC1YLTg?oc=5",
+      "source": "더인디고",
+      "pub_time": "22:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 1년 넘게 美 증시 대비 부진…2022년 약세장보다 길어",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNE5tSjFGdzBraDRPNDJDV2gzeFF2clVHaDJlSTFZTWF4MXBXYzROZWFrNUNnNEhLVkxYRm9vdmt5RkxfZkdUNS1pbERkbTZjMEtsRHRJOVYwdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "22:40",
+      "round_step": 3
     }
   ]
 }
