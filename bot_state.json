@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "SK하이닉스",
@@ -185,6 +185,174 @@
       "source": "블루밍비트",
       "pub_time": "04:45",
       "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "반디콜, 카카오T로 접수… 전화 연결 기다리지 않고 배차 확인",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tc05KdzV4SndVWUJQUEVkcFRrdDU3N0o5eFctcmZXTHp3c0ExOGhta3JzLWdkTDA0S3NjVHV5ak1XaXp4UG1fYUtvei1GaEFWUUtsRFgzZmNvN0hHaEpHVEh4T3lWYS15SEE?oc=5",
+      "source": "THE인천​",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "용산구, 전국 최초 인공지능으로 개발한 '개별주택가격 업무지원 체계' 내년 도입",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VcmF5OUJ3X3BXS1lzMmxraEhBUjlKcXFBMDlzNXhQUWE2Tk5mcXFJZW1Fck5MN3ExbHR0bWt5SV9LVUl4R2ZCS1lwSTRRd0g1dmc?oc=5",
+      "source": "투위복지뉴스",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "美 의회, 예측시장 사망·암살·전쟁 베팅 금지법 통과…트럼프 서명만 남아",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTWFhVMWlILWFWQVY1UzZJWlRpSEhXc3dhcXhYbDQwYWpGWk1TSUpXSTdyaUZVZFhzUzU4RTlNcVY5SERFNmpfUy01bTVjZUZv?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "충전 불능 뒤 주행 멈출 수 있어…혼다 INSIGHT 37대 배터리 충전기 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NZU5uTTNueGpBa1JjRy00bmpyUFNLNWlWLXBtYUU1a2RqOHg1UmQ4WlUtWnd4VnR0Yk5pSWh1N2p6Wmo2bGtaUl9wdmwyd2h3V19JTGNsZ2w2Ymw0Sk1oVnNpc0xjMmM?oc=5",
+      "source": "씨원뉴스",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "솔라나 토큰화 펀드 3종, 위험평가 최고등급",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXTkI5ODhDc0E5NkdqVGdqbWRVSWpGWlRSTzBGNTNWbEpmTGVDcEpSb2JXajNvV0s4cU8wQ2pERUhaWlJELS00TjFieFZCX1hyUC1hMEVwN3FJZ2JnQ2REZ9IBZkFVX3lxTE8yVF9qd2R1NlBDT1g5MzRELWNJTExCTFROaUZ0TDVybkFLMHJ1NGc1bnNuc0Z0U1JKeTVMRE8wSzF4RDhRZjcxVEhzUmw4QnBkQWw1VmRzSW9aY2NPSHctTjdhRnFzdw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "2026년 말 채권에서 주식으로 자금 이동…캐나다 국채 수익률 상승",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mcFhfOHlvdEZlWHdpU1o1VnAtWUlObXhlUWg2TXhFWTNWTzUxck1ZR1ZCTmRXYzNUTHhvaHFzM3h2c0Rhc1F2TER4T3ZOLVZJUFdtbjdIM0tpM3NYUXhlNFRGNGM2ajFnc1E3VTE0cmk?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "“한국인은 더 자주 떠나, 외국인은 더 오래 머물러” 호텔스컴바인, 2027 여행 트렌드 ‘F.L.O.W’ 발표",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80djRYSUVfVVJLa0FraWRua1hYQnNLSG1CUkU4RWZ6dkFqZGZOa0FrcEtzeFhyZTlEbWU1cEc3TmhGWGIxU3BwTUlUZFN5ZU1iQmltRkszbE5hS0RQTGfSAWNBVV95cUxPTEJvVTc4RmdQRFNyeTFpZ1VsT0FLNWt0MGJhcmhaOWoyWDdkUXlQRzh1S3EtdXZ4Nk5QVWpZQnFNZVVZQUxqUWNzTjhqVmZuUEdwUXctaFloNzgzLTExR1FZNFE?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "[비즈투데이] 현대차, '일렉시티 수소전기 광역버스' 출시",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qSkxkMl92SEdsRDJqbm9paGUwWXJ0SVZrRkVGelBIWm8wMkFXMjdHa0hjeHU5TmpSVEh5czBmQWRGakV5WjR5ZHp2a0tYTVY4YkF1bE1yR3cwQ1JRNVl3VVhCMk9tbFBScHhXMUp3?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "몸집 키우는 글로벌 방산 메이커들… ‘체급 갖춘 파트너’ 찾는 美",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlc4MkxzdWxaXzVDcTdTMnoybG5KeTR6MzBvMlFqd1hwODlfRWVaNTV2RkpIMndFUVYwODE4NjJScTdkZ05XOUE0dG9JV281WWtNcHhyTWdmM0MyNlVQSHBLMWF1Y1hWN2hrSXRsZjhjNWVQUUtHUHMyYVplLWdVeDdwLXI?oc=5",
+      "source": "조선일보",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "경과원-네이버페이, ‘혁신기업 투자유치 활성화’ 맞손",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2OHZLLUtxUG13LUQyM0tmVkZQZVVqYWlQaVFZdEtPWC1WaDBwaU05UnNGWm9aZFZ6eTJJdnl6eW01RlpMNWRodXc1QWIxNUstVk96UE05UVpUdGtfa0dxSkxBVlRIMTBfYUljWFc1OA?oc=5",
+      "source": "기호일보",
+      "pub_time": "05:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "칠레 구리광산 오염수 유출, 도시 물안보 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zM2kzMy1PYldqeXFBampPUWR6OU9DdlozaWtfNzB2ZDJTa0c0THNwczV0ak9IdDBvVjlQbk4yeVlER2NEOGpCcUF6UTBRMVctbVA4?oc=5",
+      "source": "유스연합",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "한은 \"美 물가 내년에도 목표치 웃돌 것\"… 월가 10곳 모두 내달 금리 인상 전망",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWpNREkyWUVVSVRxSFE2RVh5eXEzYmd3NnNQUXFxenRHb0V0enRlSVRINDdxZGdGd205bzNsNFFzQTE3RG1fVEJlTWRkQ1IyWmJxcHZSTmhPNEtSUEpsTmwyZG5iTW5fWTNqSmQza0V6TXpzMW9zSk5oSjNpYUlEWlQ5TERLM2hZ?oc=5",
+      "source": "조선일보",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "[인사] 방송미디어통신위원회",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS28yVXItWWZXZWJuX2lLTEVTelA4LWZ0WVJPZ2VXX3BiQ3dyZm5iSldDMzZRLVJ2cFVGYnRoSF9pNk9PM1JFVVFSVzMtbTU5VmswYU9sWlB0RkFwQUJwVTdqME1UaVRmR0ZEajdpMXhaSi1mTlhIblBBcWJveFBxbw?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:29",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "“AI 썼다고? 그래서 얼마 아꼈어?” 삼성 평가표 달라졌다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XazFNVmpXUHhlZWFwVURmVmVtRDN4Qk02RGRGNUdVd0JuNk9NYWRFcGxBZTNqUXQwN3BpSXZkbjBnZ0xGSzJfVXY4dmh2V2hHZi1sWUNn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성, 동남아 AI·반도체 교육 확대…인재 경쟁 가열",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaG5WV0tOdzFqMjJPMzMyb3R0bnBIZF9zRVFWdE5TTE5pOHVVbHFKekJaTEd5SUtjVjR6Mkktc3l4TjJEcEFGT1pkeEM4REdNMXFLdE45cDBNZ2ZHNkFqNWhhZ1NGV0c1ZThRa2o1RlNGMFVWbEhjRU04MjlIdmY3R2VB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 정부 실험실 활용 ‘우수 지방정부’ 선정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SX2g2U3VjVGVrbjluTXk4akdYNjhDWjQwVlQ1VXV4aUQ1ZHdOaVVYckY3aUdfcmFERGNCQUtuTEh5WEREc1FOazZGRFNPMzR2SXZMcnpKWmtXOXJLc3h5d0UzeC00ZTBVZ2hkcQ?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "구동용 배터리 과열·화재 우려…푸조 3008 HYBRID4 등 4차종 33대 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zN2NzeVZwNndpLVRQZUJTRXFyNmtuaXlWTUtHMm9SaloxcDVhSzFjQ2FiRjdHRUZsNW5idU9MUFlScDNfekc2QzBIdEI0X2dKQm11SnpBbHRsS3NnMkVobVd5OVNjdVU?oc=5",
+      "source": "씨원뉴스",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "튀르키예, EU '메이드 인 유럽' 배제 막기 총력…현대차도 영향권",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jYzh1RWNoVXBFQTg0V0dBU1FMUm9YQ0gxdk5SdUlGRUVqNnAxeDZ1RWNMTG9xZGxZOXJ5UkJlTW1obGgweUdKM1NZMDJfcEN6X0NPOUQzeWUtMFE3RnVHddIBeEFVX3lxTE9PQ3c0ejlPQ0xoeUVUQjlycThiaHdGSHRnY3VfWTFZVnFDQkhXOUMtTi14M0pYRkVTNUR4Zkh5dXdIcU41WmpxNG1jQjhZbjNZUkwxamVzSHRlaVBaQUJUaDJ0U0FGRjU3SlRmVEVzUzJXNkZqQldzNA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[월가 레이더] 뉴욕증시 4거래일째 상승…美 국채금리 5% 돌파에도 기술주 강세",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUS10cC00OWJwZFE1TkVXRXZXMk9vaEhFei15a2U5QU1pNG9LV1hySWJGbkcwNjB6bDVPVmN0S0stRjVtZS15cV9JaGpaX3FLblUwSlZ5QkN1YVFWM2dJ?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "단독 30초만에 출결 서류 AI 조작...교육당국 \"신학기에 대책 마련\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tLXQ1LUJhRFpxaGEzWldacEJHbmRBbVRCN3Q1RE0xZHQ4YnBGRGhsQWdtZXduc1NQN3N2T0UwZm5JWnhtR0VFa1RsSERWdEdqQjB1WFVwejdkQ2ZEVHc?oc=5",
+      "source": "YTN",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[중·일 반도체 전쟁] 수출통제·경계심 뚫고 日 파고드는 中 칩 기업들",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOVZsVlVXX2pjOS1DYllzR0FfS1lMMS03NEZLY2VPQTVnbTlpRDQ5WDB6NmZWVUNyNFM5Qm84U1dMR3JPbFZpSzRTcGJqMDFkNDloWW9kNFI4M0ZieE0tLU9yWG1QWHZmZjdVdmNmZWtnRGxPTmRBbGJfZV9FRVVMU0p3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:25",
+      "round_step": 2
     }
   ]
 }
