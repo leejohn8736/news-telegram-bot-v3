@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -193,6 +193,174 @@
       "source": "조선일보",
       "pub_time": "21:31",
       "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "유니온바이오메트릭스, 생체인증 기반 융합보안 솔루션 내년 상용화",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VWc2ekhWZ2ZYYk5FTGhBbzVyamU3WlU0cU1ocXpFbEgwT3B0bE90R3l1OFJnYnFvUlZPSm9qdG5yTnNxMEs1U2VNYVltREhSb3JkLUlTaGF5TGkzRml1YWMyNjNLUQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "22:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "유럽 세무당국·은행 연달아 해킹…ECB “현금 챙겨라”",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUVDWDQtSDJaOXpORVhBdVVjWWhQQVg1eW9FcDlYXzUydWdpLW9uRUFqNEdGYUpUMGtlVWFIamdQNVQycFdxNjdBdk03bldaNVI4V1dUb1hvZERqUWZPaFJUcG5nVE91QUVfLVFUOTRwT3lrci1kUkFYNWpmaFZXQzZiUDFFRFNiQ1VGUzViYlBSazFTNklsWHBNOE9ZRjgxS0toOGJJODU4UdIBX0FVX3lxTFBxc0tqUEFjbVcybmZlckQ4RkRPUUlhaWs1NFRHa1BYVVRnVHM3NWtiblZZR3lGOHRvdDBJVE4yZ2xzbUlmWkRvNzBuS2tVNVczVTlfQlNheENUeldCQ0c4?oc=5",
+      "source": "경향신문",
+      "pub_time": "22:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "오늘 금시세 한돈, 한국표준금거래소 69만2000원으로 하락",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1feXQ2YnJWUExDdDloYmJtdlNZVmFVNm5qdFlBTFRFOHVYNkwyZk4zMGdiQkVFd01MWWlHYmJZX0d0eFVMT1ZpV2xhZkdrY3h0TGdQNG5UUHlLdG5NNHQweExYLWNlTzU1ekVvNEN3ZDhxZw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "pub_time": "22:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인캐시(BCH) 5.09% 하락…173.75달러 지지 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41eHdObXlZLU9aT0hRaG5CRTRKWTNPUUd5SGE2WjRGLWdqX1pvdHJwWXl4U0czYmI5R0Z6WndhaTlnYlhSSmJoZ0lR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "22:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "인천항만공사, 피지컬 AI 로봇 분야 청년 인재 35명 양성 지원",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYR3NORzhZT0RsNzFFcE1lU0R3VDJieEx1Qkdlb1RCbElZcVFoaTY4NDM1aUFGVlhiNmFzZkp6Vzl2ZWNqTk4tRnpQLTEyT1g2blFMQV83QllpUmRIWWd2VmVUYw?oc=5",
+      "source": "우리일보",
+      "pub_time": "22:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "파라타항공, 오늘부터 양양~상하이 국제선 취항",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PSkVHUk5tUS1XbVUxN0lNMXZQX09ZeldJRXJqM2lzWlVuTURxSUV5czZEdEJNWE9fZDZMQVppX3c4M0dqU2RVTE96YWlSMmhIYk5YZXFBcW5EWlk?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "22:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "2차전지",
+      "title": "엔켐 이어 하나기술도 회생 신청…2차전지 업계 유동성 경고",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyNVcxV2pIdTJ0andrRGp0d1pVN2IyMWRsamtqb0ZlUUxRUFFmeVZVc25lUzA3R2RIWERSNS1xd1Z6UFlvMFpMMjNMVQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "22:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "아리바이오, 푸싱제약과 글로벌 독점 판권 본계약",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QS2hkcWRsWER3bXBWWWtVZkZQaE56eVRYN3ZFNThDTE1FVE1vM3VMMngtVW14NmZwalZzWVdFYlNLYi1pZ3BCVHlQSnRRWExtX2JSY2hoclJLeC1PcVJ4cFRkTWFZSnBybGc?oc=5",
+      "source": "의학신문",
+      "pub_time": "22:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "누보, 상장 후 첫 ‘비과세 현금배당’…“폭발적 성장, 주주와 나눈다”",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EdE9VSm1BMWdFNTAyY0hMREg2T3czSUs1bWhFYi1tQU9QckE4UExNSzZYdnh6MEVFcmdKMG1jbWZGMzNKVVpVeG1oQjhXNkxxVXBjamdQWm9WR0lR?oc=5",
+      "source": "영농자재신문",
+      "pub_time": "22:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[인공지능의 15가지 주요 유형: 역량·기능·기술·응용 분야로 본 AI 지형] 역량에 기반한 분류: ANI·AGI·ASI 역량 기준 분류는 시스템이 달성할 수 있는 지능 수준과 수행 가능한 작업을 기준으로 한다.",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4xby1GVW9OTnVWU2hkZGRFRHJEQ21vYkJDdDhlM3dzdDZURFA5a1ZhMVFWbHprU0RiWHhVLXZDWHA?oc=5",
+      "source": "AI넷",
+      "pub_time": "22:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "한국철강 상장폐지 추진…1만3000원 현금매수와 9951원 주식교환의 간극",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OQ1hlUmtIMVhmcmF6LXVZUFhRendNOVBxQkFWaFpTZjR2Q19kMlZ3Y2x1NFpsZkNBQTFuUkZCbGh6bVROSjE5T3h4R2tlOVBER2VwRDR5MjBhcU8xeUhfa3NnRHI?oc=5",
+      "source": "https://www.ppss.kr/",
+      "pub_time": "22:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pMnpvdmZKTjBYbzJON3lJcXlkNVlnNk1iMW9RamlKbTFmblFSeTY3dXRfSDc5X1NyWmxjTllWdnVETFd3UUZJazEzY0xfSk0yY0JYXw?oc=5",
+      "source": "매일경제",
+      "pub_time": "22:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[단독] AI 전력 확보 나선 빅테크…에너지·천연가스 인재 쟁탈전｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03YTZVUjBGM05qUU1PZms0dzU2aGU1QVctdURtemJxM3RBb252b1FzTE5LZm1YYl9ydFhVaGxmaVRfOXBGUkpwT2ptWlFzaUtlQzBVM25FUHA0S2c?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수혜 주목",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yYjVhSlRnRU1UY2JCeFNBdkxHbUQ2akVDQ1Y5bHU1S0dhenRkY0JNWTVDR1hLbDl6ekRHYVFCSWRITzBPcG92OExYTUtzOGROWkNTNmNLd3RLdlJrNGtaMzhYQnFRWXBzSzY3UURaQzZRZw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "22:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "이시아, 여배우 최초 게임 유튜버..“아줌마·절벽” 악플 달려도 미소 (‘솔로라서2’)",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmdST1hlbXdabFFJVVFGVDFIdXpVM3NjMGlzQlhwNTJHV21lbGhvelFoMjNjMTR4cnB6VkhqLVlNU2xrQlhrbXBIY2QyekJjcG9pVGkzWGVpQWVFTk10RlUyR00tbzNXb3ZmcFBJYmZtLVNaLUpCUFZhdnpSX1FRZC16M243MWVRZV93NHFpYXAzZmvSAacBQVVfeXFMTlplV2FhaUVvXzlTc1hoZ3luZHd6bUZxcHFITHVzaWFtdERoMnZUNFNfTGdLMFNwM0wyT01XQWU2UWllbEtJcl80UjZ4dG9fSGt5OGFib05JZ2M3LU9INkp1MGhHelB4bE1CUW00QUhoM0pzbEc2SUxuMEh4LVB0ZDVWS3VFV1ZnajJGOUl4cVFJbGh4X0liaEpLd1dSS2dCRjZVUmFLMEU?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "22:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 개발 타진…발행 주체·출시 시점은 비공개",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PY21BSmVVR1NPNlZTa0VCdU8tWER2TGxWU08zWHFtVlZVekZfWGVhc3RPWmVaMnQ2M0NaM2FGaDZ4bmVFeG95WmZFR3ZaMnYwSU5xYzBn?oc=5",
+      "source": "위키트리",
+      "pub_time": "22:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "유럽 덮친 해킹 공포…ECB 감독위원 \"비상시 대비해 현금 확보하라\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FSVFNVm1leTY3V3JfSU1RVDlKSUFRZlNVNFJrajBWNmNJZ3NuMjVFRlRTYTVhU0NOblpnVkVUZUd0QktYeWVLaTJnQ0pnNWcxRWlQcUZaQ3VGeWRN?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "22:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "금투협 'K-자본시장포럼' 미래 전략 모색…\"내년 하반기 정부·국회에 정책보고서 제출\"",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80THpMQTRxXzQtcF90a3ExVWFqR1N2eFNhMlozYzRlWVhud1VRSWl5a2ItcFhSdGpxZWJhZWFYNWpFRXgtSXo5VjRid2ExRTNIY1Y2X2JDRmRBTHg2Tk9LSWFLTHZPeEt1Z1U3ZzRhVVhOZ0FGblBUNG9zS3c?oc=5",
+      "source": "한국금융신문",
+      "pub_time": "22:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "IMF \"비트코인은 화폐 아냐…결제도 물물교환에 해당\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMEtPam1oTzZ6Sk9DTE9xQ3hDWXFvb1NDZElMaEVTOC03c0dmUE1yMG1vQ2o2VVRhQlNLZlM4UC0zYUQ0ci1UQzBOZDY3N1Y5?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "뉴빌리티, 국내 기업 최초 美 대학 캠퍼스 4곳서 로봇 배달 상용화",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRnJtUzhNbm5UdUdXZzNKUndpZThhRExtdzdtSGUxV0FjY2Nfakd5UVp6YlpfV0Nqc1czNHdJZVZFYXF6OVUxOEdKMEdpTUVIRmRoNWFEcnplcHVIV0ZtcmNUbzBXYUI4cDBCd2ZIU2NBUEN0bDNLQmc5TXlyYlB6c0Ezb2JfalhwcEJROW5BWEVLUTBpTElDVHo1UHRmSTZYczdjQlNkSlRBNkNyR2Z4bHBCeVY0Q21KZHYyUG9DSVlrTmFXY0JuX05EeDNZUXBGSVBxUUtKeDI5QTZZTGhHOFppV1JETTBSZ0dTQS11XzNsZ3Z5UWJPdlZOSjlhSjRMdHhTRFEwdFktMzZPYmZ4WS15LWtfTERfNERsNTctbDRBaW1kMC1kVlQtN1J3NUdYOFVGN3d0VFZfbzZMNUsw?oc=5",
+      "source": "아이씨엔매거진",
+      "pub_time": "22:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "해외 가상자산 거래소 SK하이닉스 무기한 선물, 지난달 거래대금 98조원…본주와 맞먹어",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xQ1k3Z2FubTV4cUxKYU04Sndpb3F5VDV6cVFDZkxtUU0xX0xGdHZVSUhjZExoWHVzUmVUam1rcGpSVnc2TW1Sa1hVRzJVbjRyWlZxUy1ZRGFwQmt0dVBkTkJZakxvQm56UFE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "22:10",
+      "round_step": 2
     }
   ]
 }
