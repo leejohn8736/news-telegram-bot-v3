@@ -1201,6 +1201,246 @@
       "source": "경기일보",
       "pub_time": "15:48",
       "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "파로스아이바이오, 항암제 ‘PHI-501’ 임상 1상 IND 변경 승인",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XYU54RGZEYnNLZHVOQW9qVnlmajFUMV80MGJ5NmlPM0d0c01Id3owcjFGRWRlQno4dmFIMS10a0xhYTBRVjk4dVVnTExYSHV6dHQ1aTRfN245SnV2cG9BQmhzbnVFa1p1TF81VndR?oc=5",
+      "source": "팜이데일리",
+      "pub_time": "16:18",
+      "round_step": 6
+    },
+    {
+      "keyword": "의료",
+      "title": "강북삼성병원 장유수 교수, ‘의료 AI 보건의료데이터 활용’ 보건복지부 장관 표창",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pMkhqXzdscmh2YThVQXZ5dTI5OXl3a1N1b2NJZGpWYUFKUzJRWWQ3d2J4Skw4bmJqUlJfRUpESUVYcjFWWFAtY21zdVpWTUFJdWJFbjl3UUYtZ1N1QVFNRG9fR1VFUUZGLUE?oc=5",
+      "source": "의학신문",
+      "pub_time": "16:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "유가",
+      "title": "내년 채권시장 심리 호전…유가 하락·물가 안정 기대 영향",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmVk5wWjd1ZWxfVmNRc2RZYWU3MHoycHg2bUhtdTlUamFYYjVjMFVyaW5uUGtfbzdBWk02VTh5b1dnRmJpX3BLSTMyRXZlLXdyTHVGN3k0by1HV295cEJZaTlram5VR0o4alBn?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "16:15",
+      "round_step": 6
+    },
+    {
+      "keyword": "반도체",
+      "title": "박인성 용인시의원, 반도체 핵심기술·인력 보호 대책 마련 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlNkJnSENmRi1jdzFKOE9KZm1rZGsxSjN3SEh1dnVkTi1mQVZFb1RmYy11UVdUekNKblhzSERqMlZwZnlBRmY1UXFIZmRKU28wc0c0bG5oWlVnQ2VsZW9iTGVFQUo?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:22",
+      "round_step": 6
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 비서 피클, 1000억원 투자 유치... 사업 확장 속도",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObDZ3b010c0VHaDFMZk8tamVCNzdoamF2RDRtSmVYR3Q1TXFKSFctaWxQSnhLX2hkczJObUlQakJFc1lTaGhMZ1dIOUZVamxCYklOdUlaNUloS1kxQVdKSWVzMnJoNXBscTA4U0I2eEhjLUNVeDJnV2Yyb05vWlZlU1Zsaw?oc=5",
+      "source": "조선일보",
+      "pub_time": "16:22",
+      "round_step": 6
+    },
+    {
+      "keyword": "조선",
+      "title": "조희대 파면 운동 매도 위해 노동자연대 모략한 조선일보 규탄 행동",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tYlZHMFlOSVFtQWpWTEE1Z19mUHF5UkFVX3hhd0cxRXVxQkhvZUwxUTZWQjFvckJILUFUb3hmaFFoODhC?oc=5",
+      "source": "노동자 연대",
+      "pub_time": "16:24",
+      "round_step": 6
+    },
+    {
+      "keyword": "금리",
+      "title": "저신용·저소득층에 100만원 대출…금리 4.5%·10년 분할상환",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBILWhCWDJmLVBPZnQ4aml0dXYwWUtDOFIwTnZiSF9LOWJPWXlIbkdfUldhM0pmLUpQWGo2WWhxUXhLQy05WFA1OUlZLThRZzhOQ3BzMGowWmlmcTBaLURiSWxtTkxCNVpXMzliRE53?oc=5",
+      "source": "전국매일신문",
+      "pub_time": "16:19",
+      "round_step": 6
+    },
+    {
+      "keyword": "현대차",
+      "title": "11월 현대차 유럽 판매 19.9% 감소…기아는 9.9% 증가",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiQ21vWTRRSGl0emJmQUdSWV8wWnRRNjlzX25xTy1ISkJoYzE1YWo3TVRPeHlJMWFLdmVPaXE5U0ZMVkJwRlp4MGZONWpDNWoxMjNKU3BQSG9UckZmUWNGcDVZam1YcUMtaE1kag?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "16:16",
+      "round_step": 6
+    },
+    {
+      "keyword": "수혜",
+      "title": "정부, 내년 민생에 50조 원 투입…700만 명 수혜 전망",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lV3ZsWjhPTnRBNFFKOGJiRzlNSWJuME9zZVZqT0pReXBPMnowT0N0SGstOUMxOGI5Z3FPUzVEanAxYjk5ZFJCaTItTTlqdHRQeVBvVi1iR0RDT25SdDZheWpWRzROWWJPakE?oc=5",
+      "source": "뉴스티앤티",
+      "pub_time": "16:16",
+      "round_step": 6
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 포스텍과 AI 산학협력…금융 AI 신뢰성 높인다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PVjlGMHNLSzR0NmFxZXB5NUFHcDF4XzVjeFhTV2otRlRPN3ZtYUM5d09qYjZWYVVIa3hkRmZOUlhaQl90QzBYSDNWdDJFMEZsYVNmWk5qdGwzQmJkeDBDa09CLVVwMHJFZlhF0gFvQVVfeXFMUFlTMDJTZDJpemtLSDlfZ0VxbmcxNkszLVFpN0JlSnhzUE02TGE5aE5JeHBwZEthZE0xYXQxbWJBS1NNSjhMdnM5QjE1SHphRGZMQi01RFM4dUl6RmY5YnRZLWNVeE1NaG9URDdiMjIw?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "16:15",
+      "round_step": 6
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[CES 2027] 삼성전자, CES서 3단 입체음향 사운드바 신제품 공개",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YYkt5ZGQzY3BBSmhXNnRCRTNjSVZMU1pGbndZNWxVV2NPQXVnOElGaDhGbDV6M0k0T3hVUEFZRmhKaTBINmNiSW5VaHd0a1d4VVRkM3QzN01DMVhvSDRCNWlKbnV4cjhIMG00?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "16:13",
+      "round_step": 6
+    },
+    {
+      "keyword": "부동산",
+      "title": "비비안, 부동산 매각 검토 진행…거래 상대·대상·가액 미확정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40cko4Q0FyT3picjlTY0tINU9CS0hPS29sZWE3ajBrRkNyOTB6Vkl5YzBXTjFyQmtrMXJ0eEpaMTRqWG1zakJCMFdvNC1YZ1N5VGJySkM0Ri1XSGJWQzVQV3dTcml6YnNtV25YSg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "16:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "게임",
+      "title": "학부모 10명 중 7명, 자녀 게임 조건부 허용… 전면 금지는 1.2%",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JS0V5YVptX3RjWndyU2JNQUJkZXZoNWN0OFlsdGg4aHphc2xBbzFtaENZeHpXaE5CZHZtYnBVUnVuTUVCRTVESGpFNDE4c0hQVjJQejlONlJHTWZvS2lTMElwdnlUZ0J6YmRLQklpSnbSAXRBVV95cUxON3QzVE1GQnhpN25NdnJ6MGtlZmJidFAwSWUwV01Rdm1EOFdsZHNyejNrdjRzR0JpZGhUei1yV1BLSGVjRndWWjZFeUdiT1VuVDVuR3BHN2VQdnlzUnFWbGV1MGlkdDVDTjVOYWdwc1RhUndUUA?oc=5",
+      "source": "IT조선",
+      "pub_time": "16:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "원전",
+      "title": "베트남 원전 인력 38명, ‘K원전 도입법’ 배운다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvb08zTUdDVFFvY1lNQ2Z0cUlXVURrRkZHX2hOVEJoNjJUbWJ2SFhINjVWWnpoSlkwQm1fZTJVQmtNN09sWHBBS2x0YTVoak15MDZSZHJuaUM2QTFFT3Y4SHJtWnE?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "16:10",
+      "round_step": 6
+    },
+    {
+      "keyword": "상장일",
+      "title": "프리티, 유상증자 납입일 12월 31일로 변경… 신주 상장일은 1월 18일",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PMmRTVXVfV3h1aE9pUHRYLWJKR2t4SzJVb2tLXzVNNTZhc3h2ZndHYVFwd2JUdDE3UkdfU0dpUnVsNFFzSXFwVWQtWWFVcnd5RnRLMF9JZEJaeWhWLW11Z3pjOEh3Z1Azel9Ceg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "16:11",
+      "round_step": 6
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "정부, 반도체 전력망 예타 면제·2.5조 보증..SK하이닉스 용인 1호 1분기 가동",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ycjJQLUtPOFhtMlZRWGROQW1fWmdES2lBUXljOUlnWEZSLTZmNnE4MmZVd2RwVWhpNG9lbTNTYmNHQ3REOUtEUjdUMm5VMEpTQUE?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "16:19",
+      "round_step": 6
+    },
+    {
+      "keyword": "철강",
+      "title": "철강·2차전지에 인공지능 입힌다…포항, 중장기 육성 청사진 마련",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qQ1NoVk1sQ2dybWszMmJRMF9zeFR6RThfZ3JjNkVscHFsRXFhWlJxT3dtZldTUDkyOGpSVTA1eHpadkRZSkNrS3Z6Si1mOEUySUNESzVVSHFUVjg2a2hsZUtn?oc=5",
+      "source": "매일신문",
+      "pub_time": "16:12",
+      "round_step": 6
+    },
+    {
+      "keyword": "배터리",
+      "title": "K-배터리, 4분기도 ESS로 실적 방어…내년 수익성 확보가 과제 [배터리레이다]",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pYXp3Z2JVMzNrMUs5WjFhQzFLNXMyV3Z3T3ZpbzBiX08xWkVOSTBGel9jVUhOeGxITEJqWmlhampScW5mdkpmamdyMWxWUk5HQ1pMZTQ5UzM0Zk56bFFaZ09R?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "16:08",
+      "round_step": 6
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘의금시세] 오후 금값시세 5회 연속 구매가 하락…국제금값 3600달러 하회",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BMkpkbGs4VWpBWkpZbTVJeTA5cGhVUlhVYmJKb05rb0NpRHU2MUpDVG9NN0dhTUhRNE5QeTdzRXE1QlBudVFOLXI4cmNXWlZLcXR3OUphWmNJLTBuTnh3dWxUU1E3b3dBaER4WDVseGhZUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "16:06",
+      "round_step": 6
+    },
+    {
+      "keyword": "토큰",
+      "title": "Kimi K3.2 Flash 출시, 100만 토큰 지원…비용은 얼마나 줄어들까?",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZS1Z5eFRUWl8yMjh2WlpoaEZUdFNsdTJKM0tCOVJKZXVMX2NrdXB6VUlJNnRfdHI4MUFqX3BiZmNFNm5GQkxFSTJ5M3NLdVZOZ29HNWNneWhrTjZxNjdPUm0yZGVNb0h1Mi1SS0ItN0x1X0lUdDhsM3NIdw?oc=5",
+      "source": "remio",
+      "pub_time": "16:07",
+      "round_step": 6
+    },
+    {
+      "keyword": "석유",
+      "title": "[현장] “석유·가스 자원개발률 최소 25%까지 높여야”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwZDRaWTh4WXcyMnRPcTFJQVlkTlI0UVFRNmVYWTlwNDZZOW9PN29LcHZKNkdiUExmVEE5YXNHcWg1eF9rWWpnTWYzODB6MmNEWDhIcm11b296Ym9sRDVRRUlELWk?oc=5",
+      "source": "포쓰저널",
+      "pub_time": "16:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "인공지능",
+      "title": "“인공지능 전환 가속화”…남부발전, 자율운전·피지컬 AI 현장실증 성공",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00LXFqS09mZXVPVjNuWVpRR1dfeHZhaS1hM3hHemJ5MEMtOWt5VGNtY2Zsa1JtelJRSmhoUUdRV3FmeTlUY0hDZWNnaF9FWFN3UHR2cm5R?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "안보",
+      "title": "美 무역적자 압박에 안보협상 불똥 튈라…靑 “부정적 영향 없도록 대처”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yWlY2MXdwaHRnYjRRMVl1X2l2X0V2anlZWWM5OG4xUjhRSVk3M09FU2NMUEhSZTd1MDJMZjRKUGxKdC1TTGhETzljU1VKYlZnTGkyWmN5VExGdHVnTXpPam12a1d6T3ZtaHJ5Wg?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "16:24",
+      "round_step": 6
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "매스로보틱스·AWS·엔비디아가 3기 모집하는 피지컬 AI 펠로우십 승부처는?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ESDRYNkl0S2N0QUlmREdKVWh0OEcwY3VGNkFja0pKWmo4RFlHdkFQYUsxd0pnbzkyZk5CeHdPRllzTDFNTmJPNDAyRDI5cFlIVngwTUFnQmdSRXNBZ1ZvQnl2Tkc5WlFPSEc4Wg?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "16:23",
+      "round_step": 6
+    },
+    {
+      "keyword": "구리",
+      "title": "고점 대비 20% 떨어진 구리값…\"투기자금 이탈 마무리, 반등 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54cTREWVZLUE0tLUtvbnVmQ2dJRkxWZV9BZzYxNlgzcVJwemliUjRqeEVBMXJvX25LWVhjUEVVcTU0dmVteFVvSjNDLXpldlhUYU81dk1mWnVJdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "16:26",
+      "round_step": 6
+    },
+    {
+      "keyword": "로봇",
+      "title": "로봇 '안전·작업률' 높였다…조든솔 한기대 박사과정생, 교육부장관상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KRFc0RDZ0eWNrN040MFRyeUtCMk4yWmdsS241SEFnd3ZnOUk3TlJNNElXYzItV3pZZXM1MkVvUFZjb0ZNUERQVHFZVllJd2QzTnkzRE9iZkRVZjV1cTlsS2NBTEpxeGlQcFHSAW9BVV95cUxOYzI1b0VheGhLV1FFUEtkUTRJS3NNSzYxSF9fb0tvV3dLakJrZURMYmg5c3p0VXBSbjJNbmlkaTVEMUppS3Bxd2ZERFpGcm16amVNWGtNZzRwZUdKVHZFeEhxaTBWcUhWVmQwS25xNEE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "16:24",
+      "round_step": 6
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "[테크차이나] 콘베리, 세계 첫 피지컬 AI 데이터 스토어 개장…실제 산업 데이터 거래 시대 연다",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qd2RnWWYwR1RwbkZUdFAwVXRROWFYNkVlWDZfVzBKYnVlZng0SXBFV2JmVWQ2RUx2eDlvb2RESktNSG1NS2Y3WlFZbnRpdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "16:16",
+      "round_step": 6
+    },
+    {
+      "keyword": "전쟁",
+      "title": "대전 골령골·형무소의 비극…전쟁 속 국가폭력과 인권을 되짚다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XUnctMVdtb1JmVjc1eV9MNVdDZUc5SHlVR3VfaVhDdHk1YmwtUERTX3RBTXBqSkxFSDN0UnBxd3E3Y1luY3pHUmY0dmMtMENQa2pUaU9jaHF5Y0Zxa3RhaE12WkpIRlg2M0E?oc=5",
+      "source": "충청매일",
+      "pub_time": "16:15",
+      "round_step": 6
+    },
+    {
+      "keyword": "상장",
+      "title": "인포시즈, IPO 추진 ··· 상장 주관사로 미래에셋증권 선정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXLUtlUG9iLV83d3ZsaVJNLVFJTUVSZ2NTMTFOdXFlR0lUVHBvS1JMNVVKTld2OHBGeUowV25PajBlUi04aWlvWklHT19OcXBMaDFnWDFVZDAtWlpQeVhMWUJMNkRHVllvcVhLRg?oc=5",
+      "source": "데이터넷",
+      "pub_time": "16:28",
+      "round_step": 6
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 이틀째 하락에도 매집 신호…우리기술투자 반전할까",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yR2FOcFZZZXJkdFpDNjJHRlN5V1ZkZ0ozYjRMeGZJUXJ4STR6Mi1sY3FhclFxNUU0NUliNjVKNDdmZ1lxWU9LakRwYjJ5UUJsSmFEbnF2aHZQMUw2a3Bha2MyOGVkODhrWmw4ZS16d2YyMTDSAXdBVV95cUxOLUxVRDJTSjFpZy1RVjdQZzFKamM1dDAtT3JvSjBYeW1SQ0dZUnZqa3FJOVVqQm5nd2FyNGtSeDA1MnBpaHViMXU3elloall0QXlqNmxTQzFLaDBudmk4TWNjS051ZjhHY3JTc3A5b1BCclZ4YURkTQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "16:04",
+      "round_step": 6
     }
   ]
 }
