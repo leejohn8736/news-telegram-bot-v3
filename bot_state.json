@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "자율주행",
@@ -649,6 +649,142 @@
       "source": "이투데이",
       "pub_time": "20:37",
       "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 팔아? 테슬라 살까?…2027년 ‘매그니피센트7’ 주식 전망",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tZnV3U25CWDZmVGhqX3FvZUFsTVM4Rk5IdUl0ZGtvQVJzbjBnTlJSaE9MRUNUU3ZlY1RhZkFTbW9QQnQ1WlhybUFJSnFHWndQX1MxTktkTXJwMzZtZkxyX0lYTlhGQlgwcmhNSktvc2ZUVlRGYzJMa2NCd0lXZw?oc=5",
+      "source": "서울신문",
+      "pub_time": "21:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "직원 스스로 'AI 해결사' 만들다...생명연, 직접 개발한 맞춤형 AI 프로그램 선보여",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqQkRULVp2VHEyeUVhTmxieW85WnVkRTZKM1ljT3ZpVTRZM1psVXI0YzdRRTYtUEgyTS1VWktPcGZCVHNYbThsRjRYSDh4UQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "21:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "투자사기 피해금 수거책 활동하던 40대, 경찰 잠복 수사에 덜미",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82blJQTS1oclVkT1ZrcEhGWHpkMk1pWjR1YW15cE14ZEc4X2ZmUHE5UkpLRHlmQ29nMVhzRlg5SDFwcG0yYzhwUEF6Y1phMDJ4dm1DM08zWmNhQVNabUtuWdIBeEFVX3lxTFB0NUx5MGYxdEV4RFdsc0xZb3BoTl90OUtyXzRvYmRTVFN0LWVZNllnY2FWVThmVWJJbnlxVTZfVWw0cWtfQ21kYlBBMUhkd29uc0FEa1liTGd2TzFOQkQxSjhaMm1yMTR5dHoxTE12a2h3Z0h1Zk1iMg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "21:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "구리시, 인공지능(AI)·정보자료 활용해 시민 안전·디지털 행정서비스 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HcGVKbGduVHhGRUNfemd5azBPY0JvWFRNR0JwaHdlR2lVaXN0dUZ0ZGZhUnVJSmE4Yl9wcDlMOHF5cUtUckpSN0Z0TWx6QWFLQURaN0VwSFFidWxTSWJMWnUxTHpTSFRJWGRpRA?oc=5",
+      "source": "전국시민의소리",
+      "pub_time": "21:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "임종 직전 아니어도 연명의료 중단 가능해지나…정부에 제도 개선 권고",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQR1ZpcjJaOWVWaDc2cnp3cTdnRXp4czdRTjVjUksycVduSDFmdjlFWHV4QW51N3Y5UWRRSThEd2t5MklDZjV0d2xQeHp6STQ3SWJHTmtOdmpiZWJyZzlHVg?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "21:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "KAIST IDEC 개최 '제2회 시스템반도체설계 챌린지' 성료",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlZm42ak40Y1BQSlN1Y0EzSldPOHJNajVuWmU3cUl5bXRQYjJNSERnOUtmX29mTjd3ZFYwS2hjR3BDcGg5N0N1TmtqZEJyQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "21:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "[현장리포트] ‘4연승 날개 펼쳤다’ 대한항공, 현대캐피탈에 3-1 역전승…케트진스키 전천후 활약",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fUnhJd1JlZC1ldDlFZXUtM0lHY3kzM0FnZFVmcXlIeEdlOG85MlZhVXZzMVNmU01zS3VXekU3dXpza1ExZEtEVVlBQWJIY2xzVUVPM1VHSzItcExpd1BpYnZ6ekt3dHJUVGxqRFZNR0hCTWVLYVE?oc=5",
+      "source": "스포츠타임스",
+      "pub_time": "21:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "외국인 부동산 '위법 의심' 543건…절반이 서울",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGpOdjJrRXZvdU4ya2dQUHlOMl8ycThuSXZJTGlBaTJZU0RETk9ZeV9NTDNsWVp0YUJicV9sRFNRSnhWM191a2dDVE5ON2ViOU1Uc0tiU2xuTUk4c2dUdWxISm5QMkJkZTk3d1ZkQWtNV01qalFvWWlDYlBVTzlFRzZKMDNxUy1jeDcxajNsSdIBZkFVX3lxTE52cGRQODdhTVZOQzRua1ZjemZidm5LOXA0LURwQlhRYVMtYzBfeU91a0cxYjZUWW04dlViNXVUTjAxdElrTkNYaTJ3Mk44Q3B5OU55U1c4N1VSeHU4X0RFRmRHMC1EZw?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "21:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "이란 과학자 차량 폭발로 사망…“화학무기 개발 총책이었다”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hOUo0YTVJZzVHVTdaOG9GRkUtdEJDUFBvYVBLSmk3TlYtMDFBcklJN0R2Rks4RUNFWng5WnlhZGZKZTZMZVNHWDJhQV9fVm1DbHlyeWFQUVk1Q3lhTWdXUW9ScS1hS2ZwYUE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "휴게소 63곳 휩쓴 옐로펀트로봇, 로봇라면 들고 내년 美·동남아 간다",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmNtUXF4a3JoT0hob1lEVjFjVnhnMnZGenRoNVlENmx3TzdFUnAxdTYzS1dKMnc0dWFwbERuVUlnTUlOWHF3Q3BOOGtmWktoanEwdDRnTWJDcnp3Tm5WQ2N3dmlKMGdnb0d5Z1puM0R6dGhRaE1EMHRoU0liMzRsaXFoVWhZZF9B?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 울산공장 미디어아트 보러 오세요!",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81TEY4UElFSWpYUFRpRWZlQ0h2SWpSSC1BQnpuNUo4M1AwVV9mNmZWM3hCZGZKQklPeGFiblNaRmFXSC03Z0dRaG9jc3J6SW9QQzRwb3NOQUZtQVZHdG5NSzdoM1o4dw?oc=5",
+      "source": "울산제일일보",
+      "pub_time": "21:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "교육연구정보원, 함께 소통하며 청렴을 실천하다 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUmlBZEc1Q240clZmUkE5Q2h5X2VvNmRMRFlOM2k0by1LRTkxRUI3TTZ2em95Q1lJMF9RcEE5c2JwVm9uOUtjX2NRYTRRcndKaUs5Y1U5Y29udTFpNlJQemtaMzdTdW5lMUxORWg1RTNySWx2UkpQTHFiNl9wbTBLMGJFMmRFR3JWYUxyUmhfNA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "춘천에 자율주행버스 달린다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtd0dPLUtpb3lrRFo1MGdZSWdDbEJsRG1BV1RrY0V4d0ZEUHYweGxuRmVCcndJMW5waWdld3VYQTVkTThmZ0p5dnJWT3JWS0FmeVdLWU5aYUN0dmlxMEljbGcwOGs?oc=5",
+      "source": "G1방송",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남광주통합특별시 반도체전략위원회, 5개 분과 활동 본격화 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXy1HUVBzRVZaME8zU3ZIVkFwZTRoSXFjbVVGSjdoX3hNWHd2VkJQU3NxYXMxMlpucUpYMGF2b2xlRUtHNmFoVVRsQQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "강문성 특별시의원, 여수석유화학산단 반도체 소재 전환 해법 모색 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BbmlHUmpaUVY5bDZWWFc0LUhMSWhfRGxSUVpBZFFsblBTVUljY25URW9DOFVESEQ2WndtNlktQ09FWkdv?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "[심층분석] 현대차, 국내 최초 저상 수소전기 광역버스 출시…장거리 대중교통의 탈탄소 전환 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xSEdNUnRTekxHclpKUmRHSzZhekhWaGkxdjlsTFZZSklMd2wxV3IydDFvZkQwZkF3dEhHcmhBR3RxdW9HSDVlSndFSHVqd0x0R3Rta3JrVlRKdGk3bzEyMnEtZy00U3hnc1E?oc=5",
+      "source": "뉴스밸류",
+      "pub_time": "21:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "국제교육원, 현장 우수사례로 2027년 다문화교육 설계 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVDRUMkJFeG90bXZ5Nlh1XzBTd29rejdZclNPZGtsRmRDSDFZNWY2WWQzZnVxc0RiVTRwWmFQTFRoakZ1dEhwakZlNEtEb05oQWdFT3FMV3BuSzYzZE4xTzRKNnFQMXZnbjN1bUhPZ3N5U0lUODlwalFacFZ6NnQ1amNXU2VOU29KY3oyeFJCbw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:00",
+      "round_step": 4
     }
   ]
 }
