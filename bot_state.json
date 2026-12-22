@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "자율주행",
@@ -785,6 +785,150 @@
       "source": "Naver Blog",
       "pub_time": "21:00",
       "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "류재철 \"제조 경험, 피지컬 AI 상용화 앞당길 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xRG5yWm9FTE9OdUJTaGZEMWRmQnBmVW55bklMU1dkWTBaQkZuaTc4bFNoOUlKeUlwOFYySFRCR2ZCWEdhLW5JTUZuQlkzLVFrUDNteU1zLTZkcE9wYUZOSFNNS1ZfZw?oc=5",
+      "source": "디일렉",
+      "pub_time": "21:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "남북",
+      "title": "“수도권 남북 잇는 철도망 열린다”... 화성특례시, GTX-A 운정중앙~동탄 직결 추진 환영 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5BTjhHVUtOOVQyR0Q5Z0Ftc2RyckkybUJZZDhpd1RydVFnbGVBQlNtdHktMHlPMTNFNzRRRmpqMWllcm5I?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "심층｜엔비디아 막으려다 한국 장비까지…美 반도체 봉쇄. 누가 웃고 잃나",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95dnQ1cHQ5YThUdTE1YWhjWG9Vclh2VHFfY2xPck9QVkQ4eGRXcVZMQzh4b2JEZ3FzM25mbThDYjFTbzh6eVQ4bTgwWUFzbnNXVzNrRWYyZkRyeXV0SGRFYlNwYlZWbnRtQ0E?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "바이낸스, 콰이쇼우·메이퇀·엔비디아 2배 ETF 토큰화 주식 상장",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zYW9ENExOZW44Z0hISktsMDdnV3ZIWk0zODRObWpIZU9STnIwZGhFSUx4S0xLT0xOUWxfNXA0dXdvR0hMa1M2QkpkUmdxd25i?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남광주통합특별시의회 AI반도체환경위원회, 日 구마모토서 반도체 산업 성공 해법 찾는다 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ValctY1c1U3plUmx1Y0Vna3RKZktqMHJ1c0x3eUNONVBpNjhYNXhtaXlTWHBKWGdKWW5ldEhyMjdwM21CRmhOLXlOVQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "美, 동맹국에 방산물자 재수출 규제 완화…한국도 포함",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6LTcwTnU3aWgtYVFEUHNKV0pIQ0lidDJVMElKclc2YXI3OVNmMTJvdlZtX0U1UVNtUHZjLUFEcjJLekVwdU5HTGMzWFVHcXBWU2dfMGdham4zUQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "21:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "2027년 주목할 폴란드 여행의 매력은?",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05a1J5VFJuX0JzeXduOEFtemFQd1NZZXNiU2Vaa3cxZXdDT0Q3MnRRVjU4WHdBRjhNQnFtZ3pyX0FCSTlvZHd1bjNjdlBHd2NfYXJBTENtZHB2MktnZzk0dzY4TjJ1anBVZTZITnpiSnk?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "21:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "연명의료 중단 ‘임종기→말기’ 확대 권고⋯사전돌봄계획 도입",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zYTAzNkZHY3NKc3hmV3NLQUs3X0pXUG9mR0RZVThxRGdRek9RNFc4RmxLT3ctMlZtdmF6d0pmdmxzTVRoZHU1QUpmNHloWnBBNEE0Tw?oc=5",
+      "source": "이투데이",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "청와대 “트럼프 주한미군 철수 언급은 에피소드…한미 안보협의 재개”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zaHBZWEFrNTZoM1FPb0d4NnpjN1FKaEtwVjNSVmhCNkFvd2J4N2VESDhSeTdXY2tjcXFEUFMzZW9ncWRSMjJ5NTlQVmdrSXlYMThkYjJlUS1CTlQ1NXBuMzItM1phR3pM?oc=5",
+      "source": "공감신문",
+      "pub_time": "21:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "광양시, ‘AI 정부 실험실’ 활용 우수 지방정부 선정…특별교부세 1억 원 확보 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QSjVRbVV4ZmtYdzh6TXJ5bmY0amhrRnZtVnk1bmdBbkcwVzNaWF9GUlR5QjV6VTViTEUxbDh1TDlvbnJPVk92SzhNcw?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "트럼프 손에 ‘뜨거운 감자’… 무역 전쟁이냐, 레임덕 가속화냐",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYjF5MThldmFIbHRGWEdZQk4wZUVPOTF5Z2ZVeTRKUW9RZmhIaUVNeURZM1dHS2RmRDhyaTlWc0dEY3JWQUxnT19vNEJZRTQ2em13RktyRUVYb2VaNTJ4TDFQSnY2VWthWlZ1MHhwY3NJTVgtSnpzNmhpYno4OUI1NXZnSzh3dw?oc=5",
+      "source": "서울신문",
+      "pub_time": "21:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "[AI그래픽] 22일 KOVO 계양 대한항공-현대캐피탈전 기록, 대한항공 서브 득점 7개",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uWTZWc1VpbnVpNDRJX2Ixc0F3eWVUc1h5OVVSTVVkMkJCRktxb1JUODR2d1FZX080ZmtHT1ZpSl8zV1N1a00xaVQ3THlBMm5YREpIMWc0RVgtT01I?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "21:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QVDJvTDdDdVpMUGplaVJQY2V5UGtWTzdhbmZaM3pLMVAyQ2lUNlhGZGpVc09JdTM4YnhyaDNKbVBNbVdkdTZPeTU2czQ0ODN5LUpBbmxzM1VRYWpYcnppZEhQSFJ6dw?oc=5",
+      "source": "디일렉",
+      "pub_time": "21:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYU1yYVRfWm9pNEE5T2FDbHAxVGw3cFNCVkJUT19MUWQ3elplSk80dG5uRm1KZTQ4RkVlQjg4N0lhb1JtbG1aUDJhYU4zSFVMX05aXzdWRlJlRklzeVNIT2dlZ0xGUQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "21:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "美, 한국 등 동맹국 방산 규제 완화…협력 확대 기대",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEJIb1BXSzZzdEhjU0RjdG5PQVNjVnRQRjk5ZmpWdGJpUkZZbUVzWkEwWkFfNjBwRmg4elQxWHNjczc5VHo3Mmd0MVAtVGZsbWVIWk9pbWgza3ZmRXJJTHRnMWhtM0l5bjFkamlKU1RNTDhacWNNNDBacllBVE11bQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "연명의료 중단 시기 임종기서 말기로 앞당긴다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zM1owQmFYUERfejlnOWtXcWJuSWdzczF2ejNhTVFRNjg3c1o1ZTNUUHYzYlNPcTZWZFdLVHE2eC1WeV81X0p4ZnA3dEZvWjAtNXQzbW92ZWNLb1BHVHh1d1ZVTVZCU2JQY0JsUExtOA?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "21:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "영천시, 6.25전쟁 영웅 故최명훈 소위에 은성 화랑무공훈장 전수",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11X1BXdTZYZGtpZnZFSy1XX0lxajdfVTI1Q29vMlJaNG5GSXlzR2FtLTFLZ0tMWDI2cHoxdFVaRWQ4UXF2U1VtUmhMd0RVejRUU3NrMzYxTFgzdGpvdlJRYkxpRmtnOUkzWjZReVk3M1YtUQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "21:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "[AI상보] '케트진스키·정한용 46점 합작' 대한항공, 선두 현대캐피탈 꺾고 4연승",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KUDBhLVY0OTdaNjJzNTloa2l5dHc5dTBTUzlFNFFMSk91cTJhSjN3aEZiUVZjVEhnUnBoN192OXlVa1llNE5rTjc5RzNOZVotLVYzOEJ1V2s2aDdO?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "21:44",
+      "round_step": 5
     }
   ]
 }
