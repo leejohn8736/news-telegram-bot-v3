@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "유가",
@@ -65,6 +65,86 @@
       "source": "머니투데이",
       "pub_time": "04:42",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독] 하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1F1eUZkMkFYcl9iWTVydmtZU3BnNGtSakdGMXJoV0w0OGk1Zk56MHgyUUpJbVY2VDRyMUZKM2NGcWZ5TXZOTzMtY1FVbXpILWtFZjhUbTRKTWJHdmtmTHk2VlEzX3ZwTG5HSm1iY3hzQjFKRDc0c3pLczhQNUk5RHk1MA?oc=5",
+      "source": "조선일보",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "유가 3%대 급등, 3주래 최고…후티 사우디 석유시설 공격·호르무즈 긴장 고조",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxZ2xtcnp3UkhFUjNTLUNEajFaOFFVMERuQm04OWFLb3NGVlpvbUk5NzhsTjN6SWVGQnJzYWtJeDJHbmtpbnp3ak1Idm5UNWRWaEJ4Q1g3Qldxd3VqXzR4V2hncGltX28?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "\"車 넘어 물류시장 노리는 '아틀라스'... 현대차 부품사도 기대감\"DB證",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JMnZuRTVMV1FJYlNpVlRUSk40VDZGQVlVNC13c0Vla3hJMU1fVE1OTHhfUHlsWnhWU2NBS09XYU9NbWJYVlA1VmN3TkY4NHdxanE1b2lmcW9GQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:29",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "[현장] 울산함에서 다산정약용함까지 해양방산 50년…“2035년 해양방산 매출 10조원 목표”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DYlQwVFNHdkxYZnR1X2NOeEt1X2dvRGlUOUNjWmNYRWFBbVF1WWdDQ2U5cHNQakxtbE5vY3pYUWpXUXJMcW1HT1RqVTlHZ1BXU3dwSGZHSnJyTzhXX3c?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "05:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[월가 레이더] 美 반도체 수출규제에 나스닥 1.4% 하락…엔비디아 신용등급 강등",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLY0hjQ2lHRFFTOWhzOVdzSlllXzQ4LUpaZlhMbGtiekZhcDctcmJsb2thMllQa0RXd0FDYjVDTk02R0F2NWtQTF8tQ1pmVGxfenl3RmFFUF9rbk91WExR?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아, 위기 시 임시 경영팀 구성…젠슨 황 부재 대비",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wbGdpR0xaUjNoYTJqc1RENjRSTVo0NXRvMTFRYzc0TFVKZGhHNU41Y1VwMG5GTjJrRUt6MXFmdzJNS3JkMzFmaVFPRTFXd05VdHRGeGRPaVNva1lX?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "“한국 폭락때 17% 수익”…S&P500·나스닥도 이긴 바이오 ETF",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fSDdjRnd1cXdpT29XVlcxRXBjWWNvMGQySVdnSGxEZWdzZEQxb2tsanlxMTZoNldKUnE0SktDSGJDcFZvTGJBRjM4dUE3MGpaOHpCSW5B?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "‘AI 쇼크’ 뚫고 버티는 구리값… 단기 불안 vs 구조적 공급 부족의 팽팽한 줄다리기",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0pPeU95dE9iaVU2VkNtcVR6UXBfLWhVZjZVMTlQWXNWOHhFTDRGcHpvOVFKN2YwTkhjM0c0RU5UZWl6T19OcGFtNmRWQno3NDgyY25SRE1LckllLVVndTE1aFhneURRQ2hBR0I4RGNWUHhhSFZTcEl0d1VmaGhlLQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZnFKUlJfSmk1bXdBUUZ6dEVRVGdNN1FvUG91aWwxUlF4UmI4bFp4WlZCaUFxcUhXN0EyT2s1R21WbUFPOTd5WWpsVmxpVGNRTC1qS2pZUjUzdzVfUTZPal9ydXRKeXpLdzRSeFBSTDZOV3fSAXdBVV95cUxORlZCeFF6TmFKQkQxdXY3UXBheFZqQUR0TndKZFFkWk4wTndKQzU0cjhZMEQ3c1JNRE9vNmRRUUQwQXR6OFJWZGlzZUw5Ui1icHRXMjBCSWUzN19UcmNjVF9vS0dhZkRxVFF6Z1cxVWpMWUlWSUd0WQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "불륜 대가 이 정도인가…S&P 강등이 벗겨낸 엔비디아의 민낯",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzeEdUNDB5SXo4cDAxMFVqSjEyNUNDMWVnal85UVBlSkZVODZIc3FJZGRhWVVzYm0yQjUzb1VyenMtUGlvRXd4V2Ixcmt2MGx3T0g0Q1RUZS05eHFyQWd3WDI5OS1HTUIwT1ZIX2hzN0JxQQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:06",
+      "round_step": 2
     }
   ]
 }
