@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "유가",
@@ -569,6 +569,246 @@
       "source": "뉴스1",
       "pub_time": "06:05",
       "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[뉴욕증시] AI 무역전쟁으로 번지나? 기술주 휘청···반도체·희토류 희비",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VSEtrQWVoNkNraVdWYWRQb0Zoa1BzV29WeG04d3pEeWlhQnFLT18yeHpnaU9QdHdwZDlTVDBQVXMySmI2SGlheDFYTFJ4WmFfYlExS1dHOVBZbnJWQkJtQ0FNaElJdEQ3N0E?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "【C1기획】 원자력 안전은 국가안보다 — 원전의 필요성은 누가 판단하고, 안전성은 누가 입증하는가",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zSXF2dnNubEZBMVdaT3FWdEwwMG5SSDFGcDdPeC03enVnRTFyTmxTZTEtWjExcjd6RkNEWEhEaVZIc0ZCaU1HU2ZTOEtzQk85NmJtQjM2N3dkcWxCYXNVQlp3V3E2YkE?oc=5",
+      "source": "씨원뉴스",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "다시마 한 조각에서 짜파구리까지…64억개 팔린 너구리의 변신",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oMkYzNWxzN2dGS2Q5SVVFblVkeTg0QkRublpLYlBSRjFiZ054WnRLbkRVc1ZSLUFSbU1NQmJadDRaeUhlSzhCX2F4V09hQ3FKREw4VjFHWQ?oc=5",
+      "source": "데일리안",
+      "pub_time": "06:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "[2026 산업결산] 숫자로 본 '2026 철강·석유화학'",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyWXFxazZGN0ZXckNyX21FTXhrcUpRdkN0SU91UTEyUXdHYzZZazlHOVJjX1BqUkJVWURlTHRGNHVwdkR2VGlWRDlWQXk?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 분산투자 접고 재무방어 집중…AI 성과 입증 시간은 촉박",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZkMwSjhQTXA4RmxDY0JqTUphQmZGNER5YmhfQ2hJZ0NtY3ZjTm5QSTQzSml2dnFVSW5NbGQ4MTR4aUpHTHNpcndRRmNoLTdoTVpPRzQ5a1U0NmF5b25sNEIzdklDY3N4M3NlZ1ppSjk1UQ?oc=5",
+      "source": "인베스트조선",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "철강",
+      "title": "[2026 산업결산] 관세 속 수출 지킨 철강, 249만t 줄이기로 한 석화",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvejNSTTR6bzJmNS1Qc3pIOExLRXFxZEgxMmJwZDBDNmhsa1RqbDN3MEZodTJ3RmtYblhyUVRzcTNRQzVOMGtrSFY2UQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체 수출통제 강화에 휘청…엔비디아 4.6%↓[뉴욕마감]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pemxYd2M0c284Nk9VNXFURkk0b0F1NElzcmhoWDdwOVhCY0FGUVJLX2o4cklCTmhjaU9YdTNDNGdVcThFRnJZNEVBUDN2UUxaWktiMDNvZTJlbXFod3hfR1UwYUllVnlS0gFuQVVfeXFMTlBfQUxqWnZoY0FqYldMbWdEVjlySl84QWxkR0ozZ2liSUNqMm51aEZmRXVHNWpacE1zMmF3V0MzSzJYelNubmdhNEJnTmdzRkJCWmdQbGZWbWNsUDZqYmpZQ2x6QWdrMm9wa1p2NFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오산업 발전계획에 분야별 전문성 더한다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tWWtVRnBsNG90NUZEM1pMcmpQMzlGQTJUd0hoYlFVZHBuTGI0NWZQdnJQNUhUNV9hQUNmLWFIQ2VmSENNamtHM2JhM0VmLV9NTDV1QUxFVEY1WVZoZjU2M1lMZzZVWEg1bmhF?oc=5",
+      "source": "충청메시지",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"뚫리는 건 상수, 회복이 승부\"…회계·법무법인 손잡고 해킹 대응 분주",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yQ0pmeEJLazR2VGJXLTU0Y1otN1V4N0taMDRPQ1EtLWlMTUxvenZLY3dxRWVOZ2Nac1BUaWFXLTRrX054SVpJN2k3aE1vZmhtMk9qX2ljbGNNcWI2aVdsOXdqRU9zMURnQVZmbDdwYkpPUQ?oc=5",
+      "source": "인베스트조선",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "포천시, 카카오톡 채널친구 추가이벤트 ‘미안하다, 친구하자’ 진행",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40Z1c3eF8zbnZlM2NaYTlQSkkyNXNsTWtOc25hS21VQ2hDNGtsOGdpdE8xOE8wR1pjekI0eU5teUY4NmFWdEw4MURUZmx0YjAxTTNvOXBoNVVLOGpmLVZqbFVtLVZGY2J2WGFB?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "뉴욕증시, AI 반도체 수출규제에 하락…엔비디아 4.6%↓·신용등급 강등",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMEFvWDlPOUtZZXZId0ZISXEzOWhvUG5Eb1Rzc01rRWZxenFCdlN1al9IN2Nyd0djampIeV9zbElZMURvQ1NpLUVxam95V05SRGhYdnZoRmlMNGQ2RzNtTDVxcEM?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[美특징주]이란산 드론서 엔비디아 칩 발견…하락했던 주가는 시간외서↑",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVmYzQjFENVZxZlpQc0hUdkVwTzFGazdLSEd1OGtGRWRkVkNBdTltcVd0VU8xWU05WGFWaHZpdUZvVENJRXdSTHdfckVPcG1PNXJNeFJENTVhVEhDNFg0U29XZDkxZTJpUGdhY1NFQTZkQ2Q5XzlOVFRSQ19CNk1Mdw?oc=5",
+      "source": "이데일리",
+      "pub_time": "06:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "미국 반도체 통제법 가결…삼성전자·SK하이닉스 악재일까, 호재일까",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZR1dtLUYwa1ROV2phRDJoNUhfaVY4STJ2ZUVzd2VGQXN4cTZrbWU1MVZ2eWlYb1kydERnM2gxazFwS09KSmRiY1VBZkR1Yl9RekhFdWFSYS1aUjdiVWlmaU9laEwxQ0ZYM3c4dWc0cThuQQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "06:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "오늘의 증권소식(12월 22일)",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hV3llQWtfREwwZE9PMWFYREtneVN6ZzAyNHRJNWduSkNvQkY5ZXhMR1d6bWtoY2VuVE1GYUhTVFY1SzlRNHVpVXZoaGhLVjJPeHd0V0tucDNPWXRTcjlWUV94RlY?oc=5",
+      "source": "라디오코리아",
+      "pub_time": "06:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 4만8000달러 돌파… 24시간 새 7% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rZGVweldFRzMtQjMtajh5M3dHTnR4SnVNVDJpUmxqQVVwWlZXNVlTaGxlOWpKSnhQMGtaeXNvbmxpRllIRGhtb1RKWUF4OE9UeW80NjUyNE8?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "산불의 아픔 보듬는 안동병원…찾아가는 의료나눔으로 지역사회 온기 더해",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWjVKX2pxTmVsRjNOM0hMcFBGb19ZR2dyTUdabkpFVnFOS3lCVUc0NUF1Y1lPeG05c0F1T29oZXpjOG9HMC1weXhiSjVTWUpZdWR6VEQ3eEtyRlU?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "06:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "北, 日안보 3문서 개정에 \"재침기도…열도 전체 과녁 될 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JWXJsUG5WY2ZoQzB2V2p3RGpTSFdaSUZZVTktR3RoNHVFeEFrWmlFSUN4cVVOSWNfVUdhdDFMYWFXZEFrM1ZIWW81Zi1OT3VHX0FIYnNHeHlGVEXSAWBBVV95cUxPVGx6Z3J6aXJibDBKUk1iNTNPbmJrUExaUjg0X3U4Q1RMYkVPczZiZlRBNEVwQzVxNUd1VHdIcl9FMnV5cEJGV1lsUWVRS0dQb2RFbGRWM05LMkp1VUFfZGY?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "[뉴욕 금·채권·달러] 유가 3%상승에도 미 국채금리 보합⋯금 3594달러로 밀려",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZYzBXYld0YzMzVDV6cVlwX1JVWnRvMzA2enNQMEZOUG95MUVuSDdxWWlRUjhPRFB1cnR5YklXR3V6aFFhU083MFNYdTdIQ1MzOEVVNm13alI?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "[빅데이터로본다] 아기화장품 2026년 12월 브랜드평판... 1위 몽디에스, 2위 바이오더마, 3위 일리윤",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOaE1UZjI1Q2JuMEJaYzRVTnpsbldRMHVvTjBxN2hwN21ydDJyWVpVdTZEWGIzMHR6azg0dTRJNVlZaVBJbDlHS0pnSGJZaUw3LUZnMjdXVGNaeEhNdC1PMEpPcXJkNW8wX1Nv?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 머슴이 아니라 상전…\"앞으로는 이렇게 해야 살아남는다\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsckZoYUZfblRNWmROMlB6T1pGUzFuTWprd0tZeEtzMFE4VHJ4ZEVxVnFFb1BLREYwR0o5Vkl1QXc5cWx6bWhGTVlRalFHbkt6V19OcXk4YjMwUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "HD한국조선해양·HD현대중공업 상승…조선주 혼조, HJ중공업 1%대 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CN1Q3Y3UzaUZUNmpPSFRKeWpHTy1VNEtKdlR3MkczSWEyOENwc1NYRzVkR0JWYzY4d2NJWEVxbmIzZTJua3dZQnAwTE5IQmRLbzJsWXZOV000OThrVXBUczY0aE5xWmxk?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "[빅데이터로본다] 가구 상장기업 2026년 12월 브랜드평판... 1위 한샘, 2위 에이스침대, 3위 퍼시스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyS1F3Mi1QMF9qR2l3Q3RRb0hJajJOMmRoZGcwWGV6YmpCbVF1dngteDRmUXJYN09INW1QTUtLRl9TZ1NvV3JWTTRVZm9JelUxaHBnVmJadzhCZ2dFZ2k5YUNkM2M2UWZTWGhj?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "[국제유가] 중동 악재 속 3%대 상승…브렌트유, 닷새 내리 올라",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oY1AtTzZYNWxKYUFyNGZ0bmR4LVZ3S0t6amlpWFBjNjVEYkxNYk1ISThDQm80RUVhOVRGR3VvcEd5NURWNlpSNFV6NVN4R1VSSWo4X0xXQjNrdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "친구들과 함께한 베트남 다낭 여행",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQmR4MzBnaWFiWE8xSFVOSHFab2trZmxaSkM5M3RMU240MGxNVVpQZExad1BycFdFbEt0Rnhtb1RYQ1Y2VTRvVEFxRkk5ZmI1bHFUTWpkYU5pTVQ1N1l4VjU4N0lRNUkwQmpZ?oc=5",
+      "source": "충청메시지",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "정문까지 오토바이, 문 앞까지 로봇…비용은?",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGNyZmJuTU5XYUxrVUVleUYzajA3aHdqaHZQNDdqOEcyWVN3Mm9RT3RHZk44dmJaN3JOSEJiRG5zSExUYWt2eXBKMlM5akRjcFNfTnM0UHFKNGJ6T2tBZzhUR3FSMEQ1WmZ1RWhzTEhJeVJ3TGdsbGY0TlZWRnk1UEpwVDU0dw?oc=5",
+      "source": "news.sbs.co.kr",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "TOMI Environmental Solutions 주주, 주식 보상 계획·정관 개정 승인",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WWkxhdEdqd2tXZ1BIc1dpMTVnSmdFMXlkcUpxS2Z5N2xwMjhYX2NPU0Y2NGNnZXpJWkZvbGs0T19wWVhrNnVTUGJnM0o4SHAweThvSW5JSlJaUTczTzJRTzJHdDJTTTJtVUNEVUUtdw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "2026 인벤 게임 어워드 '올해의 게임'에 〈GTA6〉·한국게임 〈붉은사막〉 석권",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmcEFzaE42eGJPZVFXN3NfSVNhalFiZHJzYjFmcFZmb1dUSlZMaG0wS1cwemJNS1czRk5pblJCTFJoejBMbUpVbFlqMVNsSFE4YmNHNTVDSUVTUUtteUowMFRrM0xNMEdtV2Rj0gFvQVVfeXFMT0NMb1hIWlVXSXNEcmMzUi01ODlqeHp0d1ZyRGVsUnJYa0tscWhJNkI1anBRbWZWUGZ3NnhJTDQ5NnVsTFN6bVpLeDhKTFlIWGgwczFhRzFHSlA1QTRuSmdQSmh3RXF4aTZYZUJHVGRR?oc=5",
+      "source": "글로벌E",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "회색빛 물류타워가 미디어아트로 변신…현대차 울산공장, 67억 들여 경관 개선",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QYl9hNFFRYW1HZWlLNURnbjJPN05xOGhCcExMeXRnRGlxOVl5cWwyUTVRQ0RaS2ZTdGNzNDFkeG4xRE9qUGYya1lkMHFxUjA5?oc=5",
+      "source": "문화일보",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5",
+      "source": "조선일보",
+      "pub_time": "06:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxZHlsQk80ZGotV0lNYW0zR1JMZHVLcVowNm0zdXJXcUtiTFdHNWJldVFJWE9fenN6NG8yMGJ6cHA0UVpkRkFuWjVtVV9ZNjRP?oc=5",
+      "source": "문화일보",
+      "pub_time": "06:54",
+      "round_step": 5
     }
   ]
 }
