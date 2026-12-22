@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "자율주행",
@@ -409,6 +409,246 @@
       "source": "경향신문",
       "pub_time": "20:05",
       "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, ‘AI칩+메모리’ 실전 검증 거점 美에 만든다",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGlRQk9CWTJ2Q0JzMmtZTUV4SmUxNDN1ckhVcVdjVEhxZjB3Y09mWk5xZUgwOHNkcndNN2U1OVlETF92RW9Fd2VaZkVhSHIyVEVBUFlYMTFRbWppQko0OTVDQnl2ekRUTDhWMkVKY3FMTkdHVDNUNlF3dlRIdEdHOWJkVkQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "20:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "“전현희 세종 출근 5%” TV조선 보도에 ‘객관성 위반’ 법정제재 의결",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IeVFlZ1UyVUdNREZDSjhoams3bEJyeWVHRWEtUi1sbmF5VjhXVUVTUDZ6UllsRERPOFUwbVBTUnJsbkpBWmlrQjBCcUFSRTJxMGJGM2otcW5oQ1FNMTRMZE42MzVELXFQdzM4dTJ3Y0Y?oc=5",
+      "source": "미디어오늘",
+      "pub_time": "20:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "한국폴리텍대학 로봇캠퍼스 로봇전자과 백영섭 학생, 두산에너빌리티 최종 합격",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VTFJrSzQxMGc5ekZua1BkZmdXWlRiNzhiR09telZtQ0NRMURvVG5ZUDRDOWZ3dHlDUXUtZVczeDQ1RmlLOWk3SGRTYm5IVE16U2hqWk9IYVhMYjVPcnln?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버페이 최대 5만 원에 숙박권까지! 12월 마감 전 꼭 챙길 위기브 지자체 이벤트 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pN1NBTmdFUDNtVlM0ak1KVkxfR1MwTUYxUXNyY3RocDJlMEFZemx6RlNkVWpKcnJSd2RCVEViVElDTDRIWGVXSjIxRzY2LXVHQkxkZDln?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "pub_time": "20:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "주차전쟁 김해공항... 대행 서비스 해법되나?",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14akhFTlgtU3pnZmFvR2dhQmlPWFBvUEFobXlzelVjY0tha1lHdWlBNEV0Q1dvTXlJR29PUmhmLVJZYmhzdGthQ2tmTEpBSnJHVTZDSQ?oc=5",
+      "source": "부산경남대표방송 KNN 뉴스",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "동국대 경기앵커사업단, 바이오·헬스케어 산학협력 성과 공유",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oa3FNQTl6YS01MDhlUktYQzJFNTU0ZTNObHNxczI1ZkZfZ3dfdE50d3J4UGNLWF9PMVJ0QmdyUWJUS1FBM2VVY0pvbFlUTW5fR2NxRmN4UmU5VVVJZGRHWjFWZFYwM3VhSm9yNTNJaVBqYTZuajVfNzN3?oc=5",
+      "source": "로이슈",
+      "pub_time": "20:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "장애인에게 여행은 ‘어디로 갈까’보다 ‘갈 수 있을까’가 먼저…무장애 관광 환경 확대 목소리",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvNl9YT3Q5ZURMNmlWUTlSZGVFeFN3cHNvLVFhbXVCUVRQYkN5M0Q5dmswN0Z3OGRPX3pHejNYSjlOei1zQ2lpWngzZk50Qk5fcHR0c3FUbGJsUDU0Qzh3ag?oc=5",
+      "source": "유교신문",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "美 의회, 대중국 AI 반도체 수출통제 강화법 통과…동맹국에도 규제 압박",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RWGNuNTRFZ3NpTnJrTWlPNlRVZnJsM1lIWjFFQnBPY2JUalpNaFJBY1pyWVB6ZV84NUhfZ3hNOXl3NFktdHBIVW9PYW5qTTYxR00zNlVB?oc=5",
+      "source": "인터내셔널포커스",
+      "pub_time": "20:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"현금 챙기고 가족 암호 정하세요\"‥AI 해킹 공포",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fcWwxaDJzSUg3eUlMWTZVdGlaQ0FfLW5uUWJCSDM3ZzdoZ3hKWnhsZ2RXQ2ZNZE1uZl9WU1FEUldpQ08waDY3TlZ3VU1fMUZsclduamRrQndielZ0TE5KTHMxYmtYNUcwQ0t1UVFPZXg3RzltWlh3VDFB0gF6QVVfeXFMT0JleldKX19ud2hTZUUwdl9EWTA1dmFPeXgzb2NuX1FUT3liNXFPa3RhNlhfYU0yazBLc1dCdlpTdXFHdjlmVDhBZmxicU5JbVlmY1JwbEU4bmhWNTl0WXdaQzF0Z1ZTYTlWNjVVY3ZlSG1VSjZGektycmc?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "안양그린마루, 기후활동가 역량강화 교육…인공지능[AI] 콘텐츠 제작 등 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ESmgzc2huS0RKNFRjZFR6ZzU0UDFlZGpiNTVrT0ZTU1hCenRiTVJHdkxjNmxOS21EYlMwYTZ1Zi1KUHNabjFmbXZUbw?oc=5",
+      "source": "더코리아",
+      "pub_time": "20:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, ‘일렉시티 수소전기 광역버스’ 출시..1130km 주행",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSDBGdEVyOGdZWk5LLS1MTDdpNkhTbldtOHRLMWRTM0dJc0xsbG1xNzZzVXF3SVFOT21ZMV84dUlnUS1mblEwcXlEdXMzSEpCRnE5dGd4ZEFJeU5rdFlVa2xYb3o?oc=5",
+      "source": "탑라이더",
+      "pub_time": "20:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "외국인 부동산 이상거래 543건 적발…서울·경기 71% 집중",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vVmk4YmcxT3p3MHVJMUpBTEtWSHdfZ19nMnVqbFpYRTNNZXVlQlBVUklGaDVYWTh5alVxanNWV2ZRWFJDQVB1MzM0NzRoZVl3Q3dnaDJWblBMel9zSTNFMzc5SDhSeVAtX3ZNQkdDSVVqUQ?oc=5",
+      "source": "www.newscenterkorea.com",
+      "pub_time": "20:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "정부, 배터리 산업 위기 대응 나선다⋯\"지원방안 조속히 마련\"",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mMWVYOTg4WVdjV2h0OV9EUDRWMWhTOUw0UlpRSkdaUWxyMDhnSjYtVnFpcjVBbndiREhWdUtEN1pIdE5oNW9TR3VGTQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "20:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[서학개미 레이더] 엔비디아 주가 3.6% 털렸다…중국 반발에 반도체 휘청",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IM2Vza2N5OGJjZzV3WTRJNEJFT00wSER3eUpfMmRadENnZTVYcV90RmwwdXJ1ZEpVbWlzcDhGVDlxdmJ0ZGNKem5R?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "한국남부발전, 갈등관리심의위원회 개최…에너지 전환 갈등 예방 강화",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMk9Kby11Y3NVNzcyWnZBVER3SFQ2b1FzNHVyelBJQVB3b0dBRUZBOWhBb3NEYVlvY29UTXgwbGRLOUhWeTMzMFI4WVl2MWwzeVB6T3dHUXBvS3RZWG9Yc2R4WFcyWGhNYlhBb3hkN0hCekt2ZU90RUxB?oc=5",
+      "source": "로이슈",
+      "pub_time": "20:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[미리보는 이데일리 신문] ‘닥치고 AI투자’ 부메랑 맞은 농슬라",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjN5eWx3SDhmWEo5ZUM3ZE1FQXF3cjVENUFEOF9JWGlzNGZmVERfMHlvU3E2TGdndzdjMkZYSTRoUTgzZUF1SFdWWURhU2o1aDhKRTlZcjZydFN5ZXVrNENoaTY0QjJOWUQtV3hpb3h6SkYxMWRid1lzc1g0eUJWUA?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, 한국여성경제인협회 경기동부지회로부터 이웃돕기 성금 300만 원 전달받아 송년의 밤 맞아 지역 취약계층의 따뜻한 겨울나기 지원",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqRE5wMjdETTdkby0xRkNBZHNBekliMWI5Q3N1d3h5V1pIeG1VWTBrSlNoZ2xDY3B4a1JNWEw0bi1hWlFjQkdMdXF0WjF0cGZhN3ZFY1paVUFWTFljREtlNW1FSmpXa0sw?oc=5",
+      "source": "한국소통저널",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmM2ZGOS0yYTdOYkJ3SlJPX3ZjZkxXSDFIV1JWMVR1RWtIZTQwVXRPUDgzWVRCbEF0X0s1bXU3N2ZyWlluaFdrMl9KNWhVU1BZdmdXX2NYWE9VTmdP?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "윈터뮤트 \"비트코인, 연말 4만2500~4만8000달러 박스권 가능성…ETF 유출 부담\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8td0hqdXFlQVpUNEpxdi1yUmV6YnZDYlg0NDFraERnUXBjbGc0M0R6LU9Pb1dYTWN1SF9BdU9vYUp3Q3NnRmVlT0NqWU5aV1pw?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "[기자수첩] 대한항공·아시아나 통합, 기업은 커졌지만 소비자의 선택권은 줄었다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iWE9ZLUJqVWNzRV9iSzVxOGhKQnk3UkItMmt3aGJ2RTJZbnpHcmhoVGpROXA3amNnWkNQbVoweXFxQ3dZdW1XMjBFNUR1dXRRUWM4VjBaemtFTTh6MFAzZ1cxNlE?oc=5",
+      "source": "경기헤드라인",
+      "pub_time": "20:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "[동정]의료기기 공모전 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQWNBWWJramFRWFRrRXlEVDQzakxhODU3TUZBU2lNbjJEMDNBSjZ4YXNDOHBBc2toY2E5dEQtN2MtN0lpZ3ViY1NES2tfMnM4QjJZZ0ZVTllqVjFmM3JVcllKTzVKTnR0bHc?oc=5",
+      "source": "병원신문",
+      "pub_time": "20:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "배달 기사 대신 로봇…'천룡인 아파트' 대책 될까",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hSjlvQVhCX045VzZBbTlsampNMTZGNTVzUXVSODFWRUVtZjYzbkpoUjg2N2ZiRVFFWlF6cFFRTUtzTGlLajkzME5BUUUwekdLZ0stZjZrYnllYWxvQ2pSRDRUajZMYS1TbnfSAWZBVV95cUxOY3BheElBRDR3UE5Bem5xUVRyR0o2ZVpmVlViMzVyRHktWWxieFhyMnFSZUlBdWhQdjRGOGl4dzdpbXhISlg4OEhsbG54VXAxNDA5bkkwdUdVQUhvOVFHZWloT1VZeEE?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "엔비디아 반도체 우회 공급 의혹…동남아로 번지는 미중 기술전쟁",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ic3k5OVR0WXZSQ1BoQm5DOVBhUXRuTzNKUEtjbXJraFA5OFFVQXJuYjkyLVVXc0ktVWVUdk9SRjVmdUhtUnd4OWZ2WUUwS2pYblh6TlFn?oc=5",
+      "source": "인터내셔널포커스",
+      "pub_time": "20:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "[MJ포토][한국경제문화대상] 유상원 에인에이헬스케어 대표, 헬스케어 산업 발전 공로 인정",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaemhiR25iQmE0Q3lxUWxPXzJ5VkRWWTJZT1lQa2pjRWRUQnV4UE9XMGFlc3F2b1BlRFdFaUFxXzdGYy1JdDBIN0p6VzR6Y0lkbnJsN0NsOWVkMG4zS1lOd1ZBNmpsV28?oc=5",
+      "source": "문화저널21",
+      "pub_time": "20:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iRlJPM3BBeFNWR0F6b3FIbkFlSWRFNVdGaHZSeUtJRXMyRlZRYVZkaFpwcXVuZWJ3LXp5RllpYTZSYnBqejFBY3FQSQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "대구시, '집 없는 청년' 부동산 중개수수료 지원…최대 30만원",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0aHFnSW1EWUVVMWtZZ2lHSDJHeGFQdkNZTmdKVHVKbmhqSEpXN2xyYWluZ283MXp6Y0dMeWJINzg3RDdtcDVySnlEemZsdThNMkE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "20:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "교사가 직접 만든 에너지 교육, 학교 현장에 뿌리내린다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbDNvYy1uQWhaZEVIcTRjSkpOQXk2WEttd0lmQWlIUnBTNmxzVDlGdEVfemlJRXhDcEZuaUZ3UUc4V0lIM2Nvclp0Uk80eTUwZDV3UTJmaWQ4ai1wLXI1SzFDZ1E3Zw?oc=5",
+      "source": "인사이트N파워",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI픽] 뤼튼 '크랙', 청소년 하루 3시간·월 10만원 제한",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPU2JWZjBlQmdGajdzWjJNWG5PdUtHRERSZDRkMEEzTDBCXzFCeEo3bnRvTXZtX1I2SXZIUnhrcFNTNjZRcHZlNDZiaE5XVm9aWUE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "20:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "ECB 금리 인상 전망에 유로존 국채 금리 상승",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SYUxyN052NEZUUVdpdGYxLXNnbDJQSUlEQmEtMUk1dUdMNFNrVU12N3VETVBWXzZqSS1femVUWFNLMGVCRGZGZVVGRm9pQXJsWHVqcElIc1E3bmxsRWYyWTRXbzNZYmFuLUE?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "정부, 연명의료 중단 시기 확대 권고안 발표…‘환자 뜻’ 우선",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pNzVFWm9Wem10VGQycjZ5WjJiQkY5R3dTVGM0UVJNOEhWM05zeFpmZUhxbFl1N0VBUU5vWjhQRS1SaTRhaUYyUi1sR2o4YXVzS1czWWRTcmh1QQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "20:37",
+      "round_step": 3
     }
   ]
 }
