@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -457,6 +457,190 @@
       "source": "JTBC",
       "pub_time": "20:35",
       "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "구미 KEC, 최대 5000억 투자 ‘전력반도체 파운드리’ 구축",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWd6eGtfYy1pbXhQVVlhOXdTOUN1eWtYa29xMkxhN3BneThvdExEUEd3WEpVdWZTMkhPSzRaQ19lRGRybHh1ZlY5cVYtQXgzNTNPSkluWXhSRGxQcEgyNjhzQXZLaG51dGJ1Zg?oc=5",
+      "source": "공뉴스",
+      "pub_time": "21:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "李 대통령, 부동산 불법행위 대응 점검…부동산감독원 설립 논의",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4VEs0WThtZVdqaFNmekdmNHpzdkIwVC0wVUpNVEJtWXdNRXp0dFRaVU1nVnI0WmtXbDljVmxhVFppb2E1bjhtMTZNOTZfbHZ0SkM1cA?oc=5",
+      "source": "이투데이",
+      "pub_time": "21:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행업계 이모저모] 홍콩익스프레스 연간 탑승객 800만 돌파…하나투어 FIT 개편·관광공사 감사 협력 외",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sLUk1Z0FKSTYwcDdDWW5Fa01OQ2tVR1BuTk5rUlVwZTJxamk2UVQ0WTdvRWpYdERaaC1UUDdPOUZVN0RXU0NhYkxucjAwbTlaeHBqcVJRM3lSdVVlUm9qOW5mdW16eVZ3c2c?oc=5",
+      "source": "비즈월드",
+      "pub_time": "21:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오빅데이터 홍보 서포터즈 2기, 콘텐츠 87건 제작…우수팀 3곳 시상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lanhaYkhnR3VwZFVQX0Q2R29oUXJuWUJkaHpRUHBZQXV6VzQ3WWRvUGVETDg1Q2ppTDl3WmhVRDBVM0sxX2dIS05KRXEtS3dkV05nckhEUDRRWDNGVmh0SEhWN0M?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "21:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "한국콜마 수익성 3배로…K뷰티·신약 ‘쌍끌이’에 신용등급 상향 청신호",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42TkVTZ1U2MDFEZmowRWRxaHFLcmV3RkloeDBjWjZzaXp6bHA4d3dvRzJwZ1dFU0FSQ1c3bm9tdGE2SzBjcXFnZF9IWjEyN1NZU2laTDlqZG4wM3VKdm5tODM5NGrSAWhBVV95cUxNSWlwNEVyM2FCSjIwbmxudWxsX3lKb3Y5YUdMSFZyWDYxRXR5Vi02ZVpMYzZWcXVUSTFzTjlCSzU3U3h4Q241Q0xZa1VuSXc0VGVMZ3BDQ01Rc1NQbTlpckhmb05veWFJUg?oc=5",
+      "source": "경인방송 뉴스",
+      "pub_time": "21:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "광주대 사진영상미디어학과, 생성형 AI로 광주 북구를 다시 그리다 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wSFBPR3YyWndKZXowUHVMbmhyNXNtY0h2YUt6YkVfNFJ6bkc4ejZkaG1sdkZWZWtqcWw3c2RPci1YUklZTmM2aV9kMA?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라, 장전 390달러선 약세…자율주행 소송에 투자심리 위축",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GSmxLR2JBbHNZcmJpRjNHbGlOYXNBWHExMHZZT2cxQ3ZzaVRiNm5yNHk3Y2xueWZER080MldWaHBLM00tSHBLeW5VMm4yRF9OWkotazZCajZITEhVcFJrRHZ0TVNKYkE?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "대구시·산업통상부, ‘피지컬 AI·로봇산업’ 육성 협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wY19udWxFRUVuaUpGQjdEbkZ0MFNWT2JpX2U5UURYNWhCei1ELU5LSl9ta3hXZXh5X2RxejBMWnBWRVlfTFI3cWlSTDlZNkRiX01CWVRzVWVHZXVGX0o5TXJxcWNheGZKeFZuTg?oc=5",
+      "source": "공뉴스",
+      "pub_time": "21:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[서학개미 레이더] 엔비디아 ‘AA-’ 강등…10년물 5.02%에 PCE 겹쳤다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tVGZMYkRNWUlXSV9laWZ2WExwMmMza2hlcWZaSXc5djd1QjFWbDhfblgyMy02WWw2N25EblFyM1RLY0JBb3JodHFn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 3만 달러·이더리움 850달러…분석가가 제시한 마지막 조정 시나리오",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmSnN2NGdzNVJrd1lhbXVmbnJhclowSnB1OWotMjRkZlBfM3Q1Y3NOWVc2cVZzU3BSWXVVVE9oYnNJWUZoZWFrUjVn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 로봇 경쟁 뒤늦게 뛰어든 유럽…제조업 노하우 활용한다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90ZzFsa1hvUktyTEthYkk4Qk9MYURFUlktUUJiM1c0NVFtdkNfazdMYlpjZE1TMFViMlRFR0JYUTRCaThvTFlTZ2g2aFcwWDRuQnc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "21:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "현대차·기아 '하늘 위 충전 드론' 美 특허 등록…배터리 한계 깬다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MkVYTnlZZ2xIeUZoNTdRODRMSm14M01tX1IxZjVYUml3a2l5NV9LdzlDX0V0cmpNT25hVmxSTTNIOWdDUFQyS25RdHhNR1NNUUdZUzBhT0NBaFVYY0huTjN3S3JvVlRoR1lB?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "21:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "日 금리 인상, 중소기업 폐업 방아쇠 되나…27년 이후 부담",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjFjVjUwcGJoT0poMDRjcVRSVXNLczVtekRnanQ4cEpmN1AwdlREVWZFWlI5S3JUeUxrdEtjQUx3c2FBcjhKWmRaeDdOV0tmZ1BueWI2dm9iSzhWVFlZSzl6ZnVBQWdwX0pOQXFNeXMxR196dUN6c0Q0aDBGcHNmNFB3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "21:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "[2026 보건의료 핫이슈] 돌봄부터 검진까지…의료의 지도가 바뀐다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aMmlTR2FaUjBQb3N0UC1CaUJBemNZa1U5dnp2clVxN1BZTGlCOWdpN2dBMkdfMXYxdWFWeWxnT3RNX1I4c21UX0o0MUVlQkRDYWZOZmVZQ3BSd3I0QUlVa0lZTWFqX05jS2dV?oc=5",
+      "source": "헬스경향",
+      "pub_time": "21:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "브라질 CVM, 중앙은행 기술진과 토큰화 규제 협력",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTdFB6MHg4dkZSeG9wQkNmdjhpQUh5TTBGYjAxT2NjREdvZEVPaXZTNk9MZURsSW9SaUh0V1lCWE02STJ2MlMwdzNjUWlta3laQ0E4djVn0gFbQVVfeXFMT0NxYWk1ZDJZWWI3ZnEwR1NleEc1OWdsM2s5QnFWNFF3WjNjWEh3VnI1dTVtVTBGQ1pld0FITUpPLURjb1I5UWVMQ1NwczlHNC1oSE5BOExPSjNlcw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "21:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "신한금융, 자본시장·AI보안 전담조직 신설…KB증권·안랩 출신 기용",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LeW1TY2hxdGdtMW9wa1g4bG5CU1NuUWJjWDA4NXpEcXlXRG16TnRiYjd4YjZrSlFHQ1ZFU0UzWnZZLVI5ODBycWZIclR2endWYVJybGhSNUs2MW1xMFMzVA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "21:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "배달기사 막은 청담 아파트, 배달로봇도 퇴짜… 찬성 ‘0표’",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUtXMTcyalpwcEVtd2ZPOEFWdU1hcHU0ZmlDMW5YcWRSRmhfSUU5SHZVekgzeDFQZ19CSDRVSG5zbi0zcWVrOFdTemgzY2FTd0M3cGF6clpraE92U25acnhLbGhkbnhUWDNHZHk1RV9wemdfR2g5cnJTdlpBcUwwMnZnUHZINk9IQUHSAZ4BQVVfeXFMT2hDSXVia0VYYUYtQkg1YnQ3OTZSRUp2czZXcDVpbnVFZDNxb2o4QWxYcGZoaXUtcTI0UndWaUZLcDByYndkc2VaUUlKakk5dVlzTDhSOUlfbmJzWmM2NUF2TmRseS1iRWJFb3dRYVRnd2owZHRTczgxaWluanVPSHdXTWMyMUI2VnJfVzJsV2loN05iYlBSX1RxcEtKTHc?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "21:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "[구리 소식] 경기도지체장애인협회 구리시지회, 장애인 전용 주차 구역 계도 캠페인 실시 외",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VTXIySXhuc2RwZzRYS244SGM5Z1JyQldGM2RfZnUtUGFDWTJGbEtaMXUwaWFHRm1tbUJFSVRrUVB1VlJrb0ZaZm0xVzB1aFFkWVd4cWZMYVhqVEt2ZklyTHF2eUhGY3VNMnF0bzVfZFTSAXRBVV95cUxOdTlKOUhULW9pZnN1bkNrTS1JRDZQOTlQNy1qQmp0OS1tOGVKZU5qaWxNMmdSWkRMNnQ1OEI5QzZROExhQmc3U1MyaVkybGpsTzh4MVNJLXlzcm5kWVh0VW50WHZfMDhFejdmSm56Y01POVJ0Qg?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "21:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "대선 공약 ‘부동산감독원’, 다시 띄우는 李대통령",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QWFVQdi1lUjlEVVFlaFhtaFNheHJmTXdneTZMWlJxMGFqem5qTUNxSDctT3d2ZTNzdlJSXzVNdjdCRVZjZlZVLVlScFFuTjlrck1xSXl3?oc=5",
+      "source": "매일경제",
+      "pub_time": "21:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "내년 AI 신약 등 미래 바이오기술 선점에 8736억 원 투자",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JUURGck9RcUcyYnJmMHR5ZEJvOVRXLWl0UXhiOGRoR3ZQemRKdVc5ZUwtbERyRFBSams2Q1RhMjRyZTYyLUs4aW1xWjk2SUNncmZlMkVlNm1KZ1dpanc?oc=5",
+      "source": "한국방송뉴스",
+      "pub_time": "21:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[서학개미 레이더] 엔비디아 94조 쐈다…‘AI 중앙은행’ 내년엔 고른다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbmJOWG1DQVM0SVNPWDBUbThuT00yVm8xZlBiZW9rODZCQUpGaWdGUDIyT05XSGJCemJaSmdDSzNCeHJ0LTItZ1ZR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "헤지펀드, 비트코인 선물 숏 3주 새 64% 확대…ETF 유출과 겹쳤다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVb0pRb3l3Vjg3dFhBTWg1dXpGYTk1TjJWNTRQVURwRDZlOEtDYzY4aktiZDJ6QkF3bHoxdjN2UTF5RU52ZjN4STBXQjZXT1ZGZmozRmpRUTFiQlNra1d4ZGlTbExNcm8?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BZEd4Z2wxcm8zYkpuMW04SUpBNW13N0RiNFhGbEJJUG16UEpEeEplbF93TTlmbGhNYjFXRkV5aEdna3dTLXNEendjcTB4Tmtfa0toU3lZcF9BVVNIM1RKbA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "21:03",
+      "round_step": 3
     }
   ]
 }
