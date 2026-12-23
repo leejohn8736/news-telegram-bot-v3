@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -241,6 +241,222 @@
       "source": "아주경제",
       "pub_time": "20:03",
       "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "[유럽 특징주] 獨 최대 방산업체 라인메탈 CEO, 올해 자사주 매입했다 57억 평가손실",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OOHd4NHBSZjU2cnVkd2t0MlVsVnFUcGNUU20zMU40VzgxV2JFcXZQSjM3aUlOZVh3X0FXbkc2bFZVVEYwcEJIR3N5NzM3bEROVnc0eGZlZ1FCaTEw?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "EU 집행위 한수원 수주 체코 원전 2기 보조금 승인",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mak1MbGxxenJ3Wm4xaG1KbTg2MmU1dEtuTlBVV25SbENGMHF3RGJlcE1WWVRucWR3bGRqRlp2WnVZcWlhU1lCQk54SEc4VEJhZHN2NzFxOXpvR3JGSlYyR0pEOXVGelNkNkExWA?oc=5",
+      "source": "중소기업신문",
+      "pub_time": "20:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "李 대통령, 부동산 불법투기 근절… 감독원 설립 본격화",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jak5VYWg3UjNLVjJRb3E2OHdKNkt3VHRRVi03VUl5R1Y2Z2t4NFZ0d0NwX3ZieGlQbUxkaUJ5UGMyVnM1c0xMWjJ2cXZpbU10RnQzaXJYRHZWek40OXNUQ0ZFMzZlSG9NazE5NVlvONIBc0FVX3lxTE1lWVhGWUJadVJtTmtoWGtLMk5VdTBKQ1kzQno2UVR1T2djRVBmS0Z2NzM4b080MF94eS11SWdWLWdOMWtIZGJFS0YzOU1Gbnlrb0RTT01vMUtVN3paMktoYWtMeDJudUdyLVBmdXBpV3NXelE?oc=5",
+      "source": "대전일보",
+      "pub_time": "20:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "조선건어물, 초록우산에 크리스마스 맞이 건어물 선물세트 30박스 후원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5Z1hXU3RkR0tiNWtuNTNpdmE0N0xrcm5pUnk2VTBZcGFHQm1aS09zSHJ0cFltZDFmRUllc2RmNFlDaWdMSFFiUjVYRUpNSnlvZXFTTXpTNG5HWmlWTDdMc1ZqVlVzeTBIeURhcGN3?oc=5",
+      "source": "금산중앙신문방송",
+      "pub_time": "20:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[국제/반도체] 이란 드론서 엔비디아 AI 칩 발견…미국 수출통제 ‘우회 구멍’ 노출",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzNHp4aVRaVkJubXN6MTBzNGVaNUtISVYzVktyTzNYNkVXZ3JtTjdMLW9QZmdWVG5UcjZaVEl6Z2ViMGtlcUg1bTVWT3BfTVFKa3dPdF9lSVhldTg4ZF9qRnN2c2xxdk1GM0pCMWFpYng?oc=5",
+      "source": "굿모닝베트남미디어",
+      "pub_time": "20:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "달리는 길이 여행이 된다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4dGxwWUE5YTdaTDBJcmdRZkFucWpiRV9kdEc3VzFHRXRxaTZQbTkxZDQxaktuOUNFOEx1dUlrTW1RQUt5T1NKc3Q1dlNDaEx2LW43bFItYUpVMVV0WU95T3NaMDVmZFk?oc=5",
+      "source": "국토교통신문",
+      "pub_time": "20:42",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "전남광주시의회, 일본 사가현의회와 지방외교 협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSGNoX08wc3FpdUpYZlJSOGpGX2FDTFRXbTFjN01WeEp2eTFJZ2s3dEtlYmVUNDJ3ZGg3eVlVT2NLazExYzByemZ6Y1gtZjRNWjZSd1NLSEVFckdaeVZYWDVCOU11cVNjYlE?oc=5",
+      "source": "전남인뉴스",
+      "pub_time": "20:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "자율주행",
+      "title": "정의경 국토부 2차관, “자율주행 상용화, 안전 확보가 최우선”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdjJWUmZwN0J1V2U0c0VIczlnWm9QcEYzcllJZklDckNNN1RpVDB2OThNc1RSbENVT3M5RjBZNG84a0ZSdXpOY3NCZ3I2WExXVnVwZGdFZE1TaUEwTUdOV3N0NA?oc=5",
+      "source": "국토일보",
+      "pub_time": "20:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "내년 증시를 좋게 보는 이유 : 연준 금리 인상 사이클 종결!",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNDlSTzA3NXRaU2V4WUxqZURFTVdfWmx2OXBsNE1vYUFubnFpa3dJeWp3UmF2LWo4Q2J1Y2ZQd2U3U3Z6QlpQYjA2a255TWlud19JYnB1MkZOaFJxNTBLaHpPV2hkaV9HTmtieFVhYmFQNExzU2UxV19pUnZXZ3J6cUVlaw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "20:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "대웅제약, 당뇨병 치료 심포지엄서 GLP-1·디지털 헬스케어 논의",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkY1k5ZkR6dU56QmV5dHhHMXpqb2NKX2tiZHZ4aUhQaldmZ25GUzBJbkFKX2lHN1pNTS11cTlNS0tUMDdsQzZzLTRqYW9OWDFFOS1OVVRGd01jdm43blN2ZHEwRXhHM3owbnBwemFVMElpNVBUVGtDU1d3?oc=5",
+      "source": "로이슈",
+      "pub_time": "20:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "국회예산정책처 “생성형 AI 확산 시 2035년 실질 GDP 3.2% 증가 전망”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXSmdTclJ2Y1lzQ3hIWDVjYkg5NWMzVkVhZVlXSTZpR0NGMmd1aWxjM3Y5Q2pTZ19OZUFpU3RQUjd4dC1yaUdGZThhTkFKbGhOQWdRMXZYamN5QUxFVEpmc3lzbWg4TkJOSkNWV1BSTQ?oc=5",
+      "source": "여성종합뉴스",
+      "pub_time": "20:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "트럼프 대통령 \"中 수출통제 법안, 무역전쟁보다 더한 일 초래할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmR2JIamJDa2ttTmJvWFlKdmw5bUU1a2kzV0N3M08xd2NkV0xBcDdjZlR0UlpZUlVmSk05eDM5MjlpVHBUNGozVFQtODJ5c0FXSHROQlRCdmlWaG1UOVdpdTdIS0hhbmZO0gFuQVVfeXFMUHhDOVFWRGhkaVhoekZndWI4RlBNaGdrNDhPYkFJdlI5cHB0d3V3M2stVWQ4SURIYTJCWmR0ekMybEJDSVpDVndOdTZfd2pZS0sxSFJLRDRYd2dVb2ZQdFR3WWJSXzhCbExIT3p5ZUE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "20:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "일동제약, 미백·주름개선 기능성화장품 ‘멜로미인’ 출시",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTNExHTjA4WXVFajlpTWRXNktyY0N3SnNqNkFLdEJRQ2VHMzZjUkVKZkNPOXBaX0VIRHMwYmE4TjdGM0JUMlF5SzEyQmszNGt5Uk1BSGhrY2NCU0hfZ2JxVDhnaWYyR1lMTmZ4OA?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "20:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 5만달러 재도전하나…크리스마스 옵션 만기가 관건",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZE1wU3Z1YS1CX09VeE1aelU2d1Vnd0xUdkkxUkhTSTM0M0hwZXlUb01GeER5OGk4NkMyQ3RITVItMkVaMlFfb282ZWZ5SGNuM1dXQVJtcGdUVTJUUzc1Y2lrNG9hMTZfNUJPNWlQNnhrX3c?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "20:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "포스코그룹, 철강·리튬·에너지 3대 축…29.1조 투자",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ubm5RVDh6QjRwZXN4TzhjdjVnWFF4VU52VzYya3Q0QzZvY0NOejk0eEVpTHJpTld5dDZRdUlfRlhIOGtTNXQ3S052dTFiZFlmdEMweVV5NFQwaExXcVkxNlFaY2VoaFlkcFZldF9sci1PTV83Tmdn?oc=5",
+      "source": "AMEET MEDIA",
+      "pub_time": "20:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "조병준 이사장, 김우중 의료봉사상 수상",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EUGR3eXhNZkxLQjdGZHZVdUZHclh6SXE2M2dkRlBkdmstWHh5VGs2Z3hKbEpMTWN2MjdVa1BKX1JDSjV4OGJzeENpQS0yLUlMSFdCcXBodVJRS3pqWE0wSjZoWC1BRDZrR2Nn?oc=5",
+      "source": "치의신보",
+      "pub_time": "20:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "뱅크오브아메리카 “AI로 사이버 위협 커지며 보안 시장 성장 기회 확대”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45aDFJY3VmT1JHT3FXUml0LUxJVUdQRzJtblpBWlptV0M4eFh2SHVOdXprQmZnTS1IMHZqNTZaRHNRNVZXUFpKSFU3VUtUamRkVk1LaDdSLWJSRzFKbkhxbmp6OWE2YUFxS3kxSUlmUUM?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "20:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "미중 반도체 패권전쟁, 다시 격랑 속으로...트럼프는 진퇴양난",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fRUFGU0U3X0xBdDRzdUJGY2U0Yk1FRk9iYllvMzhnVXdXb3dRZkhKNXJhVmlHZjJiNnZkTjVxWG00UTY1anJTZ1ZDWU83SEVaRU1PN2RxUGZESEgya3lRUnVZN2czVnJGYWJrSQ?oc=5",
+      "source": "재외동포신문",
+      "pub_time": "20:42",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "대전선병원, 구멍 하나로 수술하는 로봇 품었다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abnpVaWR1Y3F1X3dIbjE1VzVubGlTVkdOYzEzUFAzZFhLMUVqbVo2MFpYZ3VzV3pzZTNkbXMxMUFUTUE5bHd1emJXT2k4a2FiN0JFM09RQU9KTnFQdEczanIwREFUbjQ?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "20:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "2027년 금값 반등 전망…UBS·TD증권 “5000달러 회복 기대”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZQU5IVTRwSHJsczlxSmFXemtZUUpobkhMYTRab0VZSDZqWUlEZm1LaVhwYXJSWU5mVEFlREFXeGVIX09ZNURDT2lkUnB5NUl0Slc0MF9iMUdMMnhrTEpVU0JxSV9XZy1kV3BwUVlxWXFITHc?oc=5",
+      "source": "마켓인",
+      "pub_time": "20:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오엔터, 스토리 사업 분할… 픽코마에 3100억 매각",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tVUUyLUdoWExvUGl0UGthdUZxSkpRaW1fVXlqdnByems0QWVpOE1PdWp2a3RrVHE3VGR3RGRLZGtUWm9CWHIxdmxoQndtMUFiaFVKQ2czSzdPMVh1RFUwZGtabVJFWFE?oc=5",
+      "source": "데일리톱텐",
+      "pub_time": "20:59",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란 전쟁 출구전략 모색하나…트럼프 만난 아이젠코트, 정권 붕괴 전략에 제동",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zemhIVzYxcWkzcE5RWmhzX2xPSGRPRS1Jbzc0Mm54dTcycXVfQlVnV1hxRTllMHdKN18zM1hKVTd3ZmNzamh2OFl5bzEtU0c5bXdSQ19hNml4T2RCUHE2bjJzNE05MzFuektibTNwdTR5UQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "20:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "HJ중공업, 조선부문 협력사 40곳과 상생협약…동반성장 기반 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95MVJkRGtaX3lIUDZPX3M3LWdCWDd0STlNQWp5VjE1QmZZbjVzamh1QjJtNUpIbWFyNU5FOFRSZUoteHRibFZDZHZhRlBqLWNsSHFNcl9LY3YzY3BhR1g4WXNmbzJyaWVUVEdQbQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "20:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "대규모 옵션 만기 앞둔 비트코인… \"투자자들, 3.5만弗까지 대비\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WZTdMUm1LcFhlQ3hJU2tCQ3NHdmtJLUxUN2RWWk00Z3pkSnpoR1Z5VmxLTUl2ZDhFU1FidnZpQU5pZmtZdXRVSXFjd3ZVdlhE?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "사과나무의료재단, 구강보건교육·노인돌봄 공로 잇단 수상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEUWYydHpGU1UtdElTT1V6MVBISEhvRnZYaFlEaTNjanZXNVhhSkJ1N05vNkkycVhIMmFGQmM5S3haTzVycGhhbm1Tak1WdG0zM1lMMmFxUTJ3T2I1OUxiRDRKQnVlbzA?oc=5",
+      "source": "치의신보",
+      "pub_time": "20:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "로봇팔로 다 낚았다‥1·2단 '더블 캐치'로 화성행 첫 발?",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zamVNeXNRQ1pMZFdZWWRxSF91OWpheVpBUEFjZ1hsMjlBWDU4SjRSbjVMMjlxV0FPT2k3azhHVWNlN3RoQmkxYWhOMUhjVXJkUC16T05UMlMwVDJ0dDd4QzVzZlZWcGpMRHhXekJDcXNqZkttbVZvdjd30gF6QVVfeXFMTVN6ek9YcS1LblV6Tll6RjFSSjFiR01NSnRwTm5DLVpybkxLeXBzaEJSUkM3NmgzRDBWc1ZXeWF2U0hNQkRFNFBaS2dNMjBzWXBFOGpKV20tanpvdGtUTmdCbUlQQ0d4Q2Ytc3FIRU1xN2NrdEJyVkh4RUE?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "20:34",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "307억, 308억, 310억 찍었다…야구계 ‘돈의 전쟁’ 이유가",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBVEZMRmxLUzJrNHNOMi1NbjVTMnF4MDJQNVBWRkp6R1RyTnBTSnMwNEJSbXJZYTJYbGlvOUp0X1YzN2lvYVkyZXBDU0JuMFZ6Z0ptVg?oc=5",
+      "source": "JTBC",
+      "pub_time": "20:35",
+      "round_step": 2
     }
   ]
 }
