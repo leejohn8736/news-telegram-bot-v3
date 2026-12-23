@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -721,6 +721,246 @@
       "source": "뉴스핌",
       "pub_time": "14:55",
       "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "울산대·HD한국조선해양, DT 인력양성과정 성과발표회 개최",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTktEUm9VanItUVlaendSQkRXUGZyM0tZNEVrSVZrYmZQeTdYQ0VTbVdiTDlNNV81Rk5aVFQyWlRyRFJrd2w3cVczM1RjZ25kRlRZRUNVMzBYQXVqRnVBZkZiVEtiMnZJc0hLcXhB?oc=5",
+      "source": "울산종합일보",
+      "pub_time": "15:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오, 2027년 KPP 파트너 17곳 선정…‘상생’ 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nd1hJV1J0UzB0LXh3SzBIcTZkeXNZMzBZc2NQd2RTV3BCNG5Pb2NHTUw2NmNmakxmX1hVM3pDLU9WNDNVY2hUeDhqc0c2bU55aUZUV19OSUJCSnZUb01zNFZMUlRfWGZub1p6bA?oc=5",
+      "source": "뉴시안",
+      "pub_time": "15:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "외교부, 국가별 여행경보 조정…부르키나파소 테러 위험 주의",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1od1FuRUw5eUZQSWhvSi03NEl3Qy02RFQ1RmJyN2pvSnM5d1M4OXR0OVJTRWxEelhudVNCRzlQNXVYTFNCM0M3YnFvSkx2OE1XbHhjRGZ1MExDaDNta0RLR1lDdjNZUFNPOGhlbmhB?oc=5",
+      "source": "뉴스코리아",
+      "pub_time": "15:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "이지스자산운용, 전 임직원 300여 명 대상 생성형 AI 실무 교육 진행",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UbmJ0QnNmd2pDOUJMQlBFejJiSUFRdzJmWmhTSW8teld1OXJBb0liU1R1czFyUnFXR0p5VzN1YWFFN0tWVVRoTzEtN2kxaml1VGpNWGFLY2RCSUxs?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "스트라드비젼, CES서 레벨2+ 자율주행 기술 시연…앱티브와 협력",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yMllZd1lYRVE1ZkgtbUVFVTRsZlJSSHp5bHN5NFFkc1BTQUJiMDBEcExpM2FzQzdRRnViTE5veko5T014TV92REhCN2IxaTBRdTl3LV9SZHBBajFzWE12OW5R?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "15:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[초점] 젠슨 황 CEO “100% 복귀” 알리고 엔비디아 ‘반도체 임대’ 승부수",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVUTJoRzJkLW1hamZ1c3ExczQ3LUR2cVFNY3U4MEUwdjNsdHB1R1lramxjNHI0bzVRSzJaQlNhWjRLTVBzd1dhUFJwU09lVnJrTjA5cDJZckYxcjNWMmZIeHVoU2ktcTJtbWo0Yg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "15:27",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "라온시큐어, 기업 암호체계 무료 점검...양자보안 고객 확보 나서",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fQmFsdFlMUlZVQ3kydmlfb1VORXhDUGVEamQxdmZDdUxFaG12cThtdnlwRWtEbWw5cmFEcXZiTi1pZWo3RUY0SXV5RkloWlNrME1QdVdRYmlHcFozTTNV?oc=5",
+      "source": "MTN 머니투데이방송",
+      "pub_time": "15:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "LS에코에너지 : 진짜 희토류 주식이 나타났다.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVBWUXFsdkl3RjE2alAxVjVHUTN3QlBRVFgzakFvRU1qLTcyUjBySUtfR2ZxLWxLMXd5R3pxYnRjMTVSVXd5VlhNLVhQcjRTNEJ6NDhFOVFneVQ2WE1nMEpKc054ZE9pUkVNb0lJYXlQcEMyQUdDeVdVOEM1dTRLLU9ROA?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "15:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "2027년 원/달러 1,340원 전망... 화장품 수출기업, 수출채산성 점검 필요",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yMnQxVWpZTzJzVzVpN2pfSGJESGNZLW00S3BHeG56WG5QT0l6UGlUZDhJNkd2aFhNY0psSVdSV1U3cWVGUXFIQk85RDVXcmNpdjZHLWFadWpaTktPUllVRlNOYw?oc=5",
+      "source": "코스인코리아닷컴",
+      "pub_time": "15:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 인상 충격 서울 집값에 더 컸다 : 한국은행 \"0.75%포인트에 10.2% 하락 효과\"",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHRV91ZHE0dTNPRkZXdkZTdkZHTzN6OHNnRWpQMTVEQ1ZQdVF3czZQamhxNEtoUWdOc3A4?oc=5",
+      "source": "Howl.link",
+      "pub_time": "15:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "정의선 회장의 나눔경영…현대차그룹, 연말 이웃사랑 성금 250억 원 기탁",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenE4Mmp2UHMzWkk0dEtrSk83aWQ3eG1fS21HdFctV3E2UF9lSEk0anl2RExSc2pzQzM4b1pxZktUZTR1TV96RHFvLVlVb24ybDhGVW9fYWxCUUFmS0pnZlhwR2JaanRSS0c5OEpoUHJ0aENac2c4aUFmaTlpVEw1NG9jVHI?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "15:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임사고…40대 중상",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHNTc5Q1E3QkcySFV3UXJFN2tHb3BfWHFFZ192ZTZBVm52cWNJeFdTaG1fVVU1TXZqN0lMendDUW9pMEV5T2VqazBtSXo5MWlXU0FRRDBR?oc=5",
+      "source": "뉴스1",
+      "pub_time": "15:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "한전, AI 안전기술·위성통신 결합해 산업현장 안전관리 사업화 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE11VnY0N3l1YThhaC1PQU9pRURjNUEzVE5lLXhXbzFKbzF0OHBmWm9MeW4zU1Q2S09aUWo2QW9IdWVUa3FF?oc=5",
+      "source": "국토매일",
+      "pub_time": "15:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "현대바이오, 전립선암 신약 ‘페니트리움’ 외부 병원서 치료목적 사용 신청",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14NHBKMHNPb0drSFMwdVYySEtQcGltMVJuOHBZZk1iR3VlMGl3RVZkNjNjMEhQNW9iR3MtUlJEMGI4ZERvVzhWb2N6S1pOS3p5VklBc2h6b2xfaFN2Qzk0TkpOaw?oc=5",
+      "source": "쿠키메디",
+      "pub_time": "15:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "펄어비스, 북미 MMORPG.com 게임 시상식서 5관왕",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KQ0NNWVBTSEdBaWVkSlZZdm9aLUZTWmNmTUFBcjBQSnAtd1YzQU83aW5Vdnk4MXZqdzFoOFVueHRIbTAtOVF6MWQ4VWNMYTFySG1rMHIwLW94bEh0THllMXV4dXJ3R0hNZGdV?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "15:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "향군, ‘미래 도약 위한 비전’ 선포식…국가안보·재정자립 등 4대 추진방향 제시",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YNFZMRGtOcERyZUk5cHgxS2dNWXVOYm1OZ19yQ1ZhQ2x6YWtRN1AtSm9TRGQ2SFNCblhNbE1QZjNFYkhRR0VXdjlhTmc3Tl9i?oc=5",
+      "source": "문화일보",
+      "pub_time": "15:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "한수원, 체코 두코바니 원전 기자재 조달 착수 … 첫 입찰 사전공고",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mS3l0SFlFT2RWdmNTN0YybVlRTGZjTklxaml6WXB3TFk4RGtlNnN0M1ppTERhOEs3ZXg5Q181TVVmeHJwTDN5Y3JYa2FUbzUwQmFBQzVtcFpiU2JfbmVLZTNGSXJPbmlEY3dmeQ?oc=5",
+      "source": "워크투데이",
+      "pub_time": "15:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaHFzWHdlSGJiTzQtbkhod3d1dVdyR0lYbXJrLUNEX3FWOTU0UUNSNk14SzlHb3hLOTBqTTkzb1RGeXM4YzBFR3JmZmM0dEJReEMxUHIwS2RMNXIx?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버, 공정위 '공정거래 자율준수' 평가에서 3년 연속 'AA등급' 받아",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLd2NhSWVNcVBzWVR1RjFEWmIyNXVtUkdMNkdiVjN5T2RXdTdMT1ZrRHA5R1JrazBfTjNYNFN4aE9zc1hkd2FrT2ZWbXpwNTdJbmwtU0J6UDkxazlVN3l5VGJzcy1rV0kwRnhYd0E3Q2gwaTg?oc=5",
+      "source": "비즈니스포스트",
+      "pub_time": "15:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "【양평】郡, 제9기 지역보건의료계획 용역 최종보고",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PUUtHY1QwdHR4ZHlKLVkwQzdJUWVSWVBHT3VJN2kwdHVfaFhONWNrYTcyMi1kdGdDWGVHR0J4VEVaMlY3b0tURVZ4SGFZTXhRZVBpTUVqMHZzWTN5MlJEUWozVTQ?oc=5",
+      "source": "양평백운신문",
+      "pub_time": "15:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56OTJ3REkxZzBEMzVhdHF6cEF1TXoydGlfRy1tUzJwTnFubkNaV05YSHFzU1NFZzhfMjhua2J5eS1yT3NrZlV5b1RlelFMaDNXaFU4WE11TjU5UXI5bVg4a2hGNGF3ckJJ0gFuQVVfeXFMUFZPR1U0TlZ6ZDBpakt6NXMtXzktT2RMZkJJOS1MaVN0bHNoZEVJUXZva1kyM2NyemlLSGN1d0tNNWtpb1dmM2hLN2xfbnN5RU5YeVFlNi1hd2gxWjgzVWhVRlpMellMZnp3UWZSN2c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "美 에너지퓨얼스, 호주산 희토류 원료 추가 확보…탈중국 공급망 강화",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02YXZOd1BNUDhnS1VfYTFIb3hyWFR3X0szaEVnVUx3NzVsTkpwcGYza1dzVEpQOTRUNWxacFlXMGJEemtvWkNHNXhiQktGdkp0R1Y5MF9sVnpDQ3p5VVE5Vw?oc=5",
+      "source": "더구루",
+      "pub_time": "15:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "타임폴리오, 美 시장에 ETF 2종목 첫 상장…오늘 거래 개시",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qSkhteDNZMnUtbmdjS2oyUHNTYUhlYURiV3FlcDc0T1htZGdCS05WeVpDX04zTE8yV2JWbzY5VFE5NkR0NlZ5ZXVmNGdZSEk0VEJ2QUJwY29LMVnSAWBBVV95cUxNUmoxaFBCYVgzeU1LWlBSRXgtSjNyWTR3R0J6Z2pySFZaVWxMcmhvNmx4cU9Dc0tONDRhUmtDUXZadXBka0o5bzAyYmttMGdlNW10cmRQbXdUZG5uZWxQMjQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "15:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, ‘트리니티 산타’ 통해 아동·청소년 연말 나눔",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QXZqbmlZbHpiRUtzX0xneGNnTzlic0YwVklGYkpvZ2R1TGJXMmNJWlJTcHItSlpTRW1KY3M3OGhYV095bXJRbzEyR2lJVXNBVnBXTGlYSnlOdC1BZ1N1T2pMSkU?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "창립 50년 방진회, K방산 미래 50년 이끌 '혁신 허브'로",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HZ3d0TFhBN3gyUnFFLVBVb2FsRUVRdUFFQWlNNWo3X0hoY0cyandSSURkRlVKdWRXaWFKQm5OMVRZX3JOM3UwVW5jYzZtaXcxX1RvTXFRek5VWTRTMWwxOQ?oc=5",
+      "source": "뉴스토마토",
+      "pub_time": "15:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "수자원公, 한국부동산원과 감사역량 강화 협약",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Da3ZIV0hhZzhEVi1kd0lLR1FfeUZWUHh0MjAwSU5WTmM2LVZEZ19tY2NWUDFsenNRNEU0LVJoVExvcm5aemtrRy1vdFhWbVJ4b1llWmV4SUNHLUhWVDVRT3FFUHRqRkc3SFJzbw?oc=5",
+      "source": "투데이에너지",
+      "pub_time": "15:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "‘작업환경 논란’ 울산 배터리업체 노사, 근로자 건강보호 조성 최종 합의",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUZBVmJNU2psbS1vRVhtdGdMQXFSY0pMZW5XSkFZUTd4VXgzYXhsSU1IY0ViS2pXMko1RTRVd2M5U1BvMTkwcm9jTXFCRVI1aTBMZFE5TDItTEFaWWdZRnNPaF9tLVNJdFZRWjhndElzLXNiaWJtMldKNU5KZW1Ka0V0NnVKOWtUbWRhSUZ3?oc=5",
+      "source": "국제신문",
+      "pub_time": "15:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "성남 첫 인공지능 행정 ‘달인’ 탄생…블랙 등급 받았다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xNnNFSVFwbmhkNkxESjRPUzVFdXp4d3h2NGYtWVZaUXgxTDBCdTVnLVdpRnZFbmxjYUZGbE5HY1FYaVFJTnVwOXRSTmJQdm9vRFN3cFdlN25HeTIzUi1yc0JIQmNEQWhSTDdzZHR3?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "15:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "아이티센그룹, 2027년 임원인사…AI·기술 전문 인재 전진 배치",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBENjc2R3pMeXZwejg1cUxKeTlHUkNadGhWUEhwQk1NTXBIQmh6QWphU29DV0E1akE1X2hhMkdLNl9SWUt6ajg4S2NGeGppZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "15:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격제 조기 종료 시사…정유업계 '환영' 분위기",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RZXpJa0xZZVRGSEEzWjZIR0d1TThIVC05OHZhd3djNUlDR2ZvYzh3NVAwUmJSa0N3dUdWazJvSjVBVV9wSXJFNTgtejRueWM0ZHpjSHNnbGV1T2Qt?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:13",
+      "round_step": 4
     }
   ]
 }
