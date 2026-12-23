@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -641,6 +641,158 @@
       "source": "아시아경제",
       "pub_time": "21:03",
       "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mMmVaVlQtUHNSMldObzRTQ1BPV0FZUlVNY1JlNk9HdHM0eW9VUFIwaUhSbi1XZ2ZIMW84aVEtUlBpVDhwdkFLTjRiMEtSWU0?oc=5",
+      "source": "바이라인네트워크",
+      "pub_time": "21:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "HD현대 ‘해상 원전’ 개념승인 거머쥐어…조선 ‘빅3’ 3파전 양상",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12RWVEQmlCQ1hOamF3alBsT0VWWUM3Z20weTZfeWpSVVo1aDVQMHFBcW0tcW9HZlBhbVl4WXI1ajl4MDFNYkJtZEZ2NDdXV2JlMEFiSUtnXzRoa2tGNkVMT2ZDRFJxUUZVVFdsc0dUZi1abGVDWFJ3?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "\"피부 고민에 화장품 개발\"…이정재가 택한 '이 회사', 160% 뛰었다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOel8tTF9NVlN5SENxWHo5bmRxMi1WOGUtZzlYamZGR2RBY0xYX2xrTUtlUDg0Q05SdkJuekNzTENmSTJyOExMa0tQV3JzTnNCNU4xN09KSTdiX0g1RDlLZndnTlNEYXBfYm1wT0JWX1kyTEw1QnFZc0FmUWsxbVdwZA?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 '반도체 임대'로 위기 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvVUlHeUlKMXQwT0NqMnFXNEtqMjA4clQ3QkhreUh6T3l4ZXRyTWhWeUFDSnBKVFZSRUpmSjRtSHJ5VE9uM2pjRkt3cW9GX1MyRlNUdlJUczJjdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "日 증시 IPO 13년 만에 최저…'상장하면 오른다'도 옛말",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoa0E4M2VkbGhnTGY4N3JGaWlTVmJsWVZYdHVpQVNrbjFQcV9PVHZlb1RkMzgteHptNVhib3A3RGhQUXlyalJJd1RtbUZDWFJvdVBKeFBDSkFLRmlPRWZjNtIBeEFVX3lxTE1RamFtMFl3SE9vVmFVNjJVTWRGRXJwcHdoQmpUVnF3QVdaSFJQTHNQaEUxRUFwVURrLW5MVWNjUnRJa2VWa0ZMU1d2QTJkdG9DY2hCT01Qc0cxeEEtZjAtNmZqYmw3MlpZZUZ4YkptaTNRM1hJc3B1ZQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "21:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "선도전기, SK하이닉스에 23억 규모 청주 P&T7 인버터 패널 설치공사 수주",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VSlYzRlZTanlwdS1ndGZldXdlNjNSOEJNOEIyMV94SXFoM1FsVmFKckN5VlBabFFuUG12TmdpTnlTdndQcXRBTUVXaGtTX1lVNEdVdVJLdnotZzVlRjFxY3B1WXlqbEVEM0dF?oc=5",
+      "source": "FA저널",
+      "pub_time": "21:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "KAIST, AI 시대 대학 교육 다시 짠다 … 수업·평가부터 학생 선발까지",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzTldwQ0Zkam1aeTJkb19BS2VfOWh5bll2R2lkTTBuZ2REWUk0cVlXbkJ6bzVMY01lMHZuRGtlSGwyT0c3TXZuTDBjcnJXVEpVNVhiU1FsanJXRGNWQk5hTFljZ2RUdmhqdFpjUA?oc=5",
+      "source": "대학지성 In&Out",
+      "pub_time": "21:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "청담르엘, '배달로봇' 논의했으나…입대위 '0표'로 부결",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ockM4YWg3Z1Q0VG5feGUwREtpSlVnclNYMWVZQUNPakRKVlp4MUNYeklNa0Y0a3lxbktHV21vR2ZsbjlNXzFV?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "21:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "신한금융, 자본시장 강화 승부수…KB증권 장승호 전무 영입",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WTVJpYjBDRl9iemE3NC16ektza0VoMWhpaHZKZDZYRGJMQVN0RGJrb0RibE5tSDk1aTZuQ3VsZzRwYnVMaXJjUElJenVuYTJ4UFZwRG1OaG5EVE1YNmowUldZeUtmU1lNc3p4Wg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "21:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "[D-BIZ 글로벌 기획] 2,500억 달러 두바이 부동산 열풍…'듄 프라임 홀리데이 홈즈' 단기 임대 모델의 빛과 그림자",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FakZ3RDF0aTdWMWFScVNOMDVNejRIRktndE5Vc29zWjQyaFZhaXlQeFh1RDVpaGR0V2lTZl9PaEtrU1dNeE1fUElfemNGRFZXQXYybVVVUmVGV24taTI4dFhlb2dtWWNSa0h3Rw?oc=5",
+      "source": "데일리비즈온",
+      "pub_time": "21:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "‘갈갈이 삼형제’ 이승환, K-뷰티 교육사업 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lTU1uOVNjbXU4bHYxVW1PMXptczhoa0FMa0s3RWhQMGNXbzNHenlMQ0Q2SkxYRFhnM0pjLUJReDB6LXpic21PeDlvY21Yc2w0NEdheE1XMEI2eGpyc0ZWSHk0RQ?oc=5",
+      "source": "코스모닝",
+      "pub_time": "21:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "\"지역보건법\" 양평군, 제9기 지역보건의료계획 수립 연구용역 최종보고회 개최",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56Q2R5QkZGUE9WbkxrQUJSTVdOTU5uOGZ0Z0FISWhRLWZjQW1PbEZBdnhEMC1OOVptRkpmZXRLdFMzLWROMzdCeUs0ZF92R0xleWQ3d2J3?oc=5",
+      "source": "뉴스21 통신",
+      "pub_time": "21:43",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "대학생 1인 개발 게임 ‘포지택스’, 스팀 70만 장 돌파…내년 1월 대규모 업데이트",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52N09PcG9XNS1jVko2MXNDaF90SllmOGJtZFBGRmRYZG1wMkxtZm5ud3Jadzk2UnVPWTdVX0xFTGVZNTkyeThzZWoxR3NveXZMbVhhOWJmbmhvbFl4cE9LUDM1UF94Y0FTZ0x6dQ?oc=5",
+      "source": "뉴스탭",
+      "pub_time": "21:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "아틀라스와 로보택시가 만났다… 현대차그룹, CES 앞두고 티저 공개",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3dmNvTU9oQWl0eUNkcWVpcGp6X1o0aFBOaHFfOXh3elFaSmFQQzhyMjN4RFM4UHFiQUY2QURsSWtSSW5wd2ZMeFF3WTY0aWdKWWhmS005ZC1DNWxzVkQyNXlxXzB5Sk0wUFE?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 22일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMzRaYW51RGN5eXMyU2x6Q1lCV1ViWmhtVnYyRnRjUVUxenhBN1J4czd3T3hIQ2Y4d1NLMGhCNXRqWTl6Unh2RW9rSDUzZWdkNGh2MGFaVUFSMDFvck9OWnYtNFJxZndYbVE?oc=5",
+      "source": "금강일보",
+      "pub_time": "21:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "[The Numbers] 주가 3.5배 뛰자 보유주식 절반 넘게 판 오너 형제…GC지놈 110억원 현금화",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZjRUZFdrcnhvZUdEcTJzbDNLcXMxaHZwRXg5TkNWcll5TWtwT2xqM0tiamNpX3JJQkhCakFMSUdWWXJZdnFMOW4xTEV1NUxKWmN0WllMS3RsX2Rfa2I2aw?oc=5",
+      "source": "뉴스스페이스",
+      "pub_time": "21:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "[흔들리는 내부통제_호반 오너십 검증]⑧상장 접고 자사주 최대 48%…사외이사 0명 비상장 성역 굳힌 김대헌",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tVnEyc292ekItc1ZyRG5VT3VKTVE5QUJFWWYyYUpDU3lKd05lZkxmTWF0RTRGaFA0TE92SU5sSDk3LUZEdmU5ckhNNkVIajRaWFh3QzY3RlZFQi1uM2hZdGpOTDhJSG5ScEZ3Q3BvV0c?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "21:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "신한투자증권, 조직개편 단행…자본시장 경쟁력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fcDFaZ1NIUkFjc1N5dVg3T1dZWkYyU1B5MHY3V3dDR1NVSEVvOVM1cW1ld1BTZHRYTXQwejFSMDRGcVZUdVMzbkFvYTBHTE8yS0VoT1hfMmVlVGE1R3JzcjJvclhxdw?oc=5",
+      "source": "PRESS9",
+      "pub_time": "21:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55RC1GNExBLWVBcmdWTjdKMk91U05RMzlpeWtoaVlrRUd4VUNjcy1BQTcwZTE5S1FQendrbUkyemxVTmJrdFgxdUN5N2hwS3VSbkt4dzV4aldNd2ZKTHZ3di1ZTHFoQW5EOV9KaHZ3?oc=5",
+      "source": "팜이데일리",
+      "pub_time": "21:42",
+      "round_step": 4
     }
   ]
 }
