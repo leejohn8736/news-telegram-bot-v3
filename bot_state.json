@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -481,6 +481,246 @@
       "source": "중앙일보",
       "pub_time": "17:24",
       "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "원전해체 기술, 실제 규모로 검증한다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVTVBbzFYTnZvNmxUTms3WTRIQjFJWHlyUll3bVJWcDIyVUREeVFySUlGbUFhdWgtVmlSdGtONjVKcmUxRmNGekpIR25jYlh6TVJLUkU4d2Y0dDlaeEpZQTFSQy1SUXpwb1NIVkdGSTJLdw?oc=5",
+      "source": "에너지신문",
+      "pub_time": "17:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lbENiLUQ3MTl4NWdnV0J0bjhwZ25wYTl1VkYtTC05NUdDUFcxQTl2OVhlbjhpa0FaYjBWbFdkYnlDVWVFZElPYy1QTy16dw?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "한은, 1월 최대 7.4조 원 규모 통화안정증권 발행",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kbUJZYVhZeGxuQU5VTTZEdWlKWVBwZDlTRFVEcGI1elQ0bUNpdDdZcWJMYnQwYUhuTFBmcmlROTJ6RnpMdE1iVm9iYkJnTElVY09GMGNnaUczcXFiLVFleHNxMzlNLW1RWkE?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "17:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 설계한 반도체 배치도 94.5%, 내구성 시험서 사람에 뒤처져",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qMVdnMXA0UTM2NVdZaXhaUUloNHozWmpfUmxGYTlJdU0tQWVEMTVtLW9iaVhsV2pmZDRaVzlrVzg2Q0JRVmxlWkZpOVpVVF9oRzFSYWRB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "17:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "KB손보, AX 총괄 경영전략부문 신설…사이버보안센터도 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95WWtUQkU2bVdHZjlsNldrSERycE9Fd3Roc3ljUnF4aFp2T2tGOG9pV01CSVJ0bTRsdnZUWUJCcnRkdjdLTzRaM0VUbkVLdw?oc=5",
+      "source": "www.dt.co.kr",
+      "pub_time": "17:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "메모리로 번 돈 다시 AI에 베팅…SK하이닉스, 13조4000억 펀드 출자",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91Zm5TelA4cTZiQlNCUlg5XzFrMTE1WU9yQktMSEhwaXhsdjU0elJDQ0tEQnRKQjNkUmR0MUR3cmo0dE1ydHBRemhTLVFiLV9iT1JDRnR3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "17:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "'방산 AI' 뉴타입인더스트리즈, 프리A 투자 유치",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0g1aFQ3QTc4RlRUd2V6Y2dobHZ2TmIyZVdQaTZaRk42cVhRM09qVjhaaE93VjA4cF91RVl1ODFmUHA4eGZiMmVoRldFRGNrOTdQZW16Y2x5akctTGVsSlMxY2dIMFlOckd6T21nY3d3TGE2dWIxaFZJUDR6c0lXVQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "17:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVeUVOV243SXBENHhKb2JjbjJXbHRBUlh1YVg4UnRsVDQ1OVpwTm5tRmVIcklPME5zWTg4eV91alJtSmlGZTdZVlRvTGZLSWE4aWlGeXBlNFFkTVVGNHpQTzFDdEJsSWF2a2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "17:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "[기획연재] 햇빛이 소득이 되는 농촌, 에너지 전환에서 마을의 미래로 ③ 햇빛소득마을 안착을 위한 정책 대안은",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlYXlDX0lDUkNVRGdZWTVmc2FtMDJpVHU3RGRhZmxZcW5sQVpsSE5CRnNKcWowbEoyQmNxZjNHVXVMeXluZ200MGllMHZMTnpneFJKb2QtdGdpZTFKQnBiZ1lWTVpLVzh0ZjNmaQ?oc=5",
+      "source": "농수축산신문",
+      "pub_time": "17:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGw3Ujg4Sl9pY1VoSTRSNDZ5dzdsdWVnRGRHdks4Z3BrLUZsekRtZU9SemNlOGlKcXUyaUp2Ml9EY0swNXlRd1pVaWRwQ2tpUzZTQXdaVXozcHFtWDdPM2xoX0x0NC1hNnJnTC11UW1lQUxMeDVvNFM3eGQ0c0l1Z0NCa0dTSXhDZFUydE93Y1U5QQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "17:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "'현금 부자' SK하이닉스…AI 반도체 펀드에 13조원 쏜다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1icEtWWEh1amdNMU1CeUhKRmktSGZycVRISWdmOEJDNWRrV1MxVmZYMUQyMFNibHgxZkg2dHRXY184MEhwYUx2TVlWOEZZcmktZTB0bndZN0lrX01neFRn?oc=5",
+      "source": "MTN 머니투데이방송",
+      "pub_time": "17:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "해외서 통한 K뷰티…화장품사·PEF ‘눈독’ [시그널]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1Q29jNlhGaUkyRmE3MWk0a1dmcTNQSkxud01rbGxhR0JmLXptRzN3VnlndUtlS1JVM2QtVEtzR1RWNEkxWW1yeU5pVVlYUG5nS2fSAVNBVV95cUxNdDZlQWgxUmZWS2VqZVlfZHBiVWJxTHgyQzMwVDhON3F5VmhqQ0N6WTZtTjZjSTVLV1g3UUlXMHl2dDZ3S0h3dDJuUHFkU0JQR3ROdw?oc=5",
+      "source": "서울경제",
+      "pub_time": "17:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[부동산] \"부양 안 한 자녀 유류분 박탈되나\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12c1NKVkFSb0cxNVJqXzE5MV9uVnozMjJLVXJFSUhZTXp4dVB2UjdmUkpUdVhISk5mTlpEOERXMWRobHA1eUlCbEFQR1ZxN2NQQlR1RWpLSXZ6b24zcV9FOWUzSHAyLXVRT1hPNmNB?oc=5",
+      "source": "www.gukjenews.com",
+      "pub_time": "17:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "여윳돈 35조 '장투' 나선 삼성전자…올해 이자수익만 7조 넘는다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbzZXUGpxTHpGRzg5T2VkcVg5RVNfd3NBSFN0WDIxcEhYN1UxWFZWTkNlT2ljbnhDenFNSU1EWUI5S0F2YXd0OU9GX3JzR0lqRlZsWXNIT0VIdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "경주시, 인공지능(AI) 비서 민원전화에 통일된 응대 기준 적용",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyTU8zSG5Cdy1TSGs2dUhfYk95MlVQNjN1TDlkNVJDSjFBSmsxRXZSd3paZjRZQ3ZKdTFlQjBzOWZ5bGZTeWFiZ3VXbmZkdFBRNUFYMUNFRXo3dkVJTlV6QmJ3eHZsdkp4U1Bz?oc=5",
+      "source": "프레시안",
+      "pub_time": "17:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "중고 전기차 배터리, 떼지 않고 AI로 진단한다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TT1dlQ0dOQlVselVlajN4bWFHNGlucEY5b3lNVURjYlpKblZqVlk2a1VuMkdlV1l3V0NjbDZFMlpLZVhWZUsxS01pTWhQZWtkZDNVQTZUZHZ5WnlDUV9HNHFtNVRPT2ZY?oc=5",
+      "source": "모터피디",
+      "pub_time": "17:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "코레일관광네트웍스, 수어로 소통하는 편리한 철도여행",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jVFBZMVVJc2YtVndmS19mamhHZUgwcVZBa0psTlVFajdyRk05Z0FxQjZJU09IWklBWm1JSDNIMGQxWmpkX1JhbC1fOTBMU3BBUVYtN3psQUxQa3NPS2YwQTU4X1Rwd3BXdU0tMDZRTnl2MU0?oc=5",
+      "source": "충남일보",
+      "pub_time": "17:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0eEctN3NMMDRtMGo5cVpIcENDYnFmMlBZbGl4V0dvMF93YVpfXzIxNkZBUGlFakM3aGRURDU1ZG9RLVUwM2dPUXpRT2RiOWVKVUFHVFI4WHJOUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "세계경제 흔든 美·이란 전쟁에 AI 위협까지 [2026 글로벌 10대 뉴스]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zcjlDcm5IRzZIYXFRZTM4VG9peVBnT015NmNjNFZPTHhNWTZoUUc4ZEFXWkpBRnNsVUxkNkU0cjdHQ1prRkFmUm1oUTFhX3NHMVHSAVNBVV95cUxNdkhEYkswREl0SUhjNkhDOENYeTFBQU1BRWpVMmNtUE1BSFA4bEJLUnZaQV81YmhrS3lwNUU0Xzd0WnVHd0RyUmdOTHFtZ0I0clZxSQ?oc=5",
+      "source": "서울경제",
+      "pub_time": "17:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQWxIQ2dkQmliclFaTTBkMVNLb0dVcERxcjJnR2p6OTdnZndvYTJ3VDlQQnFjRy11dVVvRzJwZG9XNFdBMXUxM2EwTml1cVJTeGJSemp3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "17:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "통신",
+      "title": "점심시간에 카드 결제 '먹통'…나이스정보통신 30분 전산장애",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FSXVtTGhpSE5UbUVobGc1OUxiUEt3ODRrZTZSSlRuLWZQbllCcERUTVpMMGxyN2VCQmphVGJBWWxGUlREN2xsRzRTTGdVaVBpNVhWcnR1d2NvNkFzUU1iVA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "17:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "시허테크놀로지(688815 SH), 25일 中 커촹반 상장…공모가 주당 88.70위안",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdnNaV25maE42NHIyREpIVld2U1RxSVV5VHlFRTYyXzBxUThCN19YYzZsUnBqQXVVZVFCbUhETFdKMi1WMWVwY19XamdfeWtPZ0dBU0dKdE5FLVFCejJGb25yT0dOVVNHZG5LSHl3?oc=5",
+      "source": "알파경제",
+      "pub_time": "17:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 법무 부사장 기본급 최대 9억원…엔지니어도 6억원 수준",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qdlRIc0Z3NzV4VGxBcGJYYS1NMDc5a09mdGpxUXVqSlc4VUI3d3oyVldvZUlDLXhKRVZFZ1RuckVZM3BDNWJOQURELU81M3RKdnFTenZDTFlwZw?oc=5",
+      "source": "아주경제",
+      "pub_time": "17:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "높아진 문턱 넘은 5개 병원…지역완결형 의료 실현에 힘 보탠다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56RGN6X3JZWkpMWHZUeGZDQ2dmdEZnMHZXdV96VVdabWhPZVJCelBkQjd4SW1tdTVCeFJtMVp0Z3NSUzRnVmdjNW9MOHNXTWlLcnRFNG52cTcwLWFSX0VXZWpncFRwal9VV2NJ?oc=5",
+      "source": "헬스경향",
+      "pub_time": "17:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "평택 화학창고 사고 후속대응…2차 오염과 주민 알림은 제대로 이뤄졌나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YdTFJelhlV3dWXzlpVzJTTThOc0dmMFViWEtWajJTVXFiUzl4ZlNsWW5vdF9PRFRWazhyNGZJaFFyalZfQVdoM0R2Nk5MTzJIa0YwRXBCWWNITm9QdHFrZUQ3RWo?oc=5",
+      "source": "경기헤드라인",
+      "pub_time": "17:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "진흥원, K뷰티 해외 영토 확장 지원... 내년 해외 거점 19개소 운영",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zY2s4VnBjVHlkUzBFaXJ5SjlTZDh2NWxqRWRJbjVqanBmMV96bmd6c240dV8xektuWkdaSWFNRnI1andFd1Z0MkFsdjhDdG9yZ1UwSmlZcnVZVTJrNFZicHJlVlZfM1N2Mk5sTmhHdkY?oc=5",
+      "source": "시장경제신문",
+      "pub_time": "17:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "수혜",
+      "title": "與野 희귀질환 제도 개선 맞손…치료제 만든 제약사 수혜 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VR1NNRjBYUlBOTTlNY2R0YTlfd3gxQnhRVlBRSlFpalNnbjZXckhlLUZ0WGN6YmRHVnlQU3JOLWQwcGhwRGxQRmdNM1I3NHh3UElDRTJpOVZXQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹에 개인정보 유출 ‘속수무책’… 정부는 ‘수수방관’",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdVg5eDdiQVZjalNlYVgya2hBdWVsRzNpNVZXekEzTUt5aGRPQ0VGNWRBWGZISzZyRjl0WmQ2NnVjVTVmdEFlcmFCa3dVLXR5UmM1Zk5vV1JzZVUwYXNEaFJpNllhX3p4ako2c25WanNkN1Bn?oc=5",
+      "source": "부산일보",
+      "pub_time": "17:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "일본은행 총재 AI 동향, 금리인상 시기·속도 결정시 중요변수",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hajA1bWFkOGR2ZzZpMmNUdHgwWlJVaVdzVWxMSDFFNWpfSFVfaElIQVk5VjN1QnlRcFhaUFRBUTNVb0ZMRW1EZnI2cXlTaWVFTFNz0gFYQVVfeXFMUE1aSF91U2NaMjFUR2tGVXlJZjlMUEVZaEd1SE1sNWhBNzJwbGdpc3pyQTd0emtRRGlja1NCZzhLNkNvdFYwYVMtbV9Fa3F3aGI3WDlSclBOYg?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "17:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "AI 팩토리·국방 AX 힘주는 네이버클라우드",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4telAybXptSDJFQndWT1RYN0VhY0ZDNXpxLVJFQ25CNzM3b29hNlNsSl9PNWlwRk40S1dNLWxVY1BYc0Y4UGxYSUE4Zy1yQQ?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:32",
+      "round_step": 3
     }
   ]
 }
