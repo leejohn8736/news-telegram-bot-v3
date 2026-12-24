@@ -1201,6 +1201,246 @@
       "source": "매일경제 마켓",
       "pub_time": "09:59",
       "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "서울 청년 50만 명에 생성형 AI 1년 무료…내달 4일부터 신청",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDSGVfdzdEWXM4TTc5Z19EcE5nNmJaSFhYUkl3SXJ2NDMyblNLWnhLSmF4UDJJSFo5NEJDQndTc2RBZWEzUy1JelIwbWNmcXM?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:21",
+      "round_step": 6
+    },
+    {
+      "keyword": "조선",
+      "title": "익명의 조선대생 \"근조화환 내가 보내…\"탄핵 찬성하는 분들도 총회에 함께하길\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RSzl3aXI0eU90cjdYQm9RUzFJWWJsY25aZ0lxSGpaUTF0XzJiVVVnclQyWnZ4N2tYdURtWHIxeDlEaHFRcXZXWFpvWHdmeUJ4RUJ0QlpVem1aRVg2WVUxNg?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "10:24",
+      "round_step": 6
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "피치, 한국 국가신용등급 'AA-' 유지…AI 반도체 호황에 내년 성장률 3.7% 전망",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XejZoUHd1YlZ4T3d0X2FJcDJYR0RpN0p4Umk0cEw5UF94OWVyeGF5eDJ5R0pRclo4WHBTcTVQZVRiU3FlTWxES0JlS1dKb3JCZktidVNEa0Vfbm9VR0kzdzBMaXZLbTFI?oc=5",
+      "source": "Queen 이코노미퀸",
+      "pub_time": "10:20",
+      "round_step": 6
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"中 기업들, 美 수출통제 엔비디아 칩 버젓이 구매…3년간 5억달러 규모\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5naVlWUXFWZEdXUldCbi1KUzF3UGw4NFV0TTVtcFcwMTBORGpjdU1samRNVWdRai1YaFFVQVY3SC1TbURMaThqOWtZT29kNmdIMS1Bc3NNVVdwdw?oc=5",
+      "source": "아주경제",
+      "pub_time": "10:17",
+      "round_step": 6
+    },
+    {
+      "keyword": "현대차",
+      "title": "“현대차 제치고 세계 3위?”…닛산·혼다 합병설 재점화",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GalFJQmlnWVJHT3FXSkprMVRaOW8zZnUyOXlPamM2UjladDVnTDZqRzhZLVpPNXVHY0FxZ1FxNUJFOWhlWGxubGVTVXpqdEVKMUMxek1oelVka2JHUlJqUXhrUQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "10:11",
+      "round_step": 6
+    },
+    {
+      "keyword": "외교",
+      "title": "전남대 권나영·황현정·한다현 팀, 외교부 공공외교 우수사례 공모전 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NOUxLSWNJZlBqWkMzd3ZTbGd5Nnpwdk5XNTE4a1h1X2h6bmFjOWdhamx5NkpMRWZUNk9VVTNJYXdHUVBtYlBwTTk0M3hoWThDQ2xVTXlGWDhVbnM?oc=5",
+      "source": "누리일보",
+      "pub_time": "10:10",
+      "round_step": 6
+    },
+    {
+      "keyword": "뷰티",
+      "title": "뷰티 신상품, 지그재그서 먼저 낸다…선론칭 거래액 약 40%↑",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OZWtDZVVWend1aGt0S0JJZXEtam4ya3YyZ0tRWFM5ZDNxUW5aT1hYVkptRDFuc3lIU1ZJMUMzSXd4aUJ3aDNIQnQ5RDJrMDYtN3lveVIyZFRhRnNFcXh0ejQweHc1ZU01T0g1OHhn?oc=5",
+      "source": "이투데이",
+      "pub_time": "10:17",
+      "round_step": 6
+    },
+    {
+      "keyword": "AI",
+      "title": "가스안전공사, 고위험 용기 운반 로봇 실증…AI 안전관리·산업 적용 가능성 점검",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yR051ME0xeWdROUdkZ1Zhc1BQaGVjRE1hUWF0NzE5TmlQTVVJNTRFMmF6VEFiX0ZMWlFoVDBaYjkzRnNETDVKQWpaSk8tNHQ1cGZkR3dPNTF4T1g0SVJ1SFgwcjV5ZGh0aEs0cVBTZnc1Zw?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "10:27",
+      "round_step": 6
+    },
+    {
+      "keyword": "보안",
+      "title": "[게시판] 토스증권, 금융보안원 해킹방어 대회 상금 전액 아동시설에 기부",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTmpGRERiZV9fZGdCbjQ3N01CaUpKc19sdFJnRmJ4UThVeGxZTnN6b2drc1FxaGExRTkyUURmU3MyY3NlNXFmcjBZczZWQ0tUaGdWS3p6cy03THfSAWBBVV95cUxPODcyeU5sTG8wSzJKblIwT1NTNE9vNXFTOWUxdWM4ZEhXakdva2FPN05SaEFuUlZINXIyekxmbW85MUhwY0Y5c3FCYlM5SVRURzVZQmV2dWtMSk0tSmo2VzQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "10:19",
+      "round_step": 6
+    },
+    {
+      "keyword": "상장",
+      "title": "제논, 공모금액 140억8000만 원 규모 코스닥 상장",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BNV8tS2drYzE1QWVHdlZmN2ZaUHRzN01VTWpEYzRJbHo2WDZHQl9DTWZyOGJack0yczRHUDBUZy1VODFsVmE0WUswZnE2dlJPUk8yM2JXUnBESDhoNmhIQmYxXzI0dWFuRmNLWlVZVV9zV0xXOGcwMFMtYWc?oc=5",
+      "source": "비욘드포스트",
+      "pub_time": "10:26",
+      "round_step": 6
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 한화·삼성·유진투자증권과 맞손…토큰증권 생태계 확대",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OeTQtVHVCbk10ZU5BRndpV1dJMUwtak05cWNPX1dqMnJPWWpDMjBmaTZIMTJIcVh2R2ZPWVFfek50blJyVUlURVBlOV96OE14bS1YVDJ2M2JkUdIBVEFVX3lxTFBaaExGdEVyMHlwWHVGWHRrbGtQNEVsX2FMWnhYSnVkOWVLSU5Jd2xPVjFrSmswZENHMnU5cHFTSXlhQUhEUVlYemtLZlhwUjM4NzEtbg?oc=5",
+      "source": "더팩트",
+      "pub_time": "10:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 인천-시드니 취항 4년 만에 45만명 수송… 화물 실적도 성장",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMVpTakVpODc4Q1hVSWRLUHB6UnI4MTNGR1ZIMU1rVWR4NTg3V3A4Q05MQ05zZUpGMENPYnpESEQxclE0LWp5UjZPeTUwZFVMR0J6NURhY3BCdw?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "10:22",
+      "round_step": 6
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 내년 AI 인프라-로봇 등 펀드에 100억 달러 투자",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55OHltMURubEZpSlM2UGlzTlVVek55dWFjNTRNa0RidXo0d3k0Q2RuV1R3U0JXRTZkN3VYTUctQ0QySVZ2ZHdzUTNRcllsWGJZd1d6YjRha1FFUzhfOEE3LTgyOGctYUVpLThzdQ?oc=5",
+      "source": "베이비타임즈",
+      "pub_time": "10:26",
+      "round_step": 6
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "넛지헬스케어, 가족친화기업 재인증…2029년 11월까지 유지",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43N3dTV0pOQ3gwLW9RdkNhYldIWVUzY1N4eFcyY2lfeFg4RlF1UTdZeFpPNVcyRTR5ajFmUHNHRFZwbGFYUk56bTRlQmxRcFhpZnN5ZWY1S05zSFl4SkV2a1pOOEg?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "10:15",
+      "round_step": 6
+    },
+    {
+      "keyword": "비트코인",
+      "title": "12조 원 비트코인 옵션 내일 만기…풋 줄고 콜 쏠렸다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02MlBiV3hYUG9iaGRFR0pmVGlDWFNtOGk4VU93MGFkVWxTZlo3eTRhUjVWSmRreUtxUlhFRVFhS3B6WmxzZlpCODdn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "10:29",
+      "round_step": 6
+    },
+    {
+      "keyword": "해킹",
+      "title": "아이 울음까지 꾸며낸 AI 악용 범죄…연말연초 피싱·해킹 '주의'",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vOVB1ZTBDSnBXN2R2Y1NpS0Rtd1FPaGEtc2J6cTg3cEVHRjZ6NE5vaHN4VnlZeWM5WHktYlpuTnJhdDZsUEtjaVJpbDJsa2ZpbUJBX0Nn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:22",
+      "round_step": 6
+    },
+    {
+      "keyword": "주식",
+      "title": "외국인, 일본 주식 4년 연속 순매수...AI 열풍에 전년 대비 1.5배 늘어",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95bG1ESm9CVk9JNFNCMFZaVE1jcTNXMzRUTkdydDh0TDRhQlo1NC1tV0h0dXBCOHg3U3dkcE4yd2stbWhOQ2k3djltM2Y5dTNNOWZWNi1hV0t2c29C?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "10:19",
+      "round_step": 6
+    },
+    {
+      "keyword": "철강",
+      "title": "예산 고덕중, 현대제철·심훈 기념관 방문…“철강 산업 현장에서 미래의 꿈 찾다”",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKWVBTUXZfUW43T19wS3doaGJ5eU51b3V2MjRBVVhheE5LQWVCX2t2YVh6Wk53MWtYWXNQZGYtempPb0prY1pIenFzaWhwcXhob1lueGtybDZraE1X?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "10:16",
+      "round_step": 6
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "아산시, 삼성전자 공장증설 인허가 단축 등 협업행정 우수사례 4건 선정",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5hRTdQdFFPeU5UOU9weHZ6X3NMLVJqUm9NdmIyS2hVb1dKdW1TY2h3WG1ydVo0YUlObU9CcVJ5SVFiVUFl?oc=5",
+      "source": "뉴스파고",
+      "pub_time": "10:15",
+      "round_step": 6
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "금융권·기업·정부기관 이어 국가기간산업까지…대한민국 사이버보안 ‘비상’",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRXJDa1hUQWtINVMzY3c5a1IybU8wZUttY3RJcUl0YUM2ZzctRl9lMmUteGlINDl1Vllhcm5HTkxqNFBjdTNvazJTTGNqbm1DemFoZlNsWENqdl9iMzl3WkoxYlA?oc=5",
+      "source": "https://www.ppss.kr/",
+      "pub_time": "10:17",
+      "round_step": 6
+    },
+    {
+      "keyword": "통신",
+      "title": "통신사실확인자료 제공 27.5% 증가…통신제한조치도 6.3% 늘어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90MmpOcGJZZllSS1QxSGRReEdkTlYzLUpDbzk1WG5xQklaelkxX05XdFd2UVhGcVNiR09LRnVzR2w1V21EdnJhZmRoQW11U2FtVlhaUjJ4Y3NyOG5UbVlnQw?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:23",
+      "round_step": 6
+    },
+    {
+      "keyword": "게임",
+      "title": "[이기자의 게임픽] 요즘 인기 온라인 RPG는…'메이플스토리' PC방 점유율 2배 증가",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpUWg3UHZWVm1UU05mSlhxZWxOaEdqdEhQVkFpZWdjU194Ti1KTXdiYnVNbU9kdmMyYXpCNnA4Mll6QU82d252UG10RUlqV0VVZVFLRGhR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오, 전국 대학생과 AI로 지역사회 문제 해결 기술 108개 개발",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXRHJtT1BXSU5Dd1A0RVJZczVmXzdLRFZaM29wSnNoQVg1YWt5R2g2WUE0SFZGOXE2eElKbTdhdlhPc1lDVjVNSkRpb19FNEFsek4ta3F5Y1pCVC1xWThReTZpNUlmMmxkaWtn?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "10:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "토큰",
+      "title": "KB·한화·삼성·유진證, 토큰증권 협력…인프라 공유·교차판매 추진",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qSFl3Y0t4VmpiVFA2SnJGLWpwWTNsaXBoWmNrX2wzV21FRjNKZEFUdlNxSjdvVUdCVGUtblRIRE5KOFRnenFIbEQ2R2Q1aGxWMFItUjNUdF9fU2daS0V3?oc=5",
+      "source": "뉴스1",
+      "pub_time": "10:14",
+      "round_step": 6
+    },
+    {
+      "keyword": "로봇",
+      "title": "산업현장 안전관리, AI·로봇으로 사각지대 해소",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSOEsyX3dpU3FETlNSU1FtampnakFYUWVoTHZ2clF4NFZEQlBMVFZWYUhzZEF3d2JRTXZEdzV6bnZuT1l5MGg5cnpoYlB5WGNsZ0V1ZFBpLXhkaV9TYzJzZVhqN3MzZnFNX1RJRA?oc=5",
+      "source": "공학저널",
+      "pub_time": "10:28",
+      "round_step": 6
+    },
+    {
+      "keyword": "화장품",
+      "title": "내년 의료기기·화장품 지원사업 한눈에…15개 사업 사전공개",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRWM3ZlJNWERQOFBVR1ZRM3BqNjE4NlN3eHBmN1N1Nk9fVHRPX0RQaU1KeTRVdkRSbVNRTWtSRGZBYXdzdDJNekhva0J3Y1RuT2tuUWFvZnJDZmpWTWkxNzJHNHE2N0NSZnpfcXRLMkVxa2JDYktUd2hLcm11NTdBUlNES0dGdnprNjFNdjlBZmRDSDllOXUwdVNYSktHLW5fRTlYX181UHdUR2wtYWVQTnNoUDc5aEVWVmw0TUNPRjczcVlzWlBHVWpvNWdJSWhzZTFZNkpJdkdQYkVOYUh0UlpZcXcwdUJuWTZNempjTW10UU8xaUJTc1ktSFhsb1NGc1ZiVHotVmlIazBDMVdSRF9HeFlZenJQZmF3bG1rNUFXa0k?oc=5",
+      "source": "데일리안",
+      "pub_time": "10:25",
+      "round_step": 6
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "내년 농식품 R&D 2천211억원…피지컬 AI·현장애로 해결 집중",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrTG82cWRWMmhJXzY4Mm9KSXBzZm02Nm5kMC1RbnVESEtwRE9zZ0JyX1hzYXE3SndIY3JTSkVMOHhWQk1kbENscFl4N213cl9mVWFDMkgwVTRsajk5Z1B0SjdMTWlTRlR5?oc=5",
+      "source": "축산신문",
+      "pub_time": "10:27",
+      "round_step": 6
+    },
+    {
+      "keyword": "석유",
+      "title": "금호석유화학, 소아암 환아 치료에 성금과 헌혈증 1004장 기부",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwVDN0dE10Q1B1eGtJRlNfMHVhRmVyRm9MM1R5MWEwdnFSZ3pWTWsxYU9OazZhRUI0dThPYzNIZUUwQVFwSmprcTVSd3RrSTFoNDNOR0VaX0N2YS1yNmpqVldkV0tQSERP?oc=5",
+      "source": "데일리팝",
+      "pub_time": "10:22",
+      "round_step": 6
+    },
+    {
+      "keyword": "금",
+      "title": "금투협, 내년 상반기 채권·CP 최종호가 보고사 선정",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqckZoUFowbjFxOEZjV2NCZ0FaTFRoMU40VmdybkhLb1lEOGw3RDVYRDg5dFVnbmI4MnNucVRXNVctOFRUQ1BqZUxQZV9vcGZyUE9vU1VBdnM2eVnSAWBBVV95cUxPWXd0OThXTVUtZmdrb2o0am1vZklUZksybm0xdUwtNEVYaUxIQU5jbWc1bzBSMjN6dlB0SWpPRjkzajBoXzZzcFluMC10cU4xVDU0SHpkd3psUmxfaDhNRFc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "10:11",
+      "round_step": 6
+    },
+    {
+      "keyword": "반도체",
+      "title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pQlVNa2d6YzJhV0M0a1NVcUg2Z0psQU9UM2NTUTlZMEsxVGk1SWU5SEdUYktrTVQyN1pDZmYtbk9GX2N0dDY4TV95TmszeXFUcmtveVBtUVFDUFZOVkJmT2JzdVNyUQ?oc=5",
+      "source": "기계신문",
+      "pub_time": "10:20",
+      "round_step": 6
     }
   ]
 }
