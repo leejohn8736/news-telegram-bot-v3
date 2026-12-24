@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "화학",
@@ -121,6 +121,78 @@
       "source": "한국경제TV",
       "pub_time": "22:56",
       "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnktYU9rOUZBa0dZUUlYdjFPZno4Si1uenZ2OXF2S3ZYNnVpZml5Y0hpVWNod2FyUzQ3N3poa1c5ck9pTUhKRVJodktMYUlLc1pINURxT2dBekFi?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "23:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 내년 국내주식 허용범위 ±4%p로 조정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BNEhGOXAyWklBeURSd2pGVkJXa3dLRjlYeUFxRVRoQk1PaXpUcGcxSUJRMjdfZl9Td0I2OW9GbUY0aWRlZmctUDkyYzdsd05YSXhQSUdOQm0xUUJsYUlnS09NMGpPMm9TdTY1YQ?oc=5",
+      "source": "프리진경제",
+      "pub_time": "23:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "제이엔제이테크·루드다이나믹스, 약국용 휴머노이드 로봇 ‘약매니저봇’ 현장 시연",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MX0xmeVFhOTczbVRQOW5MOGlDNmRpNnEzUkN2emJWT0RHYlZUQzdOajV0YmFFcFZFYmpHM1Z4ZlFZVUhtTENzY3ZnbWFHck9ud2x1ZnhGRUhubk45RHoxYWNneHlhWEkxRFFxUw?oc=5",
+      "source": "로봇신문",
+      "pub_time": "23:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[광화문에서/장윤정]AI 쓰나미 앞에 선 우리의 크리스마스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZdUpaVnVjeHRqcFVnenBHVmFxWEFfdGpma0Y1T0pFeHA4R3lXa2MwUEstWEhuT1ZwRS1DODBRamNnUklNWF9yXzluM3BqVU1EX2ZPamNVeW9YazJSUHZfX3FsU29NUGRtWXoyS3JxRmJlV2tCUFHSAWZBVV95cUxQVlNIX0NfSWUwbEJWb3FFaktQSkU5Ry1QUHJXTHBNRURPSEdtTWxPM01OVDJSUTZCeUFCcXEyeDQ5UTBQLXNCV2xuVnhxRy1RbkprVzlIcmNMLVVGOVpNOXYzWTlsMWc?oc=5",
+      "source": "동아일보",
+      "pub_time": "23:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "“의료기기·화장품 지원사업, 이제 한 번에 확인하세요”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRnlkN0xiOFlLNGFURGZxUUZwN3NXSVMyaGtyWllPS2FJQWgzclMtR2VPcWJGLUJnM1hZajFyVnBvS3BVQ3J1dVk1OFMtVWZ0c3dPYXpyR3hva1hLRzhadE1vY2UyVVU?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "23:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "‘빅쇼트’ 실제 모델, 엔비디아 모두 팔고 브로드컴 매수",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16SlJQMXRybUJUS2NwYVV3XzRnWEp4Q21YVnQ5ODBlQ0x0U0pvYkVRWmlVZ3JxSHVxRW1LZ1VjZWljR3gzZGdOeVh4ODh6c3Ax?oc=5",
+      "source": "문화일보",
+      "pub_time": "23:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 국내주식 한도 낮춘다",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zMDc4LUVybFBDb1NjN2hWSy1IakRCRUpPcWhTSVVHYVhwNDJ5ckVOQUJMTWRWckoyNnBRQjYyWldmRW9sbGh0SDNBemVGWVVC?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "23:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia3RkRV9QU25XbTZRajcxcUl2b0FGNkRFYXg5X3Z5clFnR1pzcHc4b3lKZnBDejVWWl8taDM0RDhQVEdZQ3ljSWJfa01HNkxWMUVTUmY4R3dVdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "23:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "시지메드텍, “동종진피 주입형 의료기기 내년 임상 개시 목표”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5reF9HM24zc0R0VjdjaUlvY21tTVN4WjBIT0pvaEh6RWRpTksxWVpkTG5jbHh4d2FURXFiVjExdW1OVnZuYU5kRGw5V3hkeEJpSTNHQnBaOVE1ZnJzTldxakFlZWtycFU?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "23:02",
+      "round_step": 2
     }
   ]
 }
