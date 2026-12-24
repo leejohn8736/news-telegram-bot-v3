@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -409,6 +409,150 @@
       "source": "ER 이코노믹리뷰",
       "pub_time": "20:15",
       "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "44% 추락한 엔비디아에 남은 비장의 카드…최대 4백조원 자사주매입 가능",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xMFpadnRhRnVxbGZVTzROaUtGWGJGVnA4aTVURHMtTkN3NnA0ZU9JZ0ZxNVVTWDZaQXMzODVjWUhWR3JPNWgyeGkxczBRMEQ2UWswc2dfRlpWUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 조직개편 단행…AI·생산적 금융 역량 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15T2lleGxMM01HbncyclM4YWhKemFYRFctWG1uQk9OekcwUE1uWmZOalV3a09Bc2tJNENYbll5SDZSenhFR0xsM3dQaDJWZ2RCUElsR3pWcm5zb081Tmhoc2MxWldOQQ?oc=5",
+      "source": "PRESS9",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "의료취약지 지정기준 손질한다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yWVFvV2N4SHNnRms4RE55Q1lpd25BNnVPVmZITjNITTFFODdqaFpCRkRGQXdMZWdkQmc1LUFOaGdtU0lhVy1ZRTJTMDBXSzJZa0llc0Y2aEZuc1hybURJM3ZzMmt5cG9BdXc?oc=5",
+      "source": "병원신문",
+      "pub_time": "20:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 내년 국내주식 투자 허용 폭 줄인다…증시 수급 영향 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YQ1FudDBESUJMT1JyLVFmQzZBd1RpZTU0VTc1Z3V2RjRibDFNNGl5LVlNQkRmLWl4TFJNTWc4eGlYNlQzYmJTQzZnT0xtb1d3TEN5VEdyVWlTQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "20:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "아이젠코트 \"안보가 최우선\"…하마스 해제·이란 위협 차단 강조",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUV2NLMW82T0hGOV9qVVN0cGkwTWJXa2hXaWdvZkFUQkxfajBBYlFtemhRMkxlS0drYU9ha1VqUzZaaGZQcWMxSkVkeFByYjZuYXRzTF9GTUp6Q2dmRllHOUt3?oc=5",
+      "source": "뉴스1",
+      "pub_time": "20:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUURaZ01jcms0MWF2NkdnWHgtTmJTOXI5dVlXRGE5cnpCTnpoTkx5ZTB6SWFIdW9hbk5RZjRKSGZNX1ctNGJ1dVJ0YXRtMXFiT0dzU29FRV9YbXM?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "20:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "경상국립대, 학생 대상 피지컬 AI 실습 교육 운영",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51WEJSeExETy1HYXVhYWR4MVQ4LTlFSU4zX0VZdFNCd3BTOVJSeGVLTDZwUUN0OWlTYkFjNFhCYUtZYXJUamdLYTBVeXdHekZHNDhNOTdlWVQ0ZFVySjZXMnZ1X0tWYi1TMDJ0bVhobVZQZw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "'미래기금 수급 기대' 국고채 금리 전반적으로 하락...3년물 연 3.456%",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00QTJMMl9fLUNoeTlJMXA3NkhlOHNTbGhNNU5lcTZSU0Y1M21oay1GQmtMSWd2U1ZlYVd3UVRaLW42UzhoSEM3aG1Iek9oeVlfMHcyZG1IM1hwZDNXZDFZeFB4Zlg?oc=5",
+      "source": "베타뉴스",
+      "pub_time": "20:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GMmVJcy1WRmwwQkF5QzIwVGd6bUlCbUNScURrcFJOdHREbHBjU3pxX3FmcUJTN2RWZ3RTbEtIandxVFV3dG83VmNlNA?oc=5",
+      "source": "GeekNews",
+      "pub_time": "20:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "[특징주] 제논 185.63% 급등…올해 마지막 신규 상장",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSakRhaENBd1ZVREhRZDFxZEtSQW5lUkJyMnlyVHJEZzI0ZDliNlZLWlp6emNNRXNRVHI5TDdreERxY2JHLVFpMXdvanFXd212emMxckR6VWRucVBxR0NTTkdRdGVEcjR4?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NNWw5YWI2cUlaX1NEcjhtYWxJSTFuYjJfY3JCdk4xaEFFT2xtYWJjRjNLTVlaZUVpWkVDd20zRGdRNEdxdm9oTGlQcE00XzNJYVhGWUxjZk9vZTjSAWBBVV95cUxPRWlONHQ2TzJIanctMHVuSXAway04TGlqQUtlTGxycXg0MHAxZXVNZEh1MU1aS3lsQ0NUZEd6eEV1ay1tYjBuZEZiMER6aFBCcUdUOHRBRFlFZEdoTDNCQjg?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "햇빛이 만드는 새로운 미래, 밀양시 에너지 자립도시로 도약",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2ZmRaMDZPeFBzb3FiUjZBWXZBbV9QMlZRYVBZSFpUYmZsU1lGd1ZZaklqZUQ2NnloNXB6SFZyOEpyUWM1OFVtUlZjSXNLUjhsMjBoSmxPbndReHdqLTIybnF0aUhzNTRabi0w?oc=5",
+      "source": "서울뉴스통신",
+      "pub_time": "20:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 동결한 정부 “내년 정상화”",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBBSng2dER2NC1wZXZORzNDR2o0UDdhcm4zNlFTeDBhTWZTUm1jYy1BWU5LMUdHMnpUMVkzQVIxa1BNcmxvbm41QmNsVUNZa0dUdFdjVGxOOUttMFNhZFhNWEgtNWt3NFVLTGZzUGs3NG5RNTczczFrSGtGUkwxTlhMUHhNZTdfWkdoamxFU2xkTko2VEFaQkdBZENMc0RNbG5BMHRudU9lNkZY0gFfQVVfeXFMTVRzRklxRURHbVRVd0lXM0FmWDlqLWdtSHFhZTY1bWZobkpyRzFTRTdIUHdZUk9EX29WSllfRGxyS3RUb1owMHVibHU4Z25nWk1iblg0VHNUUEJmRTdCNjg?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "이녹스리튬, 국내 배터리 고객사 품질 승인…수산화리튬 양산 공급",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SWDhKSE9xU00xSm93SDA3ZF90ajduMmNORzEyVFhKZFd5eC1FWnpoRnNCTy1qbmZNNGZyREJiQWo3dHlQaV9kR1VkdFRwdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "20:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "트럼프 “대중국 수출통제법, 대규모 무역전쟁 초래…반도체 시장도 폭락”",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFhb0ZPdF9FQVVaQzlKZHZPWWh3bjNKTjdpZ0tUSHRwY3BoczBMN3ZkS1VQYnZvSldHdU9BckpYVjdnZTRORi0zb1hXR1NCT1V6U0hNakdDVGlSVDg3YVlxbVprY2lKOVByMGdLZlRra29UZDVVcmlzVUg2bnkwTmNR?oc=5",
+      "source": "한겨레",
+      "pub_time": "20:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[TODAY엔비디아] 개장전 '약보합'…미·중 무역 휴전 연장에도 수출 통제 불확실성 여전",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3JGZVYxX3JEbEpNZGtRVHBUcVgzRUx2WkNMcHJpek05M3ExbVJvMUk3SXNhRGJHZGtfQ3JjUTNmejF1YWV1dGxPS0RiZUVJdmZ0TUdUbTRQemVUNGJZS2drUHFWZ3pORVJGSUxZUzNhVkkwaFJ4YlhwZG1tYWpyeA?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 내년 국내주식 허용범위 ±4.0%p로 축소…환헤지는 1년 더",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80cmR4YW1uRFBkUnVkSzlWY1dEdFltZXhWY09pX0czTWZNNGZJMFg3NzAzd0YxQmdXMmZRWWt5eDJsc1dwTTNfU2RLV0R5d2R1Wm10VGR6TU5wNTMzYWtJLWRTdmNaU2Za?oc=5",
+      "source": "www.ebn.co.kr",
+      "pub_time": "20:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "관세사 시험까지 'AI 부정행위'가?…경찰, 올해 '수석 합격자' 수사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JNkl2Z21RRlVqNzVjc3hlV0hzMmk3a3BKZ3Q5R1FFVmFpOXBSeUZtNGtxNWxrTlRnZjE0ZmJNTTRnNGR2aVJjUXQ1MmZONE5sbUIwc0xBLXk3TUtGRXJqTFRFMWFvVFg2d3c?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "20:38",
+      "round_step": 3
     }
   ]
 }
