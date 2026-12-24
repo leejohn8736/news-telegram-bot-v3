@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -169,6 +169,118 @@
       "source": "와우테일",
       "pub_time": "05:08",
       "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "오닉스 \"최근 보안 사고, 개인 지갑 해킹과 무관…시드 문구 공유 주의\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5NzJMUDc4aU1sTWNJdkNpWno1WW1TTTN5eTltUFROS1NodWRCZ2N5dkt5WTBDZ050WnZJWXdCcHZqa3VyLU9YZndrcVdCQkFj?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "[경력채용] 녹십자웰빙, 차메디텍, 듀켐바이오, 신한메디칼",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UcXRmcktYWVlKc002RlpjR3FnZXFvSkFNSGU2cnhqbVMwX1llY2dqbWhZMlJYS3B2Zmc1ZHowRGJBN3FQQ1pGYkRZS3A4N21OYVJKZUM3ZVB3bkhrSGEtU1k2UkJrTURYbWY0?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, ‘목표 이탈’ 실험용 AI 사용 재개…조건은 강화",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53NFE3VmVXUWhoSUtKdUE3SmxsUUNXTnVYbTFvUzllLWh2emhFa05KanVyd0RtQlNMcjBrbU5hanZFWlYxRW8yWmdZVGZHekU1b1pMVmpDR1Fqa0lTdzktOTNR?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "05:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBENHd5TGZ3MFg3N283SllUY19GYmlmQjdYbHpDaDZPT2NvNHB2dENBb3ROZkdsek5BcUxFZXg3OF8yNjRReXRZRkdsVXFxQkcwZ2c?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "05:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美 국세청, 가상자산 취득원가 산정 특례 연말 종료…비트코인 매도 시 유의",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pSmxsRFF0MEc1N18wbnFnbnE5d2E4YXE3azc2LXF6TlZ2U2ZoRHRKNklOUDl0aEJLallxb2hYS3Nvbmk4WGhnQ3dhZGx6YjA0?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "DeepSeek V4.1 Flash 1214 Fast: 1,000 토큰/s, 확인됨",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNY0pIVlF5c3ZESFZMMHJ5d0xBVC1CWU1lYWhMSV9FdGhQanNHWmpLREhXTU1OLW9SVVFZUzk0cEdFUXhJeHNhaHU5ZFk2SDdlNS1TcEM4cnJWUElSYm45WVBaYUFSU0RwdVVHakxUalduZkZZbmppajBZRW9JWnM?oc=5",
+      "source": "OrcaRouter",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "[깐깐해진 IT보험 ㊤] AI 시대 덩치 커진 IDC, 보험사는 문턱 높였다…배터리·UPS가 새 변수",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FWW04ci1XSjU5SWxYNUk5RktlNVdUcHotdWkxUUdvMHBBb2Nsbkg5Uk40Zk8xS2dZakVnX2RnTkZRTWllYW1tdnRMTGlwMVpwMElGQTMwS2JyTlZ0UmEzQzFrcnY?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 동대문종합시장 4000개 점포 디지털 전환 추진…스테이블코인 활용도 모색",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aVGhKX0E2NENoLTFxLUN6WEJ5eGE0MGNCMmNzU254N1pDVDdwbGE0aFhZMkxJbm5Wa2JwSFVnT1ItMEVxTGFLX2RSWno1MXBDY0RSbHFkalRiMWkwdnR5NFpLX0hkSTJoZEtJ?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "병원장들 “비급여 가격 통제, 되레 의료시장 왜곡 초래”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSUxYRVMteWZVSHVaLTVfZjh2VzlxWEUzWkJpbnczX19UZDI4b0ljSklPX3JCZW1MTTRrc1pad0FrUHdIaE5McU9GQk1uZWFfVkhXN1l0VjNrOXJUVmZWZE9pb1B2anJCTVE?oc=5",
+      "source": "의학신문",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zV3dWellhVWdmQk03NUp3R2RsajJvS1NCeEwwRjZkYzVMbThBZzJqWlo2MEdlWkFEUGg1dzJGbnB6TEhYQjMzX0VtU05HQW1PbkZVVmR6RVFnYXM?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "05:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI신간] 정재승 제친 최태성…극장 밖에선 '듄' 열풍",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vUTBTMkt4MTF5OEhHRGRxMy1NbVNDb3VKbjBLWFppaU5aSmFSOVNLVGVmczhYWFZmTklBNGdsRUZvWDAwZ2RFVkJIbm0yMkFIUEZZSzBUSFF3UTZX?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "미국 비트코인 과세 특례 종료…매도 순서 따라 손익 달라져",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BZG5Ya213c3RiZWhYaFg4TkRwLVY3S3VZaDlWMUVKUlVBZkJhUENhZHduOG1VZ1Fma0lhMHdsR2xPS0RpYjRZZ2ZGQVZhN3diQnNoYTVRQVE?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승…AI 반도체 규제에 반도체주는 혼조",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PRXllWXRLTG1qcTFqbnBORzBaTTNoa0ltelpOZVZnTjR5S3ZOckduVEsxaDl5Nlg0cDZPeUNadEhqNlBybUVUd0M3YURtRXB1S01tZy1tckFIMUxuVzZFVGRB?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "05:45",
+      "round_step": 3
     }
   ]
 }
