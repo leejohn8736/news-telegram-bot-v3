@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -721,6 +721,246 @@
       "source": "매일경제",
       "pub_time": "17:32",
       "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "신약엔 ‘가속페달’, 공급망엔 ‘보호막’…세계는 바이오 규제 전쟁 중",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xRFc3bUdlMy05b1VBd3U1c0ZnRk5PTWUxcEplTE1ZVXdSNmQyOExoU0JENE1sOF9Rdm8wekNDLUJZaTVydVB5Z3RZYkk4OW9DN1R3RXlLbE1FNXN1R29WaXBB?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "18:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "한국게임미디어협회, '타래:언바운드' 개발사 바운더리에 게임오브지스타 트로피 전달",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53Zk81dU5sXy1SN2RXdS1jaW85XzV5aS0wdHRrVUZmQmlfYmx3YmE4TF83WGNfN1BSZEZJbEVqT0ZGX1RLWkNBTlp2OUdqdjBETHRaMHRn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "18:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[기업] SK하이닉스 서울 강남 부지 매입...\"신사옥 추진\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISkZuRnJFelJrdlY3Wm5Wd1RENXZIZkkxWU0tS2Vka3RiM2JhZVZ2RGpEQ1otRmExX2hSaGdQSDBoVUdYd29Dd1pJc0JoSzZ2QmRyMzJyOWM4QWxWM2c?oc=5",
+      "source": "YTN",
+      "pub_time": "18:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "“녹색에너지연구원, 재생에너지 발전수익으로 지역 인재 육성한다”",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00bWY3djBkZEU4UVhqTEgyd3hCcmp4aDFBMmNaSW44b29ESmFLNDQtYmNiZkkyZkU5OURSSTJXVktKYnlqcU9yN21OcVFqdjZqOWtMWExCWVY5c3VjQmhuSkh6aGMySjNTcHBIamZzRnRIQQ?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "18:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "[인사] 방송미디어통신위원회",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WTzBpb29iVHdhYUlTRXZyRC1abTE5OWFWa3YybHl1aGllYXEyVGlBWGs4ME9oWHZadS1LajJELXdnNlBCYVQ5Um5fRk56M3NQdXJTMHRUVWJiOFY5b3dIZzB0emF2U2ZQTmEyaEcwbXg4VTjSAXdBVV95cUxNUWZoamxsUmd0WV9LRmJkMkhQNmF5aEZRNndjRjRPZElPcTBGemlNZmVWSEktRi1fVXdpVG9VOWd1SHpRdWRjNGtkQ21DZW53MHFhdUhsNVh5RDRRblBsZF9PekZpWk9nNXBRRk11ZU9kLVRIeUd2Yw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "18:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "몽골 여행도 ‘런트립’···“마라톤 뛰고 게르서 쉬세요”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91emxDT0xRN05UMkdjQzN3Yi1NX2FSMlAybXpVeFRQZVpfZWNPYmw2Vi1YamUzd0RXZlJLei1oQzZQRXdwckVSRnlCZXZzbzgzZDl0UlF3dWtyYy1EcGNkdm1yX25vbU1hQU1TMHlhbHPSAXRBVV95cUxNX2NrTGtLOFZQZl9RZUJYMlc2b1NfSGVfZUl5TXVkZzdlYjJpZ1Z5RzN3cmtGREhnYldpdjVBcDZBLXl1M2prT0NkNzIxZ21WM0h6WDRla1Ayc0M4WjhDaGJURFlUeDRsRDJFVU8yMW1fMWhhWA?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fazMyZGs4eURQSDlPam1HcWhUQUpxdzluOTFyNGhLSWduS3pSNmtkVXY4NWJ4TEY1cktjVW1tSTU3Q1FNc3pKUjY0cW8wVllLWFk1dFdpNEdVcTZIUVM2NjYzejdMNnlsRjhyVDlYeVVwQUhmaVFOVkstUdIBgAFBVV95cUxOUVpIX0tqTE0zUGZ4LVFzbF9HaGlYa2JTNUJ5eUh5NVNEOU1VN1FzYVdkZ2N0cmtBU0tZQm0wbjl2VmdoZVhkSW9XMDFSMEppOWVQNFBfeC1WOVgwaExmSzVWUldsMjFrUXNyYjRLT1VDdEkwdWp1anIxQzVaNzVDbQ?oc=5",
+      "source": "뉴데일리 경제",
+      "pub_time": "18:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "호르무즈 해협 차질, 글로벌 석유·LNG 공급 위협",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQLVdRZkNjaG1nX3h2ZDd3cnlsWmJDdkljME5GX0ZrNzFyVExXdC1mcm9sWWVGQ1JzaUxKOHpkX1NHelBNT2pjc2FmY1RncHRXZkp5MTJBanZBcTE4LUN0SU93OU5oZHkwYWlMaFRsNE9IMEIzNlYza0gzZzZkblJaOGlMWl93eElKOGF1X1lVQTVvbTZEeWRiN1VHU2xfaEtGZVN6ZjhrZUk1NE03c1JaT1hLdDBxa3V2cklCTDU0czdDNzEyZGFSTWl5U0RlYTRCMTBZRTV4MEpqemROZERIRlJqdEt0WEQ4WkhIeWhsRXllQlgyQVpBZ3N6WlVfeDFXc3BsSXY0YUJFVVRoNzlKR2xJNVRLQ2pCeE5JajlramlRVHpwUlhVdTRnWDJxSTA?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "18:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트맥스, 보유 비트코인 전량 테더로 바꿨다…사흘째 상한가 찍고 5% 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WYm1yY3pURFJOSmMyWWlabmpwNTEwVU9RV205SFpRQUM4WER1c1Bpblp5aFRYcGl0Z1NscmRneXlFOGpFU3BrazRmdzlWOVVXTDRxRlJvWkRnN05meUV0Y09LZlFUT1U?oc=5",
+      "source": "제민일보",
+      "pub_time": "18:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "일본은행 가즈오 총재 “AI, 금리 인상 시기와 속도 결정하는 주요 변수”…글로벌 AI 투자 확대에 금융시장 위험도 경고",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pYnZzWE02NThFaUYzdkdJMVl5QmV6Zk9laDJmYmpWaWRHUDJQNFUxSXZzakJqb05PbTRlek5mTWx6VkVWNXB2b1hJdWFOUmh0NlFrcmViSnZha21fRGQtRnVXUmE3anc?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "18:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "피지컬 AI 로봇 OS ‘무진’, 1.68억 달러 시리즈D 연장 유치",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45T18zdlpUU05UWmRUdVFxTGZFTFlXT3V0TDdZVlNxZ1Q5MkQyeF9zaEJaRE53TjJnRFRWN0lTMFlZOUxEWk5YRklHblZxT2w1UDI5NkFkX0x4MzJrclZ4QW8xVGc?oc=5",
+      "source": "위런치",
+      "pub_time": "18:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "경북도, 원전해체 전문인력 양성 본격화…첫 수료생 10명 배출",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xX2FIMVJRRWVuWmZuX2gyMTM2X1YzbUZPM0xzTEhxUEZSMXFkLWdQSVpIZ1VfUVd2eEdPZGhmUVVTUjNRYkhxRXdzQWFuaTZ6eGxIVG9Jd1RVb0xJUFRoWg?oc=5",
+      "source": "NSP통신",
+      "pub_time": "18:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "HD한국조선 \"올해 수주 242억弗…목표 초과 달성\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaQUVXcUk4TjNqX0p0cWpxRWNISHNic1FDR3hLOUZkcnktTnlqMHJFT1NIRUVLZktDaHF1WDBOUjRwajRfZ2dpRW00dTZZdlZyeG4wT0l6ODllZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "[티맵 M&A] 골드만삭스 체제로…기존 IPO 약정 정리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XTDBDaVZNUEVBS1hZYWd5Z3pvMm02cVpUZFh6ZEpJeUY1dVpuQ21sMTJGZzI1SnRGMGtGSVd0cTA3eURDeF85R2hQSXRVcmZYeUlCaGp5bjdlMmI5Y0x0Q1VuWjZHQkd60gFsQVVfeXFMTVh4cnRBcE1hWERCWUR3b1dEYUdvREl3M2xUQTNSSG1Rd0FwUFhBbmNVUUFGTW4yVkNheEN0ZUZxOXlIUC1Jem9HWlN1eEhrc2l1cWxCMUZvWlNMbGJMbkdGWjdKNjJLd0J5eV9f?oc=5",
+      "source": "블로터",
+      "pub_time": "18:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "단국대병원, 6연속 상급종합병원 지정…필수의료 역량 인정",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Yc1RYTkN5dWtGVjY4dDNXcWZGSnNJOXJsaWVtRDBCMEhLc3RsVEh6MGF1MThGdFBLLXJGYUd4eTBFVEtUeGFEM3pWcEFqeWJjcFQ4VUVn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "18:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jdWNtY3VzaDdBQ3p3MGZNNWNVSEp5UGdobzc3YURwQmVRSDE2MHBxdDEwWXRNOFM4WjI2RkltT1k3amxPYWNsTjVha3QyTzc4LTJVZ3FUbklOVDZRU0o1TWMtYlNscTYzS3c?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "[단독] 카카오 손뗄때…네이버, 헬스케어 공격 앞으로",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YRVVzLXFieEtVclE4Ulh2Q01WUVV0V3JBanB3ZkVSRTZUaUtySE9TMnRzZVZXNnc1clo4UC15TDBNa1lDSEx0RkZ3cENsNDdETUVNdkdlb0J5dw?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "자산 불평등 요인 94%가 부동산.. 청년도 '자가 보유' 격차 뚜렷",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SMEtYVTF5bnhLX29PNFZ6NUhSTF80YjdsTmsyLXdpNGstWDNlLUtZQ1pjbHVVVndYVndwdl85YWhINkZFd3l5VVMydFV5el9rTG9IOFFXTEJqR3FFTDZzcXExeVJKYVJzYXQw?oc=5",
+      "source": "열린정책뉴스",
+      "pub_time": "18:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "\"농산물·석유·가스 다 사라\"… 트럼프, 동맹국에 '안보 청구서'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCVnBMRkttOVIyV0YtUTdlSlhaeU1HREtaLVVhMlZUWEhSZm0yWWNocVhrWGljX1V4NWRKTWVIUkprVHlwWjhsNzhTUy1kQ3AwdjVMSVlSakFsdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "철강",
+      "title": "포항 전기료 15.4원 인하 전망…저탄소 철강 전환 청신호",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MbUlGcXpXX0Z3WXhIajNtS0wxckhYWXpWZnlHZ1c2eVlEbURHWTNweFZzSm05eFdoQnlKanBVU2dONlAwM3UxR0Rsc0FUdzhxb29ORVo2YVV4dw?oc=5",
+      "source": "경북매일",
+      "pub_time": "18:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, 조직개편 단행…AI·디지털 강화하고 IB는 2그룹 체제로",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GVnQ4ek5PUWVadlhpWDR0aS1lU1d0TjVKU1NlcGRxVmkzWTRjanAyTGxiQ2FKVThfYzhSYTZKQjFkTFk1aHFIMENYS2hkdHlTR0tjZnptU1NZREpFTDJUVllWRW80VjloMm9zLTFMWHM?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "18:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "직내괴 징계 임원이 '협업상' 대표자로…네이버, 직원들과 기싸움",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GdUE0bzBrSEVibTNhYS1yXy14WmVneVZ0ek91OGVua3Z5dTcxZkIxTXhqM0xXWEUxeExzdFVneXZ0dDRLYTBWTUdKaTluOFMyeDdQdlRLQTJvZjI2cFh4aGpHczMtU2wxNWhsYURQWUNzUQ?oc=5",
+      "source": "인더스트리뉴스",
+      "pub_time": "18:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "EU 수입 바로미터 852개 품목 경고…배터리·전기차 수입 급증",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHcG1PN3dCam9mdXFxazhEb0R5X21GRVUwQmxjYTFFMXJaMk53aHN5cTlBZVRuSW5aNnNicWZSRzJGVWJlYXhlcTZMME1JSVFuNUdqM1pKMWFoRGRQMjFkWHlLWkRWMURBMXc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "18:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "美 신차 대세는 HEV… 현대차·기아 '미소'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hSTl3b0RKWFhEQXlEbUdmUDZldzBtaTlYS0Q5c0xaN2FiRWRwdkhIQWIxWkViMHYxRDlKaHVicjVadTh3WnFjMmM2SzVaT1RDcUlQY2l4a2tkZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "KISIA-KAMPA, 제조보안 생태계 구축 '맞손'",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yRGVNc0VJNmtpQW1RQWVZWmFJVXJaZVVWNGlMVEJUMzlXeEZNWGo2OFk3Z1YzbXo4WXFDMzJRSkstWG9UU0hfM1lkR2JURE1adTM1RnNR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "18:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오, AI 비서 ‘하츠’ 29일 비공개 테스트…메시지·선물·송금까지",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWFkNkt1bHM5bHlyZFVOa0pJZlRMS3dqT09tRTZ4WXVqakV6LUgxZ2RLcVVoeUVLNUJMVlFOZlIxblJ0YXpOQzlTWlQ1ZTZtREhqSHdDc3FscFVxZVM5Q3drQUdyR0MwQVRrdGU5cVdUNTBtRlpBa0dzbU54dEVRNA?oc=5",
+      "source": "이데일리",
+      "pub_time": "18:27",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "덴티움 경영권 다툼 속…납품하는 적자 관계사가 덴티움 주식 약 15억원어치 샀다",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQbzRjUFJsUGVIZFdKZ09hNDVPenNYOU5fbnFfdE5FMWFrSzZxd0ZCUGc3alg0Y0N4Wk1UbWhtSjdrUExGaHlhLUl6dDdHVnRTSEp5b2M3eGF3U0hqajNEYlltc0VfbENobEtjb1pPcnNCd1RzZ25Sa3FSS0ZqZnFxYnBCQjZBQ244dHpLY0hENEFoNmU1SVdjc0ZYZ2xLX0NVYUNPdXRaSTlHS0RsRF9oOHdzWWtibGRUWnVoSE5oZGhwS3Rubmx1cnpuYWdnNVpyTmFxNU4ydUlJSHF2a0tFbjYtd3dVU29IelFfMXg2dnQ3Q3o3Qk1hc3oxX3FodWtNQXlvbDFrd2pyLVFkTnJVZENiS0o5RGtZZ3F6WFJSUmowX0F2alhKV0JTUExzdkh2Ni1z?oc=5",
+      "source": "뉴스필드",
+      "pub_time": "18:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "엠디에스코리아(0159M0), 상장 이튿날 18.91% 하락해 주가 11,920원",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yajNudEtRelV6Uk80Q0w0WndPdl9WMkU5VzJtbVU4c2xkYmtmanBBNlRRMUJ1NFdfdXlvSnpjd1g0ZFhNeGlUWTUyZm9nZ0RBNkhjMEctVXZQMHdfUE5MYmN3?oc=5",
+      "source": "시사매거진",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "KB·한화·삼성·유진증권, 토큰증권 협력 강화…MOU 체결",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mRTFPSnZFbGVBZzZXMUIwRTJISGpUQk42MmptS1JVMmhDRnpMeTltaVZJUEtyTEZlR1JnTGlKaE5PWXRGQTQ4dlNBdVM3MnE2?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "금값 하락 기회로… 개미, 금ETF 4340억 줍줍",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4RXA0TmZDaFZnZ2Z2YlJfcW1yLVhMQ2Q5b0NhbUhyaE9VTG1WUUR4b1N2RHdlaTN4MHM5YXp2bW1IRkpHUS1tRno2XzBDNXN0TUtTMEdIVHB5QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:12",
+      "round_step": 4
     }
   ]
 }
