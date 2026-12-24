@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -81,6 +81,94 @@
       "source": "뉴스핌",
       "pub_time": "04:32",
       "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "다마스쿠스 외교 구역 택시 폭발—보안 검문소 앞 3명 사망, 치안 신뢰도 시험대 올라",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEZDRqbG9lcVV3Y2ZNLVEtVXJleU9FMERnVWtlSFVuWmp6ZDlNMW5VX25kaDlVSGQ5SXZpbTh5aWc0SS1FV1ZyaGtKakFUUzZwRUdN?oc=5",
+      "source": "유스연합",
+      "pub_time": "05:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "AI 드론 방산 퀀텀시스템즈, 기업가치 110억 달러 평가",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92SnFrNm9fMDVQb0pxVjNfMXJPVmtFbnJvQVhIVTYzSjQ2Z3lvdm9zNmVPZGtMMnpVZS0zNzhuNnlZMnU0eC0xV2ZWX3N2YWc?oc=5",
+      "source": "와우테일",
+      "pub_time": "05:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVmJOeUZQaHFrWHg1TllIOWlHcFljM2NPMFBvN3NSOFZuUnlEYnMxUlVod295WXItaEVtX1FYZGgwVENkY3JON010Q0xHaVQ2RVZzOFhzOUZ0T1ViN0R4X0FTZXc2aUVoTUVyYnN3cFc?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "추경호 대구시장·김정관 산업부 장관, 대구 피지컬 AI·로봇산업 도약 위해 협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43OG1nWlVuemdxa3ZGc0xvWTVjb0NvQzc4LUVZaWk4UXJpNmEtWkZvdkRWLW8yY01pV0h1UVlUY2NKbHJLUWg1YmM0ZVVGS1ByU3gwbUlLaThRV2kxeVQxb1QyUkQ?oc=5",
+      "source": "OMATE 시니어",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wODNVR1hCdlh2dEJPMlpzV2pqcndHdXczZDVlR0RqdkdjUWxyeTllUWdibzZfVWpxN005UEhOS0RNd3FzVmFsNDJPVVRKd3hqbEttTTZOVHJCOW_SAWBBVV95cUxNYm04b0hINXJQMjZRSkF5SEZmNG5Uc2xiRjBjZzh6alY3WWgySGEybTVKNzhrV281bHhVdjBVV25wUktZSVBLckZpc3ZBOWlUUVp4M1pwcDVXMUhGbjZqbFQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "트럼프, ‘대중 AI 칩 통제법’ 서명 방침…“거부권 행사 안 할 것”",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+      "source": "한겨레",
+      "pub_time": "05:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "온도파이낸스, 운용자산 669조원 미즈호 계열사와 일본 ETF 토큰화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QQUt0dWxNTWJQcFJZYlp6TWxyUTFYUWh1QnFxemhyUS1PMm51WnczdDc3eFFmbXZaWmZXYjJvdjg2QWRLdEJrRE16VDYtY19s?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[속보] 비트코인 4만8000달러대 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMzZrUjZwODhsTVpNRml4SUctcU91a0JZNXhDQkN5M2hpUFg5c21qMGYtR3VGNGVOVWJfaXFwWVBQOHVsWS1GbW1VYUFwMTA2OGNjMTNFemk?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "대구시, 의료취약계층 지원 예산 9천만 원 증액… 의료 안전망 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yWjdKMGF2SklEbzlaSTNFZEVDaGowX2lGV0pSR1Z6RTRvcklKamZfTXBZa3dqWnU2WGdQYzkwcU5IdVFsLTh3SzZVdlN3UmdiOUV3cldEU2x4YVVQRnh5MzB6Mks?oc=5",
+      "source": "OMATE 시니어",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "인도, OLED TV 관세 분쟁에 삼성전자 고위 임원 소환…5%냐 15%냐",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
+      "source": "KPI뉴스",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 녹음기 플라우드, 7300만 달러 시리즈A 투자유치",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCUzV6eDJ3Mk9ydHdhU3Z3Tk5FY1YwUnBuanVvS251MHhwc1A3Y2wxVjhpTzVOX1pFM1FBV2Z6OUctRkpTNWtSTVJfT3BwblU?oc=5",
+      "source": "와우테일",
+      "pub_time": "05:08",
+      "round_step": 2
     }
   ]
 }
