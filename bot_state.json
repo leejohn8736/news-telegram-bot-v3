@@ -1,5 +1,126 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "화학",
+      "title": "성적인 주제·화학무기 제조법 알려줘…3세용 AI 장난감 '판매 중단'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qUGlSWUdJN0ZkOVRSUkpjRGpJaXljbVB2dWtwRmVQa3lNUmxvR3RnMUdsU2hmRzZMOHFaX05mS1VwcHJ3Q0JyMzJTdHJHLXMzUkV6b1J5RFJDQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "22:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "예보, 생성형 AI 기반 대국민 안내 서비스 개시",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PaEpXc2tZZWF4c0phRnZ4azR6TnVodG9rNmFnN1lxaTRmTEdraGNDUmc0N1VVdDdQLXZjRFpocDNxRHV1bmE5azdQMEk1UEh1WlNzZjMwblZXaWREVUdfSnBvZlZSZU1zQWZib05Hdw?oc=5",
+      "source": "내외일보",
+      "pub_time": "22:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "지식 증류를 통한 불완전 CSI 환경의 강건한 MIMO 의미 통신",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBra1A2NndUQ0gzaEg0bnZ1Nl9oUnN0VTRKVkVqOG9JdmwwN3o4Ung3TVlrU0plZGczdWgtdUtvNnVhWEp5Q0lfVTBhZ3Jha2hnN2RvQQ?oc=5",
+      "source": "alphaXiv",
+      "pub_time": "22:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2xZRVZxWU15M3RDLUdyamdJNnlCWnk4M2dUdzFQMkFINWRhRWNPLXBwaEl0RGM1bkxlaXB4SnJ4dFBPWEFxenVkSXV3OEFqVk9KUjdyM25kTUdrM0FCRjdBbDZuVWlORUdHa2tUQkU3LW5VcTV1WUFSdF9DMVlhQg?oc=5",
+      "source": "이데일리",
+      "pub_time": "22:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "집 안 틈새 지키는 콩알 영웅들…모바일 게임 '콩알히어로즈' 정식 출시",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84UHNfMm15QUZ0dzNGLXFrWU53ak9iTHk0dEJXUXhDYW5haXdKQmFucUlJNG8xQVhrYjZVTS05QXRqdHBvV2RvZU8xN0E5RzZsS1pz?oc=5",
+      "source": "유스연합",
+      "pub_time": "22:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "경북 상급종합병원 또다시 0곳, 중증·응급의료 공백 여전",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hSGhlY3RKYmNnZGtvOE9IZUtGeUxPUTdPbFdQMTlueXdSbUFIUXFON0IxaVNhRXFhQTBOTlFKUEpXLVFCQzJSdVVvTzhSRnpKWG85bVREbFg?oc=5",
+      "source": "경북신문",
+      "pub_time": "22:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "비트코인, 유가 하락·기술주 반등에 4만8000달러 돌파｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aOXRtT3Qyc0tMTHJMeElkM3lMY3k5ZFRrNVBXbVFJUmtvNXRJUEpmTmMwY2FsMlE0bGhnRGFrcVNScGVtZ19ZZ3Z0YW9oeVpkTmNrR0ZaV0hnT0U?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "러시아 최대 은행 스베르방크, 비트코인·이더리움 거래 개시",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBZFlURUU2S2FEWGlRSUNUb25Yamk1bVZEUC0xS0xsNUgzbzZPZHFXQUlCWlJ2Vm5zaWE5VEU1U0g3T3o2UnJvVXBDTGFScjg2QjEwRXVHS0I?oc=5",
+      "source": "블록미디어",
+      "pub_time": "22:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "삼성바이오에피스, 노사문화대상 장관상 및 유공 포상 수상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VVHpPUHphejBwZnV5dTQtNkpUNmJGYmZZNDBPRlFtWlZVSkZRU2NuRUktcmN2Umx0YmpUWlE5WjM4ak12ODJla0RvVDB2MmdFMzR6U25lWWxHNjV3MWNDeHBnTmRyejU1bDJYWA?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "22:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 내년에도 증시 떠받치기에 동원?…주식 보유 상한 확대",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DMlllTXhWaG5jU2pKYUcwV2VhR0hBcXdpVk1jbDVjNXd1TVZ6UnltWTBvRXc5OXJVZUs2S3N1WkFLR0FicGx4aGE0a2RKN2FsdXQwUHRPeFBzMURJb1VTaVRFTdIBZ0FVX3lxTE5PWExlNUJRRHdwNXp3cU82b2o3bENMRm9Pb3c5b1Baak9aT3hiLVhKVE5hR0dBZ1BFbmg2czg5ZmFRRnZRdFJhbmNDUWJTNlNmelh2ZkVJMENUdUtBRXY0NHdZU0VLWlE?oc=5",
+      "source": "ABC뉴스",
+      "pub_time": "22:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "(인사) 기후에너지환경부",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lc1o3MmhaamRwd0V0a0w1TEIya0xrREdlQUFSSFNJcEtxMWFkX0tBOWl2N001cnRraGdub1ZTS21JajNhOUZqT0ZtYmZyXzN1R19nOVo0SVRIOU1qMm5uSk03Mjl3TEJVdHpCZtIBcEFVX3lxTE02dE9CZlZ4ZWtIeHFNekxQTHRzVF92YTUxRUsyc3Rvc1ExVnpGQnVlTi1RUHBkc01YY2pwV1FKZ2hPaFA3SDd5RWM0SXdkUy1HaF84SnQ4ZFAxYnl2ZU5GdVZuclZTdWQ4YjBHZ2JyeVM?oc=5",
+      "source": "전기신문",
+      "pub_time": "22:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"수상하네\"…엔비디아도 추적 어렵다던 칩, 26세 청년이 우연히 발견한 단서",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GSThXYmVHRWl6M3ZlX0NObEJUZGlEcEUxLXU1YlBDdk1JSUF5N0VRd0tIa1RCSlU5d2d4U3hybmRMbU1RNG95eDRJZlRDTFVNd2tkY2lUMmlWb0pjWGliUw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "22:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 상승에 코인베이스·Strategy·Robinhood Markets 주가 강세",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82dmdiRDhVcUhPRi1ick1NVDNKTTAzaEp6RnpsNUltdFp0VVNabGZ6Q1RRQlItcy1JenphYUV5Qk5ORmRyUFhXV3ZzQVpjd25mRlI4eUhxTGthTjJTYVF3dzMzU3ZSMWdZOXNqM1BDa2w?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "휴메딕스·휴온스바이오파마, ‘제천시 여성친화인증기업’ 선정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdUREY3dkT0hFb3VUNVpjV25Udk5Bak5QbDFsZUY0VjQ4WldKS0hZY0NKNFRUdjlDNndvbjd5VGx0c1BLcml2RjFWNFJSSnIzQWcxMlllX3h4ZjlzdFZYcENtSUYzRUlVdHZLYg?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "22:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "주식, 알아야번다",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEdJUWl4QXB3dGRxd0lLWWxIT1ZCYUFmb1ZRQVBfSzF1azdXMnBpQWc1eENSbDEyNEpuLWREV0NrelpRQ2RxbkRJbG51RVZGVk9FN1BDaENHNmhKbFFWdTN6eUFkZWNJQnhCZnVyS0xpNUNsR3ZrVm0zRG5CbEdIeU9sMVFTQzlNaWIza2w4eTNXbTFjVVBTNk9LUmtsTGp2U3ZB?oc=5",
+      "source": "한국경제TV",
+      "pub_time": "22:56",
+      "round_step": 1
+    }
+  ]
 }
