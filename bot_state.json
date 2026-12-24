@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -201,6 +201,214 @@
       "source": "Naver Blog",
       "pub_time": "19:47",
       "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "“게임은 아이와 소통하는 통로”… 게임협회·게임문화재단, 긍정문화 캠페인 첫선",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ib1RKMEVyREM3NVJMMUVWNUdVTXdycjZ3eEVMVGdSRHIyR0trOVlYeFJCVVhFeFlXcXNzTnFUbFZyUlM2YVUySVZDWjQ2Mm9JQk92SEllQnY5RjVWQmtKY0Zn?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "소아진료 지역협력체계 한 걸음 더…우리아이들의료재단·김안과병원, 소아 안질환 콘퍼런스 개최",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGOWpJR0FweXllMnJQVVY5V3FSNVJVV19WUmstN3JwQVFlTFhlWF9uWTFtT0owQjVuZjlhbjBEcUZBdDhUSkV2ZjJsekk0V1l4RTFDNjhEczlpNG05V2xmdVAta0U0WTJqOEk0?oc=5",
+      "source": "헬스경향",
+      "pub_time": "20:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "커플 4명이 여행 가는데 한 객실에 다 모일 필요 있나… 따로 쉬고 함께 만나는 천안 엣스테이",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44MGJFb3Q4bVFIVDYtTzlEOUlIdlZncGxGUjFnelBzZmVjbU9XcHY4Y1VSNzhtMV9NZjQwUVdrdW5HdzZNZmVGc1NpX3dhSnZuWGVV?oc=5",
+      "source": "유스연합",
+      "pub_time": "20:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8takgwbWh6ZlI2QnBUT253OTFWRUFQUnNTX3A3SG9Qcy10S3kybXAyNV9HUUJIakFwZG05UVJFUHQ1Q3I0WU51M0hhbFpxN0czNUtoUlZlUWJHcmPSAWBBVV95cUxNeGpNX3l3UWJIenZzSVZHRkJtdDlQQTBPTVV5UUdLUkthVXptTzFlV3p6aWhhaW56d0VJaGhzZllpVy1ZTnNmMGhEQ2R5T2xvWUVhSTRnOHdxelBSQWpwVGc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "중국 전기로 가동률 50% 그쳐…저탄소 철강 가격 프리미엄 없고 전기료 부담 커",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85clNKRFdCdWpjbmNoTVZoNG9KYjlvOE9iZ0FRVks5WFk1d3ZTQWwtUU90Z0JqUzREcHdPU2ZoWUxiV0ppNlAtdktrMlhFYmQ4cUdIa3BCX05ncE1MSnByakVIOXI0a3ZHVFE?oc=5",
+      "source": "임팩트온",
+      "pub_time": "20:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "CES 뷰티테크, 기기 경쟁에서 피부 진단 경쟁으로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51bXVJRGFNOEtMYzUtb1B0S2FCdWk4TFdFeUtiY3ZGUm53SXJDT0o1eFZsMkxUNFJ6aC1Gb1hZVFJQS3FZUjVROTRpVExiT09adjVjYVpMNTQtXzZoQ3pWWE5Xbl9ZeW5V?oc=5",
+      "source": "K-EnterTech Hub",
+      "pub_time": "20:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지·발전 현장, 기후위기 대응력 높인다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DNExQYUxqQnFZUHJmU0hSeWFmaEFfdDlweEdfc3NRd0sydXJETWFfZXhxV29NNmJwU21OdW9pS2RQaDRnXzJ1NzR4MU0wMzRlZkh6ZWxGdHZzb1RkS0l1czJHX0tLNngzTUpCVVc5YkM?oc=5",
+      "source": "에너지신문",
+      "pub_time": "20:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "[분석] 석유 최고가격제, 정부 출구전략 가시화…2주 추가동결 뒤 '해제' 수순",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tbkdaeU9LUWIzMXVhaE9DeFVmd1lLVUpOVEtWYXdOaTl6MTFDcmYtMEpQU2FITEtRcTFiZW1zcFExeTNndEU3aHNhMFFBQkVDQW5Ta09OeDBUWHpjZ1hOU1QzeU95OVdzQnRyb2RfZWhaa19a?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "20:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 성탄절 90억달러 옵션 만기⋯시장 긴장",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uLVBsNDVLVy1UR0RIU1hVckhNbU1Rclg0RjNDU2xDSVg3NXhmTlBDcE1uTFpxSEt3Q2lDT2NxUlUwZnRfeGJoaVYybkFUb19Ka3hhczJFQkY?oc=5",
+      "source": "블록미디어",
+      "pub_time": "20:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권, IB 2그룹 체제로 재편...AI·디지털본부 대표 직속",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iWXYwUzFaYTdXOS1nV3FIOVZxWElMdGV4WVJ4dWFnLXJEMnJPQ2UxaERxR090NlVQMEtBTHRkLXg2UTJnRzBES3ZzbkUzbkxES2RXUHBjdWtkRnlZWFo4clZ1VDBYcHlIREg0?oc=5",
+      "source": "넘버스",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "亞 증시｜미·중 관세전쟁 6개월 더 멈춘다…대만 증시 2% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZUFoQnFhekY1OGNiRC1HZUhIamJwMEhWRUphXzEyVU9vY3lOMjVtR0Y3Zl9JUm9VQU5ZQzViemZQczFpd0hVZV9LSTIzc2hUa1ZqMktYazJHZjBmcFdvR0dLUkM5WFFPY3c?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "금리스와프 전 구간 하락…장기금리 내리고 달러 조달 부담은 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2ZGQ0lrNEYtTG1qc3dFUk5zNlc0RkFOVm5xVVdldmg1OWEweWZPZDBod3FGelpoR2lDWFJqMzNIdmRRMkc0b0Fad3F0S3hqRXJkZUItemMtRlloa283S0FTSERDVEJiUGc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "20:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 국내주식 투자 허용 폭 다시 줄인다…내년 ±4%p",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVek5ZYWY5dzZ5SHRWeF9PQzBsOW85bHd3YnduZWQ2bVF0aV9VZTVCOEVOMGh1UURUU0NPWWpDV25wQmF6a3ZXTDNVb01IZEx0czNKQ0wxb3BPMmtQWDR3?oc=5",
+      "source": "뉴스1",
+      "pub_time": "20:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "오세훈, 영등포구청장과 박원순 부동산 정책 놓고 공개 설전",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjMDRDdlFjeXl2TE1mc1JmRXZSVUFHZ21ZakgyWVNCUUJEMUhrelZ6X0JFQjV5QUNfM3JwWDN1T1RGQkJBbXVOeTdGWUtiVWVCY2JSc05rdUpGQUR0bXBxc05ZRmJuY2tPNlE0WTVR?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "20:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "경기도, 용인 반도체클러스터 시험운전 맞춰 합동점검",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NVTVyX3VobldKX3NoUHllRTRlSTBPcUQzeS1Ic3pBWlhZYXBORjAyM1pObGNfemhqUHBXdWVNVVc4R1lKME5OYzB4X01vWWZwbENPbzE3Y21HaEh2RHpyWmExckp6VExlMEVaRUhTTQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "20:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "\"방산-평화특구 다 노린다\"…기대·우려 교차",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WSFdia2ZOdG15LW1sZEVMNDFOWmtBTG1lWkdGMUU3TkViNDI4WmdEUTZtaHRWZzlMZnYxcVV6dU1rWXFCRG9qT204ZnJVSVFTMEpEMVBhQ2N5ZkFfNWVxdXd1X3RUUHpyNUI0aldB?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[금융 HOT 뉴스] KB금융, 새해 AI 기반 ‘리딩 플랫폼’ 도약…One KB 실현",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHNjVuZTFZV0dWNWdpc2RuekJMZVcwa1ZsazJlQmFhZXFiVkkwSFBCYTMwZXRBTm5ESTROWjZadTNoQlp3UmxCT2RudG03OVNPZm9xLW9SSVpPZTV0TGttMUpUbHY5VHFZX0E?oc=5",
+      "source": "비즈월드",
+      "pub_time": "20:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[세계의 지도자들] 데미스 허사비스, 인공지능은 인류의 미래를 어디까지 바꿀 것인가",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RV2JNNGh2SzFGUU1jeHpRTlFZblpqZlZQWkNRdGxiY2ZCNFExeDZWSG9hOTVkSERTakxWaWlsOENnQkJucTc0UUpGbERmMzktY3FiNEw4WGNKY3AtUkhUTHJLZV95TWViRG1BX3pVaw?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "20:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "울진 한국원자력마이스고, 원전해체 실무교육 첫 수료생 배출",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fZUtqYU0yeUdxSS1VU1R2MEItbkhrY2NzMlY2bGNiLTRqekdub1ljc1pDbnNMa0dYdU5tMXVPU1JpRENPaDI0ZUoxZWhwMlJuQ1FWTnZmNWNtZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "마사회, 국내 바이오기업과 말 전용 치료제·진단기술 개발",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IX2NhZDVndlFEcHV0SGdPMDN2X08zdjE1Q1F6bUxJUURwRDVBVUt5VTNfNW5VT1FsRE9rVEIwa09SemdxeFhTNUJJSVkxQS1NWlNyX19LYWo1LUZKU2pIUUZDSzEwX2RGakE?oc=5",
+      "source": "천지일보",
+      "pub_time": "20:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "서남병원, 응급의료 평가 3년 연속 A등급…내년 지역응급의료센터 도전",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RRXRpQUc3a2Q2MVFmODM2X0hGNVR5cEJFY1hDNkpjX005WXZTRHduU3c2MVR1a3drRU5LTjFpelNTWG4xazdLNnZQektTbVNNUk56QTlxZzkwNTVCajlldlFJLTdWQ0pFdlBr?oc=5",
+      "source": "헬스경향",
+      "pub_time": "20:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "스베르방크, 뱅킹 앱서 비트코인·이더 거래 개시…지갑 신청 4만 건 넘었다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QZVIwOUxyVHoxRTdUNjAydTVKeDlsMEN5LUtwOFFCNmlGVW9scWQ4QmpPTWNGS2hqVGtwZjJWUFBtOG51NUVHSlB4ZmdZVzRCRDBZWDhR?oc=5",
+      "source": "위키트리",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 주가 23% 빠진 뒤 국내주식 보유 기준 강화[마켓인]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGg0R0JHSUpfak0tVHFDbm0tXzNjbWFYTFhvRVNZdFFpWUJQdkM5bjFqWFlJZDBRa0RCZjdBZVhzYmlEZ2xrVFlDcnp3UVg0UDRWc0V3OGxpY1ZCcTFZLTFFTzk5eHM0UC1IMWVWY1BWY0pjUllOZEl1SFRYNEZJWA?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "함평군, 반도체 산단 근로자 주거지원에 앞장선다 …고운건설㈜·㈜아이엠건설과 상생협약 체결 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pdUhzZlJ1SEhNU1dzSlNUNFJwaEhqOEtsSnhGbnJBV3pmNTFLOVpuNDNyTUhnWDhzWE1lWTJyUW5jOXJXZE1sUlFlQQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "20:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcHpRT0tqN1N2LV85UUhRVVFhXy1ycGE0WEJNRGgxVHU3SERGNmhveEVhZ0lUMHV0TEtzSVk4SE10aFctcG90c3E3VFl0UmpjSWMyNjVvTXItZmPSAWBBVV95cUxOR0VzQUpaVWV3QVlIbXJjLXVnWm9Jcmt0MzdyQXlVcXpfcEZDejVrUkoxaXZxUkxPSmRrX2M5MG9WV2V1X3pKNGVFZEFBRnN1WEZDLTZPY09lOGFjUWdocHU?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "[바이오 브리프] SK바이오팜·한미사이언스·휴엠앤씨·알테오젠",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WMTRJYmdnUE9meHVMN0VkM21OQXFsOGNtTzd2UzhsSXRyUDBKX3FmT0dpVHhiSUxTMGJtRHNLNUlVNXlkb0FBaFhoc1FQeVZmMXB2NEtUZVJoekFQdmxBSDVFRnRoN1Jkem82RA?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "20:15",
+      "round_step": 2
     }
   ]
 }
