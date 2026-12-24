@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -281,6 +281,150 @@
       "source": "디지털데일리",
       "pub_time": "05:45",
       "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "[분석] 의료취약지 중증진료 부족 응답 79.8%…수도권 비취약지와 54.5%p 차",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56VjZGUTViNkxULWg0bTNFemVodi1OX21nRkMzRU14Tmxfb0lOYmY2QXlwSkJKZTBiS1VlSmRkUXBfNERUcmJxVUxUNEZ0WnZlLXUtQnhwTmJTUWFMbW9CaWdlbmc?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "[오전 브리핑] 비트코인 6,524만원…오닉스·버터네트워크 해킹 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsYndKNXBqUEMyLVpEUlZNNktGMVVERDdHc0l5Rk1LMS1OWEYzX2lpNC1JLWJPSzk1cWM0QWNSSnNlZWNUdTF2bVFn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zRmxEVnQyMGpKLWdHSk5OZ2l4OUtEbUpLY0dlRWVXS0JkaXUxNUwzUFZPNjZpRk1pWWZwREhpUGxjblVhSG8tSWdTMDNGQ0JITGc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "'무역적자' 꺼낸 트럼프…한미 안보협상과 분리 대응 시험대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JdzFMWE41bkJUOTNJWHV0dVBlZUlqdW1qU0JsNTI3T1pKQzZnSlhEVGFXVzZpOElaRVlzR05OeEhSSXJfTXRXZG5Nem9CV3FnajBiZ3ZnNFI4RDNzZVNGdHJzb0lGRGFGVjRCSNIBckFVX3lxTFBHTkxDdkZiZnZXVDRqUW5jVGkzQ0cyczhha2g1eVI0cEJ4MWFBeE14Si1Kam83X1JWd0xVaGcyYTlqa1YtODJybkNNMDBnb2haOVVmWmRDV3NKUjBpRVQxWkZydy1ZQUR4T3NudjJuakprdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "국가데이터처 집계, 자산 불평등 부동산 기여율 94.3%",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11QTZkcVY0aXZVTWp0S0ZyRDNMdzI3UjNabDJWT1c5X0ZmaDJDa1dCUXNzWnc5bUVlLUhITzVpQlk5RDZPQllnVEtUYUV3TDNLd0xWMzhFc1BzSFU3enppdllTaTB2THNZYlUzd3BpZ001cUJLWXI4?oc=5",
+      "source": "AMEET MEDIA",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "북미항공우주방위사령부 산타 추적 71년…전화에서 생성형 AI 체험으로 확장",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82ZUt1ZDBnd2J3bXhYZkx3UjBhcVF3UW1lRDBpRnF4VUFualNSWDFlQVMyQ01NLURQRGtPbjlQZFdEc2ZGazltOW5wUG8xeTc5VDNTa3pEN21xWEJCaVhLWXI2dmc?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"대중 반도체 수출통제법 서명할 것\"…입장 바꿨다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CY3h5dERmVjJhLUF6c1V3LWZJXy1ZTFBYVFFlTTdKcHdxT05XVHo3TFg1S3pZU0lkTlF5NVZJLThKWTU1aDNOMF9HVzZyblRhNTBaNE8yRUxtUVVnRFk4THc2V1p3NjdMZGfSAWZBVV95cUxPX0JNZGVjTFZJWEgyOGdsald5aVZKbjJhLVNfdTkwc0NSbFlORmRnR05BRXVTclp1TGp3UE1OeFFhYUttRk1MNEk4TGVPY1RRY3M4cTI4UmRZRTJrbFBWX2xoMHBDZXc?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "[가족뉴스] 넛지헬스케어, ‘가족친화기업’ 재인증…2029년까지 8년 연속 인증 자격 확보 外",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LT0JsZXY5bWRMMzBXZ1hqNVo3TFdfZTBaNHpZcHQybnNhVmFBbG5fRHB6TnBQbEFNeFpwQ1NBNkhhczYwY3FZaVZDN1BkckgyU2xjMUFhODlERkxyNnYzZUwybWpkc3hqQUpvSw?oc=5",
+      "source": "베이비뉴스",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZVFEZVd6Q2RhVDlVcmFUU1VfLWUweldTcWtlUnRReVNOUlprTkt6ZEtZSmVncVdKZEU5MkFUWDJuWUtJWlNZR0xvNFYzZWtIWkJiNGV2ZnA?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Z2ktWkZFeE10ckFaU1dvUjRDYWNjN01QUzYxdnBQaWVsdXN1dTNiRW9DV3N3X0c3Z3ZXT19MNjBISWdOZXdTcmlvNlpKSndoeEHSAVNBVV95cUxQVG9BYXNabmpjNTF2TjdDZlNNcE9rT3dqTTJqeGRwRk1YM0FfbTFXSmE1bkY1UGU2OHBYQkpMQk15bzlJaTd0MC1yRDA4ZnBqeFNOZw?oc=5",
+      "source": "서울경제",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "[증권 Pick] 이번주 상장 소식 모아보기",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SN0pnclNOVnpjNU5GeHIxLTh1Ry1qX0l5VlNxZTJpNXZBSjdCalBOREcwZkdBQmVXMzRiMzBSa18tNUdYREZQN2NGNzVlbTdlTEpSWHdoZEE4d0ppTlRRMUNVbHM4SXVLcWJR?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[AI 프리즘] 새 칩만큼 비싸다?… 엔비디아 수출 규제가 불러온 중고 GPU ‘무법지대’",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWSGt2TnZONlpRdkcxaVRIQWUyWElGeDR4YmFBOHJvaTh5ZGI1MzZBUG9yVGlPWV9PV3lWZnhNZGoyVHBCOWV2TFBHalFxX0dibDM4NFBlRlkwWWRZbFpWVWktVVUwSVp5Y1hTdk5MaEM?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "미국 IPO 조달액 사상 최대…건수는 38% 감소",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OMXJ1V3JEZkN5MUFVM0V3dVB3blUxS201Q1VKWDF3WUJPLWZlOHI5R3A0OWhQUFV0VUkyLWhkVm1mMnJNSXJtQ25HTQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "프리필드시린지는 약일까 의료기기일까",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fNDJYYmtrRnhscm1UaGFVTzdTdUItbm1reklrNVdHeTJmbHNIQlhrbThnbUFLc0ZtQ2ZrOE5DVUdqekxEbHpLN1lUYjRWYnZYTW9wUDItRGVrZlUxeWNJcnFONVprS1BRY3Rj?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[새만금 새도약] ② 피지컬AI가 그릴 새 미래…'하늘길' 숙제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FYjE5Z2pJWldmb0phRG1qNzlhSG5STHpDT2JScTZrYzgtZlgxOWs5X0tzRmd2VVZzcGFMVXZucDk5cmJYeEZtRjFWbW85c1E2UWc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "꽁꽁 언 조지아 부동산 시장… 겨울잠 모드로",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUFM2WmZNc0lXaFBzbHBjdUdPMk9laDM0MVoyVU5YeDlpWE5pMlM0ZmJmSVp6OUd2STVKbHFqMHhLNVpyTFYya3QzXzRDaWM?oc=5",
+      "source": "애틀랜타 중앙일보",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[밤사이 외신] 비트코인 5만 달러 앞 멈칫…오늘 12조 옵션 만기",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nRWtRNkluU0k2QkhfY1ZFSzI0LXIwbFVJTjA2X2t0TGJWbVAtMGhEZkQweFFiUk5feEhkU2lDUU5IclduN1hBbEdR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmTXpoT2xMaDJmUURqZF9nSFo4eUxwdFBxcnFXaDlzWDFJakFXaVdQaXhOcG1JeHdpYW80UkNza09EbFNqZW9pS2ZwM2lQOEcycjg0NHp0QU82LUHSAWBBVV95cUxNckZBc21XU3FHV0JIOFdZRlhqRldxQUVnSlZpcHQtc2dPUjR2YUl1dGhwekVDOUM1cE5nb0FROFZMM2VvTUJrOEZPazZZbmFZRUZ2UGYtZnpYN2xsVXB4QmY?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:11",
+      "round_step": 4
     }
   ]
 }
