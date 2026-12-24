@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -553,6 +553,166 @@
       "source": "SBS 뉴스",
       "pub_time": "20:38",
       "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 사상 첫 2년 연속 하락 전망…2027년 ‘4년 주기’ 시험대",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PdFRkOHlSRlBxRjZsMUFuVFB3QlpJVUhLR3pFVFJ6Q0VuTWR2QjkzNUtObXRDZ19lel9kLXF2bE1TOHc1WVhVeEg5dUxPbHhYbXVTUWo2akRSM2ZHSTFnTncxX1Q2NDNTbS1mTlVjMnIzaWM?oc=5",
+      "source": "마켓인",
+      "pub_time": "21:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "정부, 의료혁신 2045 녹서 발표…내년 사회적 대화 거쳐 백서 마련",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wY2dXSE1tRDZqNmhaT1plSUtTdERCVC1mcFBwTDAxb2pHeDZjTzN2VlRMMGFyZUVSZHI3blNnZGdZMG44LUVQX2EybjcwQzRfa081Ymt1b3FBVXNJVl9JQlY5Qi0?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "[크립토 레이다] 내년 디지털자산 시장, 금리·AI·유통 플랫폼 패권이 가른다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vN0ZiOWZiMGZTMjJIeEVqUGZGZ2xGenk0ZGVXY3ptbXZGY1M5Ry1xTy1fZVZXQWdRMk5HSzl2THEzVzVqb1U2SHZWT3U1azkzQXBRWVM3Z2dLTkpIQnBFQjV3M0ctall6YkJ4NXpR?oc=5",
+      "source": "S저널",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "靑, 직원 대상 AI 테스트 방침…\"공무원 역량강화\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84TUNZZGZiLVFJdDA1LXl2UVB6R3l6bGxHVHhsV3o3VEFsR3BFcXg3ZlhCRUotMTlNZUN2bjV0OFYyeHhleEd6dTBFTjNvVjJ4bmdHT1M4ZUZlSkhXWFB4WDl6SkxodlU?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "528억 적자 TBSK, 스미토모화학이 100% 인수…SSLM과 통합",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnZ3NsYkxSUVVOVjdESF8yWW9tZWJLQ2tWcnFCYjlwSHpBOVhPZXdfdEhyT0ctUFctdkhiZGhVUzFZN1EzalpfbWQwTTg1alVoX1JPdjFyRnloSUhqZ2Z6dVNwUmczUnZwZUxN?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "21:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "산업부 석유 최고가격 2주 더 동결",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9reXJPNGl6MHhZWjZjNU1vcDBOYVRmck96UWhvdjQyLUtZQTVOaWo0ajV3d01Mdms4bVNhZVF2WHhVckpSUjh5LXhFbWN0dlFySU56WGloV2J3LTlVVzB0WjVzQ0t0OEZJTXF3LQ?oc=5",
+      "source": "중소기업신문",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "26억 들고 현대차 안방 직격…中 선루프 2위, 100% 자회사 설립",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmX2cyTWFhU2xIVWliem9CZDVyYXBMLXVRR1R1RUgwOFlJOU9UQzJCY3ljcFEweGtGSnF2RHg4bTRaVTJoMDlMblZmQnRvUnl0akE4cGlSekxqbUZYZ0h2bHd6d2tsVWxYWV9r?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "21:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "코난테크놀로지, 국방·안보 행사서 AI 동시통역 제공",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qblZWbTdzMjZ6dUxqd2JyWGRhSmh4cVFtdVZFRHhsbkJDeFQyaDRGWFpyQ2tNTFN6MUhTLUQwNE1nZkYzUkZ3NWxUMVZZNE93Q1o1NXpvcnpSUHV6RnlnVVRnTXMxWk9LdERRT19EcjFEZlMx?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "K배터리 전고체 양산 경쟁… 전해질값은 LFP용의 100배",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pWlM2RTdSRFJZaFdDRkxlYlUwa1dKbjlDNDdFeGtaN21kMi1XM2Ixc3RmeU9VN2p0VEhVRDdHRWNtRUQ3enhWTEpXVmR4RmY3bWlmQXJ6Ry1xcmQzaW1fdEZWWmNPa0tmTXJIcWNn?oc=5",
+      "source": "S저널",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "강원 1호 분산에너지 특화지역 ‘고성’ 최종 지정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tWkVidG5tWjVGSmEzWkk2U2FIY2VCbHh6ZE14NnU5eTh6R00zTTFsRGI4azFOSkRuTTE1TF85WXFCbHpkWWE3MjUxVkZhdVBPS2UyQUZlQlQycUoteGxVYUR3ZklwSE9tZDZB?oc=5",
+      "source": "참뉴스",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "‘타래 언바운드’, 시연 4시간 대기에 기자단 최다 득표…게임 오브 지스타 트로피 받았다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvbkgtSmJUR01hLXhBSHRVZkZiZGVrcjZpVzlqSkxHRGxTOG9BS1dIVzdoV1J0OEZVdXAzX0JEY0t0TGpraW5paFdDZVFvTFBwU3JTZ29n?oc=5",
+      "source": "위키트리",
+      "pub_time": "21:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘 금시세] 12월 23일 순금 1돈 얼마?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00TWk4X1VUMngtOWlvMEtiSElfUDhQWjQ4clh6OWNFcVFJM3NDTlJjakxkOG41NFBIZ1RHNVJEZmYwX04zdGw5cld4QTQtZDFJcjJva2NsX2hXWjNzSnpYT2hTeUh4ekpQOWc?oc=5",
+      "source": "금강일보",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, '1.4나노 원팀' 꾸렸다…내년 화성 S3 시험라인 승부수",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQ0YxMUJwZXRndW5IYmhWR0pJMmZHNDB6RmhNOGhiR3lGZmxCYm40RkUzOXBOZ0d0XzMtbXQtOTJtT2VFUTNXUFZISDlsX09QY3dvRERKa1ZHYzVxcVVvNUw0MWVVLW9VcTFF?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "21:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 국내주식 투자 허용범위 축소…환헤지 내년 말까지 연장",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XaldIUF9Qc3NndVJyc3lRR2I1dEFRaEdKb3Z5UmplZjdibHVlVVVKOUllcEF0Sm1jbkxhU2pFeGJldWE1ZmltQVM5X1BqMTJXajJCNXZweFZJUQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "21:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "성신여대 김준영 교수 ‘로봇 친화 건축물 설계 원칙·지침’ 단체표준 제정",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xX2ZXNGlYenpMTnktcnNEMFdENUpuUGJIV2F6aVRPWnNzUVlHb3IxbVU1YXd1TDhONldOblA5WWFYRFJqc2xSSmhMaV9Wa1cwY2pBSVVlZGg4Z3M?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "21:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[마켓톡스]비트코인, 사상 첫 2년 연속 하락 전망…2027년 ‘4년 주기’ 시험대",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd2ZlSXhFeVVKS1ltNmV3XzlSSzVKYWdKOUI5MXRfV3hmSmxKMXdfbE5mdlpWNkFEVFFfMzJTQUVhTEZXZ0EzY3dqaEtUOWxjUGdOUmhsRnRzYUxNQ19TbERUNDVWVWQ3TW1RNDMxZUoyS0VENEVpWVpXYjl1NmtSSg?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 2주 더 동결…정유 5사에 1조78억 보전",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FUFIwQ3k3aU1jdmMyTDctZ0VwQUp6U3hOOVR3WWhyb1NuektJRXpWYUU0M3MwSkctUWozZ2k1el83LVZwSzZfNUhpUm5NZWdULTZaanh0dmEyZ2NKZ2FYQkE0Nm92c3cxVkdMenJIODlGZVJmUE9F?oc=5",
+      "source": "AMEET MEDIA",
+      "pub_time": "21:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "재산분할금 ‘9440억원’ 확정…최태원, 노소영에 즉각 지급",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pNHp0UWdzbGtGYVFZcG5JRkZub1pCbWt5WGFMR0hUZXpNYlgzME5Rc0YxQ1hwLTRyNXVWd3Q5TkcyZEgxUUM3MVEteF92N2hOSm4tSzA5LWxBd9IBX0FVX3lxTE1PQ1JVeGhkQ1k3WGtVajVxaUxZdTZxQWQwaVE4UFN6WHVZT3ExbUlrd3hFOWdoWkZrd0V1b1JzSlNiWG95bXRrZ0doWEFzRTc4a1duWHNWOHphSV9LZzFJ?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "코스피 상승세에 부담 커지나.. 국민연금, 국내주식 한도 축소 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdWVGb2daV1RUOTh0WTVXT0FfVjk0ZzhPSGtIeTFVWGFRTDhNYU0xZjRkaUdxaEh4and6aVJOakZyN0tXRjBlNHRqekRWOGs2aTFhSGRBTXpTLVRoUEZ6ano0dkM3WlhvMWhzNQ?oc=5",
+      "source": "지데일리",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[빅테크칼럼] 레빈 \"1년 안에 로봇이 이케아 가구 조립…정해진 제품이면 가능\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45R0lGWVJfQjl0VjZGSjV4VmZOd0RpT21ORnZsNDlDSzdmT2hibURHd3B5VC1FRVhqTGpCTGhFVjA3SzhkVnRybDNkNHJlejlvbDRUelFOQXJtaFBrckNnYg?oc=5",
+      "source": "뉴스스페이스",
+      "pub_time": "21:04",
+      "round_step": 4
     }
   ]
 }
