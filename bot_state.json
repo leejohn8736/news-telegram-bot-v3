@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -233,6 +233,246 @@
       "source": "이데일리",
       "pub_time": "07:31",
       "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "한준호, 진도 해상 화학물·석유제품 운반선 충돌에 “피해 최소화” 지시",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmd2a3A3OE83ODNXX3NVWE9iZXFFZUJRZnREb0xqd1FuQmVxOHo5dWZyd1BfX0tTNGh0d2t5bkZsOGhZU3VuSExuNk1NTWJlQTZ3bEJlZFFqYXE2cFQtTm1SUzQ2bkE2VnRrRmFCRC15bDlqSlVzSExWanRHS3FoVGlwZFZUb0NXbzNRYnhRRUZDRW80WmRwV2lPSFF6U0l4VWhyOFF3WS1qYVdZ0gFfQVVfeXFMTnNyblVFbzBqMUgwQVpTamxOSEhwWnRWaGxBWTB0Y0hJNTJxaERzbHNjQWQ2anppclhDbTBqTTJBaXhrdjFKN3NPVVZCWk1MZ1hadnlZS1IzU1Nmb3RWbkE?oc=5",
+      "source": "경향신문",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4a1hoWmJrT0xKTTA5WGhQWnlYM3hqNEdybkdpZUd4aXpWa2xnVWJPU2VRclZ0UVlXRGRnWXo0aHFjcXV3R0dJQWpKa05hMkptbUFVd0RROHo0eEhxLVA2T0ttTTE?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "'호날두 992골 vs 메시 943골' 역대급 1000골 전쟁... \"그래도 어시스트는 메시가 2배 더 많았다\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zYjdGTkUwY0FXVW5ESndMWmdycnJwQy14aGdqYUVUdV9MTVZfVVQxT2NZM00wZ015RDlRdlI4VlhaVGhGTnNnX0tnVDI4YWI2OXhLeUxhRFJiYk5CdUVOQU52ZGlDMmdJVmfSAW9BVV95cUxQeEt4YWtQT2JuQlgxUTQ0X2liUmZnSC1GdHJUWHpXNnNVN1ZlNGdiLUtZeXJMb09MOE13cUVaNVNDVzRJU3I5TnRuWmdvWmpHX1dnYlhkOG1LMGNKTVd6V2hkclhCVWxobHRlSFlXZms?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
+      "source": "더구루",
+      "pub_time": "08:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "14차 석유 최고가격 동결…산업부, 단계적 정상화 검토",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUW5UelRQTnBIaXZDRUdYUlc5X2ZZOThmNnJLT1UwTVRzR1hPVEd2WXQwWlJ6WmRuNTdoRXNPN3Y5XzNGekxVSWJPTGpsV1doMXlwZHlCNHRnaDhBbV8zR0ZMdkZteDF5Ml9BRw?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "08:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhOWxQQWFhd3A4NHgtTVR4c3BvdUZtbTI3dU84eDAwSW44bHFzano1XzdLZ1BRWFpJdHpWTGZtRWlLdWN4QzNVMHEtQ1AwVGwtUkQtRnRqdU13MmNaT2c?oc=5",
+      "source": "YTN",
+      "pub_time": "08:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "“1년간 월세 안 받겠다”…반도체 기대에도 상권 침체 가속화",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BcnRENHFkeUplWjM2Tm9sUVVmeDRFb0xZczN3R2lfdF96RXZiYWdzQnBnMEV5Z0xSRnJMbjVZd1R2UFhybkJvZDEtaUdaQ29ldVhfNDRVaWwwbWs?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "전력망 닿지 않는 곳에 재생에너지… 세계 오프그리드 발전설비 10년 새 77% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ZUUtR1Rtb09oYy1JZkRsdXFtbmhkLWdRYkxLYlphaUNwZmxUT1lLdVN1U1hSLTczOVY0eWJQVS1hOGNIUzVqS2ZSOHJpYnoxYURVNjNGUnJJNVc5dWdRQXlUcUxMVFQw?oc=5",
+      "source": "www.2news.co.kr",
+      "pub_time": "08:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "Lunit and MBD Diverge Amid Overhang Concerns: Lunit Plunges 24% as MBD Reclaims IPO Price[K-Bio P...",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44RUpaU0VjMUh5Y1NWUjJSejluYWJnTi1HeXZJMlY1UHMycTR0TlEtY3pib2lySndJbHBiUlJUU1lRMElFcVFhNmcxQklpemtWLXpWVmhRVFNzelVCTF9ReTJnZlVuNEZsYjZLRFVB?oc=5",
+      "source": "팜이데일리",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzbmxVZERYVHN4TEc2MmNBZWdlbTVWWUtXQVFQSWVvbkNpXzI4dm9ycUNfajRVOXllWkxYSVBJOE9ZbE5OcWl3XzN3cEdpLU90MTZQdmJKUmRLOTQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "한국마사회, 대웅펫·바이오노트와 말 의료기술 개발 협력",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0QmIzMUxvUDd1eXJuVThWaUl1eUJSS0ZvYnNVcGN1TVo3NVdqMEs5VHpibVdJeWRIYm1CSFRNMlloTzBUVGFGVTAzSGZla3RCOWxVOGJEMVM2TUtIeVhsTEg2cl9Uc0tIanVj?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "08:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "안전? 후발주자 견제? ‘AI 속도 조절론’ 꺼내든 앤트로픽 CEO의 진심",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YlFWZ0pWSWlQeER6cFNfTnVlUDZwQTJMTm9PVWNGOHA2MlpxMjVjdVNiREFPdkNjT0gyczdyTDhBQVh4Y0ZZbDRFa0dPZm1FY2J2dUdNT0V3cTI4N0VUZHFtcy1XcXRHLTh3eG93?oc=5",
+      "source": "더스쿠프",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 가전, 중국 본토 이어 홍콩서도 밀리나…고급·중저가 시장 동시 압박",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzNm1ZY1lnbnd4TFIyZTY3Q2Eya0lfSUZTcnJEU1A5a3RuMFBNbzNKSjJvMVB3WGR2UjhOanBibkxaeVRXejRTMWNJLUU5aHo3c3ZpdkpUV3BGQmVfMFo4TjZJMNIBZ0FVX3lxTE0xUTY0WVpkWUV0SE1jMUE1d25MUW02STFJLVk5VmRSS0NXNGtObVJRVVc1MEJtTkU5SlJOTkNHSC1lZkwwNGdSOEk3bVhJblhoNVE3ZEJiM2prNjNRV0wwbXpyNXJuZDg?oc=5",
+      "source": "ABC뉴스",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "한화엔진 1%대 하락…조선기자재·LNG주 혼조, HD현대마린엔진·성광벤드 소폭 상승",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nYnBlVkhZS2lLby1uOEFaa0xfb3VHOWVVSjdud2UwSDhyM3ptZ19qV0RBZUNvZGdLMUhxNUZySWNtUHdFUDhhVHN2dzFwY1VNX2tjMnFpSGZQZjRiSXNhU0FmVTBJbEFx?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "12월 25일 비트버니 퀴즈 정답 ‘토큰증권’…KB스타뱅킹·카카오뱅크도",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ickc1UTJhMmh4aWlFd1ZYcmFsV2JVRENWcVdKcm5fc2VkU015WmRwS253MzVrbEdNUVMtbjVhV0RjZTN3aGJ0NU9CVTVKT0VqTTJZbm94Wk9OOGlXSG5WWmNCa1kzUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "해외여행은 1번지는 일본, 로밍 데이터는 프랑스서 펑펑",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lbnp1azlpT2lra0QwZHk4VXBNLUdTdUpFZUZxd3gzYkVBdEpqTDFKWExqOS1YTjZ6NVNJQkZObjNmblpYRmp5czNxb1NHRktfWkY5b19n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "4대 금융지주 조직 재정비…포용금융 확대·보안 역량 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzc29FaEt3QUZBcUlNZmZuOUZBOFNOMXk0YnVGRDBhR0lXR1NpZG11M3dsbzNySGVMYTFmWWdvTURCQ2FFWFlPYm9IZFppbG1tLUNOOE5GbUJvcXc4STJ3bXAyd0w?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "한국은행, 2027년 1월 통화안정증권 7조 4천억 원 발행",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90c0xqNi0zV1JrVmF2NUR2a1ExbVB0bnh6ZFVxeXdBZDlOMlhkemQ5RnQ5S05BUnlrdE55b2tuUFlQSU5DT3FLbmdjVEdMU205QzgtQVY5T204VHJlSW02ZDYxQU5hU3JxY3B3?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "08:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "오버행 우려에 루닛·엠비디 ‘희비’…24% 급락 vs 공모가 회복 [바이오 맥짚기]",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkZjSk9ZNTFGZXY2MzE1MHZpS0dOMnp4ZjNCR2FIeFBJQ2RMaE5YV3o2Nzh2Y2t1NmVjbnp3M3pfTkRkcG92dk93b2lnR1NYd3g0SU5TX2drOExNdUVxMU9fYW03Ujkxa2s1cWlR?oc=5",
+      "source": "팜이데일리",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "레드아이스 IP, 국내 모바일 게임 시장 평정… 크리스마스이브 구글 플레이 매출 1·2위 석권",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90VnBpSEE5VG1VZF9lSV9ZQU1FV3ZPR0lDWFpfY0gzeDhEUERkdGFaa2dkMlp3ZjRlU1BGWGozSkVHYzhhdUh0TXJlV2YxcTMzS1ZLU3VhRTFPM0lQUFllQVd6eEM4c2UtdldZ?oc=5",
+      "source": "미디어데일",
+      "pub_time": "08:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[서학개미 생존공식] 비트코인 4만 9,000달러 반등…100억 달러 옵션 만기 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeVpUcTZXSXh6VFRiWjZwdjBULVlONDVtWkJuLWlaeEZ1MWZEeXBXRGJNYnYzZVJOOEpqRTBleUVITDRsZDhKZVRn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 28일 기소 예정",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12aGxCQTM1VktVMm5FS2xDR2lkeU15cW8zNlliOHYxQ28xblZxUFdpUDliamRTdlYzcHhJS1RLX2ZXZUs3MFp4TFZtT29vdTc5eXRGcg?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "08:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오뱅크 AI 이모지 퀴즈 정답 12월 25일, 자연 관련 이모지가 뜻하는 낱말은?",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tTzdNWmkweGstLXEtTWg3UF9qVHFrZ1V0NzNoSWVfTVU0eFdLOHpkbW5VQmVrQ1lReDlFNUE4bHZSeGo3bzFjUmhHWTFZOVNWY1BhR2FB?oc=5",
+      "source": "위키트리",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "[속보]진도 해상서 화학물 운반선 충돌...李 \"오염 방지 총력\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tUmEySzNneUNKUG9ramYxWlVzclJWNll1T0l4aWtNSlMzOERxZUstaEJETnl0QUthWmdGdnQyVTM0N3FDcDNrRHdxZGtSSHhya0VEMmJSRmRXZEJ1aHFDbA?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "08:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[금리·물가 예측] '내년 인하 제로' 과반 깨졌다…48%, 8%p 급락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fb1BpdmMwY2ZaYW00VGw1RV9WeVVhcnJIZTB1akdIQ1FQV3NBYTRMcmJPbEFfXzRPM18tTWxjcE93UVNGbGVPOWhB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "‘너의 그라운드’ 한효주, 수백억 스카우트 전쟁 뛰어든다…공명과 재회",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IWEpxTWd3ckNRUzlVV0lRdExaZ1VMLUFuaUVRR19JWXVMVjVnQmtGSnMxZlN2TVpVcUJYNEFqRGdJSHloUzVlNTd2c3RaLXFOM21uWDFDWVJmRGdvS19USVZaMTBrVjllMENOd0NqazRWTV9qajhMSGhGQQ?oc=5",
+      "source": "뉴스엔",
+      "pub_time": "08:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 상장 이후 최고가…스페이스X와 시가총액 경쟁 중",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fUThJOGRxMEg4ekZYWVIzeWctcWp5Z0t2U29qbTNfVkJBMTZjU25GYXdHZmc4em1qXzdLY3o0NF9iXzZEYVdrTGFuWFFfTkpsQU5Md1M0TzBmTGE5XzdTWVR3T2t3YVQtYjZhUHgzRkhmRk1E?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "연말특선예능담합대회, 은지원·수호·에스쿱스·이수근 만장일치 여행",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvODQxSThLVC1kRUh5YWFzTTNYZGpQODlXWW9BOFllc1VGRElSLUVRTWpkMkRNR2tpLUU4R0wyWm1NWWlDZFNnQ0NKUjVDbzRMMHJiZWpYUGl0ZTJNTkZOcFVtMFNUeHVwY1RDWHBNLW1QQQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "구글, 제미나이 헬륨 보안용 출시…절반 비용으로 취약점 수정",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84R2JjYWJxQTdtVnBieVV5ODlhYU9pblREZ1JodnRRTkNuMXZIY01JNFFBSi1PTWo0ZEhrR3BsRllVcnY4SFNZa2QwVTRyQU1GWDZmag?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "08:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "크리스마스엔 게임 속 선물도 쏟아진다…넥슨 20종·엔씨 9종 이벤트",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IdUdwQWxyWnYxeEVLbFF3N0FkUV92T1BhM0w4UXJ0QTlGcGxJWFpZY3NRQWg0WUU5OHAyZGNwYThoQzlUMXdjd1FXUmdCbVRkbmk4Q1ZlaXRmazFQbF9WVA?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:01",
+      "round_step": 2
     }
   ]
 }
