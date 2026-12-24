@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "토큰",
@@ -425,6 +425,110 @@
       "source": "연합뉴스",
       "pub_time": "06:11",
       "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "[IT돋보기] 출범 6년 만에 사업 구조 재편하는 카카오엔터테인먼트",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9weWV1SUF4cjhGV3I3bzZkMXRXTGpHbWk2bkdNLUhHY1FMSWZ0N1VjZFBDR2Y0a01mRWRDenVLUGJTMlBNelY2T2FqWQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[월드 프리즘] \"AI, 이미 인간보다 똑똑하다\"…샘 올트먼, 美 연방 규제기구 설립 긴급 촉구",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5STVdqOVZfWUs5aHRDTVA2Tm82Y01PbjNIUFJraFRYV1o5eFNkUGdab2phUmdjWGlSdmplVDl3eXRTMmxtUmhKZUlaZ2dVejlVeTFwZ05lX0VDbnhHdU1FVlFoalhYdWVpeEF3Zg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "바이오·의료·헬스케어 투자 양극화…‘폐업 급증’",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40S0EtMmExNmhNV3NJeXBucTRLaVZvUW02eXJhVEgwdXRDOVdOMHl2X3NwU3BZZmFGLTdyclhmbHRickhfRHc1X2NzN2VpRFRsWWl0azVBN3BtZnFjWVNqV1FDNW9lVmRF?oc=5",
+      "source": "데일리메디",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "日정부, NTT도코모 5G SA 통신장애에 행정지도",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04aWw0a0JJRGtDRnFoQjZzdXRmbXRGMzBNMnlOM1ZuVkFqY1p3eHc3SjNfVnAxenhHR0huR2tRY3gycFBucms1WC1iSmZKaE11d2FBQnhB?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "양산시, 일본 후쿠오카서 관광객 유치 나서…부산 연계 여행상품 제안",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XX2tTT2ZNUlZyZmNmYVVhdkZWNGxNVkFBb28wcEJRbGZ2dzliT3dCV3pWcTJCaktFWjdTQk1SdzBBZTRrTVBFYUxDNzNxaWRidzRWZUpR?oc=5",
+      "source": "웅상뉴스",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스 주가 더 오를까…기관 이틀 새 1조5000억 가까이 순매수",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MzBSSHNxVWttSC1kOWZEMFlzZ0V6cnV3U2k2NzdOQWhBZkVuejNaWXd1aENhbXF4aEx6S3R4RVNMQlJLX3FWQUZ6bUtiRjA2UEw1SkJLTS1GdDRSX2hxRDJsbjYtWUJOTFhVVm1R?oc=5",
+      "source": "데일리25",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽, 상장 이후 최고가로 시총 세계 7위...3조 달러 목전",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWjBDZlczczh6U3VCd0JCdnFNLWl6MXNteWFLWXZ5LThpbUxWMElmMFZkVjZfcW42cFZaY2k0NjgyWFQ3RmJLQmJmNFRPZmFhMHJpR0lPWXlGZE8wY3l4a3lRb0ZBZDQwOUg2dA?oc=5",
+      "source": "생생비즈플러스",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가 다시 뛰는데…석유최고가 해제 변수는 경유·등유",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUU0tISG9NSDBfaUFSQXYzZGYxN2xNV19tZW5hN1RnaHJZakd5RG8xaWxUdHNFMGlvc25PY0ZjZ0dYd0l3dXZYcnE3NFFxZnZtdUVBanJ4eE52UQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "“꽤 능숙하게 잘 달려”… 기자가 타본 국내 첫 무인 자율주행택시",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xaVZSVm5EaXRYdFlBQzEtWlNVYlJCdWQwMFZvVHN0bHZWaktfXzJYT0dtTTVzSlctcmdmeldxN0NvdmIwSGpET3B4NkxrNzJuV0dCT21iTHY0d2VpTnVKNm9LLWQ?oc=5",
+      "source": "주간동아",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "[증권시장 10대 뉴스]9000피부터 레버리지 열풍까지…격변의 자본시장",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxcFc1SVptd1dMNG5GWWJFOGdhSFhtTFo3eXJFdWlJcmxVelpEU00zWTk0TFdHSDBaa29NRWF2aUtLX1lscFJHN1hwbjVydmJSYzZKOWNJbWVWclphRXpLVEI5dkpHdw?oc=5",
+      "source": "PRESS9",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43cElPUkI2WlNwYjJkN0c3Z0FnLWo0cWxYaS1SdW9zSHo1eC1QaDdmZDRDcTFOWjNReVBwUWlfVWZzNkJILWptV0lEeXJiVnVHYmRJeEZKTU5IMFNDdXFFR2VSdw?oc=5",
+      "source": "조세금융신문",
+      "pub_time": "06:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMTNDN2dPRU12UFpSM2hwX1NKTkpkdzFzbkFxNTFIV1NWbm1oRUxaU3pzU3hRT1VpVWNDSFF4RUIzdWN4cUR0bzBCVENPU0d3VGphVkZUU2U0WWRRWHdycnJvUGRMcWZBdTlzdHJYWnFNeDNpcXlTb2ZFUQ?oc=5",
+      "source": "서울신문",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "회장은 ‘원팀’ 내걸었지만… 은행·증권 미묘한 실적 경쟁[경제 블로그]",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PMzBqcmVOVWNxVjRteThGSkhsMkYzSVgwWWZKcFVqQlRad01iVWlHVTJhTDhPZk1VRHJmMHFpRFpGYlRjQW90aFNnOE12NHc2bVZkVXdPZTdCaDJvT3VkUEpwRDdiME9ZaDNtaVhNSmRQc0hyWENxTEhR?oc=5",
+      "source": "서울신문",
+      "pub_time": "06:36",
+      "round_step": 5
     }
   ]
 }
