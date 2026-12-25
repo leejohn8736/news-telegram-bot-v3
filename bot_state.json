@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -729,6 +729,166 @@
       "source": "스포츠월드",
       "pub_time": "15:09",
       "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "일본의 안보전략 재편이 몽골에 미치는 영향 : 한인동포신문(몽골)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TanA2ckdoVHZEQzlRYXpaYzdzQ1M3dmtXRmptU2J0RGJpRmQya1cxRlI0VE5CeXVwdXphWnQ1QWh3d0xlSUJHNDhaMFdieHZFQ2FUT3dGNkE1Zw?oc=5",
+      "source": "뉴스케이",
+      "pub_time": "15:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVWcxZzF3dWFXbWhDRXo5emFsanAyM2tYWTlHSlVJWVpzV1Z6RFl0U0RVaFhoUFpQdHpVNUwzN0RIdi1IUDBpZHRGa0N6RWVpYklXVm9ndkJyOHFtUE9xQTZKeUJiUXY5a2RGVXUzaWlWdw?oc=5",
+      "source": "KB Think",
+      "pub_time": "15:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "바이낸스 주식 토큰 105종 담보로…휴장 땐 가치는?",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fbnRiUmM3b0NfN0hkN1V1SUt1cy02Mm40aWQ3SFY0dHdKaE5kb19SeWpiX1ZSTG9xRWdfSkF1TjFxVHVReXhsOXJB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "광주 남·서·북구 '분산에너지 특구' 지정…아파트·버스차고지서 전력 직접거래",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1adDVBSGhReUpxRlFPM1hRekxWYjE5MGFKa2wxUjg1Q1VmTzlmb3paTzd4R0QxU2VOZG5VU0VUS0g5TUt4MlZudmJmN3NxczhPTjNtZFpVS1VuNVJGNS12Z3ptYW9mdWNWc2Fn?oc=5",
+      "source": "프레시안",
+      "pub_time": "15:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "무심코 종량제 봉투에 버린 배터리…쓰레기차 불 붙는다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02N3BmTnFzRENaVFprTjJoTmZQUHFycjRMdTBTbS1PdWsyOGFVdnUwNFJOUk5HZ1JwdDhhal9pcXBBMzltMEFBd016ZU02dGx0ZFJTSmpkMGd6ZWotQjB5Tl9xd3dScmg1eUZWYw?oc=5",
+      "source": "한겨레",
+      "pub_time": "15:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 돈으로 만들어낸 수요가 사라지는 순간 [순환금융의 덫②]",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lb1VGV3BSNkl5VXZiRnJYSWJKemtkOEVHYTBVVnh2VlZNaGJXemhwWmU4YWNzWE1RNWFlcDlJMDduaTl4M1JKNzgzVTZ5bzZmX2NpdG84NmVqSmk4Z0tIU3hzQ3NsUlZXeS1ybnR3?oc=5",
+      "source": "더스쿠프",
+      "pub_time": "15:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5",
+      "source": "이데일리",
+      "pub_time": "15:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI비서, 서로 결혼하고 44회 키스…딸까지 만들어",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcmJmSEE0NV9Uc1lUYzZlOFZOc0w1RzM4X3lNZW5LaTRMdEJmWGIxbnVBbjhlUjhCTmNwSjNHb3FOZ1B0VTJkNGU1enRXOEVFcFlVcng3X0tmYmgzZER6VzMyLUk2QUtpU0oxSUh3V2hyMU3SAWZBVV95cUxPRnNrdWJxS25EQVlUS2hUTllrZWFiRkMwTnZ5T1I1ZmtkY1BnN190S0RQSmdPV0pDZWFvZXRTTkMyZDU3cG53SkZDVFhyclN3Q3dBQkVJUExtTEdNc3o3dzFBbXNYd0E?oc=5",
+      "source": "동아일보",
+      "pub_time": "15:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "한국투자증권, '그냥드림' 후원 공로로 보건복지부 장관상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TQ3piclE1Yi1wQ3BWbzNhRWRGWHdZN21RTFM1LTliRG5jdEZtdEdLRVZVYVA3ejBiRS1sbm10WFZVSW8tWnU2WkltUWtHUE81LVJfbm1aUi1VMEMzUkZCQjk2cmdJb2pHOUE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "15:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "Z.ai, GLM-5.4 모델 파일 무료 공개…대형 업체는 보안 심사",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pZ3ZhbDJIV2RBcEUzYmNkTWNEX1A0NGlwbldCN2haalRFY0JVRTUxOTZFZjUyWDJGUVAzY2l2UlFlRzNHZXdUZ1VTRmsxVGFGaU5OeQ?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "15:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "비트코인, 2주 만에 5만달러 탈환 '눈앞'…\"유가 하락에 투심 회복\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBZlRwTUVFRWJQbk5JdkE2NFo3ZW83cWtYOVFXdWpESEM2SE5Hc3Zra0dycE9uMlhiQ2VlTWF3SEQ4c0pDaEFWVXdqYktjZWdM?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "15:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순, 日 외무상과 첫 통화…\"셔틀외교 성공 협력\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhOUI3T0FMQ0NWVDZqUHR5U1JobEdEbUl2TG9jWU0xLVE4MmNlWEo4TTUwVWhNbmxiV1pYeEtUQmtiRDc4NDdtSExBUmxRUjVpQVNYamlkTzVyTE5tbV9hNTRMTEpXRms?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "15:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "메타플래닛 주요 주주 CRMC, 주식 대량 매각…지분율 10% 아래로",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91em53UXp5YVpyUkFUVG9USzU2dTItS194MFNxanVhbktBYVVyQlJFOVBQY294R0pBSmtsOXpzaWpZSWtHc1RtVVFic1hOcEhU?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "15:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "철강",
+      "title": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직면...박싱데이 결장자 줄줄이 확정, 히샬리송 이탈까지 발생",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMWJoN04xdTdLQ2pLMlNhbVIwSE55d3U4WlRDdHJ2WHNLU3VicEh3R2xObWI5c21ycDQ1b0FTSG1lVFhYem9uU3pmNndOeGtid0pMcDB0MFYyblBPNTlpbWJqNXkwa3NYR1VfY291Wk9ZQVdKQjlwMEZzbU5zZw?oc=5",
+      "source": "스포츠조선",
+      "pub_time": "15:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "여행자 휴대품 세관신고 앱 해킹...86만명 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xYXYxeGVaNFRZRFBrVTh5NlFCWkpFQVhYSkhNSURTS2otQ242VFRyeTBlZ3ZSWHhfLTBydDBpUnJYMWE4bnZDc21STUxQY0F3dHo3aHFVSkxOWU9fQXJqM2h2c3VFQzRtTHlCR21DQUM3VC1H?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "15:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "챗GPT 6개월 쓰면 메시지 50% 증가…반도체 투자 바꿀 변수로",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95dWN1bXhrNzVybEtDY1FieEJuQnNCSFNKTjZzNGhLLVpaYlBGYmxrUFRkUVZoMHNMM08wb25iTzBYbW81ZXFfLXFUaVVEdVR2RWlhd0hlc1RTX3Q0dWpOREtldVRXcWwycmc?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "15:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mU0toRHVqUVBYcEx5bTB0UlE5WFF0TUFwbEotZnNTcURGM1NuT2I5SFVHa2lscW9YRGl3Z29xdUREVjZOMWQzLUh4cG5ZWmszQVFKX20tczJrMnhJbW0wSlZlQTFsdThsdHc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "15:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "청와대, 연말연시 사이버 대비 태세 강화…\"보안점검에 만전\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZFliSEM1enFZY04yc3FETUJnUEFtYkN3ckV6MnFqeDNHam1Ud1FsaHVodWxwaEZMMExETHhVbEpzOEwxZjJULUd0alFPSWVEdUlTS2VpY1o5djhmS0RzaTcxeTRmNjEwdGJ1TtIBckFVX3lxTFBlSkpkV0VkUE5LX25acnNJSHhvYlU4Qm1zbjd0NVFFdFUyanJlTWNrOGhHTklLNTJHTzg1UFBUenZ0SGlSRXA4Z3hTb3c0dzNUMktrbHBYcVVCSkw5THNxVGl6MFZpSThTd3VyRzBBeGZJUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "관세청 세관신고 웹 해킹… 86만명 개인정보 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vZHJTd1Z4VGQ2X0cySjNLeVNOSFV3UWVqUlIta2xXWFp6b0RwLVUyMElEYV85S2VfQ1ZMZE5tVDZHOHRaLWI3a2U3cXZOZ1dFUzhWRlctQ0V6blJxVGdIQmtnQlVmMTFuUkVlSFhn?oc=5",
+      "source": "전국매일신문",
+      "pub_time": "15:48",
+      "round_step": 5
     }
   ]
 }
