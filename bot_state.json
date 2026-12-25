@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "항공",
@@ -417,6 +417,126 @@
       "source": "코인리더스",
       "pub_time": "20:46",
       "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "제가 8,500만원 매수한 주식, 마이클 버리도 매수했습니다",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjlpUGpyRS1TYVcxNm9MeEp2YkVuQ0ptQ1A4WEowbFZYMmpuQWUzTmRkN3ZnX3lDMzlfeE1qV2hXNHFHTlJmMFhBemJlMmhmSU9lbWJ6akt2VV83UnlfanJrMHVtekYtZi1kZkltdjdZYjZPM2lVNFFLakhMU2dLVUo4LTdrOTZYUHlV?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "21:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVUNWLWY3Z1hjSG05QlpxdlViREx6LW5lOXAtNDU0OTVObFM2VTBselc1Y2twSzRWdHduNE5RSHY1STJmWWZXNGU4YU1WMUxMbWFzenZJNEd2cUHSAWBBVV95cUxPdmQ5d3MyWlgwS3Zqa2dJQ0U4QVI2QXBfLXVBZUI0NU83QTdlWG9rRW1jQUdqUlpISG1pM244X0FFX3lLbkdNTzE2akFRTG5WSGVRcktqSGpRU2VfWU5Tbk0?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50LXlwa3N4dFp2d3RkY1MxeU1BNkJ2Wk9Ha2ZOQUt4YnRBd3d5XzhHNGw0Y1lIb1YtMmduOUJfM2hyMWlJYy1kTUVvYlQ5a3kzSkthNWhwY2U2UQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "21:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "[주간 구리시] 신동화 구리시장, 미래 100년 대전환…민선 9기 공약사업 본격 추진...외",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDRllpOFRfelpUeXBtWVhlTXRrLTV0aDBJT08yQVBhTVUxRlJGSGU5WEFGbGlDNEtQdHlhbExtTFZYTWxTMW1uVTFlbmlwUGx6Z0hNa0NHblhjMDdoR29aWU5ISTN5djl4Ql9FOA?oc=5",
+      "source": "전국시민의소리",
+      "pub_time": "21:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "거제 조선소서 40대 노동자 추락사···작업 중단",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMi10VzlIOGtvT1FxRnNWOENrZV9ydVN2LWJwZGZ2Z0Y3X3Q2Yjd2WWRVeU43N3hKQkFzNTJieEdLYkxXVXB4TDVVdU1na1MxdEhzSFd4YXRmNVczbTJOMTVSTlN4bXA1MmRNT1J2cFdGM1gycVdVVE1YWWZLdEdxb0JVakgwMkpYTHNBTjFlZDlabVBkU0czNjlzbnR4ajVSYUNmZy03alNCYjBk0gFfQVVfeXFMTTRuSGN1MXFBOEJPb1ZqSDNfdENpX093TVp2MW9qVVBaaW16c0JWc09pMG5KaHdhdHNBbzRGSzlCaV9qMUY4Qm16WGplQ1FTOWFYa3JsZUJuRG91OU84RTA?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 최대 90% 할인… 스퀘어에닉스·PS 스토어 연말 세일 시작",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZGo1YklDZTg0QmpZcWMxYkxpTVVpT3NnMlFYVTByQnZqOS1LbGZLdGNxZkFNVkU4ZWFUeURaMXdQVWQ3QVBtLWoySmlBb25DaG9yaEh0aGpZdUhTc0JCb3JhVzUydzNoRWc?oc=5",
+      "source": "금강일보",
+      "pub_time": "21:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "달러 7.9% 뛴 해에 원화는 7.8% 강세…반도체·금리·네고의 힘",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QamdmMTYtMWFtTHVVX0tzY1BDblA1UjFtOTczTjZQS0hzR1dUOHpDb2RKRTUzNXM5VTZ3LXVFajY0NmNUVlJlYmNlZkxxc3NJN0FZQXMtRnAzSzVTQmJwVEZoN0NvTlVq?oc=5",
+      "source": "시사프리즘",
+      "pub_time": "21:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "박필순 특별시의원 “반도체 공장보다 사람이 살 도시 먼저 준비해야” > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyQVZGX2VKTFpTRXRWMTJZdUU3QlpXM1hld1lfVkpQUnY0bmFReDhxejI0d1Z6cUxhXzdpOVlXdy0yd1ktYWZZQVpNOA?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "환자 반박에 무너진 AI 의료 조언… 13개 모델 전부 안전 권고 철회",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yNnNxbVQ5dnpTVHluWmhudm5LWjBIZHBjTF9NaFc1QjF6T0dpeXlkSVlsTzdsd1ZQMWU4WGoyaWRUeTczQnpGV3J6TWtJTE8tWUFOTUN1eFRLZnFuRV9QSV9zOVpoVkJZX1E?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "코인베이스서 1000억원대 출금 포착…\"금융기관 해킹 피해 의심\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUmVJWmtBWjNQaGJUakdEQVhyc3NuR3JiYi1yMjdsREVaVUJKbUJoVE45UkRnNEZIdlBiMm1remxMNEVUMXV4TGp0RXdsNUxj?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nS1o5TWFWMEJQTEFuSU03RUdOZGYzUjVsZDRzTWIzcHowLVE3UUhfQXc3Xzd2TmZHdGlpWTZZa2VZNmo1eU9BWmUxZWxOMENVT2pXRHI5dFpCYXYyVjNkU2ZTRDIwTFHSAWxBVV95cUxPZFFVd01iZU8yWFFoYkhzNlRTc2ktbnJjZmpiOGxYeUo2dGlBZEhNSmhyYzJiaTNuWjJSWnBTSDNDYkQwSXJ4eVBmSGtMSDJUT0tzeFk3aXA2UkRYdEZ0VjJicDNPTFptRlRiQkI?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "거제 조선업체 한화오션, 40대 근로자 추락 사망",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMGZ6REdCV09qaVJIUlVGblV5OEZDLXR5MnB0WVZUczZvamtCTE9WQlN5MHhiZkZMc19KektaN0p3WlRQU3dZVlFGbWpDenZWZlNUMUdB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프, 대중 반도체 통제법 서명 예고…한국 기업은?",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FT0J5M0hodHpULXdTUWZLMmFVSFRUZW56UEl4WWlWWGExRmxkNHNNTzVxSjE1N3h3c0dRNkNDVXFvV1RfMmZZTGJvRlA5cG1RMHJBRjhEVjc?oc=5",
+      "source": "포커스타임즈",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "부천시, 의료‧요양 통합돌봄‘지능형 홈 서비스 실증사업’업무협약 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GamRvT2ZNT1JxbDZiTVJ1RVloeURaS1g0RWFWR3NsWFUtTXNmaUJKeGpUMElYOXpNTmNIMklVeVdKVmo0d1V2akNyNA?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SUElrTVR4VzVmdWlpZmZySTV6Vm9TSEYwMHZfNXp5MWpTQ3JLelZ0MVVKdmlHOXhlaF9vcHpqNmF6VzQwTFRQZkNHbHJyZ3dFM1hzTlJ2a3ByUdIBX0FVX3lxTFA0VHM1SGhib05UMWI1U3BsTTN2ZE1TbGdyZDFERTM2WGd2cE5VOHNJOExyYnVJbUxrMnk5cmFlcFdJUUc5bVktQUR5UTNlUVZaSWNQT2IzbDk4Rk1kdXRV?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:13",
+      "round_step": 4
     }
   ]
 }
