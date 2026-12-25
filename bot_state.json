@@ -1,5 +1,214 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "유가",
+      "title": "국제유가, 이란 확전 우려 완화 속 혼조…WTI 80.93달러",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ycm5mSk1vYjdPQks2STIxZW9DWkhlcEk1cGYxVGJ4QW5KN3lfeVc4TzdPVUpKWU1wN01wbzZPV3BuX0RmTlJ4NHJ5ZEk2dHRCYVJsSGFrQTVEUHA1LVhhaHhlOTdNLUhNOHJzNUhCdnM?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "10:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "AI 에이전트 주식투자는 내 계좌 불릴까, 증권사 지갑 불릴까",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMb3NEbjNkZHJXc0dqWkNrV0hsLTRBSHlsUVE5YVlMVVpvQzN5V1hLSHpzUHZtRVpDeUxxdDdOSzJIN1VXc0R6dkVqUEtPUTM0bUhESEdvTkJQQdIBX0FVX3lxTE1kMk9NMFBaNl9tbkRIMHJaTjlwTnM0R2FKeVdmQUQ3UGtaYkFvWVNrQmNlbEREOWtlVTZ4U3cyOXRvamZNUXRiUXdwdWNxOXlwb2lxV01NLV9rNW0zSWgw?oc=5",
+      "source": "경향신문",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "전력거래소, 경기도와 전력·에너지 현안 공유",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtTDYyLTN5RUhYMHhhZ2Q3bXhZSWt5YmcycXJzSDNMaV9NSE1lbXZwbHExX2FxNVNEWVpZN3lnbWlGc3MtakJqakdmdDhPWDVPdTY5YnpTRzd2TV9VME5WVWVEaE9ZVVJJUHVtMQ?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "10:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "한미 외교장관, '철통같은 한미동맹' 재확인…내년 1월 후속 협의",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yaXdfY2Z3R21EQnNORVVsMF9JakxsQ2RZQTZqNklNbEtWMjdrTTgyQVJudjJ2ZHN0el81ZEdYZUlDREJnNmhGLTFFUnhlM1VDRm1EX0lR?oc=5",
+      "source": "인천타임스",
+      "pub_time": "10:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "VC 투자자 터스크... 엔비디아, 새로운 CEO 필요·젠슨 황 퇴진해야",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Walgzd3hvOXRnZ2tqUTNTQmtoSkhaSGN5dUZRcTlrLVBHV0cwWEZOXy1VM3NzUVAzektpZlhxZFBjazZNV0JpZWhpaFNNTkFFZ19aMzZIbzQ5QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 2주 더 묶는다…정유사 3분기 손실보전 1조78억 확정",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yV0NuQTZwVmdkenRxdEtGMzd6SkZrMk95UXJnbnFobDY4SG9FMmRXR0tfYUdZYm9ENExPbE05ajB5SlpJREhJRTVuR1paWW9TcU9jbkR6TDkxOG9Vamc?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산이 키운 자산 격차…청년 순자산 상·하위 20% 58배 차이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ibUFOMkFDS2ZPUl8zT0NYRVBtRDhLdHNuRl94V2owd1ZxUEV6OTk0aFNqZV9MQTZDSHhoT3RBVFFLUHZlaElIdFZ3djlJTGpDXzJIZGgxR0E3NHpBN2c?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "10:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에서 양산·부품 공급망 경쟁으로 확산",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93elV6YmFBNEZ5VjBwRHNBY21yWWdRbDk1d1JMMDV1bkVHZU9XMzZ1cWtINXVTR3lfMGJBUzF5VU5YaEtfdTVFMkhPbzR0TGx1cTdqRmRqSzBaeWZMZmtwNXdpcXlLRnF5UGFHRg?oc=5",
+      "source": "로봇신문",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "[모빌리티 ON] 현대차그룹, 개발자 콘퍼런스 ‘플레오스 27’ 참가자 모집 外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlVzYWNsQ3h4dmRDeDhsb1BGQjYxelI4RTh5R285MWVzamFXSnBMaVFaeVQyM0dETGdmNVMwT3dja3FxaGJDVUlhbXR5d3J3TVl0Vk41TF9NNDVMNk9fcXdxZHUweUpsNm1qZ29GYm9SUDZCQmFDTUFZeGRBYXpQMXo0UXZKbmx3bXV5Q09lUQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "10:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "아서 헤이즈 \"비트코인, 내년 1분기 9만달러까지 반등",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pR3RxQmdwNTNPWEJIQ3c1WE15VlZpd0NSUll3VzdUR3NUWW95S0dDRW5HdTlsNlpUX1VCYm5JbzFhYU5rVTFMTzFHalRlazFE?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "10:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NDdpbUREbUxzX0N3TnZ4MG9iRFIzV0ZWUmJRWmNqR3AtcHBxSTY5RVZtRDRFSC0ybUM3NDRZaUREODRNNWRORHZwdG82akJtRjhta0QwN1NsZTjSAWBBVV95cUxOYXJEOHZJZGxlNVVMUXgzWERyT2c1aWw5MnkyVVIwbjl6UTVxandFdGQ4YkVHMmNXZnZQWDNNM0xUQkZJakJrMHl5RXRURGZPYW5sYXNXcUd6WDBoTHl1TGo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "국내 대학·기업 해킹한 ‘국제 랜섬웨어 조직원’ 국내 송환",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4MWlTSzc4bnBLcTZ0Vm1OTExIQktjc2VTdVY1MzRiSXVyQTRBWEVlanAtTU16R3lHOUtsYXhRVXZNRnp2VUVzcUtvSG9RVk8tTnNOSnlNVWROWTg?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "10:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "화성특례시, ‘제9기 지역보건의료계획’ 최종보고회 개최 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LdkJFc0NkVENXN09aOXR6NUlJdEJIRUhGVGR4YS12andsRTR0S3FJMUVLOTlhTGZGQms1ODB5V0FFYmhuN2Vabnl3NA?oc=5",
+      "source": "더코리아",
+      "pub_time": "10:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "\"美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SLTI3U2hva1J2TW1HdF9mdXFHMXExY3ZIdi1zMHBxU2JuLUN3X2RFazlDa1d0ekxUUkNyNlBwZFAwcnhCY1NPNGVNc2N5WVY0WEVlTXR6U2FQX0I5VHpyZUMyUU9FV0tIQ1EwSXlicw?oc=5",
+      "source": "기호일보",
+      "pub_time": "10:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "베트남 여행객 8명, 보안 경보 속 이라크·시리아 28일 여행",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBINnBJSmVxRk1PME8ycl9zNzViaTJVelY4ejJFVzdVWms5T3FYd2VXcTJiSnFsSURTYUExcS1kcFB2WTVvVnY1Tg?oc=5",
+      "source": "씬짜오베트남",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "충주시노인복지관, ‘찾아가는 청춘교실’ 크리스마스 특집 성료 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTBVeGdmemliWFFiaUtMV244c3BTUkpXTll6RmM3T3UtVGwybW9kTXdMN2g1OW9Ldng4YzNuZzJNZl9uQ01FenRGUUJsVDRQQjFtR1JTMXZrd3hWWnlBWHp3SlAyeVlhSWl2STJxZVAzR2RKMVZWT3VTOWZ4aHdzVEZ6UTZBMUpXZEJpOQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "10:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "베트남주식 PNJ, 장 마감 직전 급락…주가 이번 주 두 번째 하한가",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzWW92Z1JfUlpVbUZkRG5sQlFDdkdZWFE0aE1oeWI5eUU0U2xPUFZyTGZDeE9JcUVOUThLRktGbEllLWtDWW9vMQ?oc=5",
+      "source": "씬짜오베트남",
+      "pub_time": "10:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지·환경 공공기관 지방이전에 술렁...어떤 기관 어느 지역으로 가나",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fbm4tWk9HWmNya2VXN0RYMmh5MVhYbm1sbFN4LVJaUDJlazJuQVZCajVxTU9QM3Q3ajlZaWpXUHZmaXBHWEZZMU5GcGpRem54SEVNNnZOaWxDLUFQa2twa2RMUHo2bjQ?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 고객사, 메타도 구글 칩 빌린다..TPU 375㎿ 5년 임차 추진",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JOWVfNS1BNjZfZEwwRXZTajQtMFl6XzZyS29GNllsVFNYd2llTkxsVjREemRpVnZsRUdqRklrak85ZVRfajF2NzdXcW9TRmwtX1ZhUFJqOFEtVEVWLVFsaHZCdGFmU0hadDR4THA5cThQbHlGYlE?oc=5",
+      "source": "데일리카",
+      "pub_time": "10:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "[쇼츠] 로봇 400대가 24시간 설거지… 1대 경험 399대와 공유하는 ‘집단 학습’",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTE1FTUo4M3FjRTFSWVRqNHFFQUJzdGhZRkp2TF93Mm1aa3pUMUQ1Qmo4UjRyRE95Qk1xTlV0T2NqNEJZeTF4SWFHQm00bEdDZk85N1ZQcFJSdEhMSzdBTU9iLWJySThmdVE?oc=5",
+      "source": "천지일보",
+      "pub_time": "10:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oU3hjV2dzS0hzTlZWOGFqY182d2R0eEtlM1I0NXltTE82N1B6Y1did3FUUk9BYWgwNU1RTHFGV3RMWnc2eHFWaURGTlhfWFk0aTB3bHNET1VLRUxiV0RWdG1FdGhOZmZ2?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "10:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "책과 AI의 만남... 화성동탄중앙도서관, ‘실감형 디지털 북·AI 바둑로봇’ 운영 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yalBPLTFlcVJ4M29yaFpSZW9XOW1YQzR2ZXg2RnlRWjVRcnQ2ck5vbXUwdWJEaTZRR2hrRXFXai1PalFZUTJuV09ORQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "10:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "강진군 소아청소년 의료지원, 주민 만족도 93% > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XcjlVQmRqNTB5Y0I4bUlUMWoxR1ZOX1BCRk8zQ1NfLXphdjZCYl9YLTdsUFRka25UV2VCN1F2MGV2cHBMd215SGFrYw?oc=5",
+      "source": "더코리아",
+      "pub_time": "10:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 \"반도체 통제법 세부사항 대통령에 달려\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UkdMUUplQkM5c0d5YzdCTjRZWlpsVXV0UUFGS1ZjeW9lcXhfcDZOZW1BUThVZ2NGZkltdHQ5MkJmamRYR1hpU2I5czE4VkhySlpBbDdIS2UzN2V1bzdSTXdyT25oNDg?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "10:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "형형색색 물드는 겨울 낭만여행 '제8회 당양산타축제'",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nbzc4dldiYVEtTjEwSUhJTDNPd3FIcmNYMFdEdVR1Z0dJNGt5RjVsRWY1OFA2c3NRUDF2dy1BdEdiUGhaNG5xQW9fVFdEVE5DZy15M3R3WGlreVBWRTdWTzlBUFhjOFN5NTJITGpn?oc=5",
+      "source": "투어코리아",
+      "pub_time": "10:38",
+      "round_step": 1
+    }
+  ]
 }
