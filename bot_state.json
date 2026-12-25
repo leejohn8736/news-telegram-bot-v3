@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "방산",
@@ -81,6 +81,78 @@
       "source": "비건뉴스",
       "pub_time": "05:05",
       "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "강태영 농협은행장, 1년 연임 성공…역대 두 번째 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXhZdFBPcXVtOU1UVFpyRzA0YzlxR21HN1NFUUZSTlA3NlczSjRiLThJOGJCTlg5RnFNcGxTajhKcFBTS1ZkZ1hsdlVnNW01c25JVlZ5Y3hacFZQOVR0ZWdmSFE3ZGFXaFNnWXVzRHl1UWlzVzJROGNsRDBCN2FLYml5X3ZybW0zb0pIajVzNA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "[금융 게시판] 카카오뱅크, 글로벌 금융 AI 학회서 우수 논문상…토스뱅크, K-패스 100만 고객 돌파",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbHpnYVZZWkYwbFBWbVFEVzRCRldzTjNiNTJtRHlDcjVLVTRwZDRLUS0wSUJlR0tveXE1aksyOWtPTFU0TWJGNzZUb1ZtOFdGWmxmSk42SjZCUXA5Q0F5OU42WkNFNklqS3pv?oc=5",
+      "source": "라이센스뉴스",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "조선 산업 발전에 추진력을 불어넣는다.",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JSVJ2bzNMMUdyLUFMbU5SS0h5bmRmeWlORTVZN2ZOWVhzamxiaWNSZU9UdFZJZ3F1UzlSanhFUHZObnJ6S0phWkpSR2M0ZjJ2aEtIOEdUNFZhNVRNbEtXWHBoS0pLSXhHWU9XRzhIRk5BQQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "필리핀뉴스 다음 주 유가 인상 전망…휘발유 리터당 최대 1.30페소",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZLUlnMXhJa1VheTFZVzhvUXNvTkc4dE5td3NBS1lOeGNDOXRJNTdOVUpJZExCQjJZNmNaMzk5UERCTkliTEcxd1dRQWM4Nlh5eUNwb2Exc050UQ?oc=5",
+      "source": "뉴스케이",
+      "pub_time": "05:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"개발보단 보존\"…클린트 이스트우드의 부동산 사업 스타일",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40NGpOMVZsMVJQd3lyWUhMbVJpdHRpMGJObVRCZkJuREZXZW5Qcmw4MkxFTkVqaFp2XzZWNVB3YmV0YW9lUWRtU0hOQkxURGxUelU0SV80THE2T2fSAWBBVV95cUxNZVBUSVQzanlscHpjZW40NHBScFVEZ3J3UThFdTVjWHgtaW8tSkc5YnYxVWJvZzZvbXhGSWpxNG9fRUxxY3FWLVJUVG1mOHhsWnlvb1VNLXppS0dWT1oydEs?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 ETF 자금 이탈·예측시장 급성장…2026년 가상자산 시장 5대 변화",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDX2ttTHlZWG5BY1Q4aUJNQS0wQWVEaVVPT2pLN29CczB6NlJobUJTdl9yb1VObnFlbkVNWkNfZElOUE5pOTlQVmlFa1RLVF9G?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "“다음 월급날까지 얼마 쓸 수 있을까” … 은행 앱 속 AI 금융 비서의 작동법",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mdG5UQjFyQXJ1YTk5MUNnbzJQWVM2bnE4dmJYLU43cDRCM2I1djlnRE5yZ0hGY2lqcEtjY2EyVzdZZzNXT25RSlF6ampQUQ?oc=5",
+      "source": "매일경제",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "다큐온, 대한항공·아시아나항공 통합으로 새로운 비상 준비 '대한민국 하늘길 57년의 역사 조명'",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92VGRDeVpvb0t5TExWR280Z2t5UHhGVjZpZUI3cTBrSThrZS1WMWtBTW1Pb3FObkd0UlNibHM5akw1cy0xZUZ0Z1pjYUZVem1nSllwcFhacUR5b0lQT01DTnUtZ0o2RE5zc0ZocE5BcnQ?oc=5",
+      "source": "한국강사신문",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbG41VFV1T1ptemtGZF9OZDhoWGFSUkg0LXpEU0hmTUh3Y2pnQjVYTHRTdEstMXR3aUNCenNmLXFEc184ZkdtQURwNGlMR3ZJVmVkLWliZGJmNlXSAWBBVV95cUxObTZIbWZZaXZJM0N4MGVHRExLSEZGb2dpWGVTS09yeHhaMHcxalB3SEI1Q1draEYzSWE3aWRYQnFqV0l4Rk5YRm5yeklzdVBncTlNRHJ1LThIZ1A4Tjh4T0M?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:41",
+      "round_step": 3
     }
   ]
 }
