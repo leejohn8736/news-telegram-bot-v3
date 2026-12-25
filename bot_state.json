@@ -1,5 +1,222 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 관리자 정보 일부 유출…공공 NKS서 비정상 접근",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NRzRUZXJJWVBUbk9sOTZGZmdCeTdkVTcta1l0QlBhQ1Jtek9kN2w3b213UmQ0X1dmS2UyTjN3U0VWcmJhcExQWHFsQQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "07:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 호황의 그늘…GPU 빌려주던 기업까지 자금난",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVSGdrSGR0VWlzVl8tZW9HSVRfNkcyRVFRTU9hajNDQVVEQXBHdXo1dC1DcDFiRjR6LXRQbUx0ZU14cWlnNnVmUE5ONnlvQ09kay13bGEwMXN6Zw?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "‘마인크래프트’ 눈덩이 전쟁, 27일 새벽 개막···무료 망토 4종 쏟아진다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51WHNDWnZrbDFQeUxrMkI0VUsySzk0Z2p6dUJqMzhpZzU5QnRWNHh4X1lyWlpTd1ZvV3MzM24zdXdNdlBuUjBwT0hiMERRTUN6UWRUSzk2aFpqN2xhMmZ1bU5HNDMySENDZF9MZXZoWTZTS0lW?oc=5",
+      "source": "캠페인 인사이트",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "IPO",
+      "title": "獨, 프랑스 합작 KNDS 지분 50% 인수 절차 완료...내년 IPO 재추진",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VNmM2QlBaUWZSOTZJdkFNNUxUbUQ2M204bXM3VFMxdHJuVGtSeFczcU5CUnZhYVZsRnFiWGhPVldIT2s0eXVUekxZa0lubE1rNjdGQVNoZkMyU2pBQ2J4Mk1qOA?oc=5",
+      "source": "더구루",
+      "pub_time": "07:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "반도체만 축배, 내 지갑은 팍팍…내년 금리는 또 오른다고?[주末머니]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQmpuMXFpeDVsa0x2MjVjTG9FT1JDbmlhV1NYenlUbGROaERsQVcxeU45YVNuUEVaeGpSTEsyVk8zZ19xejBpMVloVDQ4YnIxLUFXajM4Q3dKTlVOdjhEdw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "연구실 나선 로봇, 방폐장 가다…현대차·기아 모베드 ’첫 임무’ By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82d0RsZ01FOGVDbGVEaHpYcXBILTVMaklHRzRUU1JzQ3NjeXI2RHZxdm9DQzhBZGZnbEhaR3AwajNmYUtsMHVnUGNOMlJXRURTeko0UC0tX2cxckpMSFlHa043bWN5WFZ6UnNEWHI0UkY?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[정대진의 촉] 역대급 실적 뒤에 숨은 환경·에너지…K-반도체, 그늘도 봐야 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qOEJ0a0tQOEhaMC11TVZEdjBoUW1hbVpwc1pUTWVzMXNCTjlSREdCVGJWV0F3RkQwaHFIbFpXYjR1S1JJQzJjdlpRUkVObXdzRVhGQ2hDMG11dVNIRTZtbWM2Um1UZGw2QlJTWjZCcjA?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "코스피·반도체·방산 내년 향방은…한국투자증권, 26~27일 증시 전망 특집 방송",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BZXYzY0p1OXoxUnZrMG9TeWFlYTJzeE9GZktzZGJMNF9fN2FCYjcxWFNUQ1o1U0lCaTV5REtoREhGeW83SjRnX2dUV285THZDcm1Uek9nem5pSXoxVEFmVTEzWS03cUVHUlJn0gFvQVVfeXFMTmEtMGRYS0l5Q09oOFVpUnN6ZTh4ejlsZ1BqVHczSmMxb09ZQ3ljcFRCcXdMWDJhazlJVHhnNUJDaTEtVEJGeXdnYTVjNElNanh3ZGxzb1JZY0pLdndOOWNmcGVxc3hKb3F3QUhvWWpz?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "외국인, 12월 코스피서 11.5조 순매도…삼성전자 보유 비중 17년 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5ZFNzemlUQnl4R3NSbTlCeHVYQ2NrU3dVaFpieENFNy1fZTNzLUtIVDZFa2pVaGpsWmlNRG5jRkVPOXBSVVg2eHdPYUZQT2xkejBubjBVSGpJZXFVWTFvdndjTlA?oc=5",
+      "source": "베타뉴스",
+      "pub_time": "07:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "삼성·LG·SK·HD현대 뭉친 ’K-휴머노이드 연합’…미·중 피지컬 AI 공세 뚫나 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVTBFMkgxQjZYMWdTRjQ2dngySnd3Z01xOHNkYmtkY1h1NWkyQ0Q0N0U0bWdTY1RONnRldU9zMkY2UWhFTHlRV3I0eExzVDhJZVY1Y2w3WGNhc3l3dXhqSjVpSXhwUF80bUNCLXhOMXM?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "미래에셋, ‘TIGER 글로벌AI사이버보안 ETF’ 순자산 2000억원 돌파…“3주 만에 2배↑”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qQmVJVkRCSlE0SHlKb1o4bjllUktkaDg0VDlZVEd1bl82T2pXVE42cVFFMmdGRkxYZlBBOUc0aFRobFJmejY1MUJaUzRZRUhZOURyRURseFVUYWlyT0MxTzY0dXdqX1RhREQw0gFvQVVfeXFMUHZIdE9KWFdkd2FWeDVrMFhXV0kxb1dVYklobHFnQ29fWU13Rmp1NWFveHhmTmNCRUFMNGNhOUJ1cGRiTHBIb1pwYVdTTHdNNHl0alRtMmRwU1kzZnJrajVrLW5WOEpCZEZLaDFObldB?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 'nano-code2video', 코드 편집형 3D 장면 생성",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BZ01LeTk5YXBfbE9qR3REU1ZmMGtTbV9wTlVPc0IwbW5EY2JJOXJibDhDc3FDTWZacTRCSUVDT1B5RWxSS25sZTN2aUs4VUF0Ty10TGE3SXVPd0RndWtvR05udkFkQ0Y4bWZQN0FCaEo?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "07:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "위기마다 M&A 승부수로 판 뒤집은 한화, 방산·태양광 세계 정상 우뚝 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZEx3UlZtZ1ZMV2xIWHc4ZWRkd3Iwcm1zYzNiSXZLUTcxdXE5RURlMkY4d0ZWajMzem9rV0g0UGhKUXQ3X0VITW5OM1hreVN5YmFoTWV2NEdnTXJkVFBkVTllaFdpWjQxQ01mWWlzZjE?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "2027년 여행 경비 아끼려면?…항공권 예약 시기가 중요",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYS1TaXM5NUVzTkpmNDF5MjBkOVBEdW9Qa285Zk5oV1NoanQ2d0x1cTBwcDA4U1h0QUJraDd0b1lhRVFiSzJTc0ExdFhwdC04ZWhwQXc5eVkzSzZfQUlEZXk3bUg?oc=5",
+      "source": "라디오코리아",
+      "pub_time": "07:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "AI 17개가 만든 작은 사회..반도체 개발하다 '그들만의 문화' 형성",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjWlhDdXZnLWl5SDdhSXotYU9WQWw4MGx0THlmSmhLbkEwaFl2YklpYXVjLVItYzlJYjBJcXRnaV9VNFgwOUstZFRoSlZYampNSlE?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "07:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "[리더십] 김동춘 LG화학 사장, ’전사 사령탑’ 본격화…스페셜티 속도전 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdVhwNHgzUkhDLUROdXQ4OEp3NDZad0pFT21OUWFzd2JuWGZWMXRNeDRhM24yXzJ5V0dBOUEtMEpBZUVTSUhBd2lfdkZUX1VfRHdjd2tCX1F0a2JGcWd6X3N1TU5tMV8weG1zcmloRWw?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "인도 원전시장 빗장 풀렸다…K원전 진출 가시화되나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tQXYwODBZWDNRX3g1YXJaVlBsYmxWY3BFMmluQjVTbzVkZnRGTUZuX0JiSzJKRmlWVmpGUmtCeU12OENPWjJCNWRzY0l4QkVTVk0tQ3hpQzRIeV9pY05OUEhiT3U?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "07:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "AI 시대 숨은 수혜주 ‘사이버보안’…개미 몰린 TIGER ETF는",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ak5ZdmdtV3RmNV9zNFNIVGcwOU85dXI2WEY1RDlXYVd2Q2hsaW00S1VLTWttWld6ajNZNzg1UC1uVDlpR3V1NWFPUWNrX3J6bU9ITA?oc=5",
+      "source": "데일리안",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "마사회, 민간 바이오헬스케어 기업들과 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vczNpaUlCYmlGZmNPc1FRTG02Z0oxTk0xYnN6RUVNR0NXVV84Z0NSbkRuLXpoTlFITzZ3T0hJUHh5UlZPSVc4UGVQQVdnN2x5MDhROGxhUk1LckdrTGJFa0llak1EOXBN?oc=5",
+      "source": "농축유통신문",
+      "pub_time": "07:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "[쩐의 흔적] 문주현 엠디엠 회장, 두 딸에 64억3500만원 상당 한국자산신탁 주식 증여",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VblFEOV9TM1BsdDBHdWstakd3T2NqXzJXTzExbTdfUEctellVR2RRNWFYWjlCeUZzQm5mX2lpRmpRZHl2Q0RIT1NCXzFqNTVBdXZwQU96UGhtZmlaeWNfQnFxbHZtWXZjMmdV0gFvQVVfeXFMTllqZkg0WjNQbHJqdk1DQ1NTdFh4Y2VXUFg1ZExNTi1UdDRYaEp1SVBPa2JObEhaRWJOc29UdGRxYkNNZURkTF96d1FlVHFqSGdvX1RLS2I2a21TV0RIbTZCdElybmlOSlZSOGsyV2VB?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "[ETF워치]상장된 건 1200개, 거래는 50개 종목에 87% 집중",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oZ01Ya2xjUU54bEVIR0EyVy1Qak1BQ2lDOEJfUlZmOXZVbms2M05mMFY0Ui0xbGIza2EtQ1kwaHRnVWlULWhVUnZLa0h3dDcwdTBOVFF6NWdjdXJwYTJGR08xQmtZalRoVGc?oc=5",
+      "source": "비즈워치",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) ETF 빠질 때 고래 8만 개 샀다…누가 맞았나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4UURBT2lSYkNGRmM5LVRWUXVpUWdZalA3cGs4UDZyU1FvbFVJUk5IaW1pNF9MX00tNTU2Zjk0Z3Y5Q0ZiTVd3RFdR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI의 무한 진화, 미래의 주인은 누구인가 [더 프롬프트 플러스+]",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLTFNUW9YOS1NdGh3UzYtZnNKTWM3RThvSUdwLWVWemQ1di1TZEtVZlhUY25rS19MNm15bWxZVzRnYTBmOEV0NVBoUVpRSnpZYldCZndIdS05THFNbEVoMy1pN3Zva0VsWDhHWEN5VzJabXpTSDhZ?oc=5",
+      "source": "YTN",
+      "pub_time": "07:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 인상에 집값은 내리는데…전월세·자영업자 이자 부담은 커졌다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GT08zclNCTmhVNDVNRlc2TERfTjUtYXJkdVcxN3NkTkVYTjhQd0IyRms0cXM1VENfTVhEaXpJV2pRNW9QQmpjeEotYVl2VGE2TzNDSkFza1gxQzJmOHJ4VmV2eDNyOFJLZ0xN0gFvQVVfeXFMT1RxOWltSVhScE9KU3pOSEpEYVdWSldXLWlrTzFXdmI4NllFOUZaZFpxVXZULXQ4TklXeTkxeG5YRVlDa0dEc3FBSWt4MUxaM0lZUGhjQngyZGxIVXo1NmlKYmV3V0kydVNJeXdHRzNr?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "한솔테크닉스·OCI 나란히 강세…신재생에너지주, 대명에너지 1%대 후반 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKS3h4b1NNSUItNlNLR21VbGJNMHZLZE9BTVdjNGVlRndUc2hEdWtvbjBrSnVYc1FTaG1idU90cGdfZkxhTjBBZDM5WFBkOVNHUnRMNkJsSVFsSHQ5WW9qU3FDbnlIQ3dl?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "07:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 늘어나는데 핵폐기물은 어디로…정부, 73조원 규모 처분시설 추진",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hR3Fya0F2OElBNEY5MnN1WExKZUJRN1RTdGo2TGg0VlNOZUoxMHhnM0MtNllYb2E4Y3FvS0hvWnZwSVZjNDU4Q0V4R3F5blU5YXdhazBBazJRQl84aEppQVdEQW5Cc3RIb1hr0gFvQVVfeXFMTlFFVVRsMXRCRllhTENrQ3RrZENXTkN0X0JrTTZBby05Ykl2Y254ZW9jMGdEeDdLcW5ZN0NnaUJ2VWNGWm9EemtDS21PRTBDMlVzUDVHazVvaE9VTmhsZkVkQVJvbjlOMG5YTjN2Vk84?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "연준이 금리인상을 멈추면…어떤 주식이 주목받을까[주末머니]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85ZjZ5MUtLRGQ4YmhoU3pJWVV5UkVBMW8xdWpwTjVxakNTUS1LbXFKNkNfMV9HaVRTb29TR3BYRnJqZ29kZGl5aUpPbzFJN182TDFYVm5PLUpnQnZpU1VESQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:34",
+      "round_step": 1
+    }
+  ]
 }
