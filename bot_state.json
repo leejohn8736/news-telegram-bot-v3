@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -737,6 +737,166 @@
       "source": "시사프리즘",
       "pub_time": "18:02",
       "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 네덜란드서 직장내 괴롭힘 부실 조사로 패소…8300만 원 지급 명령",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zMzB1clZNVDlGN0Y4VG1vV2RlVW96Q09mbHpHR2pFSDZUYnQtRWxrdXVHMUQ1WEJuYi13VUFaQjd3ZGgzc0Y2NXFHV0h2YUFVc2dmbzVhONIBU0FVX3lxTE1yVXFnOWxldm1oUF9MY0hYdXJ2ZjZ0OER2anZfSElnWWNrVkV0Y3hSdU9FNk9mSTc2d3ZCVEpJZUo4MlNmOFRZN1RyRkZ0OEJEYzFB?oc=5",
+      "source": "KPI뉴스",
+      "pub_time": "18:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "18:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "성탄절 제주 강풍특보 발효…항공기 결항",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tT3E5ZkpnaUJCWmIxakpyNkg1WXJIVGFvNmxrNHY0bW41LUxTcDNOMlVRbFp4QlVkVkpjM1FWRzdrbVB1cUQzSi1GZUxDR0R1YXZ0OWRhM3BGSFJlY3BmVC1uWnZQU0U?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "18:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "[경남교육청] 창원교육지원청, 생성형 AI로 학생지원의 문턱을 낮추다 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wMFZwa0NzMW1OUVF0ZXVUS0Rha0wyTjJjRWdUZ1VfdXc5RjFsSkxDWXRlNERITXVhWnh1S0hoNnpWelNBQ0JhRHdPVQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "18:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "[의료/관광] \"가성비에 빠른 판독까지\"… 방한 외국인 건강검진 열풍, 의료관광 200만 시대 견인",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NREJKazZfVTQ2YXZTUVBxWUxoeTdtWWQxX29pYi1WMDFZcnBHaWRCM0E0U0NxUHU3TWx0LVhPT3IxSkUxek9La3U3aXpteUoydmVrQmdGYVlWUWt2U1VkOW8zMm5PSFo5ZUFvLXZFRms?oc=5",
+      "source": "굿모닝베트남미디어",
+      "pub_time": "18:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "여수시, ‘반도체·AI 데이터센터·신재생에너지’로 산업 체질 대전환 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LLTFNN0c0ZW8za2owcnllMzA4MzVNVVZCZTVYcjFONWhjWkRKZm1UU2FfbFhBTGpkb1pXcF9lNWdqZTdk?oc=5",
+      "source": "더코리아",
+      "pub_time": "18:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 ‘킹덤 컴 2’ 타고 체코 성지순례…수흐돌 방문객 45%·청년층 310% 급증",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfZG04UXV5VTZRVURMaTdNSVJPeWRzc3VVcDFSTWtkQ1VBcHVqUXJPVS00UFNONWZ5OGxnTTVwMjMyRkdNWlNsQjU5M3Z2SUxva2JKNkhKT1ZPTFFhVnRKOWpLYldOZw?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "18:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "남북",
+      "title": "닥락을 통과하는 남북 고속도로 구간의 수많은 도로 파손 부분을 보수하고 있습니다.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHBMblAwZVlXRVpyNThndjNqakpHbTB2X0FrVE5TM1ZKVWNxR21Qc1RjOTZaNURyU0FiWkFsTG03TEFwZllQRVNJcENIUjZFcmlQSVl0azFKR2hnSDAwb0pULU9TeVRCeTgzVlB2QkRyMm9IcGRZWWlUWnlVLTR4M0NNNnpiYkIz?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "18:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "[베트남 여행] 하롱베이 옆 란하베이…석회암 섬 사이 숨은 해변 100여 곳",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EYVpCdHVwS2dnT09pb1VIU05IOEZZU1pJcmJhWkhVNk8xcjIwTUw2MkxvOEl6WmJEUExLcmFQekZEd3A0S0NzUmt1WmdCYUhkZmM0aGszZ3F3dFZsa2JLMkU3REZzQQ?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "18:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "여수시, 여수국가산단 반도체 화학소재 공급 거점 도약 시동 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHeUIzMEhtRUh3UExiMUwzbHJ0WW1SRUgycEtzTk9PT2tGMXVXSjlVemdtSjNRVl9pRnY0RGoyd2h6cmo0TVVIdk1SMA?oc=5",
+      "source": "더코리아",
+      "pub_time": "18:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "유럽 뒤흔드는 ‘러시아 사보타주’ 공포…방산업체까지 드론·방화 경계령",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JcjJTOHFZZS1MRWNyTTc4clZqaDRwMDhIVmQ5M2JZZm0wdkhKczZQZHJEa2RST3ZxSjl3YUphb1NXSGRfbnZWaEd5dDhtUlNaU2tVQ3ZoQ01QVXM?oc=5",
+      "source": "www.dt.co.kr",
+      "pub_time": "18:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "베트남, 한국 원전정책 교육 마쳐…닌투언 협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxR3YxeHZYaHk1WWRPVnZkdllwT1BGdUFTSU9oNW96a1d4ak9kbkZaOFVQUXl4bkNSNlN5cFVSbVZIYmZWcjl1UE90S0VYUTA5ckw3YTJmb3UwbHhuV054UUw3emo?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "18:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능의 배신, 국가자격시험 ‘AI 커닝’ 무더기 적발… 시험 신뢰도 치명타",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWDk4ZlEwVmlHOUZudVRjcnE1R0k2aU9hMS1TQzFfX05nNlpPd3ItLXliaUZRYUE5UGlicHhiN2t5Q0VSSkZ5TVZhZkZPcjVGMHNtSHhWek5ZeXdf?oc=5",
+      "source": "한국안전뉴스",
+      "pub_time": "18:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "국내 대학·기업 해킹한 국제 랜섬웨어 조직원 국내 송환",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mQ01Zcm9BUlVpLXNCQjdENlE5WkZJeDNobU04MTJCaWdGZHJ4SUpTUlNyUTh5QVRDZ3ZMaTNwRURqdEo1dTVlOUUxSFliN2p4VmxfWXFudVBUeEpuM2g3WlRhelPSAWhBVV95cUxQalNZVlhHbkNLdHJDSlBrZ0g5bEdmQzY0VzU3emhGU1Y2QlB6c2NjbDlkRUpRd0dQY0ZkdFp3ODh5bUM1eDJrYWs0ZE5CNEV2WUVEVldqazVCNjhGeUthU0JHdHlvR3pvTw?oc=5",
+      "source": "법치뉴스",
+      "pub_time": "18:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프, 對中 반도체 수출통제 강화법 서명 예고…“세부사항은 대통령이 결정”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByQ0ZMS2s4dkc2Y2dfdUY5Y0tNX1dlbm9UQTBHVHhadWJBNlZXckMtRjdhWmljeENkdFdHWERRUUtVME5JSUtfX1dURm53bTB0?oc=5",
+      "source": "문화일보",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품 검사기관 모두 미생물 평가받는다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zdFZHUy0tUjRVazF2a0tvWms0VFc2aG5jd2JGNVlnSEo2dGNueENzRGlxRzhUYlp0Wk15dkRoLVZxUE9ldmM0NVBSSHh2YnZfMk1HTzFoYjNVZmhfUXRvSlZyeEttZjQwcWs4?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "18:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoUHZ5VS1BbDZRbkc5RllPem12YXdtMGlyTUQ5SlF3cEdLTllxcUhyRDhNVW9zV09Dc2p1Q1VOZnRhSko0ejZPZW5maHVkYTVGWmpyUUduZzBhRW5JMTZYN3NlWFl6M0M0Q2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "18:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "“응급의료 충분” 취약지 21.3%, 수도권 70.7%… 24시간 응급실 연 진도, 남은 숙제는 의료진 지키기",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzUnJwT09RbFkwdk5GQUNaSi03V2VLeVg5aXJKN19ITWdtZ0thd2VXb0JFTU0tcmJIOUFKQkRlZndjeUJJT1cteVdDQzFpcEF0X3NMR3VyU192NXhKdnVjMWtneHhheV9kazh0aXhibw?oc=5",
+      "source": "더 타임즈 진도",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "“드론·방화 공격 임박”…벨기에, 방산업체들에 경고",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1LXdYRExteDZQVzNkQmp2QjBiQk1OZGpTN3llblhWSkk1M1NKdkFJZVg0cTRsREpqT0FxdWZIQWtEaXZjWDNKeUs4RDRTSmN0NkxvazZR?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "18:43",
+      "round_step": 5
     }
   ]
 }
