@@ -1,77 +1,53 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "cycle_step": 1,
   "cycle_articles": [
     {
-      "keyword": "엔비디아",
-      "title": "‘빅쇼트’ 버리, 엔비디아 던지고 브로드컴 담았다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0elFfQXZXMXNhMVZabTlGVFByWmV2NnZsTU0wU25DaVlhOGZuZk9LdnlxMHJmNVhSMWYxeFl0dnRnd3JwWnFpVVFsbWc4S0ZnU0pRdEhWODFjamhBLXRlaFhLSmtKTTFQZ3c?oc=5",
-      "source": "천지일보",
-      "pub_time": "23:15",
-      "round_step": 1
-    },
-    {
-      "keyword": "해킹",
-      "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QTlk0VkpQMGZJSXF5aGF0RXo3SDhwcmhFT196R1h1MXktYXctZWtnWldaVzZoamFsSTVUbDZuenVacHJpY2M2a2JqWVM3emJXX29KWHBydXgyY29xVVI5VHBR?oc=5",
-      "source": "KBC광주방송",
-      "pub_time": "23:01",
-      "round_step": 1
-    },
-    {
-      "keyword": "반도체",
-      "title": "서울대, 학내 반발로 무산됐던 반도체 계약학과 7년 만에 재추진…2028학년도 40명 목표",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sY0FucE9ZQWtLd3paOFVxaHBSb2syNTMxdUFyaVBCSm9qT3I4Vmp1bWk0STlicFRSdXpEUHdIeFVEX2FyUmJBNmUtVkFJa3JzeWYzZ0VB?oc=5",
-      "source": "위키트리",
-      "pub_time": "23:01",
-      "round_step": 1
-    },
-    {
-      "keyword": "구리",
-      "title": "구리소방서, 성탄절·연말연시 안전사고 예방 집중홍보 추진",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vUVAtWEhpRjZDLXE3dGRLeWVwM2lSZ2N2WEZkZVJuNng4YWpfTjN4NVRyckFiTGpNdTZhTzRZeFVxUlgwV0Y4TGNwNUNTZEJ2TkFXMW5GY0lwaDNyZDNSOXRKV0ctOWVNZnln?oc=5",
-      "source": "일간투데이",
-      "pub_time": "23:22",
-      "round_step": 1
-    },
-    {
-      "keyword": "AI",
-      "title": "고흥교육지원청, AI로 학교를 혁신하고 고흥교육의 미래를 설계하다 > 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4bXN5ZUN5Y1RVdVBhMkJHZDN5OUtWRE1UUmsyRVdBQjJHeEhWdVRZSDE3SUZ2dU5ES2Y1Y2RtT0Zhc1ZZSmUzV3JfNA?oc=5",
-      "source": "더코리아",
-      "pub_time": "23:22",
-      "round_step": 1
-    },
-    {
-      "keyword": "상장",
-      "title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWlNuaXlpek9uMFR3ZXUzU2F5ZnRybFJRVnd6WjM1R0tRdkgtblBpZF9UYnFwMHMzbDRXRnUzTXVzU2s3bENTWXROUmt4bEdFYUpPbjNpNGxXZjJqckFGWFEwajFXN3hQV3c?oc=5",
-      "source": "천지일보",
-      "pub_time": "23:21",
-      "round_step": 1
-    },
-    {
-      "keyword": "외교",
-      "title": "세종연구소-한국외교협회 공동 주최 안보 세미나",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUTVdxRzJscVBxalZDMFhSUTRLYm91blNMVnlEOXJEbDhXZ2xmWGdiV2Vfc2ktRHFGckV5cElxQmg5cjBXcG5NYlloc2cxTjF1RDdEc0JZdGFIcEZmMmtsNkpkeVhxZzNiTy1r?oc=5",
-      "source": "SPN 서울평양뉴스",
-      "pub_time": "23:20",
-      "round_step": 1
-    },
-    {
-      "keyword": "안보",
-      "title": "日 안보전략에 또 '독도 영유권' 주장…정부 \"단호히 대응\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81VW8yeXNPY2dacWlaS1laUWxoWEJsa1U3S3dqdmtHNVA2V1BEZndqVHhjQVdXOGxWdDNoaXJEemViOG4wWUtMYXhicEl4Tk1NOUc2X0JoUi01YnJJMHFfMjhDTENiUWRyMHc?oc=5",
-      "source": "www.sisaworld.kr",
-      "pub_time": "23:08",
+      "keyword": "방산",
+      "title": "‘뜨거운 방산’ 다음 화두는 드론·저궤도 위성통신망 … 한국의 경쟁력은",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1cmFCLTNTenNha0lZTEh1UW9RM2VRbU9TNm5kVWw5bXZrSjl5VWJ0QTZBemtNQ0RxSXVRY0RmXy1nSUpHd19nZDFXa1ZJNTcySXc1YjBn?oc=5",
+      "source": "매일경제",
+      "pub_time": "05:00",
       "round_step": 1
     },
     {
       "keyword": "비트코인",
-      "title": "비트코인 ETF에 크리스마스 이브 2억 8,170만 달러 유입…12월 8일 이후 가장 컸다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5talBVcVplNWYtbUN2WnAxTDRueUc2RXZCYzhhek9PdFVJSUZvd0JwdTRpODdrNU0tMkNJa2FFay04eThpY1RPeEJKMWU5czhzS1VNQzd3?oc=5",
-      "source": "위키트리",
-      "pub_time": "23:01",
+      "title": "[요즘투자] 비트맥스는 왜 비트코인 551.5개를 청산하고 테더로 갈아탔을까?",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04UHhkNUg0NnhFTDZ2c3MxR1c4YmpxTFY3QXpVeXQxV0lwMjlfblliYVVqMGtJOHVKQ25PUjlSYkJGR09DTXktbEhZeXlvNk8xU0FOWExWN0IzZEYtXzhN?oc=5",
+      "source": "저스트 이코노믹스",
+      "pub_time": "04:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "'건강 이상설' 전원주, 산타복 입고 썰매...\"너무 예뻐\" AI 아바타 공개",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IaGZ4eGpmZml5MzB6anhldWVZOTZ2UnQ2NGNnNFZ0ZWF2eXM4cUg4N2VDLWJGMUZNUXJxdVVCMDNPM0ZlV09vbmtwSlhYbTVJVHdSNmJZRVNzMkpQYi1YTUs2UGZJMlNIdk9tUUtVQTRfbjTSAXhBVV95cUxNcHQtWHF2RHRvN1psNDV6YVdWRUktRUtxMnA0UjloTGtCbGZGMXNBWFYtcWVBRW1DbnU3WXVtaDhKYVBEX2swT3poeE9fUnJmWDBmMXA1QWxKMm9OcUc4c2xPTXZjZjNUVWZiVzBpUG5zVEhmQWE4UUg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "04:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITWlta0g3Z0w5em91WFFzTld4TUNsVUhMTlh0cDczbG83WkZGQ3hfUE5JNHZPMlJsRVZrM3kyeVIwVVBrYlRObWN6SWRNajdZZVJKVTFhZXoyRkZ3b1RmWkF0Vng?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "04:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "김지호, 해외여행 떠나더니 이게 무슨 일…\"러닝 나갔다 개에 물릴 뻔\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU1NRRDhwYTVqclRIZUVKQWU5NUJYWDl0OUFvdzNYamdKRUtpN24yQ1NBU0c3d0lhZWlDWkdST0FSUnpnRDBEMlJmR2VnbG5GZEp2MzAtVmtkRjZSQ3BNVGpwNHVXdw?oc=5",
+      "source": "마이데일리",
+      "pub_time": "05:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zUG9sU1dpQ2kzVUxUY2gxSGQwZHF0NVYtTUVxUEEwQ1JULXd4dmlCNG1iLWpjc21ma2hUWnN3TFpfMXRSODNxR2dKUUtnUjZVd0RIYnN5YUIySldUQVlJRFo4NWo?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "04:35",
       "round_step": 1
     }
   ]
