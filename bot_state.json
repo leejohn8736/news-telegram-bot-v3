@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -473,6 +473,150 @@
       "source": "뉴스1",
       "pub_time": "08:01",
       "round_step": 2
+    },
+    {
+      "keyword": "수혜",
+      "title": "美기업 자사주 매입 역대 최대 전망…AI 수혜주가 주도",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lYjJ1eXNuTC03RXZLd3duOEk5ZHFRRnNMS1JGV1RRNW41ZmZqcEJwLU5oMFN6MnRhNmVGbkhJbXlTSVVxWDZRaEdHbHR3MEtLdXczOGpwZ0lfVmwzYWZxeGVwckE?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "LG화학·여수지역아동센터연합회, 아동 248가정에 크리스마스 선물 지원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwOUdyVWpFYzg4ei11ZVZOb085eWhWT18zd3dBeTJBUjFpdS0tRTM2aWhVTVJVMmpvbzFZb1Y5RWpYdlZrMkZUMTNoZDJNbFM1N1JpOThqalZ3b2c4bGN4bnI5V1JMSHNMWWxLemJB?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "08:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[2026 정치·사회 결산②] 인공지능, '경쟁의 공정성'을 흔들다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wTnFMUmZwMVRqbUxNWUJ2NVRsZjRSd095Q0M5aVJSUVNaMGZNN0lzamlpcGRfZWFkR2ZRT0JfeHZraHNCMkNiRk8zcjVoWTJmdHV6ZUhwOVREaHFHdVRCZmV4NXIwZV9W?oc=5",
+      "source": "뉴스포스트",
+      "pub_time": "08:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
+      "source": "제민일보",
+      "pub_time": "08:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[김대호 진단] 반도체 수출통제법... 미-중 무역 전면전?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak9VYV9GZzFHZ3VXR0JUT0VRdEpPbDRVaFhIeldTT3JuS2Z2Y0I0WDlwM2dvR2dSNFVwMVhabV9nRkNQX3Q2WUVYakNMT2F2SnJUWDZnX2hxYWh5bzBtemZsM0JSQUh6WmlheGFDb2pkSmdqSzNlc3JBTjY0ZlowamFxREg?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "충주·진천, 분산에너지 특화지역 선정…태양광·ESS로 지역 전력 자립 추진",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KQTVHbWdNeEVZdG9rNnpXbWNZVFBpTENkV29ZeHdmM0xQRnNScGpmYm02OVVRRlNEWFc5ZVZ1eUN4ejFXNXZvbHlzMUtPVXQ1YWlNaXpmeWgwS1lI?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 이용률 50%선 무너졌다…K게임, PC·콘솔서 활로 모색",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSEl3UWN0U2lnN3N3WUJaWEltdG9ncDRlNG1CN1lzaU1UMnJEMHpSNk1tTzRTY0dERUhVNE1sUjhBZXl0dHlOWmpGbFVmX2YwVjJITTJkWGQ3ZjlvS0M1LUJrMlM?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "‘끼리끼리2’ 이규한·솔비, 양가 어머니와 첫 동반 여행",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCQUJYRURXdTZDOEtVVHAtbVZKS05tNUFfallsMzJnRVpQcWw5MURSMG9OeHUtNUFsSzNyeDQwRDZOQ3ZPOUZjSUFGWkhsN1g1NU44dkEwbVBFSDc4eUtJVGxLUFlrdWNtanEzWDJyMVNsZw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "08:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹·정보 유출에 달라진 기업 대응…사이버보험료 작년 연간 추월",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QZWhVdUxvczMtQV9XSGViZ2hWQ01sQlVkZFRSRllUYWhZUDJ1SFYzUE1iTXRmZjAyTkhJYW12MXdIRkRmWDQwRURPN0lRV0wzRDY0Mw?oc=5",
+      "source": "이투데이",
+      "pub_time": "08:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI프리뷰] 25일 WKBL 삼성생명-신한은행전, 신한은행의 천적 관계 청산 도전",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wUHdCVkpPZ2dfaFFVRDYwVWFFLVZzWmJFenJQWWhHbFY2OUdpU3A0M0VGX1BzMFJjSDN4SXhfcnl6d1dCY1o3ZGpNU3gxTUFIWVMxSllndS1ZMDZT?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽, 상장 후 최고가...스페이스X 바짝 추격",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yWjhJS3NQU2pxUUMzWHo2N1hhZFVFZmVmdENYQURITGxQTHBmRFRLaVUxY1RBNi1FYWdhRWZVa0xyRjZfOUtqdGRWQ00wWWYyYnpVTDJ3b2hYRGxVTkhBZXI0UlE0QWpMTmgzekhwcktkUQ?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "08:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "신천지 도마지파, 6.25 학도병의 증언으로 되새긴 전쟁의 참상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYaGZFbFp3NG83SXZxclRkX3ZPOGV1cHBDazhNS0c4WVdpNFRxU0RTdmV4WmM5T1lrM1FsUWJFU1Y3SFBzTWVHN3dmSnI0UkdibnVSZTNoQko4eXMta3BHcktFMzF3RHJsdGc?oc=5",
+      "source": "천지일보",
+      "pub_time": "08:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "한스네트워크 컨소시엄, 제주서 워크숍 개최… ‘AI 중고 전기차 배터리 진단’ 과제 추진",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OdmhueVQtMWNmZVBHd0dDTVpOcFNweFRoU21KQ1pFbmVQWHU3OXk1V2VGWWkycmlLbXdUdmgwSEhvYXZMOTlIR0l6Qm56YVN6NUxiRXN0TWRHLVdKR3ZEc2lRbVNLWWFqMFpV?oc=5",
+      "source": "미디어데일",
+      "pub_time": "08:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "K-뷰티 영토 다변화 브랜드 정체성 승부",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdGZGNTNWNFdfejF1N3diMFdSb2YxQk9JdkdLeGQycFF1TE1oUHVsOGhBVXdja0xFRmY5TElTck1EcjVkTGZNTE1yNmpCdklIN0gzX0hIV0V3QkxQYURzSHo2UTRPVXJ3dmRMdWNn?oc=5",
+      "source": "주간코스메틱",
+      "pub_time": "08:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "‘견뎌 낸 2026년’… 물가·금리 스트레스 증가, 2027년 기대감은 25.7%",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZOWFTRFIyZi1yWVBsNHlESExQMk5iRUppQ2NVeFBIbDU4cGUtMm5WcUM3WXp3M09wOWEwTzcwTDJoXzEwaGxDaG44VDZSdE51RUVwTUVsLWxYNHVIRmFvQ2hqaVM2TWlsX0pr?oc=5",
+      "source": "미디어데일",
+      "pub_time": "08:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "멕시코, 18조원 재생에너지 46건 배정…내년 착공",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSDk5X3gzdklVYXNJYTg1anhPRDh6MzRfZnNjS3hMTDQ0ZllJdmdQTGZTLWtvSlVBT0JSVk83UXBTRlFMcEZtWGkxQ2dXYWhsQW5PNlBDQ0NZTldjcTYtNFJIOWhVaUNLODYycnI5V3VXelM3SmJaTTB0ekNRRDFhWVpn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "무료 윈도우 게임 런처 'Scarlett', Quick Resume 지원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVl9VcmZ4VmJtNW0zZzZZZ2ZhNUstcWxNMlJqXzh4QTRnRm56d1Z2MEpIM0xleTZlNFVIb3FyX004TGI5ZFlvRnE4eC11UWJLTDRrTlh2NVIxbXRZV3ZKZl9QdjY3cDJ0R3g1T1RwalE?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCNkE5TTBocjhOcGU4ekdQaEV1R242ektuWEd0WU9KekhHalE0U2xyVUptU2kzVzVZQU9QX2I0dEc2Wl9OdGs3ekdiazBQM1lGX2lWaFdn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "08:53",
+      "round_step": 3
     }
   ]
 }
