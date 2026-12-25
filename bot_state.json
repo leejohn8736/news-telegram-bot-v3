@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -209,6 +209,182 @@
       "source": "프라임경제",
       "pub_time": "16:45",
       "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[단독] SK하이닉스, 대만협업 강화…핵심 메모리 인재 현지 투입",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jSU41Z1ZnVThMVDI4M29DZE1iV2s3VEoxcUQ1M0Q5bExoVmZOTEdicUlVcWUzR2NnZ3huRHZCYkI3OTctc0dNdGRodkFXYUFJUG5PMENB?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "307조원 몰린 미국 IPO 시장…한미반도체·HD현대일렉트릭 주목",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YYWJaYk9DQXdFUDVwNVM2c3d5NUlDakhHcjN0NlVOcWtzUDBtWmdGdGJlQ3Zfdm1EV3VNTHpHbG5KV0Y4VXpiM2QybTZZQnV2VzQwSDkyX2N5YVpoRDlndGdQUkZRRGQ1eFZUU01BSkp1WVXSAXdBVV95cUxPLWswR3M2LTJoMVhMNEowTndZZms3UXdyTjdlXzdkZzVYa2gyWTZrTkVsVHBqcHVhaU15X0U3SHgxWERVRWFjYjFUTUw1MHBselhMMmRkNnlnYnRKN1c0ZEg5QWZnZ2hNVlJ5dURfVmw2SDFxRTF6OA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "17:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "미국 반도체 수출 규제에 무역전쟁 우려 재점화…위안화 약세",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnRVpxX3BYbzNaOVJlYUNxMGhLd3ZCMmN6YmM4dWxyUENuZGpOTFU5NXhKT1ZNVmR3YTk2Z2JvemRsazQxak1YRVJjSFE0Qmd5UmNISjQtQnVjUWxiVllnVEJXSzRoZlk?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "17:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "호주 정부, 연휴 해킹 우려에 일부 온라인 서비스 일시 중단",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KaGUtWEJMZW5GaG5fb1NDRkxnMmw2Nk5VUTJsNk9GRHlEUFZNWnBxa05kVHF6cXplZjZJNVNJcUVpeGdDNnZBc1dUUmcyN0ZNZ1hyTG5zMUVvdmhRVldZRUFKUHRiMmhHQktTRTJ1TlQ?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "17:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[박태일의 여행] 승무원 이윤혜",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12QnY2ci02X3RlOHp1OU90aG9IUjRjUkdhRDRNekFQcGJIVlV4eU5tbVlTemt3X2wzQXdKYzVyWXh5UmpwV3lSTXhRYmRJVXVUaTdVRXBhTUs?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "명품백 좋아하던 아내, 차라리 금 산다…배짱 장사의 대가는 ‘-525조원’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5saG5ndUlDeXlhRVItbVZMbDlvQzBFMEs1aUF2dEtBbUF0YnJIV1FBMTltLXVwenlXR09VZ3JfdTZMMEZKTFpxaWlNMFMwZWZTeDBobA?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "DVmall 카카오톡 채널, 친구 1만3,000명 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UbVZucU1kbUd6aTZmSGl2VWZNQmYxeDdIcVVXRlJnX2RsNWpJSlp1ckpTWXFfbGh5aVkwdEZ2Yy0zYjRFT3R1clp1SjZ6OG5nNVBxZUlHczlWY1ZINFJLbzhrOVItcmlx?oc=5",
+      "source": "덴탈이슈",
+      "pub_time": "17:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 상장 후 최고가 랠리…시총 2조990억달러 돌파 By EBN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbms1ZWptUzdkVjFVVW53N0thOWVxa0hvLVY1aTQzU1QxWENBTThLVXBSUjB2NWdHbTNIbE9ueVNuUVRvVHNWX1Bpc0JkWlZueGpNVklrT2RuVUkzMFh6Y1pwcW9sQ25kS1Y4b0d1MTA?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "17:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "용인특례시 UNIST 반도체 AI 최고위과정 6기 수료…AI 반도체·첨단 패키징 집중 교육",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ReUQ4QjVDZDMzeGRULXlPZ2dsT0JSeFJ3NlpVSTlKaUlfQngyNm41UEVxTVkxSnR4bUFoTjNHWGxTSWpueXBqWGloR0FMTFk?oc=5",
+      "source": "뉴스N연합",
+      "pub_time": "17:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91VHdCbTMzRHJMdndKTnBoaHBaY3g3U2c2SWppN2t6eUVLM2RhaWtyOGM0UmU2UG8za29iNXl4ZFFjbkNybmZiSzg3SzU5RnVsYU9JWA?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "가상세계와 게임의 결합…애니모카 코인 강세에 수혜주 찾기 확산",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dGJ2M0dMRHJ0S1hnV3RFQVVzOTRDVGxKdlJuTnpseTRBc0Z2Q2VoRkdKZGprVUMxLUJXZFV6eC1Kbi1Wek9iQWYtRHdHclFSWl9nTXBuaDcxVktFd2NEMG9UanAxWmRrYndpSGtyalYzM1HSAXdBVV95cUxOVzVwWmVJaVVkVTdiYjVxVVJKNXRZRTZ2dHllOFVKZEs1U3NxRVdpRXdTaG96Wk1wNXEzalpPOTNlZmp0Nzh3ZjJLOExaYkFEV2o1MkZYRTFLWWlBUkFZTUZZVnJoWHpTVHpnVUctQmpBVDExUnJ3TQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "17:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "필수의료 간호사 양성지원 참여 종합병원 공모…1월 7일까지",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XcHlmbEVXYldCY2h4QzB4R3JlT2dDbDBxU0FkSEZWZ0dlWkJ6Qzg5MWNRQkFFbXRYVVRiNFY1b1ZFcG5UM1NCbVI0V0pCbDFtQ1dJY0l0cE9DRTRNei1WT3JyeC0?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "17:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "카드사 중금리대출 늘리니 고신용자 금리만 올랐다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Id0VpSXpLeWF2WURlS0VNZVpObHc3YndVeGpuQTU5LUo0NWU3MFpyQWpTMzhPTDBsQTd1emY1eVJ6anVDbE5hWTJrQ0NOdmpkaGFyaw?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "제주 강풍에 항공기 운항 차질···제주도 비상 1단계 가동",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54S1pWNUwtaW1vMlpJRl85aDFCTHF3N2FlaGI0SWRqZmp6XzVJUElFU0I3Y0F1RUxhV25rTUViOVJMWFFoSDNzeW9oQlVUQV8xUGMta1I3SUlMQdIBX0FVX3lxTE9HaC1EU2ZmbFZQMk9CT3JwR0xpeDFqNWR4ZkNkWmJrNmxYMGhuOFdOeFZ5ZUl4OUc5VUF4RWRqdmpHaFFEa3AySVQ4dXFISU1JaFJkSmtvMmRNMnkyVk04?oc=5",
+      "source": "경향신문",
+      "pub_time": "17:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[특파원] 12만 달러서 4만 달러대로…월가 “비트코인 신뢰 위기” 목표가 반토막",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ibV80QmdyZk9BdUFQajFkejBOSmdiSVppd1Q2TWRyMlllVGZjbk5RTW9tVmE4OW5FU3VZcnozSnlXNDl0eEtqRzFNWWc5SllmSzZMMGlhVnRfdFZFd0ZrclUtc19maUY2RzF1eWFR?oc=5",
+      "source": "알파경제",
+      "pub_time": "17:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "관세청. 국민 피해 최소화를 위한 긴급 보안조치 및 비상운영체제 가동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UOUl5Z2NsYkhZXzJ1NDg2cEYzWDhUZS0wQ05naDF5bWVObXVxMDM2dFFWWUc5TG9uWmxXRWlTOUt4RTJndFZ6ejhPblBMbWg5LVhYMmdKQ0JNMkN2OGROUHdWSkhnSzJLVnF4eWp6bE4?oc=5",
+      "source": "경찰뉴스24",
+      "pub_time": "17:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5a1lrNnAyTURmNlhmZ19ZT1lPLUZtdzBFbXJ0V2NkXzAtbnFyTG5XLVFQcF9YQ25kcTBoczRMc19SN0h6V3VoMUthWXVyYXVVRXAxVUJ1ZExGTWVoOVJYUnllRjJoZnM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "17:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"접속 불가\" 연세대, 두 달 만에 또 해킹…경찰, 랜섬웨어 추정",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjhrMDA4eV9kdHdPQnpwX3lobExNckR4eUVCUWlVYUstZUFrY0Z2T3ZzWmhmLU9FMzBfOVplaEprOGxjTXo5b2Y3d1lOYlpMVG9rTWpLbU8td1pidDdNZWhUcFBQU1JUeEZxVjM1TGtVeGRwVkEtaGFGWWxDNXQ3YQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "17:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "안성시, ‘스마트폰 여행 사진 공모전’ 수상작 발표",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1McC1JS2NDaWI2d3JQZWZaa1JVSDFQR0ZSNjJFT2pybDRIUFpJUmpvUVVwZVVoU21rTkVnbmUtMnVUSlpuSEo5SlN5NEFSZV9IMW81Z3pnMmVJTEF2T3hwRm5yMEZ0QktF?oc=5",
+      "source": "경인경제",
+      "pub_time": "17:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "AI가 개발 문턱 낮추자…게임 하루 98개 '봇물'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41VkVPMHlHeHBzcnVtN3RHb3RldGswaS0xdVNPVFlLYlkwdTJZdXRxcWdfVUVYOTd6NXJDZG5PZklPSDV2OEFyV2ZVT3Jldw?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "한파 위기경보 ‘주의’ 격상…연휴 응급의료 지원체계 점검",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aREZnNF81SjNNS0doZkZXV3YxbmRuRVlYVmxLbUk4RE5VYzMyVFdqY1dTcElnX0lCOXZWeko0aTBYVHM3ZTNiV3d0TWxUZzhKeVdMME9TZ2lKQ0wwRTRXVC1Zd2w?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "17:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[단독] \"반도체 소재 승부수\" … OCI, 인산설비 증설",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RbTl4cmZINzNGcDFFODFhSFp5RnBudTdwS2V6dVlJaDFIaUhBRnd2TjZJUFoxQ1NnQlZHVGxMR24yQ2ZBQktMUXZ3dGZVVDEzdzJsNzdR?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:19",
+      "round_step": 2
     }
   ]
 }
