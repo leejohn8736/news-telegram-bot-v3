@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -177,6 +177,238 @@
       "source": "폴리뉴스 Polinews",
       "pub_time": "13:32",
       "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "EU·영국 전기차 관세 2년 유예…국내 배터리 수주 변수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KR1UwTTJYZGJocjQ2S0d6YWlHNWV6OU1adUo1bW9qUjVmMnZNLXJiNlk1OFYzOGE1ZHRfMXVpaUkzbEtFUm5HVHBCRkxXWEJJV0dtUTkwaEh1dl9EbDBIaUl6anJiclJ3?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "14:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[해외 부동산] 베트남 호치민 아파트 3,790세대 경매 낙찰…18조 동 규모 대형 부동산 거래",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rWS00eERrazBYTkIzR2gybnp6bDhsZ1E3MEo4ZHVxVjE4Y0JlaVZNMHU1NlNDakRPRURkdlJ2YWo4Z2xEMGNBeDRVSVVRUjRoWVBj?oc=5",
+      "source": "유스연합",
+      "pub_time": "14:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "효능 문구보다 관계를 보여주는 뷰티 영상 기획",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FQWd4VC1KcEF4Y3hlMkpYNWc0UWlsOUtwWVhBQW55NnBfbUdpLUpqMnFqQUZtdzhxSnVSMDZNbnZfMGEyOU5GZmRmVjc?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "동아대, 실크 화장품·동충하초 조미 스프레이로 수상",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jOHdlbDAtUlVkZjJpejRMM005alpOZlZoZzJTS25fcU55V2g0bVlVWmxlOUdlY2J1WDFuRVZtd3VDNGM4el8xT0dTaFpnTVVhQ0h6UFpHeFFMczFqLUJFNno0YzdmMktZanZ0Nw?oc=5",
+      "source": "중도일보",
+      "pub_time": "14:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "[경제브리핑] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81U1ZWWHZUMGk3LUo0WlFGVW1LOWRxTDZ3NnZpcUtGVzNid24wUFNORlZsbG5fTWpLWXgwWnptSFlLWVZGcUdkLTcwM1lFcFN6UUV2VDNpUmw3UUx5S3JoOTVNbk10V0tvM0NJ0gFvQVVfeXFMT29MSlhUcXEtTmVHVXVvcExQNFBDOE8xZHVSM2dvZHRDSHlGZXV1U3JjVG5udmo3THdENjBmamhONE1yc2c2aGZiRzFieFFnUWNydWQ2enVMbmxBWmtqaXFSeTlpeDJWcDdrOTVHNW1r?oc=5",
+      "source": "THE NEWS",
+      "pub_time": "14:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "5극3특 성장엔진 가동…동남권 첨단 조선·해운에 151억 원 투입",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYQzRlb3dSS3lGYUY5WmlyTGVfM0swakJIS3FDTFE4RUM5c0JvZkhnMF91RXkyUVFmZFY0MTJjT3Rxb0lMSlVnejcwU091X1E0dlJUX1ZvajJsZGhPTmJIQzdmNW5HUktzVFItdVNn?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "14:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "“호수 얼음이 쩍!” 겨울 아침 금 가는 소리가 멀리 퍼지는 까닭",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JQWJ0OHE5UHpMbWZnZTNOa2dlZnJrTm9DalV1aUwxT2tINjB5MkM5VEJ3V2tVTWFITkVJa0VHN1JLTWNRLV95XzdVN3gzbkxpVGN1VngwWXk4ci1INS1adk92VVpWUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "14:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "장기 휴면 비트코인 7만개 1년 만에 이동…12월에 절반 집중",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VHgwd1AtdE9vXzJsS09Td1JSSDFtWmUyeTNNM1hudzFnSTRNckRzTlJXakI3UDZXX3loZkNWYmtTRDB4YThZMDJhMEV5WE5B?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "도심서 태양광 전력 직접 거래한다…광주 도심 3곳 분산에너지 특구 지정",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0dEdUVE1Cd0MtS1hzVFdmdXIzUkYxVWJmbC1RVHZhQVFrdm1vWWxNWXduRlc5MUZvbk5CVnpkb2tXbVVmUHJ4OEtGMTdPMG1DODZnT01wQ3ptSnFzb1hudndGUjQ?oc=5",
+      "source": "베타뉴스",
+      "pub_time": "14:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오닛 랩스, 의수 기술로 로봇 손 개발…96억 원 투자 유치",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zQmZOSVlmWEwxdXVsYmVSNG4tYkVKRnItUmszYjFZQVlyRkt3YWhEQXlpeWhMRE5kR3p6eExnWnB4dG5xeDI3MHBld3pFYTJPTXEyaQ?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[이번 주 의료현장] 비대면진료 첫 8일, 청구와 집계 기준이 다르다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wMVRBa3E0NzNnUjhKN1BFTTdIVENtU0RxS0Zzam9UaVFNU0xlWFdkSnUwTURYNlVWMGR5MHlZV2YxcmFXVlEzTzhwbW82b1BrWUI4Vjl1Z2xPdXFxSE1qelE5bHU?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "14:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "국내주식 한도 늘렸던 국민연금 다시 줄인다…수익률엔 득이었을까",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84eGEwbTZoU0twZFRfcVZpOFZpSHZBUHd3dzFxOE5qcnlVYXhUS3g3ZmF1WGszVVFUZjBmREo2UEpOSWU5N1lPbUN6aEdiM1B0eFFIVnVjVi1ERzRod3BtXzFoOGZXUUEtWVduZVlB?oc=5",
+      "source": "더스쿠프",
+      "pub_time": "14:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "광양시, 피지컬 AI 항만산업 이끌 첨단항만기술원 유치 청신호",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zUTlYRzRqZ0ctX3BPTkt6Ny0yanowNDgxczI2MmxwckhEdDhwMG9Ccm43MzNJUFlkUGZESkVkdjlVaE9tb2d5V013Tl9SQVJrTkhtd3pvVVE5dlZRT3VWVUdvMEp2WjlMai1B?oc=5",
+      "source": "일간투데이",
+      "pub_time": "14:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5",
+      "source": "https://www.theconnectmoney.com/",
+      "pub_time": "14:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNXpqY1k4VnBtWlRYUlcxN0wwOXBGaTFBYTJMSDhaOHNVNWV2eVhNUzRmaEs4c2UxMEo1M3k3OElERnZNUmtXelFZdjNyRHVaQkNMcjJsaDIzcG_SAWBBVV95cUxObFlFNTUyWjBxdUd3aXNwTGo1NUFjWE53Q1BDbVFCcTJDdW5oZ1lvVzhjY3VEbnQyQWl4OFJDalJqa2NJTUJVQ0pKNEc2SnhmU2syN2QtUk5GcmF1RWJVamI?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[이슈IN] 초격차 시대, 끊임없는 연구개발만이 반도체 강국을 지킨다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11cjRIWnBIQllnQU5lcllheDQ1cUlCUjl3R19wMHpjN2JvRFExT2R6QlZJU1V6NENDajUtLXpSbENBRDBWQUVMQlU2NjU0LVV0bEdXM1QwTnF2cTFFUXQ3TVhTVktOUQ?oc=5",
+      "source": "뉴스비전e",
+      "pub_time": "14:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "화학물질 운반선, 돌연 방향 틀어 ’후미 추돌’",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ySmJ1RU1XcnJZYWczcXduLUl2VGJ0YmRWY2tZTEFRSUMyblAwMW9LcmpXWklkT29IOVM2a3pmTDJkN0lpaEdTVWQ1SHRlNEpIRVQtVVdfSXNkQjAwazRLNE9zTy1hTVk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "콜로니 생존게임 '월 월드 스트래티지' 디펜스 모드 추가",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yMkNDMGJ1MmJnbW5yRWpvVWZGZ0NtSnlpWFY4QlFGYWtCZHN0bVlnaWdJUzJIN2NfNDljeGpoekVBZUZFaVBfTmlvUVc0ejRmaHdmOU84clPSAVtBVV95cUxPTE9adlM2Yk12QXBaeHVfUm0tdE5CXzMzNFNsQWx6TTJLV280VU9qWVNLRmlqUFhsWi1TM2hqUUU3MWNpZ3FHMlhZRGNEUFdpeGRyaFFlNzV2cGQw?oc=5",
+      "source": "게임메카",
+      "pub_time": "14:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "美 국무부 \"한미 외교장관 통화…동맹 현대화·北 비핵화 논의\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1JFeTh2X2hVZTR5cFdPNTZHY0w2ZWptOGNoUzFIWl8zbk9nTXJUQ29HbzVHeGdfMU9ac1kwY2ZWX25OZ3o3WjdRRXFSRDFSTmV2THJzWUlWTDFNS25vcTJ6eU8tTnVZX21pS0NZdG5sYUdTTENESk15RU1sV0RaWg?oc=5",
+      "source": "이데일리",
+      "pub_time": "14:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "국내 대학·기업 해킹한 ‘국제 랜섬웨어’ 조직원 송환",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yV3FUNl91Sk1BSWxWSW9XNWlkMDZISHNpUjJpcXgxRTJMTENYQ1A2YjdBZHpVY3lQVGZfbHlubk5XZ0F0al9jUXlCWEpleEZDRU50azRmdEk5bW8?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "14:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "국민체육진흥공단, 인공지능 경영시스템 국제표준 인증 성공",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5TRmMyZi1lZF9YMTJ0VmVvNkw5dzUwOG1PZTlGdm5keHlfZVpmZlFVM3pnWFVNR1hyVVJvYXFqWQ?oc=5",
+      "source": "무예신문",
+      "pub_time": "14:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "레인보우로보틱스 로봇 RB-Y1, 美 판매 규제 대상에서 제외",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2UXUwRkRwQ3dDZnBNeDBjemNURkhBaVlNbVBvZFZsd09pbGlldlI3RmpTbWhqS29oWlBRYmMxeGVZX1Y2RkdoYjVDbHl2dVpndmdoOQ?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "도쿄전력, 원전 기밀문서 관리 부실 104건 적발",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FcDBXNDE1Q3Fid0R5M0RRa2RSRFRnYXlxdy00dGgwOUc3TmUxQVJlTVVUa0NNTGNXckVaZDdITEN1aGRGVW5SVlhlaHp3cF9VTUY5TThaVGdrWmloUEI2UHZYWk8?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "14:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "양평군, 전국 6개 ‘그린시티’에 첫 선정… 기후에너지환경부 장관상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TU2FoRUZWb2FpcUtsTzAzeGl0am8xWjE5c1pDYkJjNExjUTRXTGl1LUdIZTZncVVfZXlETFBwUkF2dkM0U1RDOVNqWC1qd3BPb2pyQk5nNlRxb2dkRVo0b0tOV1kwSXludlE?oc=5",
+      "source": "천지일보",
+      "pub_time": "14:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "이 대통령, 해외 AI 의존 경계…\"잘 키운 모두아이, 열 클로드 안 부러워\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IWWxrdmNCcXJzd3lYaWYyVkxTUDVIWVd2TG5mcm5SX1NoVzhFdGF4SW1TY1ZBVGhEM3RpWjh4aDkwdnpFNzl5Tkx2T2JnSmUxRy1FY2hyOUxKX2x5ZHZBNzUtNmNIRTA?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순, 美 이어 日 외교수장과 첫 통화…“내달 셔틀외교 성공 개최 협력”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTjFIaUJ6Q2FreDFqMXZTOE9mck81NXZUTHV0Q1JvY1RMU05hTElxQmVPNnpPaTgwWWVsY2ViQU01eEhMWk1RanIyYWRxSUVYTEpiNEd3?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "VOA “北 해킹 자금 최소 59만 달러, 러시아 결제망 통해 세탁”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTlRlaFRFUGVJRV96dHlMemxwY3p0MVFadkNkUG1GU3l3blB1eXh2U2dBOG9IQXc0TVZyNDFzSlRrRHpFajNuMUJwcmZRb296OG9FVkdR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "14:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "테슬라, 로봇 부품 장비 만드는 독일 에마그 일부 인수 승인 획득",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FT1ZLY3BaNHdvM0tJcVd6MUZKNlRpMFVHSjVRZUZUVkkzOElDeVluQzdVNndTeWFoaWh5QWxaUjNxZ3gwSmllM0g5ZjZEVzhuUXVZLQ?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "14:12",
+      "round_step": 2
     }
   ]
 }
