@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "방산",
@@ -249,6 +249,102 @@
       "source": "경북매일",
       "pub_time": "06:01",
       "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'빅쇼트' 마이클 버리, 브로드컴에 베팅…엔비디아 독주 시대 변화 예고",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wdHItNHlwdlJxQkZlV1htLU1taHh6blhPQjh6Y2YybUNCTTBOOFBzUzdqSE04QjRkd0JPZVRraTFpX3hjcy1SYkllZnFHZmtYb0UwcnVKMEtpU2E1TjdVU3ZyZmJYeUU?oc=5",
+      "source": "제민일보",
+      "pub_time": "06:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "[2026 IPO 결산②] IPO 주관 순위 지각변동…삼성證 1위·KB證 6위",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sRjR1Wk84ZTdOTFMydHE1bnhFNUxoZWRnQjJXenlCQmZ1MnJ4QkYzTVB1M0QtbUVDaTYwc003cU1HRDZWZUNYQkw0MkFPcEZFQ2hiUTNCQnlBeW9HVkRkSnZjYmdNcFdjQmFtSw?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "한국투자증권, 26~27일 '2027 증시 대전망' 특집 방송",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52d01fV3FieDdfZklrZENiRHFuS3ZQUjNHYVVvTmpsUVlqWnA4VTRidFlZSWlaT1NvR3d2blhwYnRKdmJTS2FDemEtdEgyUDJpeENSU3pXZjlDaXpNZUZxcHV1ajVyMjRsa2c?oc=5",
+      "source": "한국면세뉴스",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "캐나다 기준금리 2.75%… 중앙은행이 밝힌 12월 인상 이유와 2027년 금리 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAteEY1RHM1UGlZQnV4aXZWeGJfdmRid1JFSDZvamhTd0luMEJhVTRBWU9QSy0yUUpvM0xTb1NiRThPWURrcWRZd1FB?oc=5",
+      "source": "뉴스N연합",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 자율 해킹, 보안 패러다임 전환",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Veks5amlRc01vdHhrNHl4VTJQSk4wajhwVjNsYWJYaU9XZXIwQndpZER2NnhRaWhyU19pRkF6Vlk2UTNOemFWY3NB?oc=5",
+      "source": "뉴스N연합",
+      "pub_time": "06:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란, 전쟁 중에도 내부단속 고삐…시위대 처형·대규모 감시망",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PMWJpMV9OMkdYZnU0a2w3QkoxNUxsdGtwQUp1RGxVeUFwR2pQcWNyNTZzc2VlTS1BblZ6aENRSFFqRl9EZmF0WE5aSXE0S2FZNG9Fc1lFdnBCYnPSAWBBVV95cUxOUVEydmx2MER1enpqZnNobWwtM2QyME9kLTE2cWd5Q0J0VFRSdmZmSEYzcGJvNDRTdE1JblNicUw1UjFxcS1GZjl0ekJHdExrVk9Eb1BYNFZRR2JFd3pWQjU?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "내빙선 넘어 수리조선·기자재까지…해진공, 북극항로 금융지원 늘린다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HQlNlU0gwV3dmT1hxbWpnRGJMaXJwb05aUXRJT2EyT19iMkUwQy01M1F2Q0Z5anJ1NnMtWnlVVE1zS1lHWnVrdF92LXBHS2o2Q3h4YThOM05odw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후·에너지 싱크탱크 나루정책연구원 출범",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DUi1aWUxZV1phWURMZURmaTZQNlFvSVRrbjBIdEFOQlRJZ19UVmd6alZqVGtGd0g1VUhlLWpnT09QRkNFejFrNDNJT05JekhwR1JB?oc=5",
+      "source": "유스연합",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "스페이스X, 스타십 '더블 캐치' 성공에도 월가가 AI 사업에 주목하는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTA3RWZvOXpGdEI1VS1rYU94dGR1UGEzeHptelZzQlF0YXkzaE5EaUFlOWtJYXhQN1RJQ3lfdEVveWl5ck9wSHNaeEhCYk8tNUN1eEVHOWNGbkVyUWpJdWpGYXdmNjB3ak5iMmFIRTdyRUtaN2J3NUYzNFd4NjhweFZn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "폭풍에 美 성탄절 항공 대란...폭설·홍수·정전 피해 속출",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ud0ZSWi1Da1V6VFB5a1M0MWNod3VoM05oeTRCeWV1QVV3eEVBdXZrc041Ym8zR2tOVVRIV1ZGTk5keTNqZVJxZk9RUXJ2ZFdzYzJ30gFYQVVfeXFMTlhaeVluYmliNlB0TWFCdmVONnJNS1JZU3JCRW1DMlptNUJMYTNRMWRYYUtxZWhkVjJvWnRHcmZJZUVaNVExY1RvLVk1Q2Q4YW90Y0Q0bjhkSA?oc=5",
+      "source": "SBS Biz",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "[외교 특집] 스리랑카 독립 79주년, 인도양의 진주와 대한민국이 여는 새로운 반세기",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iUjRwemVVcFF1dEdqSElUbEluMVRqckc0MWROTjc1LUdJUFhON1NGLXJBTzd4LVU4Z1M5YUtudGpWNzh0OVZTb29lQmdPRGpkNkpHd0RUa3Y5bUE1MjJBZXhkQl8?oc=5",
+      "source": "외교저널",
+      "pub_time": "06:46",
+      "round_step": 5
     }
   ]
 }
