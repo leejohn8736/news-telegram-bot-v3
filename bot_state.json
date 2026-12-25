@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "항공",
@@ -281,6 +281,142 @@
       "source": "매일타임즈",
       "pub_time": "20:14",
       "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "[12월 4주 화장품 주가] 2027년 화장품 주가, 해외 매출·수익성이 주가 평가 기준",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zV2M0aXpmRUYyZ0pvcGpzaDJTaktqTC1pR0pNNEtFWDMyUVEzeUNQMUpyRlNaOXE3VE95MFdjWE5KdzhKYmdHR1V5a0tvS0VIM3FFM3RCaXFIbVJoWmM4R1BVdw?oc=5",
+      "source": "코스인코리아닷컴",
+      "pub_time": "20:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "李대통령, “잘 키운 모두아이, 열 클로드 안 부럽다”...‘모두의 AI’ 이용 독려",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEZiTHBjQUpGNTNHR3dpdm5WcWs2VW0xdXluTV9nUl9sa3ZQUUlYOUlFRFRhQnpwUVJ6cDQ1NHlNRzlFck15T0dxVkc5bWthWmxKNUdkNXpEMTg?oc=5",
+      "source": "경기일보",
+      "pub_time": "20:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 클라우드 공공기관용 서비스 해킹으로 ‘관리자 정보’ 유출",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2tTRzlpdVVDUkVLTEVSZWNiRkRHX0VSSWppRnlyQVphc0FsWFRvOUxPbU5UeE9XV2o3TDVTRDJiSTI1aVBqX1FMbXVsWldiZ0xqMmNXREp0MEFEak41b1U4X1V1b0RPNDBBb2VORjdSVERNRklfXzRTclNSNmFkckpsbm5UR3BfdlRwdmJB?oc=5",
+      "source": "국제신문",
+      "pub_time": "20:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 반도체 수출제한법 서명 예고에 中 \"단호한 반격\" 경고",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkay1RSTI5cjdjay0zRGVnTEhLQ08zRXZ4Y2NLWF9FVFRIcXI3Qm01WFVaTG1vX0FaR01GSFZ3LVRTUmJNbmpYdVpQel9YemkxNS1OUGxJdjFGMnYx?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "공공기관 클라우드 보안에 경고등…네이버클라우드 해킹",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TY3lhS2ViN1hNbnlZajMxTDh0X1J5NWRjODBEQjdNNzk1THRZajlJZTg3aVd6Ym1fMXVMVm9nSHFjMGxYcDlXUjNYd25LekZ1UEVlVTZkbW5CZHpkOF9mVUtJZGJDaHVNb0E?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "20:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "EU 방산 공동조달 첫 6,120만 유로…112억 유로 구매 시동",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHc250aDgwR1Q0UnU3c0s2cW0tenhuRWVHMzZIU2taM2w0YlZueGJaWi14WUpRRE12NXVmVjBXTF9LTGdZM3BwbXhRRVlvcWJmOTlBVndaMGthdjd6OEphN1RtZW9fMklkakE?oc=5",
+      "source": "www.sisaworld.kr",
+      "pub_time": "20:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "손배찬 시장, 자율주행버스 ‘파주로’ 시승…안전·GTX-A 환승 점검",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJUHQ3cmg1Z2hzV3NjazYzZWhOZGp2N3BJRkNsaEZmbEI5cVFuWjJEc1NYd1RZVHJtTkZ6T0ZGMGhBam5YSXBwSmhsTnd6YVJTMlVJSzZ6RlFkcmdrU2d1Nw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "안산시 상록구, 알파원헬스케어와 함께하는 따뜻한 연말 나눔 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JbFlEZF85b3hIQzlpZnQ5UnJXMlhSUy1BSXJ0anlzZWJieFloZ1pCV081Y0NwS2R5UzJVVDMwMTYzMXRyd29xaklLdw?oc=5",
+      "source": "더코리아",
+      "pub_time": "20:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "거제 조선업체서 40대 근로자 추락해 숨져…작업 중단",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uWDkyWEI3ajNEVG9jU2ZjeWdUdmNOLWFUZy1vQUlOMTg5T25VcU5WZFRWbE5GcmZaU0hYS0lyWFpBZGZyQUJJTkZwTUxvbDg1dkxfVWdMQnNZVGPSAWBBVV95cUxQODN1MWw1LWZiSmhZbDMxaVZVYTlHR0Q4RW14Y1phWXBJV3dmdkJiQi12b0tHRmtvbmNYVjBzSWdMbWlFMWtrYnV2Um9iN0ZzTXdHRDdNR1A1OHNPSWppZ0Y?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"비트코인 주면 풀어줄게\"…국제 공조로 7년 만에 한국 끌려왔다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0bVZBT3k0Vl8wbWdVSW1aQWlNSTZiMmNKSFNxUE53VVpqRXBPZWVhN0JGQVVST2NPU2dNTmdRZGVZVWFoQWRpZmdWazJqajVzd0tNZQ?oc=5",
+      "source": "JTBC",
+      "pub_time": "20:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "레오 14세 교황, 성탄 미사서 AI 위험성 거듭 경고…전쟁·폭력도 비판",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Pc3VxMnhtZW8yUDlVZXNJbDE2WWdhMzExbTNRdUY5RmR3d2N4emc1Uy1jcVhlVk5OMHQtQjBIX21LeHJTNUwwTVpsQUZZcE9nWEc3anlqV2pwUV9lLXUyTUtLYTBYSXVXQWZEWmRxVTZGOHJS?oc=5",
+      "source": "부산일보",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "President Lee: “Raise ‘Modu AI’ well and we won't envy ten Claudes”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSnFlcnMzLWcwZms0MjJwMjY1enNBU0dFc2E3NHByN3BPRmxpQ0hvVDF2Wk8ycEJLODBjZml0aWpTMklRMEI0MVdXSUJja0pwOUZfaHRlM2dmY09KSnc?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "사발렌카, '네이버 x 현대카드 더 식스' 앞두고 기자회견",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03VlF1M2poUkxQM2p4Y1VaS2EzbG55TWFXRHpaR1plaWtPNlJmWm4yRFkwYjM2YlB1WXp4Z1g2M3BxWVBPQTJLQm5uSHdEYld5T1U1YjMxV0NYbzc0TTJ0bTJKSjJkVmpRWTBWUEh3?oc=5",
+      "source": "www.gukjenews.com",
+      "pub_time": "20:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "광주대 대학원, 반도체안전·품질공학과 신설",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50MldxSFM4czhFMkMxRDNwZHVYcDhhRTQyMEpoU0VXQ2ZBU3dTNmdhRzZ5OGhJVnVxcVlhM1FVcnlqaUlYVEpIMFdBQTdGS2NicmpENUxNUXNROGJETG5KOXFBWmc0dk1JbmhqTQ?oc=5",
+      "source": "호남타임즈",
+      "pub_time": "20:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "벨기에 방산업체들 ‘드론·방화 공격 임박’ 경고…유럽 사보타주 경계령",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95QTdDeVVIWHg4dFgxSS1pcHpIOHhaandFTWdVVXBQSmZ1TnE2dDBmNUhGQktaSHNLX0tDZENSdWY5YlQ5YXlxVmIwcVZzNzdwWmNv?oc=5",
+      "source": "유스연합",
+      "pub_time": "20:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "TV조선 ‘불타는 금요일’ 손빈아, 길려원에 도발 “100점은 잠깐의 운”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GYURRY0NXS2tYNUZnWVpFZmZWdER0VmUxV2ZmNHhLUjVJTkZfVVhpUUtyaG0tWmVpMklObUpMZFlPanNMNFFMcU9WQjg4c3hQbk4tMlp5RGVDWTFMRUgwN1RNQQ?oc=5",
+      "source": "뉴스인스타",
+      "pub_time": "20:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[야간 브리핑] 옵션 만기 끝나자 비트코인 5만 달러 뚫었다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lalhaSjkwQi1qQ05mTUwySmpWaGdVQ2R2MTE0N2ZVczZUZzJxUnlQNGlmMi13SWRLRkRJR0RadkRWNWliNUYyN1Bn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:46",
+      "round_step": 3
     }
   ]
 }
