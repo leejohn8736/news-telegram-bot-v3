@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "유가",
@@ -209,6 +209,182 @@
       "source": "투어코리아",
       "pub_time": "10:38",
       "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후에너지환경부, 광주 3개 자치구 분산특구 추가 지정",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XeXVQUW9CNWhXYnVYallMakUtcDZ5Qmo5b21Ob2FSOTdoRHZpMDZzaEUxOUdna3lRR3ptTjhabkpSRjNKWHduaDF5cUpYTjlkQmtMWTVycnBpcjFWV1JRbUlTMk93SUNVMmc?oc=5",
+      "source": "광주데일리뉴스",
+      "pub_time": "11:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "[주말 문화] 로봇공연 미술관부터 코엑스 아트페어까지…올해 마지막 주말 어디 갈까",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DaFBOd21RYjFLakcxUHowRF9XRFRYRHBUSzZhLXc0QkRXY2pia3dfdVlkeFZ5SUt1QXIwYUdvMGVtdV80aTJOU3RCMEcwVkV6VnJfeXRmbFJIUFRwUDEyMHF2TWsxLWxKdVHSAW5BVV95cUxPN2dSc0Rmb1VfQ25LUnl4Smo4WXNKTmtTRTNJRVowNDJZTFRURkZxZmlFNzI2d0ZBbnBUU2ZHN1ZocHhGNWJPN05NbWtBZ0RYcGM1YU1jVDYwbEVXZ3VNUTktby1PaWtja0kwX2xjdw?oc=5",
+      "source": "지피코리아",
+      "pub_time": "11:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "4대 금융지주, 포용금융 책임자 두고 AI 보안 강화",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1NBeU52c01pWXM2cEJEWDJOUTN0c3RRMWRydkgxU1Z4bEpMNVFQUm1jQS1wcWtQYjgxN1dfOW5pUWNLYVg3b0ZqSC11VG9MeXdpeDRvWjZmSEpkbFdndGIxcFpaQm5HQkhHaThyWklxVTFacmp0S0l1UVNHRl9Ga1QzNUg5TFZQLU5CcC1n?oc=5",
+      "source": "조선일보",
+      "pub_time": "11:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "‘AI 커닝’ 검증 대상 8901명 추렸는데…‘의심’ 넘어 ‘입증’ 어떻게",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWEgxa29DQURKYW5Nd1k0b0x0eW1NaXFIaEVlekZOU0tReFRfLURxTzNfRWx0UDFLa09qYXQwU3hWY3Z4SGtvZXM2VlRmX2pkUm5RUkVVX3ZvZ9IBX0FVX3lxTE5XWl9hUWg5R3lvRVRDRG1peUQ1WnNkSVJya2xWZHdWb2lCSFBsZzVPTU5ickJJUVhSU3RHemU4WnFpRGxRa2pqdjdRemJvVEoxMWpRRDZZREloMmdQZVY4?oc=5",
+      "source": "경향신문",
+      "pub_time": "11:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "동작구, 의료 취약계층 구강돌봄 안전망 구축",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00M05qcEtyUjZPZExGcWFxTnpfcFdraHlqQUwweHJibHBROUJMdGxPOVo4ekhsQkl6SXJlbGVSRTBJMkQzWjJLV1FYaml2X0tudlk5WDZJWTBMek9VVU5DQ1RwWUw5dw?oc=5",
+      "source": "치과신문",
+      "pub_time": "11:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "美 IPO 조달액 307조원 ‘역대 최대’…상장 건수는 38% 급감",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbkhxYzU0ekZ2T3ZRVjFUc3hLWFZCXzcyWGVRVUpDbGlpUE9aRmNMZFZTSkN1eWN6QjlRQTJWY1lwaFdPMWpMX3pJUXJic1JKV01vN2ZzUW5PSW9jQTlmV1hTbVFmOGZYd0hzazBGVjDSAXRBVV95cUxQRjdMQVFXTlE3R0VqRk1yeVZSWjAwZWRtOGdZUVVsZDM5d0dWUWRvTVVyb1dQVUNsUjdEZTVIcDdxMFFadEQyYmt2dkgweVlJQ0JUOTdQYnRjT1dZNG9oSzE1MUxTdktDYWpBdDRFNklCT0I3aQ?oc=5",
+      "source": "산경투데이",
+      "pub_time": "11:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매입",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIem1VckpPdFllY29HRy1yQktISGVnZXdaMDlQVHNqU2VSU0RhcHBTUGpSdFJNUFpwVklNSmFWa2NFcGZjY1VpeGFsZDZzamUz?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "주낙영 경주시장 “원전도시 경주 홀대”…공공기관 지방이전 재고 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jYnhDRW9RTFNfUGtRUnk4UUN6dEZGRWQ4dDVrUGttSTM4RVYwRDhPdncwaUFjcXo0eEZ0akdNWEFmOHR6RlYzS050LVdrOGl4MGZWRWJzdGg?oc=5",
+      "source": "경북신문",
+      "pub_time": "11:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "인텔 주가 57.07달러로 밀려…중국 AI 반도체 수출 규제 불확실성 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUmtGSlFlTlNSV0dBb2ZXTkU5Tm5JamhGd3FqSzlrWWxoN20zX245WjJveVZ3aVZOMjZWb0FzRlJaS0txc3F4a3g3UHMzbmVfX0VGakwyTDFabmY5T2toeW83QlpRTDg?oc=5",
+      "source": "제민일보",
+      "pub_time": "11:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "로켓랩 주가 56.44달러로 후퇴…위성통신 사업 확대에도 변동성 지속",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43MjhmMFoyazFnOTR4QWl2Um5PcnhMR3FadlptVTQtdmZhQWxUeUtqMFVMWUFpazBUV2czUWNoTjg1ZHlPakVqdkZpcGhFbmtjeXFKNWNxRy1ObWVXY2Q1aEV1UGNEYXM?oc=5",
+      "source": "제민일보",
+      "pub_time": "11:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "“미 연준 내년 1월 금리 인상” 예상…한은도 압박",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "11:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "“보신각 가는 버스 어디쯤 왔나”…네이버지도·카카오맵 위에서 초 단위로 확인한다",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tWVNncFZoR3ZEeVVfUVNmc19FUWhFSWRWNTBIaFZEQ0lYNF9QQ2owNDFVLW9YZUhHcFRLMG5hV054bFBBMFk5OXdacElkZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "잇단 해킹에 달라진 기업들... 사이버패키지보험료 45% 급증",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yMDUtUjBKNFpqanJTdVJvcDJndmR0dHFsVGFKcHhLYTF6bmdRU0I0X0taVUpXWTdfQk9pcUdzMnFhLWtaV21DMWdaeWpmNi1ERnQzUm9VRWxkYlhPRnR6ZGhSWW43UXgxa1IydDUzcFU?oc=5",
+      "source": "시장경제신문",
+      "pub_time": "11:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 브리핑 12월 25일] 비트코인 3.5% 반등…성탄절 옵션 만기 앞둬",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RSVpvMTh1T3lqRHduLU9GVG11aFBnTE1tM2pnTG5TVWtjTkZOVks0MEVhYzRXTlh5QWdyV05RamRXbVk4Zkptdi1FXzJ5QW0zR19FdFNhQWxGWkY1Nk9GbEVIQkJnNERyanIw?oc=5",
+      "source": "https://www.standingout.kr/",
+      "pub_time": "11:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "수혜",
+      "title": "올해 S&P500 기업 자사주 매입 규모 1600조원, 사상 최대치…AI 수혜 컸다",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Kd3o1cmFnNFpzYm8wUkVTa01fOWlNYWlMNDRFUU1IYngybTFnVHBNQUx3cjJmbEYxbTNzakpmQ0lNbVFVV2lsVXNSYjlsRXI4U2lGdG9uSml3VU41ZzB5Z25DZw?oc=5",
+      "source": "쿠키뉴스",
+      "pub_time": "11:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[무신사 대 올리브영] 무신사 뷰티, ‘이진솔 공백’ 최재영이 메우며 올영 공세 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEJ1dVp0emVNcXI2QzNVZnpoQkJEOWtJOEhwY0dvcjMtMVBIVjV6YzF2WmJMdG1tMm5zX1VZWklPbmNmOXQ2WVkwYzJ2bzMzcGRSR3Btb1EyV01zSDctT0FRZjQ3bHhTUXAyVDVTUWVGOVJkaGZFS3RBOW11Mk9RQ0dsaklsdHI3RkpGaTR2WQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "11:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격 2주 더 동결…정부, 단계적 해제 검토",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Nai1Zal80cTg1a091LU9qWGNWMURmUVhNUng1UDhQMVgyNnM4cU1mS0h1c1FiQzlkajBmRWN0T0NIWWQ2MlpxMnNLMlhkRzlYeHVKX3p2VEVSbTRhc184RFp3OGxBT3ZfbERj?oc=5",
+      "source": "애드뉴스인천",
+      "pub_time": "11:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "\"5000만원 모을 때까지 주식 앱 지워라\"…전문가의 1억 만들기 전략",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MalJOZnVxTWFfWmQtZ1VqMnowaFBYdEZGSzh0Z3BmbjJlRVBXVDBSZkJRS2x3dHBDc3VzUVBVZ205Szgzb0tQSWFuckp6dUNBRk9ycEl6ak1ENHZndGROV9IBeEFVX3lxTE1yLUwxNTNpSHVFNUJ2ejBjVHB0c3htS092M0hvdndaZEM5bVQ3T1c3NlRmeUM5NTVGVHdCTU1Ubmo3bURfOFRzZDZvZkJaZEpEQ2J2Tjh1bjhfdDhKM2NPLXBib2lQdk9HZF9SUUtCemU0bHE1bXBjTQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "불살생의 규율과 전쟁의 현실 사이에서",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qVEt6ZXM4OV9zaUw1dV9mbXdYMDVTdUkzY1V1N2FPWko2TGJDVEZvcmk1bDZyU0F3cWUwMnplemlxSjlFeUVSaVJNVnRNQ0lzUV9FWE5ST0RVSlZadWVwNXFxS1QyZ09ORGhvVXI1U2ktbE9LVVc5SG9LUURQdw?oc=5",
+      "source": "서울신문",
+      "pub_time": "11:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "F1부터 미쉐린까지…튀르키예로 떠나는 스포츠·미식 여행",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yNHVISnpTeEFQWnA2aTVMY3EzakdNcXlvcjNpRzlHWXB1WUR3MDhfZmRCdzZNclJRRERlSUJrc3k1OEt2R2NjNUNBVlZYcDJIT1ZQRkNoQk1uR0lBVUdJM1I3V3Q1Zw?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "11:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "깨진 도자기에 새 생명…에너지공단, 자원순환 가치 조명",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xcnhaRENyMHJ1M0tiMW1zam5KdHVTazg1Mng0MUhKdnJXNlNpcXZxSDF2YjdjczhyVWxTVmM4dk5vdURBeS1NQm9TdWhiTkZITk5KaVdBaXdRR3BvcE5kOUtmdmJ4VmZvZEpXRA?oc=5",
+      "source": "에너지타임즈",
+      "pub_time": "11:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "대답하는 AI와의 대화는 진짜 배움이 될까?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43N1ROTVhHd2lsUF9zZTVIUUVQNFZyREZiV3JzZk5ESmpFX0VOYTFFdkN4S3AzU29hWWx4aUt4YU9pamJqemJSNUltQ2JDOTI4bm5uc3hxbzFNOTdRUnBpcE5WRWpFZXJTTUFkUQ?oc=5",
+      "source": "브랜드뉴스",
+      "pub_time": "11:14",
+      "round_step": 2
     }
   ]
 }
