@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -385,6 +385,150 @@
       "source": "매일경제",
       "pub_time": "17:19",
       "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "[최정봉의 호모 인베스티쿠스] 주식판 점쟁이들",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGWUo4ZW1QUmxGdVlRUlZaLUVuMWMzQ01qZUFLQXZUcnRpcUhWSHQ0TUFScUZZeHNJT3g4eHNCaVRSUVNfUC00VWlIWE1EdDFBTFFNMG16aGhmUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTTJEdjN1Vi14XzVGb1g5VTVPNkRjdC1KenJJRjBrUXhDRjdLUGZ0bWtuaWxCNnNpMXUzbmMwekZaTDItTlR4MFJKUnc3X3VqUmlhbVFwRGxmRmZKTFVmRDljQUV0NC1VRU9UUm56UlI?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "17:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "가상자산 제도권 편입 기대 확산…우리기술투자·한화투자증권 주목을",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tZzdacnpUVUFrSGpWRXdRVmdzYk1RTGxQOFJhY2dSTlZWdndMX0NkRTBYZEZacnNKbVdpdS1fTmowQUFtMHM4NWJpVHhKSzNJVUZYTXRFYWNHR0tUVVJBMGFhTnJQYklweDFrYnRLSDhvMWvSAXdBVV95cUxOdkVLSnktYzlDQlBOeTZMV1dUd3RPcndkR0J1dkdoWklnOXZDVVV3WTg1cXkwenhVREw3RTFfendvbGV3MVNLdjEwMnFfQ19OTFNMZ1RxSW1xV2NYYnFBX0xPQjh3Y1B2cVFtdnJUdmQ3Vi1jSkRWbw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "17:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "제주TP, 건기식‧화장품 제형기술 10건 무상 이전",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DNkRhVVRQTGNkWDBBUkRrWG1lT1BEWEFYcVp6U25vM0xycXFablZrQ3Y2YlgtdW4tOEd4Q3NSaWpyZVFCMUdqUFBFTUVoTzRnSDBfc3I1NUl1NnlaMWtQek02SHZpVXBSZUVz?oc=5",
+      "source": "주간신문씨엠엔",
+      "pub_time": "17:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "17:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[칼럼] AI를 쓰지 않았다는 것을 증명해야 하는 시대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RWk1XVG5oSURXZXg5T2V2YjlZMTJHaEMwN3FFZTZmQzl6VDNHYkwwS290NDRBbFBIV0o4TjloNk04MkdzVEtsdEd0QkhFYW1uMlh6M1FScGotTG9WYnB4QURzblBDM3BwcUE?oc=5",
+      "source": "가톨릭대학보",
+      "pub_time": "17:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 장기금융상품에 34조…9개월 이자 5조",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiY09DLXNPM3FhMHlud0tYTEhVblRueDJxaWM4cVJXMjFHekNLU2FVSGdJNUZudTNtWTdyaXk3UzJjMjZlMnFSVDVKaG4zM3JhU09Od2RZRlJZQ09sVDM2ZFo3T3V0NVpuUHh4RmZ0blNJWjhPOHRr?oc=5",
+      "source": "AMEET MEDIA",
+      "pub_time": "17:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 투자 148건으로 급증…이수페타시스·한미반도체에 '쏠리는 시선'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdsUnB6bVJrSHltRVNOdGZZa1R3NlFKR0NXUnBjQklhekN4TmpKSlJxRFdfTGhaMmxLODhlLUpfV2xJQi1FcDZlYjlMd0ZQNG5hYzJlbmlaaWlyMzMtZHF3MjNjX04tRWU0OVZNLTRkbnfSAXdBVV95cUxPaTZtbkNDTjdVekltQkVaa0FUMnlJMXNPQlJZX1gtc3Z4UC03VVpic2ZnWFdwdFNpSE8tQnFJc3NaY0VSZXJjYWVFTTZJblFFS05zT296ZElwZDJZRTRGeWlPSkZDUUlVS2tyclRscldRbFd5RERsYw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "17:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "달리는 길마다 여행이 된다 … 제2차 ‘관광도로’ 전국 5곳 선정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBySk9kVjM4UTYtcjJZcEFIcm1vc0xNMmtvQ2xBVGc2QlB5NzNSWl91TXF5QWNPSnpqVlFrdTFVSVFNU1hJTHJVeVVBanhaWl9zYWhpZ2szaVlBd3p0dFhxcGhKUkN6M2luX3Rz?oc=5",
+      "source": "뉴스데일리",
+      "pub_time": "17:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "“비트코인 5만달러 눈앞”…유가 하락·기술주 반등에 가상자산 시장 회복세",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSmh6elpFOUdGOVlRZ0ZrWlE0TGR4Smp6SFBtMUdvYUpja0pDbjVrMWpOc2R2cmFzbE9xUExMb0VydHhRaEFHZjh2VFpNb0hDWklwaEg4X2duSnM1UlRWLUh3?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "17:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "성탄절 제주 강풍특보 발효…항공기 결항",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWnVjTXk5Tm1fZW1ibjM4Yk9vZXJtQlRkVVJueHRtOEhDdzdGeHFkMnBpZ1h3Q0pqY1UycGVORjV3TnRfMVNOVDZqZFk3VS05ZDRvQXFMSjJOTHE4OWFQTUF3QmhnTDg?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "17:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "정부, 석유 최고가격 2주간 현행 유지…정유사 손실보전금 1조78억원 확정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkRWZhUnNKTDBqV09yTEtLT1dROWs0SXgzWVFsdVJoYVE4RUhxbEFVRDZrdlZXY1hYaFAxb1h2WHpVZWNmd3QzTVp3Nmw5Si1ZY3JlOVpzYXNxNXFYM1g5OGczRnM1dTJjUUxR?oc=5",
+      "source": "서울뉴스통신",
+      "pub_time": "18:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "한국동서발전 '울산 도심형 분산에너지 특화지역 조성' 시동",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmbzU5REtURXg1dlpvX0YtR2hkMDlGMldybUVubXJROGZPZUZYb2FOLU1BYkdnYlpoMENqWGEwdHZOMlBTY1lyVmRfSVNncTFQVmxLNTR5Q3ZvVWVwQV8ycWNtdWpWcjA?oc=5",
+      "source": "전국구직노조신문",
+      "pub_time": "17:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "오늘 금가격(금값) 하락... 국제 금시세는 올랐는데 왜 떨어졌나",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VVWVmR0lDMFBMa09CVFpUTUw5NWNBT0tLZkVCbXdER0Y4QU1UTnFHaTFLbER6alVfMC1rbzM4UVRkTkxqTy0xYXI0VTBzN2tBOXo3MVRR?oc=5",
+      "source": "위키트리",
+      "pub_time": "17:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[토요칼럼] 반도체 호황이 남겨야 할 것",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56blR6cW9BNDZfOENTWFdOaFZ3cjlsWFFIY2Q1MjRiWXJnQWVkc18zZ2VPdXl0X2VGVVZvVHdOZlBFYVg5MUNJNmtRVk1EejRNNEhZcjNKRC0yZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "스트라이브, 1년 새 비트코인 보유량 490% 급증",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RYUUwT1VOWk1iOWEySWdYM2pjZ0YwUVNMajlHSlkyTEtSSkFWWDltQ1NNRk44U05ORHpGcE5Va0FMZHBmREs4MlhVUUdEYVhz?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "17:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, OK저축은행 3-1 제압하고 5연승…정지석 트리플크라운",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KbmVVdUEzOGw0RHQzOUxsMnhTTlJXV1pEQXZvamxqUW9vamFET01LNjAxdEVrT3JBb1ZmZDVFdl9VSG9ZTjNfRWEzdVRFUlRDV2dxaWNYYWVBQ0FvUG9mWFhPWjkxVTFhbmlyT010VmZQNDA?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "17:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "정부, 석유 최고가격 2주 더 동결···단계적 해제 검토",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tQkhCSUl3cWZraHpJYlNCUXZuMmhpem9sV3BsT0VBQTBZXzV5Y0poMmVzbmpfRmZzaE80TU45dS1LTHpjNWNMMVFLQlJMZFg3cFl6TE5UeWxVQ1hxcjlfTEFsaHpmb3BN?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "17:46",
+      "round_step": 3
     }
   ]
 }
