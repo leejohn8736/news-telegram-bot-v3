@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "금리",
@@ -529,6 +529,214 @@
       "source": "뉴스웨이",
       "pub_time": "17:46",
       "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "경제 이슈: 9월말 주요 기관투자가의 외화증권 잔액은 5,706.4억달러로 3분기 중 212.2억달러 늘었습니다",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlc2Q1RWTEx4OV9aT3Q2MWpVVW12djl5X3BUS29rakowMWY5NlBnSDVMNTkxRkJjRFBGbGpTSGQyWFVLUGd1ZXp1X2UyUjVuWmdEdFJZVFQtenRyVDBoZVl0RXBpc2RJLTA2aWVyZkpQQnJTdHZRcnNtNmViRnRQRDJUUTA1dVEzVlkwRnBEU3FxTWVYY1dROHJwMA?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "18:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "마이클 버리, 브로드컴 매수…\"엔비디아 시대 저물 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rdFFoMlRYeWxoNTZuR0t5bzBlNkY4RnA3bTYwOUVFbWVzT2l5ZkRfdk5Nb2RLZGlGMzJnS2hTdjdFd244Z2tObGtUODVYYU41?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지공단, 기후변화재단·기후위기적응센터와 ‘기후위기 대응·탄소중립 실현’ 맞손",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoVV8ybTNTTFFZTzlNczdjVUo4dEotUTVzOVZnQ0RKOUpBcmlDa3FzaHVhQWFXSVZ3d1RINHpFZ200QzZ3TjR5TTRyTExaSTAzQXNteE56Sm9NSER2RzMwdDA5Rnh4UEQ3alJTSkpiMW1WeHFB?oc=5",
+      "source": "부산일보",
+      "pub_time": "18:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "FOMC",
+      "title": "연말이라고 방심 금물…시장이 FOMC 의사록 주목하는 이유[주末머니]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqRHdXZ3FiRnFiQ19rd1lmM21FX1NONGJxeS0xV0J3R3BWYkVUeTZTV3FUQjdVVjM5aUxwSExSN2VKbFZaaTZ6b2lEZnhmc1g5ZzBKY0c4aENuUmQ1V0wtOA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "선발 돌아온 정지석 ‘트리플크라운’…대한항공, OK저축은행 꺾고 ‘파죽의 5연승’ 선두 탈환",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Q1lJM3FyVFVtYldMSktyWHBiTWJ5T0VfSGVnRHRyVVpMYk5aVk5CVzRVNE1jazBteWVQZFJuc1MyWEItaHpKelFkUFpBVjYwcmdaNHJBTHZMNm9iQmfSAWNBVV95cUxQWWFlYlBzWU1nMW5SRkNxd2htSmZ5SnJfajFvTTF5ZzdGVndGREd4WEhtYmtpV2hMZnpYSWhzOU5qT055d3c2UzFnQmJ3UVRud0pRamZFOHNTMmdqeFMtMXM5bzA?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "18:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "용인시, 인공지능·로봇자동화 기술 활용한 반려동물 등록절차 행정 서비스 구축",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZNjBIYWFwcnlPaVRiNTNXMmcwdW5TcHBPQ2tjTFhDd2JkVnkyZ25pNnZ6TExSX2N2Q0sxZE1vN2xVTlRZNkQyNHdMUlhLWG1XRUw4Z1BOM0dqUUNhaWNjd2dyRzdtZFdWOVhv?oc=5",
+      "source": "뉴스펫",
+      "pub_time": "18:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "\"삼성전자, 새해 HBM 매출 1위 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TZ0lPQTlKazVUazRWTEtiY1BGcENBTWliRldVM2FTV2lNclRQekE0ODN6Z2R0akZZUUNneU83NVk0UmlUOF9mZDc0aFZLUVZjbU55TWZ3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "18:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "현재 의료 만족도 75.8%…2045년 의료 걱정 1위는 ‘간병’",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VTWNGUGlmYm1pUk5fUnhOVF8tT0JkS3E1WTdVdUFpblJOY0tWa0poN0hyQU9VeU9GaGFlV1czMnlhT3RXY3FQc0JiZUgyRGNueElieWNkTElJOUNoaEdiRWU4UDBjdlNjMHc?oc=5",
+      "source": "경북구미신문",
+      "pub_time": "18:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "블록체인 금융·결제 확대 기대…위메이드·나이스정보통신 매수세 몰리나",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SZ3JLc2JPXzFYMEdTUnQyU0FIbVljeWNHR3RlY3dranozaDRaYkgxeGtkbF9JUDJ2VTBrcUtsRnp5S0pDVVdiTjYzVno3YlU1b0J2Z1RjMXN5TjQzUzFvY3g1RFJLbF9ERlVXWU5TTmR2d3fSAXdBVV95cUxPMlRaTVZNaGItS3liVS1fQUJnVlRaeWlsZWEwLThjNW40UDR0TzlGb2RFNjNGYXRNV3dnb082S3NiT2JhenVlamQ4YUF4cS1MYXN6UDJCdndYWE1lc3EtZXdxN2RiXzI5RnRCZWlWQXNTSi1aek1Rcw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "18:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "물가 뜀박질…日, 내년에도 금리 올리나",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50cUt5Q2RjVGhCcHVnM0NnX2daZVZMYjFQRnYzajlIaVFORC1zR2trLUNxWHlPT1dRUTdveFd5MEZrRWxSX2tOWGxHaTRCNG1m?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "해크VC, 주식 토큰화 승부처로 유동성·환매 지목",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mRUx5akJVNGY3Sl9IaUpHdVFlU3gtU3A5X0t3M1dlT1RsMzZhcU9nWDJFeXRmRDhTODJVVmRPSDh6S0VualVrMGVyR1NMVzhVR0pwR243eDB1ZHJqNG5JaNIBZkFVX3lxTE5kRWJrRnVPbzRpQ2RJWjhhX2M4d0dRcTdveHZaQjNiclM1Z1ZSMUpPT2VHel9rSGpodThXUXpDcXExaDdVeFlEZ0s5MkpOY01RNllxWjF6QVUtX1hkakZ2bGZvZ3dxUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "18:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "\"미국 주식 20% 올라도 본전 못 찾는다?\"…서학개미들에 날아온 1230원의 경고 [머니 시그널]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYjJTYU1QekNDMFY2SWlUd01OTlBkZVc1R1lfdkREOHlpTU9SUXh6d0xSdTJvSkNHX3lsRFRma0hBaEpGWDFPZ3Z2SXkzN3RscUM4Vld3YU1mdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "LG엔솔·파나소닉, 원통형 배터리 특허 분쟁 美 이어 독일까지 확대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tSzZ4QXNzRjFFMXRhVnhVSm15MmpRZTlYMHd6QWhWMXFmS1BwTGw0eGs5a1M3V2pXRmxGa0Zib0c5R0tyVWhybnFiaEVtYjNPZ251SW5zRlNPRllZQkxFSzNKUXVxaW8ycHdtaF96dw?oc=5",
+      "source": "엠투데이",
+      "pub_time": "18:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "인기 캐릭터 앞세우던 키즈폰…이젠 AI기술 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55a2FtaHZfLXlvaGgyT05GeXBncUlHN3lGS01nT2xYYUNQVC1fSU9KdVNqOUlDVldIM05yc084R1RkcTBhT1RZcXBjZVB6VUFFLXEwODZSYmtQZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 5만달러 돌파…옵션만기 이후 매수세 유입(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSGg3NFlra0RET3BrdDI1X1U5aHdHS05aT3BuTFJDSDZJWkUyZ0NqMXlwQzhxV2ZEbkxPUTBnYlhfMGsyNUZvNEE2bmt3WVBtUW5ia1FLYlA?oc=5",
+      "source": "블록미디어",
+      "pub_time": "18:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "[The Numbers] 계열 지원으로 자본잠식 벗어난 효성화학, 자력으로 빚 갚을 힘은 언제?",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDaWJZeEMtMDFDeG53ZFZHbVJVbXBNZ2Q0Y2tvcl9TQ0pPUHZ2QzFuTkpNUV9NOXlneXAweGRySGNzZm1aeW1NTlNWTnZURjdOV3lwSl9BY1p6QVNWNzdraA?oc=5",
+      "source": "뉴스스페이스",
+      "pub_time": "18:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[그래픽] 석유 최고가격 동결…유가 안정에 단계적 정상화 검토",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13d3ZfWjIza2lWM2hYX0psN2xUVkxwbTR5Sy0xZjhOUjUzcHRfLVhMbHM3aGs5V2x6VnNhMXphTFNxZHVDalJ5b1pCbmR4R0JaaHRfRDkxamQyWE5hWmk5NFB3?oc=5",
+      "source": "뉴시스",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란 시위 진압 1년…유엔 “전쟁 명분 탄압·사형 격화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9STlZ6UXlvaHRYVU9IWk93NnR0d2ttQ185OXEyTkR4dldRSUtiN0hta3RVcDd4VmswVlBhNWxPQ1AtamtwTWNSaVFfM0lvcG1jRUhxTWVvbm1HcWg2ZlR5QjZldXJmcURxTWQ4dlVYcHc3SGs?oc=5",
+      "source": "ESG비즈니스리뷰",
+      "pub_time": "18:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "수혜",
+      "title": "웹3 투자심리 살아나나…위메이드·나이스정보통신 수혜 '솔솔'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FMFdyMWRJcjEwYTVEUXZyVTI2VFA2S3h6UVgyeDV2aU04R053ZHpsTUdKYmw1cFRULV9LanFYSGNPbkE3NGFCQ0xlemRBQVNlSjRzLTZQYlY0djdMVWJZNWhtZlRoMHkybFRBSXpOVF9WWTjSAXdBVV95cUxPMFJpUHI0bWo4M1VkTzhnNEpSMDVDdkpkWEQ4TkZJb0RUT3V1RWlQaXpMam80VHdacl9MbDlIWk1qcmVfbEs1elo0VGhDYU9uS1B4ZnAyZmxDcU40NzlFMkdlckMxRFhPckpFeG9IU3UtNnpHMmE2TQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "18:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 서버업체 슈퍼마이크로, 반도체 中 밀수 통로됐다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53a2V2UmlUWW5Xd2ZzdTJiRmVTODU0YUMtMlFBZ09fOWhqekIwQjc5T0hJaXFVYjNoMVVCN2dKSHdsajVSY0plVkJsYzliZGpCMGI3cGM1V28yUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "문경시보건소, 2026년 경북 공공의료분야 평가 우수상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqTnhJbExOU0ZacFdFSXhvYmdIVWdFTVFEM2cxQ2hhODRNcURYcFlObmY3WXJXSWdfd0RFN2ZOZVVRSEVoQW1xSGhYcUZkNkU1ZmlGNnVSaHVtOThwbzJzN25mdUlNZw?oc=5",
+      "source": "데일리대구경북뉴스",
+      "pub_time": "18:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "\"AI시대, 통신 역할 바뀔 것\"…홍범식 LGU+ 대표의 비전",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWFBOai1zVk53SnpCN3o0RkM3TkpkNlllWXVURk1zRzFlanc0UFFPUmlCQ01XeldfbDJ3T2hwV01Pdi0yNks2eFZDbE9IQnNHUEpPMlpzdDZsZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "VAR, 1월 20일 토큰 발행…32% 포인트 에어드롭",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kNm9HcW04cEFBUC1vc3pNZ2ZxRkN5Z2ZzUUgzSjJJMENtcVFjalpMWHhEVllrdjZnaF91NHlTekkwcW14R1pkbW9ISmgzaGh5dDJtczJ1dXjSAV5BVV95cUxNV2xyNkJrRmRnRmk3MTdKOWUxQWlDYVNqN2RPWVBGb2JWR2lTbDl2Y2RBc1BjMU1wNlhRSHgtNGhwdFZtRjlTbUJPU09nM0t5M0l0eGpGRGl5OWJxbjdB?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "18:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PaFlubXNNa01IczFEY1c2NE4tQkdpVEtYd1BDTlpqdFZHenhjbkV3ckhwTXhfbUJ0UGV1X0R4bklHbVBkRDVydnpMdTczeU9yWHQzNW1NRy1mUExZSU1RY3BFVFRFMTFUTVE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "18:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "팀머, 2027년 美 증시 재평가 때 비트코인 상승 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ckRxb1IxVXVRTDNNaVJaQVZacGtvSGFEcDZJLVZleTZ5M0g2Tm05UU1Id0NjSF9tN1N4cnNsbHB2bEQ2ZjFpUjEtRXByam5WUFJ0SzFlZFltajFIWnNlUdIBZkFVX3lxTE00YnVDQkZFbVpXa3NvR3pGY2QyT2ZYTjNmSzRJakFPUE1wcjV1MXlKWDJ5c2h0ejFBSG05UmNjZlptbHlEUmtsZnNvTXRodzhPUF9sQ0VIdlFqT0lfTTUtQTBJcTNKUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "18:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 '수출통제현대화법' 서명 예고…미중 반도체·희토류 정면 충돌",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0MzljeF9EaUFCV0xkc0hhUk1VY3VWUjNZM0xpa0EyX0c3MTBnWDhCYVpRNjd3WU45OXhCbWZLU3ZlNjVub2w2T3I5RlNnTG8wc2xNQTRwWlM0MV8xekkxS0xOVFFBcWJf?oc=5",
+      "source": "시사프리즘",
+      "pub_time": "18:02",
+      "round_step": 4
     }
   ]
 }
