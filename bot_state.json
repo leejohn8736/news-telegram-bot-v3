@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "삼성전자",
@@ -617,6 +617,230 @@
       "source": "지디넷코리아",
       "pub_time": "08:53",
       "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프, 대중 반도체 수출통제법 서명 예고…中 반발",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSUGpBR1hKWEhmN1VlOFZnQVE2SktLZTQ5RDROUEFjVW5JNlBibGViQVplMjdKM1FKMUNibjdZTzlKaUxlb0lhUS1CQ0ExbDExeGdCYm14VdIBUkFVX3lxTFA3MkNTMTZJTG5STjlUVmxLa1lxbGE1SE9seGVad2pmSlRLV0s0SWQwMDVVZElIeEMyTGdYVGhwV0NUZmc1bVgybGNUVGhoV0dwS2c?oc=5",
+      "source": "더팩트",
+      "pub_time": "09:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "경북 원전해체 실무교육 첫 수료생 10명 배출",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84QlJabzk0a1ctODJhRjZMY1pTaTczV1Y4cENVLVNjazVfdFR6T1NndEVuQ1NucUVHRUF4VmttMlBpRjFp?oc=5",
+      "source": "광역행정신문",
+      "pub_time": "09:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "대북 인도지원 29억원 중 87% 미집행…스위스 외교 갈등 여파 주목",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92SkkzQ1VObC1QUGxfMm4tNnBuam8xSTNDX2hqSWNfU3RUeXVWSnJSLVBXbW42c0hqU0UxbWhITnd4TnB4Uk9UOWlmUEloSHRfQmtRWFcxcXl0eVpDaXpuVUphaGtEaHZFcWc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "09:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "피델리티 \"비트코인, 내년 증시 반등 시 동반 상승\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yZjBuQzZJZ3hwZUd2X0NMMDA1LVNDY3Y3NTdLaTJpdWVtMEhySkV4eWxUNUhGTmdmSnoyYkFMM2VBbG42X3VVNU5VRTlIdTcx?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "09:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "59위안 이틀 여행 갔다가 5,999위안 술 샀다…상장 배당 약속은 계약서에 없었다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zcHVjUmVDOTB3NUhYOF9pdTVqRk1JeWNOenFWMTNoV0hvU2dPOUNBX0dSSFBzekZrMHJBbUFSU01nYldCZ0FXYUt4Wk96XzhrM3RudklB?oc=5",
+      "source": "위키트리",
+      "pub_time": "09:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘의금시세] 오전 금시세·금값시세 상승…미중 무역 갈등에 국제금값 촉각",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9td3dDU0tGNUI4MVZmcHJDbHNVeXV1SGpJOEZJOEJwWWFaRkJxU0tJRE9vTkF1Z0UyaWtuaUVwVjh5TklmUTlDLVVrNm9wa1hHWFdoM2oyY0d4Qk9UdzlJeXJLa0xDLUJteEpvSHF3U3hkUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "09:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "“AI 거품 꺼져도 美 침체 없다”…수입 비중 75%, 충격은 아시아로",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53MWFQaGMxR2w4V0FoRUhoX3c3UmI4NkxBM1BOVUFKc3pmTmFtdHByWmROSE5PT2E0bXlRX3RYdnM0ckMtem1PV09uekRVdVlUbU1NdndGbHdTdDcycjRMNDh1a0RLZHF3Wmc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "09:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'33년 우군'의 배신? … 엔비디아 칩 밀반출 의혹 중심에 선 슈퍼마이크로",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2dFY2SmNwaTUzTS02a241ejJVdW5qYUhaZ2o0YW9aTGh0N0JjT2ZMUU1pWkUxa0w3V2J0UzBmdG44c3RSWkxHcmQ2TnZWdE9tTFplM3h2Z2h4bWN1dVhOeUo5TnUydXRlRnpzLTRkUFlHNnNXVWk1a1A2NNIBgAFBVV95cUxNVExrZXBBZEVTNi1BanNxR09iaFdEREUzY1VCVTVmUW1GcDlSemxpc1dSMEtQS28wS0x4OFpqT0ZVbGVrZTNJZllzd2wwdEo4ekRMWWV5dEk0ekxWZ2pSVHFZRUo2T1U0UFRheFluMHRPLVhZcGwxWk9LZ3VaeE1ZWg?oc=5",
+      "source": "뉴데일리 경제",
+      "pub_time": "09:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹 사고에 사이버보험 수요 확대…기업 자체 피해 보장 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kTGlHVUVoU1BJd1BkbC1KRndGTk5DOXREak5GaElkR29lUVFZZ0Fwdl9XdkF4T05KU21EOGl0WHBRNWpjc3ZRMm1QNXBVRW9kUU9Zbmd2ZGdrT3VfdHlrdDFjWkQ?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "빅파마가 점찍은 인비보 CAR-T…K바이오 차별화 전략은",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZVhGcFRZUFpabGJjQjYwVjhUcU11V2ZEQ3A2R2pVUC14bDJHOUN2ME95YU9NUVJpbHVGeGRHWThkYWpPN3NILXh3UmRrVkpwSWIwZ2hjc2d3RWctZnk0X3pZOUpHUERrMHROVVhGY2ptY0xUdy1JSW51UUF5ZHNlSg?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "월급 200만원 93년생 간호사, 퇴직 후 유럽 여행…4년 만에 27억 자산",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05YVBaSWx4UXNkM1RmbXVZUXRaeHRZRVgwVG9GdWxnSk1pbEF2NHoyMDJVVWI5Q3J1QlZhX0MxLWdtMk95d01aNmVDYVlTTWxqRlUtdGdQNl93LVRkWVd1cGtn?oc=5",
+      "source": "뉴스1",
+      "pub_time": "09:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "산타가 전쟁 선전물이었다고? [나는 역사다]",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44S2NCZ3dORmtNV0EyVGExUDJBX05NVW5paE05OE50Qmt2LVpKRzc3dHVXTGxHNXlGN0FNUTQ1SGpGSEJWWXI5d21BYUtwLVV4bkZWS0FZQldXYWVmVDNsSGxLUjhKdw?oc=5",
+      "source": "한겨레",
+      "pub_time": "09:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "미래에셋자산운용 TIGER 글로벌AI사이버보안 ETF 순자산 2000억원 넘어",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzbTBmRVp6Ui1uUkxlNkg5WnNtT0U4ZEZxZkZwRnpPelhkQ3kxVVh3WW53ak5uT281UnZtaUZZNXZRd29ITkVKNVgzUk1DNmFoNUlSRkpKS0tBc3hJNjJmYkQtOTZQakJ6ME1V?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "09:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "수혜",
+      "title": "'배터리 건식 전극' 분쟁 끝낸 테슬라… K배터리 업체 수혜 기대감↑",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfTEZxQ0dRTC1qSTl3amhjTFB0bnVqOWhEWXZrbUJ0WXBWSndlMUpOSEEtRHlQWFp3eGN4dWw0ei1RVmxac2FuRDFMUTFqV0N1MG05ODFvRTVvUXhXWFlvWm13REp6U1hQbFhB0gFvQVVfeXFMTUtNR05Fcml2QWw5SHNoVzZxWWd2OTlUR3phYVpHX29HMmlRWHRfOEs4eW5zUkNSdy02LUhUUFBWeFpHekJTdXVnVklsVlF0NXduRDl0a1hCTmdHMTdhb0ZQMy1SeXA2VFhYTjdhTmhR?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "09:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "내년 조직 새판 짠 4대 금융지주…‘보안·AI’ 전면에",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSQmdnSmUwWlZSa041eWtoSzVnT0RZckQxTGZkTFppbUxEdVNmWWdqd19pMkt3c2MwLWdkQk1xNmI5RTFobHc5VklaZkp6dWFyd0l6ZlZSb1dwc0NWTk5RYmRNMUc3a1lyZFgzTA?oc=5",
+      "source": "뉴시안",
+      "pub_time": "09:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "09:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "'Statik SmartCharge Gen 2', 충전기 합친 보조배터리",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KcklnVnRjTDl5emhxODdFSG5VcllmS2J2bHFJaXFxYl9pSjc0Unl0ejhSTW5pTDhxQVpoLWp5VDVpcVFRcTNXUUZyR1g0Xy1IUlVkOTF6NjZuUkVkWHFmM25HWFVMTm92RTVnS0hPdXE?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "09:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "HJ중공업, 조선부문 협력사 40곳과 상생협약…성과 공유체계 마련",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yaGV0YWpocUhScTZZUEtsMWFWRWVtaFlYeWVVSWJyNGctTDhWbHlPY0ROb0c0YktfdjF4TEhPSVoyek90bzEwT1UySXhpeUZ4bHJ4bFVzaE5jMDVoUVRkczZWNlNMd1J3UnY00gFvQVVfeXFMTjM3NzlseS1zNXNEeGhpTnR2V0hVNXRzSzZTaTV0LW9BNHlUcDJLVkRsdGlnTElYT1Z6eFJSdDFMM0t5aVR2MjAyU2w2UVVtenlPbHZmVG1VaDVoVExpcVd4UGZhV3NUOWhHY0ZDSDAw?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "09:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hSzV1Z0pucjQ0RUJ6NlJ3Z2xVX2RJRlNtb19MV0ZWUU0tdDJLZjJyZTBFYzd6c2oxdGpKUUhEQnBPVjQ0Y1plQXdPdnpaeXJ5aGhQWWVkY3Nmdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "09:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WkpfSWpDdGNzZ3pmaFEyaUhOS28zcDNXWENGeFlQY3BrT1pHSWlVZ1g1Zkt2Zi1XeUdCRzNCNFduN1BKZ19PeVdIcmU5NXh6UGM5Umdn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "공공기관 지방이전이 바꾸는 부동산의 지도",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQy1ZSWNoQWNFdHNUbE9fa3ExVFZQNlFkS2xaQ2I0bFVmMHVWTDhabVlBaWZRVlhyU3d3RlBvZXQtdW9HUGVpSEtBVUtRb0xaVVlLbXFBc3EwQklwMnV1blZpWGRhRWhiV1RJd3B5Q2FCVDdKZkxFdk1qbzZ1UHl6RWl2LUI5dzVqUjBoRFlQbkhiU3pCLW53?oc=5",
+      "source": "딜북뉴스",
+      "pub_time": "09:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프, '대중 반도체 수출통제법안' 서명 시사…\"이행은 대통령 재량\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeERIV21sUFFQaXlERkVSUWN1SEJGQzRjaHJzaXRrWGs5VGQyVGh2MWx5OEdKSWNqclhieDVBUkRKY3NFOFJKaHdaT2Q0OHRJQnlfMFdfVTVQZWEtRHFlRzhxX2ZmdERhTnFhZDlOOFo?oc=5",
+      "source": "신아일보",
+      "pub_time": "09:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "Xinhua Silk Road: 취안저우가 고위급 외교 행사 개최지로 선정된 이유",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iSUdNZ0hqOFpJalZtYW5icWhPeTVkV2c2aG5nRTJnZklEOC1FQ3FkWkN3Rng5Z1NvUFRjX21fcENHRkJPWi1UbkRmdTlsVTNaaW9OUVVjc0NJbERZLXdya0Z2TVFKR0FoRTFlWnZOUlJBUms?oc=5",
+      "source": "코리아이글뉴스",
+      "pub_time": "09:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) 4만 9,173달러…숏 털리며 4.62% 반등",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GQUFVR2xtRFNDR0ZCUXU0RGZ3aGg1bGZoa3RlQmZWM3FYSkNnZkNjRmp0aHdabEt2SmY2eHRVSXdNQ3ZnSGFud05n?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "아내 몰래 전세 재계약금 넣었다가 반토막…3배 레버리지의 위험",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vODBPZmllNUZEaDc4QnpZV1Mtb0tHOFM2QmVzYUJiS1QzMTBJdlFtby1VeXV4X1NfT1o5cDZIN1ppREF1b0Q5Qk1KcjV0UlJJRzBBcTVVRlhVeU1mRk4ydjlkTGlZYklsUjhjNVZKQ0VwY2c?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "09:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkdHZEX2xwM2J5QkZpcnNXRnFXWHdMeXZxVHNLek8yb2RUWmRTWjRnMFA1eHJpdFRaTk5YUmU2MUZEUHlpYVo2Q0NoOHpiUDJIV0V0OVhR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "수혜",
+      "title": "“그 동네에 마트 있어요?” 공공기관 이전 수혜 기대되는 유통업계",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zV2dDdG0teWxwNmRjZVkwLTJadlYyYlh5aGt0blVCZl9oU1NKTTZDaDAyZUNfNVhDWGVqbEVvNTQyeDRkV0NsZjRYRTZWTUhPVlBabVRuRQ?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "09:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "미국 전기차·ESS 배터리 시장 동반 확대",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uQWM2cnY5OWtVNkl6NmlwY1JuUG9DdUx6d1l6cWZubXpfdmJwaGcxdTY2UktDS2w2Z2xRMmxEUjRZTS1q?oc=5",
+      "source": "산업일보",
+      "pub_time": "09:10",
+      "round_step": 4
     }
   ]
 }
