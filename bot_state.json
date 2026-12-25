@@ -1,5 +1,126 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "항공",
+      "title": "이게 진짜 대한항공인거 맞죠? 5연승, 정지석 트리플크라운, 1위",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjlWcVBYSkowUjNxaUc1NmU2UVprMVB0MXVHLW14cG1sU2c4UzVwb0dqUXB2ZkU0NFB5bHlqX2hMTU1NZ3ZlQU5WZUd1bHJjclpTU0JuejdYY2R4RnllSkV3aC11SkZCa21DdWNrNGlBSGNEdU5tNmN5WUtrZTFUZA?oc=5",
+      "source": "스포츠조선",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91WkYzQzRPNUV5Vk4wXzJieVFYM2ZXMGxzWFRhMjRQQ1JWM3g5RTRmS2dIM05JSElUYW9tc2V6UjRGMHV1TGpkTnJqdl95am13OUNVZEJKM2Jwbm91WHhMUFRGRFdnMmRoTVE?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "19:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "교황, 성탄 미사서 AI 위험성 또 경고…“기술 발전의 기준은 인간”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGMEtUTmVyYXhMa2o0N0wtNURpUmxtXzVMYWotYWdpbU1Wbm9HTDAzOEM2OUhUN2lVbWZVd2x2aTlldEdsZ2tiMWJIblg3Rk8xS1E?oc=5",
+      "source": "매일경제",
+      "pub_time": "19:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "비급여 가격 전면 통제는 위헌적 발상이자 의료 붕괴의 신호탄",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91T053YlRMZkdLNkhBZS0zS2ZxVDhENnBGSkl5aWFQci1EdXlJTkd0UGN6NUFiMzRvMlJERGR2QVI5SFBXT29lN1RpLVh6akE5Y2N1bkZKMG9RMUpfbGk0NlFTbXJXYWk0TUE?oc=5",
+      "source": "경기메디뉴스",
+      "pub_time": "19:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZnVBU1Z0UkU0Q3RQcnh6VTltcUl5REZVdWhpbHcxb1c4dXFHRkZJVHQ4bjFJQ1h6cGJ0MktlczVNUDhjRHBLbWg3azVnNnBCYnBUTVlFOVE3UQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4YU5VeGNDcS1tRU9wVEotdDdnNmd3aUNnczRkUWpIam13bEllZGw1cWkxSmFxeTF5TldkQnpNdVd5VWxrV1otUTM1S3YwYkh5RXRvT1hZWDh2ZTDSAWBBVV95cUxQNXFEVlM1WjJ0T25Hc1drQWJucjV4ampFNXY4ZVY5Rnc4ZWhTN2hsWUp0YURCMkx2X3YtQnltNDhyUU5RX2VqbXNZcjFPeS1CanAwQkxGWFZzdHZWcm9PZE0?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "19:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] 비트코인, 신고점 경신은 내후년에나?…\"과거엔 회복에 2년 걸려\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVzlBVnpfbW9QRDJJWXJkTnY0cGJoLUJwbkZiWE10X1ZZZVJEa3FySXJKYk4za2V2eHhxX2ppdjN4T0tUTkU4cGNBaHA0Y2dS?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "중국군이 주목하는 미래전쟁…AI와 무인기의 시대",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSbEJmU3NCWkNNemVOX21NaUVFb2Zxc1NGNFp4N3pDWS1SYWxnRFRqT3pQMDNQWDdVM1lMb2VoSGV2Q1BhOFZBcl9jTnpwQWF5cWNjWDFn?oc=5",
+      "source": "인터내셔널포커스",
+      "pub_time": "19:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "[오늘의 게임·콘텐츠 소식] 카카오게임즈, ‘도깨비의세계’ 기부 이벤트 진행外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdGJzMmVtb0VGaHhCZzhPSmdOUEloZmZWbzlka1haRzVuNFFhRHdtVGlZSUJMZFB2WFdoRmxxeVNwbXNlckctZkJ2N0pLTFNtNFdoTDJudEdMcDdzZmxIM3N2QU8wMFRXa0lDR0U0dFJkS081cDBiOVB0aTZFdXpYWHhUTzdqMTJ2N3hCSDdaMA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "19:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "2027 뷰티 키워드 ‘저장인류’, 젠지의 메이크업",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTVlBweVpJMTVOYXdXdGpPZzBqYmVGWHVVTnctT2RUeUlWVmphMG1fUDd6RWhSM3pBalNlU2hBbmQ2WVN1a2RKQlo0YXZEcE9lbTdQSW9VdThhUQ?oc=5",
+      "source": "코스모폴리탄 코리아",
+      "pub_time": "19:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "[종합] '강풍' 제주공항 항공기 100여편 무더기 결항...회항.지연도 속출",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cXNIdWFhS1lTMzkyS0tWYmJpMHo4UUtxR0c0dFFqYkdReWk4cjAtZ05FeEhONlpaREgta1JqUU56bVJrUmt2SXpBMDFkakhkc3ctZS1SV2IxS2lIRjVRNnZLRjN2YW9tUGpsczJjX3cxUUU?oc=5",
+      "source": "헤드라인제주",
+      "pub_time": "19:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "교황, 성탄 미사서 AI 위험성 경고… “인간을 기준으로 삼아야”",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUF9Qb0MzcHhFcFhuLVZWeVRCVUVBZURtWktDRVRXTHpnNEk0cmNXaHZWa2VReWxyYlBTdTNiLUFyU1VCczlXMVkyVXJzQm5RdV9vN0I5TUZYcl94bW4tTzFSYVZzVzRSZkNJQWtJRjlIRXFEc00tcEI3dHJpVVdIWWszczVxdHl0eXlOa1pxMld6MzY0TkdGRExGLV9fZ9IBsgFBVV95cUxQaERHWE4wdmRCbE5RSzdmcmM0dUlUNURQeEs1TlBoU2tUVlBUZ0ZPQjZiWktGSHZseTlVN2YwcndfUGtJWjk1eXBBa0lQTTdiRi03Y1ZrRGU1NUktbnNzVzNiSGZpMnFpWEs3Z1ROTWhDWEhoNXVMaTFSZXZZVDlXNWJOaHp5aExnUDNvdEsxVGZ2bmptd0tfaW5fR1hHdlhSdVFfRmN3Qnp3dmRvQUlvMFV3?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "광주시, 제9기 지역 보건의료 계획 심의…2030년까지 건강 격차 해소 추진",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XRGtzcUxtcHgxZXU3c1B2NXZUd0tud2FDaTZ2Z1ZwMWhyVlpaMXpybDlMbkxuT0RtdGpubml0eXJVV3pnN0lWLW5ZZGhkOFRhV3laYUxEZ0RYam1hVmVoLWxEa3pLR2lv?oc=5",
+      "source": "매일타임즈",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "재정 압박 정면 돌파…철도·반도체·돌봄 기반 다졌다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WTW40bDBhakpmaTVzZFJkNV9YQzAxMmpYNEJXZy1GZFBobjJsWEFxZ1NSeGlVM0FsTHRENnpIOHMyNkFPazNfYXdyR01DTjFIcHVBY0JVbEt2QmF5Vk9nQmdYeDVBSHl3NUFqaE1MbDVRNjQ?oc=5",
+      "source": "동방일보",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[숏폼뉴스] 『다민족 신화, 중국』 신들의 전쟁, 치우는 악신인가 영웅인가",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqMWd5UVFVelpVNUtZa19ST1Nad2steDVROG5wX1VHRy1tU1kwdFFkUkptaWdOQW5vd0g0d2dsbkZtUWxKQl9Udm04dDZXX1VGcV9OSUUwY004U0hMV3R4bnZVZmlUMlYxcVNaclcyUQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "19:40",
+      "round_step": 1
+    }
+  ]
 }
