@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "네이버",
@@ -217,6 +217,174 @@
       "source": "아시아경제",
       "pub_time": "07:34",
       "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "전기는 늘어나는데 구리 투자는 제자리…국제에너지기구 사무총장의 경고",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHAyMnhuMFdySS1fMEYyVGxUOWNFSGFSRmZrOGN0b1FOQmpuVGswN1N2QVg1a1B3ZF9kb2ROekxyVm5ESUxieG5jYlZSNkx3dXRXb25POEI0MnFKanNVTndJaEZ6eWU0eUJydWVJTHRRYm8tT1lSMzNWQ1pta3M3S19B?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "토스증권 보안기술팀, 해킹방어 대회 상금 600만원 전액 기부",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPaTdRV0pYV0pxX3VOanNEbk5vMWt1XzcxR1g0c3hlcE01Um5rY0ZYdHE5U2I4R1dvMjc3MVJaZ0ZDWTlTT3pYcTRhbmluMXdEbjV3dUE4X1MyMzRJZ2xBdGNzT2lqTWts?oc=5",
+      "source": "FETV",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "신한금융, AI 보안 전담조직 신설…안랩 출신 전진 배치 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczBtaEhxa3NGS1JZdk92R2RoT3hmSGN0YkM4SUlpUm5VSFlYMlgzcWJQSDZjQmlOdEpBY2xteEpSeUxjWmxEd0FRajZiZUpQSFktTDdjSkM5U2xVWldoMEJLckYtQi1rZUhEcldxSkdJbHJ2Yl9ETmFCdUZXZnRhcnc2OEtJMjRURUlRbnNrbw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "08:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공 인천~시드니 노선 누적 탑승객 45만명 돌파",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xaFBTUEZMUjhLdkdxSGNMcEtILXRaYllFUkNMbU1aa2JSN1RhYlhJNDVwek93ajFzQm9NNUxLX1NZWm9pXzg3aVllTmd6d0JDRjRnWmQ5aWtkZEJVbDNnSDQzVjNEb2xRVVNBWC1JZmU?oc=5",
+      "source": "호주 톱뉴스",
+      "pub_time": "08:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러 터치 확률 49%…하루 새 18%p↓",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPR01peGRCUHQtMG1UVmVjWDdrSkEteG9UVlNnOFkwQlk1blVodmlZQVJrb3NWdk5VUVppTVE2WHkxejV4dTYwbDRR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "아직도 모호한 '에너지신산업'…37조 예산 중 사업화 0.3%뿐",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nV1lsX0dhM3VCalR6anBSWnAtdG9NbVNrXzd3VDdVb3huRkJwcFhQUVpmczRJRWY4NzBuMGlVT2QzZzBJMnJmUUlpQk90TV9jOFZ4blpGUVBnR0XSAWBBVV95cUxPN0owa2otZTlOUmFSWXZhdU9zbW5HMmhYZTV5SG5UV25wN1JOTWF3M3lNMkZ6RDNTNXg3TV9LU0I1eGpyVkhuQnlGZ0V2SVZWN0lpZFNWeGc5dElydnRaUWE?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "08:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "삼성바이오에피스 '오스포미브' 美 메디케어 처방 문턱 낮아진다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xMnN0NWlZaFNhZl9kSUtUYy1aZjVYVURoaU5PbXB4XzR2VzA1LVNzZGJGTWJHZXBud3pQS1FmUkd0elF6SG9xS0lna2s3TEI2UjI3QThycVpweHFZN1EtWlpnTmkxUzMtVlNNbGFvV1lDZw?oc=5",
+      "source": "메디코파마",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "러시아서 곰 습격 급증… 전쟁에 사냥꾼 떠나자 주민들 ‘공포’",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tQTVVdC1Ib3piMmZWNmwwTmZiQ2kyNkZyTnB0c1FWOF9vTzdiWHRaSl9CSlhDcUpGUWRWdDJRRVA5aUUzSGJrVW1sQXZlTnpNd3BFSGZnOUdLUHVyclFzaHMyc2ZGLXdNM2c?oc=5",
+      "source": "천지일보",
+      "pub_time": "08:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "나스닥·DTCC, 토큰화 주식 확대…주주권은 상품별로 달라",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vS0hWUmFaYnpVc3BqSkJ3T2ZYOFp0TmhUWW9aVUJVMEZBUmJvdEJSX0lVXy1MMUdna216VzRFRWlldl94SjNSejNmU185Rk1IdTM4OWpwWTNRbmVzY1Z3WNIBZkFVX3lxTE9XY19XQ2NRMVZjVldJRWppUTRGWnlPZWpoOEU0QVFQSFRsTlVOYVhibFNvNFBrTlJiLXY1S0ppN3NBeGtRUmVSUjctd0ZuZG9iQUJxLUo5VHBpTk5rZzdic2hZWEhZZw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "08:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "“지방 여행 도전할 힘 생겼다”…케이엘티랩, 충남 찾았던 일본인 재방문 이끌어",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93d2k3eVVNYkYzaVdvNTZrQmNVN2FJNzBrZkJabnFjWnpLY2w3ckRlcHJCem02S0VKS2Nyc0NrTmwwX3JRenVycHI5d1hJWDFTRFpJOGdrWWR3ZWlGcFYya2U3NTBqdw?oc=5",
+      "source": "경기연합신문",
+      "pub_time": "08:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "아너 태블릿 X10 노트 출시, 9,000mAh 배터리에 7.5인치 화면",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvMDEtM3l0d216Zl9pQTVHTXZ1cnJmWkRKTmZTVklFaGNXMXoxUXRjZWdQdmlscTYxYU9ISWRDNFdCdWY2MmJoV1YyOFBxX3d3RXFrVHBYa0s1M1dEUmttZE1iRWhKcjBFX1RZaHlZcF8?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "민간인 군부대 경비 내년 시작…병력 절벽·K방산 수출에 민간군사기업 시장 열린다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nSlk3U21sN0FpbnNzZ3dMUzZUQ1RZcWJzUFd0NV9DZHp2QjlaN3RILWl4Sy13bXl3NGFCYmR2NFowRGwydnhoeEV6VjNEemxYN3dMMVF4TzIzbjFodWJXRl9GZEYxSHpGSlhCcU9Ra0piQQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 GPU 사들이는 보험사들…해킹대응부터 AI비서까지",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tT0c0NkRnUUR5cW11VnVpTGpVal9CT05tV3BjajdzdEpFM3YyTFdSdHJkZDg0eWd2UVdrYkQ4a01oa1VvWndDS0xiWHlTNFFxemc1SXV3Rno5Y3ZQRkl1UUF5SkV4U19YRVlB0gFwQVVfeXFMTVYwbkt6Rkt5bUdKWWdaM1JyOEZmbnpqcGNFaW9IUExxMWNseExmOGhOdDBOV3FpN3FRXzl0Q3paanNwbkExRkY1SU5kYXRTeGQ2dmRUTU5pWmJEbWNfdWVwcmd6aXA5cnhvRlhqX0FfVg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오뱅크 AI 이모지 퀴즈 정답 12월 26일, 운송수단 이모지 퀴즈는?",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcXo3RWpkWjVleFpuOXFTaU42X1l0MXJOdk1xNERPNm9BUEVhZC1mUlUwa1RCUnVaeld6ek9OVWZiNHVuWW4xRFhIVWs5M0d2R09Wb05R?oc=5",
+      "source": "위키트리",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 시대, 클로드 다리오 아모데이의 결착력",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83b05DVXFhdHJDenduSU9OOWluNTJBRkVWMUljZnVhRndqZDB4UGdTUnJxMVp1ay1zcTdySmhteGhxVU1XelRraTZfM3JUSFBzR2p6OXE0SWJnYmxxcmkyOFJkSkszMUFkYXp1UWpveFZMcjQ?oc=5",
+      "source": "마켓인",
+      "pub_time": "08:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:29",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "국내 최대 '네이버 클라우드' 고객사 관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03bDI4ZjgzTzNTZ2hxSVFsQzJxX0hnLW1IWmlvYXJyWUVMX0t1M0czRHNuSkhJLVFWaXlQYkc1aXJYcU1adUZ0X281OG8?oc=5",
+      "source": "대구MBC",
+      "pub_time": "08:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "최저가 내리고 일부 등급은 올리고…‘통합 대한항공’ 운임 어떻게 달라졌나",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QVUVoR0xsX1dFS0tkMUJlbmZkQ2ZueE5QcDdJWjd4RE00WTdqWGFKYm9sMnZnZVNERDY5M3ZhV29HOTg5bTNBTFZWQVFsNEg2cmJCS2lB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "\"이란, 전쟁 중에도 반체제 인사 탄압·시위대 처형·유가족 통제 보복\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTXlrd3dTRWRfMXZhU3l6a3MzMERhZU5BNEdlYkhwOE5lWlp4UWJWWTRjUk5FY1V4Q2g5QWk3a2JXelhRZTBrd0FGNm53ZkU3QXZNTkY5a0RodDBNdzFhTV9YOFBPbUFrT0E?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "08:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "한전원자력연료, 8㎜ 핵연료 소결체 검사에 AI 도입 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FeEVydTd1eFhBT29maTgxNlJVTUJpOVhhSlRtcERqaFZIUm1nNGd5Znljc2pXNExKX3hPbkhsTzI2NjNhcFdjLXF6bnp2ek9vTjBQY2dPMWpZRjY5QUVNV0Y5cm4?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "中 상무부, '美 반도체 수출통제법 강력 대응', 기술전쟁 격화",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52ZjJSRlFzRDFBUXJ4S2ZHRnhYV2ZzVGZCLUctQVBiMmxjQzl1TF9DMVJUMzJRcDQ3STFma2dELWN6OUFzSzQ5ZGpwdm1tMGY4YlVFWUFXVlRMTElk?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "08:06",
+      "round_step": 2
     }
   ]
 }
