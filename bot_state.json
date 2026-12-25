@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "항공",
@@ -537,6 +537,142 @@
       "source": "경향신문",
       "pub_time": "21:13",
       "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZTBDRkJiTnFjeXBjb0hiUnZVN3BUTlQySldvdENsRkstRGs2RlBibGU1cW1EX1dDZDVCSVczMkNLeWxJOS1JSVBBMmI3TmdHanBvV3pn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "12월 25일 (금) 뉴스룸 다시보기",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KVy1oMllVcWZPdk9TRWdVTENCWk4xMi1tejdSSHVHN1pKc0FvYjdJQ2UxdGVTOEVSSDVPRUx0LUtzZWREcUhXdjF0S1FuN29uQ1E?oc=5",
+      "source": "JTBC",
+      "pub_time": "22:02",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "2026년12월25일(금) 비트코인 시황 및 주말 시황",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWloRVA5UWkyenFtZ2tEM0drMzFwUnlBc3IwVENoSDBHUnNhMVZhR19xeXdROUpneDBYNXkzaEZCc1luYTFQWmItdFhlSVZVbjEwZ1hNbFdWRjZMUHp6V1ZkbVhXNWl6Z0pmQ2dueWNWSTdvYVFlRVY4RTduN2o4N0hB?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "22:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "교황, 성탄절에 전쟁 속 아이들 위해 호소…\"인간답게 행동한다는 것 다시 깨달아야\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZzByT1NlYmdlUHM5V2xuTnIzTjNZQUNIM1JoWl9BOFhIc2RNSzVpVEdZY1ZSUjZUZ0JvQ29KUmx2bFdLUVJmODZrbHR6cnRKUFY2QTc5MndFN0V2Y3VJRg?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "22:28",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "한화오션 거제조선소서 40대 근로자 추락사… 전면 작업 중단",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93QzBPd1FXektWcjR5S29GbG42eU9CRGd3TWx6SzlrLU5LS1B0UHhLSFlmbEdIX0tyeUxOcDNLV0V2VXNJZGhIaHdCUmNiVDNUdTc5NEtBUUN3V0ZNemd3MlRXT2xldVJGUUE?oc=5",
+      "source": "천지일보",
+      "pub_time": "22:21",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "하정우♥차정원, 결혼 후 첫 크리스마스부터 달달하네..여행 중 투샷 포착",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmb3FyaVE2a09id3FBYU8yVVZ6enpBYTBQVnJVaEd2aVNHem9nM0VWb3RJS1owSlltOC1PVGVwXzVQVHprc2RfNE90OHZneGloekZxbUR3cVdqSUdTVElSc3NBUmUwSndIbFlpYVlwUzQ2bUE?oc=5",
+      "source": "스타뉴스",
+      "pub_time": "22:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "코딩 맡겼더니 합동결혼식 “회색지대”…AI들의 기이한 일탈",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQWZRLUZGcElWcTZsYzhsODFxSkFsYkdncEpFWTZURDcyR1A1NUxQUWNUTDgwQlJyM1NTeXRfd056cDBPZUJkcWlVRDRveG8waGMzalB3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "전남광주통합특별시, 생활밀착형 분산에너지 사업 본격화…3개 자치구 추가 지정",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rbi1DRXJqQ0l1bjRGQS13VVRMT2xCVkk1S3lrNzNrWjlhcGlwMTB1enVYd2JHOGM1cGM0QUF1UXpzcU1SREhxSW1HTV9Uam5vTlBnSA?oc=5",
+      "source": "시사의창",
+      "pub_time": "22:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "네이버클라우드, 공공기관용 서비스 해킹...긴급 보안 조치",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OeUU4WUN1Z2ZrYm5xME40QVVPR3hOUWVVOVZwbWl5WjZ3d0tqMlFBdTNCZ1lyWEROckVVczRkT2NJUFVzLURNT2JPeDFzd2ttbEZJbjR2dDU3c3pHdzlZekR3STVpSEVQZm1hclBCa01LaFE?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "22:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "22:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[연말기획]호남 반도체 클러스터 발표…6개월 만에 전격전",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04LUtUMU95VXhsTnR2N1lQT3dUWWZON1cxMEtINUxSU3R5RTVqVWI4VXZLWURIVF9uSmh5NWlLYWRMZ0Q5Ujhjd1Z4ZXFJOTlTZ21fanVmcExzZ05pQlAwQnVR?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "22:13",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드, 사이버 공격에 고객사 관리자 정보 일부 유출",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JT1J0RGczZnE3QjdZbWQ5ZGlEbFhwV3laOURXRFEyR1NaMVJNUUEyWVlWOGc0aWFCekFjS1NRcGYxS0MxVjAyUVJyZkM5Ql9ubWdQVllKMGJIRjZUVGNJSERNREo?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "22:29",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "광주시, 제9기 보건의료 계획 심의…2030년 건강 격차 해소 추진",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54cE9iNUpSYXA3SDdFZndDYUhqMmVXQWRoOVV4a1hQQ2kxRUhXcGRfdW1LaFBzS212dGlOYUgzYkJEOWdyYU90Z1FUVkFjVFpweDdoOVdiMm1FT3JJVVNCSzdlRGIxQk5zaFpF?oc=5",
+      "source": "팔당유역신문",
+      "pub_time": "22:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 최대 미스터리 풀리나…500억 달러 사토시 지갑이 움직인다면",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RN2p6cGh2ajVTMkUteHpLbjh5N2lTdVZtSzFBcGYyaDJPSWJQUDY4dHhiMkliSU1jY2o1Q1BkdEthbXlJY0kybEN3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "22:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI끼리 사랑하고 질투하더니 '합동결혼식'까지…오픈AI 실험서 기이한 일",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBic09COWRVakFmN25wU1N4clBtUG1mcWk3OVVHRERZY3JmZld2dnBaRnpRY2VRNzItV3ZJTllzY3J0TktGMHBxVUM0ZmNMdWlWYWkya21UR3hrTUZybnJoblR4XzZHeW5aMFE?oc=5",
+      "source": "www.sisaworld.kr",
+      "pub_time": "22:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체·AI 수출통제 강화에 中 \"단호히 반격\"…기술패권 충돌 격화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5aUZQYXVUUWVCU09uY014czJISnJ1YS1rUDd0UkFKeDRuU2Iwdms1eUpKTkVWS3g5S1VmRjdBVjVTejdmTUMtMHVRdWxzN0ZsVUg1MVExNVA5cTZYUi0tTDZ0eGwzMlNoMGc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "22:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 공공기관 서비스 해킹… 관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oeVhRb0V1ZVBiTC00ZWVYSEJGNTFsVmItUXhxTHJ5ODk2TFpsU3BCSjluc283OEZnWm0tZldXZC1MRWV3VE11OE9KeHBCb3dreFpqSVFJSjNIUzcybE9XaGVrZ1czMkl6Z3c?oc=5",
+      "source": "천지일보",
+      "pub_time": "22:29",
+      "round_step": 5
     }
   ]
 }
