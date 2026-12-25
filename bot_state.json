@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "항공",
@@ -121,6 +121,166 @@
       "source": "기호일보",
       "pub_time": "19:40",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "교황, 성탄절에 AI 경계령…인간 생명과 존엄성 강조",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5T2Uwb29YVUhiSmt5MWZ0dk5qb0M3UU45VmxZTVlCbWxleFpMSlgzS1VHbjRoZlRwOW1vc0NUWTFJM2xoR0JRbUU4X3FwbEE0cVZF?oc=5",
+      "source": "뉴스1",
+      "pub_time": "20:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 노출된 듯",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icmZEc0tGUnZUY3R6d2hHTF9COUM2OEdwc2hLUjRndlREUDlEbTNoS0t2di1LNkt5dERHenJtbHI1SGltZ3ItbDdJUldLVWJGRU1qZmlyNVdwQmxGVnMtdWI3SldkNnZ5dWItVg?oc=5",
+      "source": "세정일보",
+      "pub_time": "20:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "제주공항 강풍에 항공편 무더기 결항…대한항공 운항 중단, 내일도 비상",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QY2NvSktRQ0k0ZXhPWEtBRlRxdDZhRXMySmxqVUJwcFBHTjJnMTBDQ0lzTElkWVJIMDFET2Nac1AtMEtsOTZtdGxzNks5S2lOQmVtZ2tEWmRBMVNpZWdyVnRpcVNnQ05ESzhMeVhxeFhnUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "양경애 구리시의회 의장, 구리농수산물도매시장 방문…유통인 격려",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VWnhQeDZJNE1DdUh2Q05VODJxdnM3NHhNTURvQnJpc2ZfUHEzUUdvd3JyZmpjbVM5VHkzWmRsX2dQVXVsTDd0V3Y3bkF4c3R2R0NLUEdZRWdjLTlmdXpqOUpkTzhJUjhGcFE?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "20:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "WorldRUA 로봇 에이전트, 실제 동작 전 프로그램 사전 점검",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVVIaWhRTjNBdkJmdUZleTRUMU41MnRIS0d5NXM3V0RWUHhBdjVFeG5tUGlaaFBOdnFLZGozMFNDeUQ3R0JHOE1WZ085UGZEMXNLYUhnQlFFSTI4czMwTEd5VHhwTlFhVDRtNlVrNTYxNWFKcmVDdjJKSGFZRmhQbk9UUXY0OUJUS3c?oc=5",
+      "source": "remio",
+      "pub_time": "20:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[주말여행가이드] 홍천강 꽁꽁축제·철원 한탄강 얼음트레킹·해운대 북극곰축제…얼음왕국에서 겨울 바다까지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXX0RBUENnbDBTMWtPRHdiMm5UVTVhelFmRlpoZGR3VDhBazN1NlhyNGpsSy1uajVPV3hTZm1JdzZNa0JjdHZ3NVJzV1k1T3hyb2h3eXZLdWZDUVBjbElvd2ZMbmJEYlU5cHFONEdsRQ?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "20:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "DTCC, 토큰화 가능 증권 100종 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQjRBYUdlWXRuNUtTaUxOVWQtTGZGRGNrVENFM3ZRak1OT1NpakhQelhSSUlzdWpCZEZxUl9UeURBRS1vem1jcHplV1pWbHBYVFk2ckZray12R2vSAWBBVV95cUxQX29GWmVFd0V6dzVndzBxYm1JN2NGbmZJRmFydXQtVFp2dklnQ0QwQVJLeE53Sk5RQVN2cUpXeFJtZXlKdllCMlZKcG5xNlpWcHN3Q21FbUl2LS1jams5Ny0?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "20:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "산타 온 가자 성당 옆에서 '쾅'‥\"마지막 전쟁 속 성탄이길\"",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRTdfUW1FWnZaOHhRTWlycExlOHRtNll0S2Jxdi1UdGptNDV6SWxJMGdyU3Z4elRiWldCZUtvMV9hbC1aaV9xS2FQNEg0NXVYa29hZ2RDaDJubjJBVVlEQXFDRFNNQXdmQUhyVXdyb2Y1R1hKckF4NVlR0gF6QVVfeXFMTi1iYlBSQ0JkQkJMNktkTG1QS2FsS2paWUVwSU1kNUR6U2tjcVdZWHlNUXdfcC11V1d5OWc5ZzNoaW5VeGdzRGlJYUF3a1Mwc3RWM3FDeFNZZWY5Nl9DcUV2OHBkRUdBYk4zRk9NMFlCbVh6bFpRXzFnUUE?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "'산타 머스크' 주식 쏘자 춤추는 트럼프‥둘의 셈법은?",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjR1FBd0Q2cWMxM3N6YTB0VmNZV24yUnBGZ181NGlpT3o4eFJwekhJNGV3OVBBbGFWTzBFNVh1dnVhTWZuM0cwVVFKZEdJUTMycDJkeFV1Y01ndkpnUTZDV3d3LWstUXVXcFc5UEc5VzJMZzQyekV0YmhR0gF6QVVfeXFMTkppdk9VTzFxVGhmYTZZTDhNeDFXZC1rQmZad2thenFTekZncFB0ci1Ca09mR0tPdDg1bGxDRk92anlKOTEweVk5Q0FfWmdMVzZKcFQwUEJOemhjX0hhdVljUWZ3SF9rbHg4eUd6NGk5ZlBCS3BLUzJxRVE?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 공공기관용 서비스 침해사고…일부 관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+      "source": "한겨레",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "여주 가남읍 분산에너지특구 선정…참여 가구·시설 전력 83% 지역서 공급",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NTV5UVBpTHBMU2s2UTVKelFqeGhaenc1eHg5bEhuZVZCNlJoRDhudUVfbUJaVTM2YlBHUXZLY2RjNDRVYWZMbHM1NzJZNmJueXAyZnp3MEpYdG9LVkphWE84ZnRDOU9yWkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "20:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "Voyager 1, 통신 장애 후 과학 데이터 수신 재개",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3BsZG5HdlMtdmVNbXdmcWY2VEl6QXpzZEhKaUVISVVYYnA1RU9hVmx0Z1hzVTlXX29veEd5QnRqeXNUU3o1Vnlib0g4cFdnOFl1YzBxekM2NUVMeUx2cHk1cEtiQVg0NFoySnBxRVcxN2ZmMHhlaGJGODhiWmUxdW53?oc=5",
+      "source": "remio",
+      "pub_time": "20:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "옛 선비의 하루와 인생…가족이 함께 들여다보는 조선의 생활",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00WFk2T1ExT2ZSdE11eWVDS3BiVFN3djNQMDVnVGNZMVVnNXRteE81QWVRX1l6WmI3M0R2REdaZ2t0SkVhbVVKcEZRcHM?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "성남시, ‘AI 챔피언’ 최고 등급 ‘블랙’ 첫 배출 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45ZjVSUHMtQmlBNktPemRXTUd3M0pRVzhmdGQzMGcyRnlNNGljOFJUTXJLcnR1a3k3djFlLUZKZnRQVm9SOU5neGZtSQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "네이버클라우드, 공공기관용 서비스 해킹… 관리자 정보 일부 유출",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1AxMWh5Q05XdkV6MUFXUVlMYmJvNGNCamN0aUYwQlJZU2ZnbUtMdmhLSkxibTVMQWVwZTZ4ZkF1OUI1MDFuY1FNN1JTUGRtOExxSm90dF8xVkU3d0ZsWGxDNjJtdWw3WHNRVFlVU3F2OU5JbVdITGxZNlpCaE1ZcnRHTjdtdjFTNmfSAZ4BQVVfeXFMUFBraHl0amVrMGJTU0pzc1NuVWVWTHNjb2F1Rk1JOVExUzdwU1g2S0FuaExrXzQ0TVoxNVlOZ1MzbV80X01MYUxXU2lQWFlrWGJ0MnVaZFlndzY3MVVCaDhsUVRCMFlETkNkMjJpSkh4TDF3elc3XzIydm5SRGtIT1Y5Z2lqTmRvMlBfbmRKcVVZNndNVjhhV3pDNmljYVE?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "20:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "한동훈, 김민웅 `美 뒷배 공작` 주장에 `한강에 미국 항공모함이라도 와 있나?`",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5acm1wMFhZbC1Eem9rbUpSQXpoNUpUVXl6SThJN2NQdW50WXozeDZxU2ZmcF9CSlZrTjZZazEzaVNFLWVPOVgtN2ZrVlFESGdhSkdoem9jX096ckFHOTZZSnlR?oc=5",
+      "source": "매일신문",
+      "pub_time": "20:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "JevBot 로봇 에이전트, 동작 전 텍스트 생성 없이 팔 움직임 결정",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnhNN3lCaG8tZ01COE0xMmZuOXhXTmFWYl9EZ00tVUN6ZWg0a0Nyam1id2ZsQmx5QXJ2V3dEZmc0WndrWFNCVmVmNG5zYXhtbWxodGM5a1FTT3k0LUdITHpNcG9CNF9LSllTZ0VtSHNCOFZscHlIbnhGSFAzUFFMdTVRVmJUb1k?oc=5",
+      "source": "remio",
+      "pub_time": "20:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "'임신설 부인' 한예슬, ♥남편 류성재와 이탈리아 여행..2년 만에 전한 근황",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpdnNNTTZyOTFpZzNFb28yeDZBeWpROEthbDBLbkVOTzNsYTlVRUg2NFlpRmNkY2Y4MXVGdkR4VnZZdU5BZ2tlOWt0S2xaSlA1UjBLaGV2RDZBUlpJc1JXNU1HV1ZrM19EX1hCeVAyOEF0a1E?oc=5",
+      "source": "스타뉴스",
+      "pub_time": "20:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Zc3hZTEQ5TUFjY0EzdV82bFNfckVfNDZORmtZZ3BMdEd6VElMTE45MUZrZHdRTGozVTBFc1h5djdidzJvM0c4bjRpLWVZdDZLNEZrNnl6N0xadw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "20:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "여주시 가남읍, 분산에너지특화지역 최종 선정…경기도 두 번째",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52Tm13ajdDUFFPdklGSWtyM3hrWWFmYlI0T1VnVzZ1QlZlTVcwOUpXdXFvbF9TYmhGdVNVa1FRd212QTBtMnhKZHU5QktHS1NQMGtscWlqYnQ0WEtFbWFNeVRYNE85Q0Fv?oc=5",
+      "source": "매일타임즈",
+      "pub_time": "20:14",
+      "round_step": 2
     }
   ]
 }
