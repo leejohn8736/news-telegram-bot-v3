@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "방산",
@@ -49,6 +49,38 @@
       "source": "디지털데일리",
       "pub_time": "04:35",
       "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 GPU 담보 채권, 연 10억 달러 재판매 시장이 떠받치기엔 작다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Eem5MNTNWenpVRmthVnhHY28yRmZiRFIySHlBSElleHZNSlk0aWptVzZyUHpZZmU2dUxFdzNxOXFRWjYzdXJNUFdubklXSWUydFlRc0ZB?oc=5",
+      "source": "위키트리",
+      "pub_time": "05:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdHhzUTk5Q2JNQS1YTFZFMDl3azVZalFBbjk1RllacVU1THZHUk5GSzNpSS03UDBpY1FfTkxYbjJZRHl4a1Q2ZEI3TTRCMUtHQ1Z6eHlCTFc?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:27",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "“수평선이 목에 걸렸다면…” 여행 인물사진 구도 바꾸기",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TMndqTnlXbjc4ZFd0MFFoYlBRZG5EYUdwd2l2UkQ1X3lJVWh5YWVvcUlXVkVkQl9nNmNrX2xvMlZRUGtKblgyb2hyMWU5Q3JKQmM3ZlJHeDd4aFpWQzlrc3d1NGFQQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "05:05",
+      "round_step": 2
     }
   ]
 }
