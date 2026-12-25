@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -569,6 +569,166 @@
       "source": "뉴스데일리",
       "pub_time": "14:33",
       "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "남북 고속철도 일부 구성 요소 프로젝트의 건설이 조기에 시작되었습니다.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakNqaHJPOUI2YVZBN00zQ2N6dHpabERZVzAtWGVENmZuSW15VWJORjlJMXZ3S0lWeHhzejI1ZG5weFkxekV5RVdzLU5wM29zQkpOZmIyd1Z5cFVIVDNyWEgzdDctMkEyUW1ETkEyMHBpa3BfTm1Hb2hlYllJdDZVZi00TnRBenU5YWJFU29wNmlFdklSd2Fv?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "15:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) 45% 털렸는데 금은 16%뿐",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RLUJsNDNpaUdXZ3pZWUV6UjdTZlVVUmI4eVJYbE9WeVF4aVZMQmFHWDZQd1hnQnhBRW80UVJHVEY4eFF5SEVhMGZR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YUFF5SDBpbEowbzNrWTRjeEpFS0dhT21UTzhyRC0yQjhDWVBETnFWMnlIcFZSaHNrUFhOQUtxY1lQeWIwN2lDNGxhZ0ljSFhLbWJnQVR1cjlXd3Nic3B0QzJB?oc=5",
+      "source": "미주중앙일보",
+      "pub_time": "15:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "‘모두아이’ 띄운 이 대통령…“해외 무료 AI 의존, 한 번 생각해 보자”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fc0lScnJzbWtPXzd4alJ0azZwbFBnM3RGazE5c25CRi04TFVsNm10OEFIb3hCT2g5cVZHLUcwSk1YQ2hjZ0huN21lY2ljdXZHMXNfcVc3QTdBYXpZYkHSAWNBVV95cUxQRFVoZ3RFSnVIR05tTm53aENlR0ZlOEwtcUFzLXZzVnZoUV9yeHRXQ3dqeGV3c2NVa001ZGIzZmh6UWxIdm9CeWRtcTVGZ01UTVNTZUVYVzhDZVFDRjV4NmR3Rzg?oc=5",
+      "source": "채널A",
+      "pub_time": "15:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92MExGdWJrdTMwZE5ramtoS29fX1h1d2IyUmtLUUtXbmctbTRTU0NjQUV3SHlVUGNONGgxZVR2LXA0MTVPY3B6Q21VWXQ5bEYxemVhTUJwdnFqM3gzVjFKbWtjdjNxUQ?oc=5",
+      "source": "기계신문",
+      "pub_time": "15:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[주간 AI 브리핑] 미·중 AI 반도체 패권 경쟁 격화…인공지능, 이제 산업 현장으로",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vSld0R0xMelZKNjJEdUtaVU1TeVZWSUZ2a0R6aUQzcENTR3dycHFvdlVodWQzZEZLVDFyMTBXUTh6WGlQT0cwZ0V6NV9JcEM2czBtclZDbDN2S2p0eUNBaWwwZnBRdzZ2WlVGWEQ4NA?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "15:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "국민연금, 내년 국내주식 비중 상한 24.8% … 한은과 환헤지 1년 연장",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KenZBaVo3c3dZM0F5UXZmMDdyM2t3eGxwZ18teWIxNjdseXVUd29UWE1pRXpXMng5THRPSHRYeVRncTBOOUlQZGhpalVZMGZaZU0wdWtyYXBKLUktMlZTbFdEYUFhTmc2Qm1n?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "15:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
+      "source": "동아일보",
+      "pub_time": "15:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ObmJDNHIxTHlnWnY1NXFCSm5OQ3J1NzVfWjAyVFlEUXJlSFRVOHcycUFIRlZzOEVacV9XaldMX1I0S1JIY0VHVnl1Mk5FSWV2emQ2UjVacXdDQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "15:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오·제주반도체 둥지 튼 제주첨단단지… 10년 새 고용 88% 늘었다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hUHcwa1d4UGdrbnJZV29WUHZuLWVQVURUakRFOVZQQjRpQUY3TV9JWWZmSVhhZWVHTmxjemhqRjJudWItNnRfblpiYzlSYWF4YzhOYlF5NHVRQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "15:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "임병택 시흥시장의 바이오 승부수...시흥과 송도를 하나의 경제공동체로",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aZEUtYXV0dmpFVDE4NFYzZHVZU0NuRlRZZVFSNkNwNng1SGRrNkE5U0dvZ3BEQ2IxSzM4cEpsem9fV3VXNmFfakV6bTBseWxXeElKaDhtUHZiZw?oc=5",
+      "source": "아주경제",
+      "pub_time": "15:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVkMTNGSkxJZ3FzR3dmX0xKX0dRcXlJXzA1cDhCeHhHZURuWktHNW5LVDNSbTF0eThUbFpQaHNIbkFMVEZvWmJsVVhkWU1aSGJHLWZxQUlyMmVNa09UV2N5NTB1M0xvdFpsbV9ybVhNSjNWSjRienZJdE1KclMwYjFyNUY?oc=5",
+      "source": "스포츠조선",
+      "pub_time": "15:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGc0YlpNczhxTkVweGpIUFRCa0xqbDJlVnBFNHZRNFlYbzBMcU1VYWxWMlBQLWlSdHZlcHVCUmJGYkxwS0Q3ZV8xWU93WlBySHdFWTVyamwyZHB6emNqM3h0SnNfRXpSdm1CMmMxLWR2SzFpTEJ5ckFEUWZkdmZaeHZFdVN2RHJ0bUtJWUNR?oc=5",
+      "source": "조선일보",
+      "pub_time": "15:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "‘반도체 소재 중심’ 체질 개선 나선 OCI...업황 회복 맞춰 설비투자 확대",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQjVabGZvelkxWk5JZzR1c2k3MDFoa3JvUUhVTXZEcUFrckNjd2N3WXJmZ2duYWs0dVZORDJ6OThoX001R1djMWVRZGhRWjBpWjhHZkF3?oc=5",
+      "source": "매일경제",
+      "pub_time": "15:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "[게임사 차기 리더십 점검] [엔씨] 다시 홀로 서는 택진형…'박병무표 확장' 이어받는다 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejZZbWZyZmNnWVloaVJkcXIwWlM4X0ZEMXh6VTFvbVRka3lMQWltX3QtZktJZ0tKSlFQSHozVmJzdlY0LXM5emR4UldtV1RyUTczdWRFWldHcDN2eUw1WjhWd3BjYm9BcVRGcm52QkZFUjZLVkg3VW1PbV9oOWRWVEhhV3JyWHVkZTVRbmpzVQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "15:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) 4만 9,665달러 반등…숏 1억 2,000만 달러 청산",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ycTRtLXVUNkV2QUtGcVZwTG9QNzQwYzRfbVhaZUhZZDBQWXFvWUF6dS1GVUFBeGxFdjExQklqREhwR3ZQblMtSWpB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "ETRI, ISO 제조 분야 첫 ‘피지컬 AI’ 기술보고서 개발 주도",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YcFB2MWptdG1nTDRQMnRQRlFqdHhGQ0xuNmxVaEdUQmpmak5tZW5SZmExVUNZNEw1a0pDaXZ4WlZYYWY2R2d0UnROdjhScDVBaDVLbXFoemZhTGYtcnJ6VVhScVdxQQ?oc=5",
+      "source": "기계신문",
+      "pub_time": "15:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "[디지털자산 2027년 전망⑤] 주식·채권·금까지 블록체인 위에 ‘모든 것을 거래하는 시장’ 온다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80b1hKUEhUdG15VDd6V0xmQnBJNUNxV3ZFUFl6ZmE2T0pGdmVKcExUbER3ZzlObzdORFV6Rmo0V1dyd2VTZWw1eE1JMGdya3dFel9iVlBwVzY?oc=5",
+      "source": "블록미디어",
+      "pub_time": "15:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "관세청 세관신고 웹 해킹…개인정보 86만명 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tNmhRQldyV2MwWkxqNG5zT1lRNkRLMUloUDg5MW1saUVJbjNodnJQU21PMjdvdFB1UWkyVzlUdXNHODc5QlZWaTFvazFnbjM5Z19rSFFVTkpia3lDWTVHNXp1SFVLU1c3aU5wLWQ0dw?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "15:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 신작 16만개 시대…원스토어, AI 제작부터 출시까지 잇는다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wX0NHTy1kcEt5elh0R21HdnpDeUh3U0hmajBuWFBnek5tMjR2UXRxY2JkQ251QUxQbDdLd0xYWmJ5OE5SUlc3cmNDTTRzNzZTempPendMb19Xa3l0Q3R5N013?oc=5",
+      "source": "스포츠월드",
+      "pub_time": "15:09",
+      "round_step": 4
     }
   ]
 }
