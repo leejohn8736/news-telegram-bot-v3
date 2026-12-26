@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "피지컬 AI",
@@ -321,6 +321,78 @@
       "source": "매일경제 마켓",
       "pub_time": "06:15",
       "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "현대오토에버·스트라드비젼 8~9%대 강세…자율주행주 상승 우위, 텔레칩스는 1%대 내림",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1YWh0OFRsTFFONWJIT2NBUXRfci14MEtHN1F4SFNqZkhfdFpKc2pFMWk2LWtlM0puQWc5ZngyTW5LSExmLVlrMlJwM3BBWUNmY0JvU3gzaWIzVlE2SXBKQUxlZGlwZFdP?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산 상위 1% 기준 34억 원…1년 새 문턱 4억 원 높아져",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXRnJlZklaMnJPQm1EdzRlWFdtdklCUDQzODJuSmJ3Z1BpQVhtUFNKT19UbDF3ZFhxSEp6Wmt3OFlTR0lZYTY0RTNkNVM2TWhDck9uVVdYc1JYNGtCYnd4cg?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'빅쇼트' 버리, 엔비디아 콜옵션 익절 후 브로드컴 베팅…AI 칩 판도 변화 예고",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkV0YVVpUmFOSFlzczZRZmpzVloxY3B1RWdLTkpCaE5fYVFQeW9TelNyN05BcElza2g5ZjJJTnVYTkJydDR6d0NzYWlFa01xX3d0aTNMMDlPQmdtWG1nSXJWM0VJZE1aNXZsc0I3VmVVcm80bl9HdG1ibHJYVGhMOQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "안시킨 일 하는 AI, 구글은 어떻게 고쳤나⋯'제미나이 네온' 학습 과정 공개",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUF9MUDl0QlNiaUo0bmFVLXBFcndhTVpkSHk2d1l1dWlLMFZLYWttZGNnbVdDZ2Z5S1JwbmFoZm53dldNV01sQmhnNA?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQWWhkZVpSTjYwWnVhZlVUVmEyb0JMa0NTWTNGM3RjZjFiZkp0QzFoQ2hSNXpRTHFZOHBVSUNITmhnRDdYUHlVWXItMnRwNlpZUXdJdW1MNGJMMmPSAWBBVV95cUxQYlBRTjlMNEo5Q3ZhQ0lpSlFDT2poa2VyWWd4dU5vcFJxY3NEWGRQQzNUY3EydlJyN0xWdGc1OG9EYUVqRWpBcWlDMkt4aGlvQ044WDM0Ml9PS2dMX0lnank?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "[아이! 지식공장] 전기차도 추위를 탄다?⋯冬 배터리가 힘을 못 쓰는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WLWVLZm1zbUhId3I2OFhwS0ZiYUdhMkE3QzBwLXlCRE1pUW5wTDBzR1V5ZTRsdVVLYVNEQVZPMF9VZDlmbVJVT1FITQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 범죄 탐지 AI, 오류 수정 후 성능 66% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwTERkX29rM3M3azFWYW1vUXVZZnVKNWVqRjU2N3NQcV9PQWQwVHpqY3dkNTNfYXM4WmZpNjdVMElCem1STWpZclFoZk42YnRwOGpHYzFoZm0?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 프리즘] \"성능은 2배, 비용은 5분의 1\"…기업들이 \"AI 전사적 도입을 꺼리는 이유\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LSk9rTHJnaVF5RnhhZkRiendCYkUyTGpBS003R3RaN0V1TnBWMmRMTXI5TG9sWWFqZkNQVUxhTmtqWmNqWnlaNFFWRHBqd3pSYnVyY1pSSHJOLUJMeUNYMlBjYl9DVUZaU09jMQ?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "[격변 2026] 가격 통제·구조조정·보안 쇼크…정유·석화·배터리 '생존의 해'",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00SjNqa1lldVZBQldIbjlPZDBnVXkwcjlHWWtiRjBiVlF0dHY4UWtpdnBmakpvaWlFRTlZdEtITkI0b3N5eTc2SGd1d2pEQ2VRazQ4UQ?oc=5",
+      "source": "데일리안",
+      "pub_time": "07:00",
+      "round_step": 5
     }
   ]
 }
