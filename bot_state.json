@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "네이버",
@@ -385,6 +385,198 @@
       "source": "뉴스핌",
       "pub_time": "08:06",
       "round_step": 2
+    },
+    {
+      "keyword": "FOMC",
+      "title": "[12월5주 글로벌 증시 캘린더] 올해 마지막 변수는 FOMC 의사록…2027년 금리 향방에 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xN3ZBMllZRXdEWjk4R0RIZFBDcWFqXzVvbzczcHV4MXFCNGU0VlJFOVFKVWxZaHd6Z0dBd2ZkeGEwbjZGMEQ2eTJoMmluYUozTWduY0g5WUZaYmVJNlgzVg?oc=5",
+      "source": "https://www.theconnectmoney.com/",
+      "pub_time": "08:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "베트남 전력망 36개 긴급 승인…필리핀은 원전 속도",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SUjBJV0l5RVRwREQtdFAtZ1V1bDNwNHh0Rmd4TWY4bXBUSnlMRmNnMy1kejlLdHVRNXhSOUl3cVlYajZxNTJfVGZSZkZZVWQ2RFlnMmxZcTVFSmNTcWtGUVc5V3o?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "08:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[서학개미 레이더] 비트코인 5만 달러 턱밑…28일 한·미 증시 재개 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yQWFUeVY4SFhiVkU2TVpzckNDa3R0TVh4YmhzdVdyWE5Qc19WS2E1Q0c3dVpUVm05aTdSMGVmdEJmWmg2eTRFMURB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UbnhXY1dKUm9nemtiNzVzRENZanVkdlRhekVXd0FIQTJwenc1cFFsZFFvb2VLTGVBcnZWRUUxRy1vU21uUHdLYktPYUMyM2lneUZuNWxXaWY2RGRmcDZhVg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83cDNpSnNmSWxCbWQwSmk3Q3pCdm9IOVZMNUY1ZnBEdldzQVNkaVVZMTdLTjF2ZVFNbEpJZU4wa3FuM0VscDlOelljOFhWR19mNmNodE1ocTFRVVJ6bDk4cg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 동남아 전담 본부 신설…현지 생산·판매 전략 고도화",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjNPUzFCVllhbk9Mc1NPcWdYbGY0akg3VVNvWFFpdUN3M2xLekhhNGJnWEprMlBuZ3o4cDMtZTZKTlBNM0I5bWtvOWxBUFhRamV2dTRaRlhvOGd6MVF2MklNUzJZQQ?oc=5",
+      "source": "PRESS9",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "청주공고 공동실습소 'AI·첨단기술 체험교육' 2714명 참여",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zeFVGQ3RKZ3RzMFBMUm92UXlNa3dtbkxJZFJ6NkY3QmZzRTdqQTBSZmg2R2NKVzhkcG9fWlNQcW1XeEw2SVZmWnllUFpSTDA3QWlYbmZ4cGdObGR6?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지신산업 연평균 예산 37조원…사업화 지원은 0.3%",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIS2xGaXg4T3dHYU5wR2I1MUJhS0RaREhsdVpNdjUwM3lqWjd4TEloMUpKRm1waDB1WkxRSEJOcWFkNlo4ZWhSVmFRaWMyYmI2SGd4Ymh6QUJ0NlFoOTV3SFY4UFg?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "키움증권, 조건검색 AI 자동답변 게시판 개설…주말·야간에도 상담",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nTkxoMTZGakEwSnBFQ3FQNHRHcGltTWdHblZaX2xvcTZ2bTU5QTBrelRicmZtM3FHOHBnOGVpTk5UZ200MmYxMDVJb2JINDBVTURxQXIzazRGbVpacEY0TkROSWFwZkIxRXc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "08:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[서학개미 생존공식] 엔비디아 주가, 서버주에 밀렸다…SOXL 개미 -11.7%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsTGNrQ2djYVo3RERpWGFMbDlFVnJDalhNVWR1TUUwVUdiQm5MVHZKcWR0NHBVWmk3RGRxd1RPc1JqSFRVVWZLc1pB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNG9FYm04M2dDSGtISEllN1Zja2hiQXFvUWsxSmE2cFBLMkZtTXl5X0dRSi1kWWkxRWU0REQ5NjB0QVp0YVpmOENvU2JFbkJIWVpoZ0hR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "08:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "텐센트의 새 캐시카우? … ‘정리·정돈’ 미니 게임으로 북미 차트 점령",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSVczR0R3Nm9KcmFtbUtJS3pJNnZOVDdMM2ExUEhtNHZ3S0VvSVlUczJHekN5b2tvc2ZvdDBIR1c0cTJCaVlnWUs0R3daSW5iUGYyLWw0Ukh2Y3Z1eW1UVUV5LWNGVk9oM0lMSg?oc=5",
+      "source": "경향게임스",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "금융권 연쇄 해킹에…유럽도 미국도 '속수무책'",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01aXMxaE9ralZVN0ZrUk96TWZXTVdIc0RJaW9POGhQWlFGS3k1Zkd6SkVJdmU5Q1cyVndxcnNxWWtiOGFudEROVGdHaDQtaU9oeENraWZnc2tqamRkODF6WmNUaVdEVThmMXRjQ0RmSjY1OHJZ?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "08:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "'138억 부동산 부자' 수지 \"집 깨끗하진 않아\"…청소·빨래가 취미인데 반전",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oQkhwcjg0bzdCaUh0NHpQT3UtczNOQ1RubjRGanFhaFYteUQzaFlmZ0xwbk9YNXhKd0tKbHIyeHplT2lnc2lubVpza01TT2FWNmcybg?oc=5",
+      "source": "엑스포츠뉴스",
+      "pub_time": "08:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "'불곰'과도 전쟁 벌이는 러시아…사냥꾼들 우크라로 떠난 탓?",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaW9ZdWtyaHh3VXRwcnJDS2pVaENHRUV6UjlDVTNURFFOeWdETUpWVEs0ZmRMZS1BZlN1a0dnTE91NzlFX1JydG9XZERxMFZyMUNoSWllWW9fT3RCcHM1dkgyOVFpQnllZE00NC1fZkc2WExxNHpDYnJOUC1aNDRTRDV3Tm1PMDhSR09QTHV5aldiM1BVY2psRG15SktRWHI3OUMycm1IUUZJSDl4YjZ0QUVwZmM1ZDJzLWRrUWV0dmlQcXg1TmRfMHE4czJZa0FFaVlzVUk0aw?oc=5",
+      "source": "전자신문",
+      "pub_time": "08:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "손정의의 700조원 AI 승부수 '삐끗'…자회사 상장 보류",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pallRWjJZc21sR0swZUVMdldxbmFnQlNZOFM4WkRnczB0RV8xMFZ3dF9KcDdSZlR3Y1RFU1g0MnhWd1pKYmJqWldyTmNGNDhIWlpGcDRzcGt2QQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "09:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "지그재그, 직잭뷰티 선론칭 상품 거래액 약 40% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHektOTGpJMHdINURWSERBM29MM242MlA0R1AyR3h0cTRQbWN6MDlmZEtrNU5udFhEbXdicWNDSE9OaXE3T09PQmc4U3RQbU9mSkpTcVVFVXVZanZ5M0l0OUF4bmJZUQ?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "08:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "주낙영 경주시장 “원전도시 경주 홀대”…공공기관 지방이전 재고 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jYnhDRW9RTFNfUGtRUnk4UUN6dEZGRWQ4dDVrUGttSTM4RVYwRDhPdncwaUFjcXo0eEZ0akdNWEFmOHR6RlYzS050LVdrOGl4MGZWRWJzdGg?oc=5",
+      "source": "경북신문",
+      "pub_time": "08:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "월가로 들어간 비트코인, 탈중앙 원칙 지킬 수 있을까",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DTEtMYkRuaURLdXJwektwNVlyQkljejQtOVhQdDVTRk9SOEJYZ0hRc29Cc0QxNDVTckUxWDRwX3BRb2NaZjUwdlljQ3FSV2NLOXVid25Ha2ItT19jbFpNbmxWZ1RqZ01zWk5uSHZlQ2I4X1U?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "08:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "45세 모델 김자연, 70세 남편 삼성전자 손영권 고문과 다정 댄스 \"더없이 감사\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRVgyOUZzVkRhbTh5bXNwN0VLZnVaak9HZlFvTG9laFhYeWM4UjE1c1JCbTRROVBKS183UUI0aUV1eGE3d3otcnhIeWdlbWtnOWxJV1htWVlDYnNRYlFYVW9NV0o?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SV3MwX1k0NVJNbVdHRXFDU25hYnJ0ajR4OGNkSUtCTFIzS0tHMUJ5eXpNZkQyeFEwMlV0cGQ3ZHRodlk1TnZjXzFCb3h6bFV1T0lnRTY1LVkxUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "올해 AI에 속았나요? 내년부턴 모두가 깜빡 속을 것입니다",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNcWh5aFh1LTUwZmFEUlBqZ0xGOUw3T3R2T3oyeFc5Ul9INXRZRVZ0d3NFSE50a1NNY29PeHRLTjMtTnlZZGJMRlpCU2tMQjVza3hkLXlDRE4tU0l5Vjd4djNJR1puUEhfNGVUTEFIMW95QnhwdldmSkRMTk9lTFh1dy1IUHFSXzBaYldXbk5NcFAwM0FKSkRUUzVnZ1lrcTRvem1qTWkxMnJKQjVmMU1BcFJmeEVKVkJ0ZDlTLXJJRXRzTUkwMS1RMTdUTldSaWZhaWo5NWlkdDlQYkRQM2hELW1XZzFxYU5pRmFQdVJMSzJWWWY0VE9jMmZ5TUtZNUZESU1GOTBZcFBGRjdLNTdvNUxrZ25yZnlxTTZIVFlrcmtsMXdJRzR6enFrLWJmZkRfVkY1RklCUk5jcUhiSDZ3WVFTSmkxWHBvM1RsbHV4eFJVMklYdmYw?oc=5",
+      "source": "지큐 코리아 (GQ Korea)",
+      "pub_time": "08:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "안드로이드 윈도우 게임 앱 'GameNative', 안티치트 시험 지원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YUUU3cW9tdUc1bEFXSFA5SEJNMXBSV3dCVUtETVEyVVJfSk1PSU1fZ2VQMGJrMkNxT08yZTF2UTF4YmFFb2kwVFZZelFvZW1YZFBacWU3VXUwa0tNRWJFV2xwX3hMVmZVbDJ1dV96aEU?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "08:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "86만 명 정보 털렸나…관세청 여행자 시스템 해킹 의심",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaRHNiUnBmLU5pdGhhOHZYaGJHQ3lsWDQxWUY0cDVrRDRIWkh3YjJkZkQzUFVSM1FzZHJ0TFRwRFhwZ3loNTN6bFh3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:31",
+      "round_step": 3
     }
   ]
 }
