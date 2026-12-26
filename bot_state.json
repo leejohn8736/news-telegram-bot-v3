@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "피지컬 AI",
@@ -89,6 +89,86 @@
       "source": "토큰포스트",
       "pub_time": "05:03",
       "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uQk5MTThFLTlRakQxZHYtcU9yZm4yLUJaUVVGbV9yZ0Z4Q3JoZE8wYU1ESFRMMVZKSHBPeGYxdGVNSFJ0OXVaWC1LamNNTkFtSlVVSERIdEJDZjdSNnVocXJGOXE4NWVtRWF0RFFMYmFUaU52UWdN?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "반도체 넘어 ‘학습 데이터’로 번진 美·中 AI 전쟁… 美 데이터업체 줄철수",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNajlTX1RLMmtHU0VkekR1WmZzdjNUS0pyWjg0cHFIeTRKdFo1RFg1SHBEUi1VRVRNcGI1QnVnNUN5TlhBUGhFa0JVQ2FNaTk0RkRXREJ3ZzNEZlBKdHVLcjVRM0J6RE5zc0pnbHlLdzNTNDRXSFN5bmJPZl83ZFJJXw?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "SLL 결승 교톰사고 vs 낙구리방범대 맞대결",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtcGdvVXRRVEJiczhFUTlpc0RXU3RoWExXdWJWQ0ZGTFFJSERYZDQtU0RPYm11SzY4dE9aZ3g5UFktZDd6SjViejNzUQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "05:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "전후 우크라 안보 보장 놓고 갈라진 미-러 vs 우크라-유럽, 재발시 참전 여부가 쟁점?",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYi1VSExpNmZRN3psVXQyMGRHTmhuM18yWUdBNjIzMkYtb2NwZXJoajdNNWVaQ0tsR2g3Z3pRS01pNU96TXRQc0dGbnl3MUc0YjRJQ09mdHV5MV9oTzJ0WGIycV9sY3N4T1VfZk9B?oc=5",
+      "source": "바이러시아",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "[AI 보안정책진단 ②] 운영 맡겨도 남는 기관 책임…공공 클라우드 보안인력 과제",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoMUJhblo1M3BrdHJJa3pYUkMtUEpUeUkzdW1QSEdFNFNSUTRRMDBMM19rYmdVN1JlX3V2NGJmMVpYSlhXTk8wUHBkODFEQTZpNTd4S0VtUXFHV1VoZm5BUWpFYS0?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcEl2Mng5WjZlRkpZY0NxaDBXNGVNNnc0cy05UGE0YWlRS1FnaS1hMjNsbTdFSlhmMlIwMnpvSF8zcGlXVGF3MVByLTQ1TzNudHc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "05:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[뉴욕 코인시황] 비트코인 5만달러 앞 주춤…현물 매수세 부진",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tT0JBLUR2UHpOS0I5Z2I2ZjJLbGl4aWwtUzdYRjdrV2JzTFRHcHpYcmUwc2F3NFNUSjk1SEc3Wl9PU21LUjFwdFowT3JzMElKLVZqZmJwLVM?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tdUVsYnJXa1U4M1I4dk9LaXJZbUMyYWotSmtOVVc4RzREeGxrTzA2elZWa0d6NVoxWU5GUEgyUWljUThqYWV5eFZmSHZwSGVqY3JvdzdadkVITGfSAWBBVV95cUxQRk9iTG9YTFc3bDVNSm9qd1hqQ0diNTktZUlRWnB2aXc3NGRYcUpRTFBvZFl6N3ZRdzd6cXRYTVNDRXBaNWZZcTc5bWNMODFZR2V4SE9lb0hxenlmV2tvZzc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlV253Vk1MT1paRWYtX0E5VE9DT3cycmpPTzdGTnRYbXVQbGFrRkliNEpuOUFEVjBaTzJpZGhSOFVJTE9ELUh2cjBMTWM1UHRvWHc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "05:47",
+      "round_step": 3
     }
   ]
 }
