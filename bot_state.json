@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -81,6 +81,54 @@
       "source": "동방일보",
       "pub_time": "19:46",
       "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "벨기에 방산업체 153곳에 사보타주 경고…드론 공격·방화 위협 고조",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYkhtcFRZMEJnNjNkRFk4M1JPMkNsZmNwSnNvenlaR25iVnNtRVE0aTZUNDhxYjdGM3Y5T3p4dnhBSDlWaDJkSU9VZi14ZGZvYWtUNHZDTzVJZTYzcTJlX25HT24?oc=5",
+      "source": "드론매거진 뉴스",
+      "pub_time": "20:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "대구보건대, DHC 우수학생클럽 중국 해외연수…AI·재활로봇 기술 현장 탐방",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ISUkwZU4yblE4S0FIb04yVEo2QWRIMW4ycU42SlJLQWlHcmV3NnhrV3poMFRnVk1BZ2NwRGV5SzdtLXJwRExiRVVVMlZka2ZPSTNGanEwZl9HdjA5?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "20:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "[주식핵심 체크포인트] 기판, 업황은 바뀌지않았다 (feat, Still on my way)",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnZ3b1pkYU92OS1LdXZOMWVrZlAxLUJQaUo4ZGxoQXBSUk5peWFMM0pmQmRUUl9ZVU9LOEh4V05EenhrUlE3cmZ6SHp6RkxIZzFJSFp0azFXanRiVUZkY2NKb3o0WWFTNFhmSndVVUdfZVJTNDdHd1pSZ3pCZExmZXQ1V1Q2UQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "대구보건대, 바이오헬스케어 창업 활성화 위한 'Deep Tech Day 기술이전 포럼' 개최",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZYmN1cFBBUnRhQXd1Zi0zRlNQSG1ueXE2UGRoa3BfSkliN0lUak5WdGtfVklGQzJIWjBvRzVwaFBCYmJBNENNRGQ3alNXRDdSY3lXM0hLZ0laVk1r?oc=5",
+      "source": "아시아뉴스통신",
+      "pub_time": "20:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "할리우드 전설의 반전 이력…클린트 이스트우드는 부동산 거물이었다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bmJPYjJTR3Mtd2N2UHM5RDNWdE9felA2SG0tWHZuRlNlS29wVVlDdnQ4SnE4cWhWUnlvdFl4RGJHUGhvVlg2RUFJNFNaZ1F1NGg4bVkxRThPTjBjMXJ0Vw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "20:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "통신3사 5G SA 전국망 구축…전용 요금제는 보류",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtUFZzUjllVW5ERUh2d093U1lTRFFiTlIxUmF2eFRmX2RCVDFRcjNVcUQtVWxRaC16a0dMQUtMMzJjUklleFlGTDBZWQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "20:20",
+      "round_step": 2
     }
   ]
 }
