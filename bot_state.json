@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "피지컬 AI",
@@ -41,6 +41,54 @@
       "source": "서울경제",
       "pub_time": "04:31",
       "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "늘봄학교 교실 놀이도구는 블록·퍼즐…보드게임도 운영 사례",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jd3gyY2t6LUxEdmZuQzZtNy02M090UWUwc0lUcjV1WnZZbXp5ZG92QlFFUk81bXo1NU8tOFdEZUtuUkVGbDJlU2NLc2ZSQlN4Y2hWMHQtc2IyYXVFMjNZdGZpbDRHUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0lJYmJzd1pham0zWnk1QWY4MFJ1bm9VSFNLMGRQMVM2b21BaDh4S0h0T2pTVkFNMUVUR2VtRk1scHBMZk9HRlBuSlJmZlNRUnpLS2d5M1pvOEZDZ3ZpUEJmbDZUTVFNZzZYTVljZGlxUjdmUGJfTXVNYVdLNEtpVFBB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 위협에 비트코인 창시자 행보 관심…“옮기거나 현금화 가능성”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QOEI5b0c3OWZDWjV6ZGwxOVZYSWs4OEEyXzdRbktaTzBHQVZjLWQ2aUZrY3BrbTJZYms1aFRuQWszS0NSY0tiWkdpazh4U1BhaGtYN25ySTNacFU?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "AI 비서, 하나일 필요 없다…카카오의 '하츠'와 '모두의 AI' [김현아의 IT세상읽기...",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2lQWmk4bzVsOGpWWlVnV3pTc1ZVNkZ2UlBBejN1ZXRrRm5FUzRuUms3TXpLRTBxWjNUMmE0WnVvcDJTblpQTWRNbWFISFNyWF9sMnh5Uk92MFJQNDdqTEtjd3VPa3RxOXVkRnBPQU1uMXBHRkJ2TFBieEFFX3RhRA?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 19%↓·하이퍼리퀴드 11%↑…내년 호재 5가지",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dUFMcl9xcVNMRUVxa0E1bFRTak5rNUdkMHQ2RC10RlIwZm1JUzg4Q3ZnMW1MRXI2V0lqU1d1OEdFRG9wTTBEWDNIbGozZG5FRVhvUU5xVUk?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[모닝 뉴스브리핑] 비트코인, 성탄절 5만달러 안착 실패 外",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BUEVIMjB0eWtPZkVwTGxOLS1GN21IX3Q4SWRpYkJxTlBHNG1SYjBJR3oteWNzbWdKaGx0c2JPeE1XYURGS1BnM3g4M3lvZTU4WXhiV0dFQjbSAV5BVV95cUxPUmhxTDROMXp2aEhiY2NNNUlJejRTLXlycndiUS1zSVVNZjBoamxtbTJmS296OWpFR1ZDdUNEUDlSa0MwUzZxbXg0bU02ZURUWTZ2NGUzelpIenFyUUxn?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:03",
+      "round_step": 2
     }
   ]
 }
