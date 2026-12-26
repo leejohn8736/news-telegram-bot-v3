@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -433,6 +433,102 @@
       "source": "데일리시큐",
       "pub_time": "18:03",
       "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "캡콤, 바이오하자드 레퀴엠 스팀판 데누보 삭제",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14YXBPc2w1b2lOdTdtcXlRZXpkUlRHQ1BJWGVpZzJOYkozVElNbjBUTDRxRDM2RnpzQkRjcS1qNE9lRWI5X21rUUtuYnoxdFpnbTBzUWg1UDnSAVtBVV95cUxPYUcyV2RXV18zd0ZMMHVId2ViMzh2Sk1iSktra3RoZzFkUTFaWlBJR0JQaEZPRWlsbVdORmxQTE44SG5PbnY4Z1RYMU8wNjBpNlJJMFdEVlVWMTFz?oc=5",
+      "source": "게임메카",
+      "pub_time": "18:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] \"비트코인 해시레이트, 고점 대비 14% 급감\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbjVSWXg5Zkh0ZXN0a050c0ozV3l6Y3QyeWI3c3ZhWWJsX2w5ZzhXbHFSYXJoS3VHMnEtdmpoNXljal9MbGhCd2s5aHBQNHFt?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "피폭 위험 현장, 로봇이 간다… 국내 최초 ‘방사선 로봇 실증센터’ 첫 삽",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JamgwdEFkekUzckRRQmlrSWJuMHZlOHpjWk5hZ3FuNURVbHltNkRxSHhDMS00NEhtTDRwckFoZEJ5b2RnZFZuTmRiZTBXM2N2S2tpeUdEMGRlRzh0eWpNY2tfekllLVhoaVFJbW5R?oc=5",
+      "source": "산업인뉴스",
+      "pub_time": "18:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "연말 지역사회 파고든 에너지ㆍ공공기관 ‘맞춤형 나눔’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ncl96Yktob1RZSlpaVnBqSlFPTzRRWDFXYXZWakZ4RktBbm9KS1U1dGc4TUZib0pJYWZpaWxCYWVzTVgxRVJCSngwVnR2c3pfZzNDOWRaX1BISmctRmxvMEh6YWU2aXF1QV8tUS1R?oc=5",
+      "source": "산업인뉴스",
+      "pub_time": "18:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "포항시, '2026년 경북 AX랩 성과공유회'서 제조 AI 실증 성과 공유",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tWGlSR0xRUUhfZHJLdDQ3cFZkcnJDQWFYQ2toek5rU3hzZEN2VlFZZkNFNEdaaWRoczlUS0I3TTJabi1oX3p4M0hQUDRMOTdla2QxTnNULVMwdlpFTTRBcUR2Smg?oc=5",
+      "source": "매일일보",
+      "pub_time": "18:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "'울주병원 발전 군민협의회' 출범..\"공공의료 홍보 앞장\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vUHExUnNySjZSSmlaYk1lR2xxQVE0NU5fZUg5T0VPdFl1cjQ0cEExUUZyQXNzcW5jMXVLT1k2MkdQOEtEWWlXdjVuZXYybno1Ym0xQjBMZ1FNdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "크리스마스에 현대백화점 식품관 찾은 현대차그룹 정의선 회장",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE43TXphTHd6dmIzMDU2RXpzTXpQR2wxYzlFZS1vX0N5YkE1VF9xY3drTk5YbVIzU2NTaFVQcHdkRldaUQ?oc=5",
+      "source": "남다른디테일",
+      "pub_time": "18:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "“사냥꾼 전쟁 끌려가자 곰이 사람 사냥”…러시아서 ‘곰 습격’ 급증",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XaEVPMFNyNkVybGJYS0ZKSmdiQ2NDYjF0Nl9YU0xaYUtxUEMtREV6dkd4NkVFNllEckJZMXVPRXk0U0RsTDRLN0tLN2NMZFlneHFVWU9IdVNsSDlnZVM3V1BweEJWX2NWUHRhRzFn?oc=5",
+      "source": "한겨레",
+      "pub_time": "18:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "일본 질병분류, 게임장애 대신 ‘게임행동증’반영",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05cE0yOEcyTTY2LWE1LWFvTjVNYXZOZktaY0U2WnNzZWtxU3Y0TzZYV0VoM0VCOWxYTkY3N1drUjRYVkg2aDU5cGxQOGpZZUhZTW00YVdCd2vSAVtBVV95cUxPaDQ2YjFUV2dFeWtNVnA0dnVOVG96b0gza2JFUzhfSXRMcEJ3bkpPN3lXWF9HZGtMNkl6azMzUXlyb3NHRVN5OVEweUhrYUN5dklSajlvUDFtUVpV?oc=5",
+      "source": "게임메카",
+      "pub_time": "18:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "별풍선 터지면 춤추는 로봇…SOOP, 피지컬 AI로 방송 돕는다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53NFU5bDBZMTNaY2x6QkFYbHZSb21OUk9vQVJkY3dYYlBZYnBNMl9kRjM0OHZLcDhIQVZ1akVxTlNrRmNXNkhaaG9sem1xMkJyTnZxeHZleHpHVUHSAWBBVV95cUxOb005aWpSbEo4UEswRUF3WGQ1QlFjaTQ4UGlsLVEtSDlTaUNzdU5yUENybDJmN1FXeUNvX0QtVWhIQ0tsNmJrbEl1V2FzQUh0YjlzX2IxRHJNRW5qNExaWGI?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "18:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "문경시보건소, 경북도 공공의료분야 평가 ‘우수상’",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ObnlhNzJwX0t4MGRERkVSQmFhVkxlR2VJbTRMMENfM2VUTzFpVzg4d2llOHF3YTVwN25ianBQaGRhRHVHeWJObHFNeldjOFhSb3ZEWHl0T284cVl0YmxsdVI1VEM4NXc3NFZXMFVwaw?oc=5",
+      "source": "경북일보",
+      "pub_time": "18:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "스팀 ‘AI 사용’ 표기 게임 추천율, 기존 대비 18%p 낮아",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zSjh4VTB5QWY5OTlIVnRpdDBxeUY1aE5Odjg0ajNUaUpzNHZUVWtDb1lsR0JaTFVUOUhMMlppMnBJNGZHRFB0RVhiaTVvZWJQdmZxZWVpSzfSAVtBVV95cUxOR01PaE00NXAzM2hSaS1qVnRFU0Z0RkRtajlrLXdEX0FXUEJSZTZxWW0wVzIxakhSUHhQVnhLeG1uLWFXX0lTLTNRNm8xaFE2aTJjYndyZUhwZTJJ?oc=5",
+      "source": "게임메카",
+      "pub_time": "18:31",
+      "round_step": 5
     }
   ]
 }
