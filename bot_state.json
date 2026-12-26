@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -289,6 +289,70 @@
       "source": "천지일보",
       "pub_time": "17:16",
       "round_step": 2
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "추경호, 산업장관에 ‘2조원 피지컬 AI 거점’ 지원 요청",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHA5SnpOd0hzZ2lBbXhCRG42QUxiVHZhcWNISmxXbGNDRFRIdFFPLVZ0TTVSVUNzRXEtcmFQTGd0NFkzbzByM3JEUC0wYjBtcFYzVldOYXdtMDRGd0Z1ejY2YmZVcjJzNm0zbWd0QmZXUU9RQlVKQWZwZnhLb1ZvTw?oc=5",
+      "source": "이데일리",
+      "pub_time": "17:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "조선, 양강도 산간오지 삼수군에 경공업공장·종합봉사소 준공…11번째 지역 준공",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kV2NqMzk4alZNa3k5NVduTWxFamJ6bVRlTWdPWHBpZFRPb0hyRS03Z2FNNUZmbGprZFVNZDVPa2NFX3pxaDZUT25DeF9LMXdlX1psWFV2R01MVmRJMWYwVVRjTzdMWldZaVA2VE1R?oc=5",
+      "source": "현장언론 민플러스",
+      "pub_time": "17:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUc3TVR4TjQtajhnMXRYQndZcmtoMld0VHFFdE0xVmRONDI2TGJ2WDFHb0J4OTJCNjZuRkRGWjBWMDlLSmVNanZ6dGNoa00tV29hRGhfRVNGRmg4UFNnMlpLLUJmUFcycUtiSnVabXh1V1l3bmJwd2h5MzE3bk9LMU9oMkJZXzQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "17:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "환자가 반박하자 안전한 의료 조언마저 포기한 AI…하버드대·코넬대, 챗봇의 동조 편향 경고",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HMXF6X2pma0U5MDNtdms1akJ5cmptT09YR3JmdDgxVW5ZTHJ0d1NXZjF0MUtfbGc4eFNQbnBvN0lPY01rV3V3MEE1RG9HN1BfNDFFOFJkSllJdTBTRXo1X3UzTm9rSm8?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "17:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리문화재단, ‘꿈의 예술단’ 운영 성과로 감사장 받아 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84NzdFVmlFMkt3UEIxcC1ocXNiY1JNbHJaNVJEWFJiTlRXemhCM3Q4QkxoZ2FhMmR2b2FyT3FMM05jYU5U?oc=5",
+      "source": "더코리아",
+      "pub_time": "17:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncllwakpOS3pIbkI0Rm9sTl9PUm80Qk1xT0c4QUxaOTc5WThkSFN0NmhyREpsZmVfd2QtNC1rdDNNZ0hxX2ZHNk55WTN5TDMxOWxzaGhFelJCaXRLb3F1bUlhTkFVSlQxQ1N6Sg?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "17:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd1pPUFJ0alhGOHlpWnVYZlpRSzh5ZXFVYVZja19rVzY5NXpWQ3BjSG9FVnJDZjdYQkF1VThva3NzUkI2VzJrbDI5NmZ5SHRVY2pFSGsxS3FMeXJSQnJYUVdXQVp6alk?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "17:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZ2VRZDdzR1pSd096LUQtUHRtR1dFVHcweWItN21jcTdVUXRqS1dhQW45TF8wVk9SVVhZTzlaMnlIYUNadW5WbG9CLWxXOXBrMnFMLUhkNkg3VWZPWnRzVXNJeDhWb0FMRUE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "17:38",
+      "round_step": 3
     }
   ]
 }
