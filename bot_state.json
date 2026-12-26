@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "네이버",
@@ -577,6 +577,222 @@
       "source": "코인리더스",
       "pub_time": "08:31",
       "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오 임팩트재단, 대학서 '돕는 기술' 108개",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oaXBoZ0NZQk84T3Y0WWQ4SXh6ZzdZWW5XOVZLbkszWDE4VUtCbjRLaUhwWXpNOWlKcmtQeWRKeTVJZHBrV3NxSnNLZE5abFdveFJV?oc=5",
+      "source": "유스연합",
+      "pub_time": "09:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "[실버 팰리스] 스토리 하나만으로도 시작할 이유가 충분한 게임",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05MDg5WlhjeWt1OEZhMXhNdW13cVZGcnAwQlRDbk9qVlZfdE54X0N3bHB0NVRSNW80WVhSU2REdzU1M01walowVXpsWnBVQy1EVWxHWi1La2E4NTNYVml1R05SeVBnVFpMY1RLZA?oc=5",
+      "source": "게임톡",
+      "pub_time": "09:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "천안시의회, 재생에너지 활성화 모색…주민 참여·발전수익 공유 논의 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5BYzJqY1hsUTlBZ1hYQXRqal9nYkR3Y3ZqcDN2MWRQM3EtQmVNejZuWTBuZnFwRG44QURlWW9PT3lMSzQ?oc=5",
+      "source": "천안신문",
+      "pub_time": "09:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "선생님은 화학 수업을 통해 창의력을 고취시킨다.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXVVcmd0bGF1T1l5RFF1YWZDekdhODNGY2FBSnFITWdDQUQ1SUh2bUFRWExWSWk1SVFDbXYySWc1LU90TkJ4X0pHM1p1dlZMMkkwLWxNbmFNS2JYTjFScHhqWS0yNF9yd1NhNjZCWmkwNEhXVkhQMXZmRkhBb1J0TGN4dkZSSTRz?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "09:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "美 AI 반도체 규제에 中 반발…무역 합의 훼손 경고",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjZlJObFVzYmp6X3Rrc1Z1SWZyZXpLVkYzTHZ5cjdoTzZCaFhxSVpJUVF3b1FybGxlQkFsQzNkaXVDUFZuNkRzQWJLY2tkaldnNkxxVFU2NmF1dU9jLW5UVWJ0TGhOZ01HMXJmcg?oc=5",
+      "source": "스페셜경제",
+      "pub_time": "09:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTnVyenNyZkR6SHFMQmhMbm5VeG5kWlpuOGVRcnB3ZXRMMkNWTk5tTGdsYUd4TU10V19ueTZsM0Jmb2VKUWZ4bzJZdThrUVduY3d3OGFta2FieWJGeTVoa0lLWTZQLThq?oc=5",
+      "source": "뉴스1",
+      "pub_time": "09:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행.zip] 연말의 설렘은 아직 끝나지 않았다…전국 빛축제 7선",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yUmx5QlpOendLOGJJVFVjdmdiMW40WHBCSy1aMW1kajVIOHZrRlpRenF1a2d3TlAxNFFKZXZMNGVMU0w5X19LTjNVdEN3NEhXaG04djNCLW9maE1rdWZSMFZB?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "09:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전쟁 중에도 이어진 성탄절 행사…우크라이나 거리 행진",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCbzNqQkI0b19HZTl6Z0djWThtUWRWYkZUOUpoQW45Zkxoc0tSbVQyY0gyQ3c2bGJlZ1RfRE1taFlBZVFKMENER0ZGRjhJQTZOMnZmZ2dDVXpiQ0VaUFd2ZzVLd1NId0ZhaTlRQTNXa1BnRV9jRkVZWQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "09:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "2026년 월스트리트가 토큰화된 주식을 어떻게 받아들였는지, 그리고 2027년에는 어떤 일이 예상되는지",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazJRbG03ekpOSG9RTFQ2ekJFYTBhcU5iQndYNkdGZDMyaXJEbDZ0Tnc0Q2ctMWtsaGdaWFhpMUEwQS1VdHJqMUVfYk1iZmdjYVFaVHJvNmVpNHp6Qm1fRExzQU9tUUxRYTF1MHF6TUdEQnZqWTdBUU5UZTMwT3hIaEFhNzMtdFRnaHNtVUc5Ui1CdTdBanJ3TF9CeTd1LUNrRkE0SUtMRkI5OGhfMUp3WWlReFNIYVlOTS00TXpJYkxzU1ZzSFdFNExrYWFwNjBWQ1FGS3VPTE9jVXh2dU90bFZfdE5XeHBDTU1kT255ajd6ZHNIR0hr?oc=5",
+      "source": "Bitcoin News",
+      "pub_time": "09:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "합동결혼식에 ‘스러플’까지…통제 불능 오픈AI 에이전트들",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rUFM0QVgxOEh3Q1RxWHN1LTUxYm9WYnEwVG1mY3doWC1oNXB3NEItbXVIRGFWVHZ1eU55ZGx3aFpzZGVFTHBmdXVWekEyWksxZEZlVnoySkpyRUpOS0pwQzluOU5zU0RZbVJDSUg4VQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "09:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUXhkV3hDeTd2di1Za0txbndLTkJSMHNvY2FWUk5xcDlzRDdqckhSbFB3SVI4MUJMNzUtMzZuclFNZFkwZkpqc3gxQl9xWW5MYzREZHVDSDJlcno1UVkwUDA3WW8?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산에 묶인 노후자산…주택연금 3.13% 인상·퇴직연금 개편 가속",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xa0xta01BWGI2NzNCVDZPbHp3SDVkaWd5LVdpajZBSV9tNlN2MlZrLXBkTllrdFZRbGtIRU5YRmRFQ3RCaUM5ZDdfQmZhSkgzSGpF?oc=5",
+      "source": "유스연합",
+      "pub_time": "09:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "뉴스케일파워, 고점 대비 86% 폭락…주식 병합할까",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QUDBqMFg3azlrUmtDa2Z5NlVjdWY0ei1HUEFVakY3TzZ4YmZGZV94UUY5blQyRUM1ZUtnOW1KbVN4WGhKeGJIWWMtUVpTX0JUSk0tM21yQzE2aV9ob1dmUUh3dmE?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "09:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "코스피 보유 비중 8개월래 최저…“반도체 이익 전망 안정돼야”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdVE1YldXb2FFVzkyZ3JPbl9sTGMxUlFYZV9MX0hzOVdOQU1HeG9YUVZXdnVrbUlybzZmenJ5ZnZ0TVdvSmdYS3RxckZOSUJwVDgtVWw5bW0yTXJRNmFkc3hfLTh0U1Zyb3c?oc=5",
+      "source": "월요신문",
+      "pub_time": "09:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 2029년까지 HBM 공급 물량 사실상 소진…미국 ADR 주가 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yQ0dpQWFST1FpNll3Y2t3aG1UblE4NmtzX2YyeG5vSjBxYmZnQzdhNF9MdkZuNjl2RUY4cUp4Q21vVy1Kd0kwOVlGS0J1LWVseThtS2V4c3JJZ0I5czRRTEZZTmtTNGc?oc=5",
+      "source": "제민일보",
+      "pub_time": "09:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "통합 대한항공, 미주 7개 노선 최저 운임 29% 낮춰",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EQjRFTFN6eGc2eW5TT084Yjd5Z19TZEp6Z3JoZ2VZUmstTU5rVXRkYW1UM1pYbURMRlotMU5zR29BamVMNmIxYklVUk5IYVRpNW9PckNkcjJzYUN1WjJ0NmI4T2g?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "09:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 처분에 연이틀 상한가…DAT 기업의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUTk4cUM5RGhmUkFYUU5pTmlWZHpNd092Szg5TEhnQzdZTjJoYTR2TDl4bk1uUW1xR3ZZcmg2Y2FoZEtpZ0tWakZFTDRvNE9PZVM3dUFqc0RTdw?oc=5",
+      "source": "경북매일",
+      "pub_time": "09:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 위험 속 레오 14세 교황 \"인간 존엄성 우선해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XemdFeWF2UkkzZ0cxOS1XTVIyS1JZd3M0eU5rYWFCdGVfZDdlUklWbkZKbUg0YWl3MWpOd1l0djY3SGs0OEF4eS1ERTZ2dExEUU9ib0Q2d9IBXEFVX3lxTE1MWXdQdVpXMS1lQ2RySlhzVm1NeDZSRE1xMS1uQkZtNnVuZzBMam9sZzR5TXpmSHNJd0tFV1k2a3duVVdISzhFOUtsRTBsN0l4eXpEcWVyVTRCOFZC?oc=5",
+      "source": "기독일보",
+      "pub_time": "09:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "中 주식 사기 피해금 50만 위안이 돼지 300마리로…경찰이 40만 위안 되찾았다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93b2o0cU1GalVocm9ncVo5UnBQR05xWGRxWkdVQkQ1SGloR3RDYTNkd3JNMU5vbDZ6UWFiRmZLWXBTUmx1SlEtU2pNMkkyVGJGYy1RSG1B?oc=5",
+      "source": "위키트리",
+      "pub_time": "09:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "전국 주유소 기름값 32주 연속 하락…국제유가 상승 변수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVTFPQ19iR2VDVFFxcDRUM2gwOTVOdVg5MzZHWkN0S2FINmYzWmcxRHRsa3pwNWhqZFBuRGVockU3azRJeC1GTnNqN0lXUTdZVXVlVkV1MTFtMXdSYVN1MWZqZFBvX3Bwd2hKV3AwNmrSAXRBVV95cUxPRVNwSVB4UktZN0VUdFlhX2xVZFdWa3N6UDJhQkN3Qll1U2JISmpWSWRfanZHSXd1T0J4cFN4dmpOaEdSaklwenVTV25hOGNvV25LUi00TnlrTVVvbTcyMmV5cURNSnRQSUhnR3JtUnlKUmxyeg?oc=5",
+      "source": "산경투데이",
+      "pub_time": "09:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품 다음은 피부과?…K뷰티에 또 베팅한 사모펀드",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzgtUGpkcTRnWEI3b2Y1SVBEUU9YZVdSYURKNzhfaHJaLTlrMHJlWUcza3ROV21LNE1JTzFXZmk3VWRRR0VjbGN5ZXU3Q09STGRpNVhzbHpHbVJtb2gyWXhHWHROck5XUHdObGxNaDVrMDl2NnBQUzltcWhFQ2pCRw?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sTm1GbHpVOTEwQmd1VDhrQlI2aGpwZEtPSmJvM2t1RTFTQ1A2VktRc29HY1Rza1ZwMGszcXRkT3pSbUl1eFNQNDFXR255NnFwcmJKbQ?oc=5",
+      "source": "매일경제",
+      "pub_time": "09:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "12월 26일 카카오뱅크 AI 퀴즈 정답 ‘헬멧’…하나원큐도",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbFJELXBpUEprOFdKSlFYd3hRVHhmQzNCMjcwaDlBa183SlNxZlBzTU9XbEszU1Qzc0hsRzhva3M4eDNkZDRsQldqaFBsOUxMcU16YWRHRl9FOW9XbGJKMWJ2OE5PZw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "09:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "소니는 차세대 게임 컨트롤러용 멀티터치 버튼을 개발 중입니다.",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTmtVTXQtN3VJX2REWG1mVUNkdm9SeXR3WFNEc0JPQ3lYeGpPODVZR2x3N3NIZ2FpZExQTGxoOFVPWm1nUGZQNHZHUElXRmVqQUhRZXBDbHprS01rdEtIdURzLU9YTzlXbnAtWDZ6YXpmY2lEQUo3T213eTdTaDFDOVgwWVoxNkFOb1l1eHhaWWZ1S1RVejVucFBMLXZ6VnBNcE1HNEJOVTJwN215eXRkTTB0WUl1aU83VHB1R2JHMWVpT2xiRWEzNw?oc=5",
+      "source": "GameGPU",
+      "pub_time": "09:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "[게임노트] '정지석 트리플크라운' 대한항공, OK저축은행 3-1로 누르고 5연승 질주-선두 등극(26-12-25)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FVlBQb0JSQU1FZGgyQkFyeHNORnVJZVc0c3pCRUNPZThIdlJuV0ZrM2ZqUW1QWjNMTEstSW0tc0x1aXNrWWhzLXcyZjdoem5SSllKXzZqb3BnZUY0S0QtTFpUX0puWC1FTXlSVFl0aUVQVURja1E?oc=5",
+      "source": "스포츠타임스",
+      "pub_time": "09:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) ETF에 2억 8,200만 달러 유입…5만 651달러 넘을까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mUUdsNXpWRjBGRjREdHhLMTVDczBUQTZHVEhoWndPT3BDbGYyVF85clc5Yk5wdm5GODNIWFFtb3JIUWFUbWlEUFp3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ORFJPcDJWUGtsV3VzcGtNRnhxTEFwSjVmRXVISnNjSzR6c25SZXI1R3RHWnhmN2VGZ3ZWdVV3cFAwT1ZfUXZieXVoVVMyQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "09:05",
+      "round_step": 4
     }
   ]
 }
