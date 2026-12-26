@@ -1,5 +1,46 @@
 {
-  "date": "2026-12-26",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "date": "2026-12-27",
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "피지컬 AI",
+      "title": "10년 전 접었던 로봇의 꿈 다시 꺼낸 서수길…SOOP, 피지컬 AI로 방송 혁신 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xbW5LakpFcmRFWVVfdFU4Nm5OUkJibVI0Ui1tQV84MGNpS0tDZzd5VUtrb29DbjJVNWN1c1RTdjBEaHNNNmFIQTNKUGFxMTNZR2psS0tKMDBmbkVJMUNqSFIwOTJEUdIBakFVX3lxTE9IR0t0UllDc3ZlM0NuM3h4dHl4ekZuOGg2azJ3MURiYk1MbXpzdjNCVERoNEJWQWxGUHlmLVZsLTNvYzZwOC1qbFdxWEg4WXZvaUdDNGRpWWtxcWV0SjJzUEdHR056WVhLQ3c?oc=5",
+      "source": "테크M",
+      "pub_time": "04:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 고래, 1000~1만개 보유군 미실현 손실률 2%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13Qm9xQWZWU0VDWDVjb2tPUVhlYmNBVlQ5Zkd6ZVM2UjVHd2h2Q19ubGZRckhHOU45blBldmlLeEpUUThONXlJWldUZ1RrVm4taEI4VWN3WDE5RWhpaG1mUtIBZkFVX3lxTE9vZTNIN0lSOF9DamJUZVo4QnhzMS1Oekxrc3l3T05vem5BVlRWVkJsVjNKRE5najRJcUtxSnlKa3VCaFc1WWNEalFtRk1MR1FFZ2hrMmdSQ25Zek5PM0NaTDRQcFR0QQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "04:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[G-INSIGHT] 일본의 반격…반도체에만 325조원, 기술패권 경쟁에 국가의 미래를 걸다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TdmtDQkFDR3ZHSHNRUHkwWTZjdGpWaUxEN2dKNUhEOXpvNE5xaGVpdTNDYTBpNmo1RXNoWDlWY0ZOX3ZMM0ExMW05d1d2UWRnYURGazJNZHpTNC1YQk12dEVYa3ZnYlE?oc=5",
+      "source": "지이코노미",
+      "pub_time": "04:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "비트코인 ETF 11월 최대 순유출…토큰화 주식은 40억달러",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcFJKRXVMSExqTVprc0hoTVNycU11Mk1HbGFqT21IU3RZY1UtRVNacGtnWjJCdlZ1VlBWbnFvNU1XN01yZ0hWMU9QRUtpSFI3b1BqVkpNalROcW5kNTJOZNIBZkFVX3lxTE9pZWpTU0xlcmFpS3BwcnEwUUNmRUQtLS12b1VFZlBtLWJlUktYT2hyQkJqR2tnZW9zWTBVVmVnY2txNjYxTkxvN1BIVG4weGMxcGpjMHBKa2dsTmpXOHozUERNWjNYUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "04:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "물린 주식 들고 있지 마라 “3일 뒤면 늦어요”…세금 덜 내고 싶다면 ‘29일’ 주목",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BQWluX093d1dYSHFLN0NWWFF5NmlPMEZDYVV3WGhTSWpVOHRVMTRmUW9CLXJ6alNFWHV5UU5HUU9fODNES1JERjBUYll4YjBjZnfSAVNBVV95cUxOd2kwazdORHlsRFdLb29GOW5TY3pkcGNrZkdUTXozdUg4bmRfSjBSTjN5SXVhLVNxMy1WQ0JrX0hUNDhYUXJZY1RLTVpjVDFKS21xVQ?oc=5",
+      "source": "서울경제",
+      "pub_time": "04:31",
+      "round_step": 1
+    }
+  ]
 }
