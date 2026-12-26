@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -609,6 +609,190 @@
       "source": "서울동북신문",
       "pub_time": "11:32",
       "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vaExMcS14ZGxDWmhIY3ZKVkd3OGxZRGJxMXliNVhZdzZNN243U2F5YW45cWZtM3E4eHBEY2UyNmwxelVXYjNkZk8wczRYeDNaZ1RNNDFkdGx4TWtCeWNWVmNFaE0yTXFCTnNLZQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "12:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "한투증권, '2027년 증시 대전망' 특집방송…반도체·방산 투자전략 제시",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oejlSUG5OM1BqcnMwTWxIQ0ZZUm9UdUJtUW13bjBNRlMya09jaGRGZFNHUzhjOEl2eXp5UmtmUDdNa3BfM25qdUtJaHA0alBKb3ZEU2IzZ09ESmhid0ZrTnFjcC1XakN5U2k5Sg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "12:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "싱가포르 공공의료그룹 해킹…주민 110만 명 개인정보 노출, “AI 도구 악용 추정”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14YzdXd1dwU3YwbFU4Z1NoR1k5R1hyOV9kWUtoTGg2OW0tWUNYbW1OSlFLWE9obkhMbFdpbXpzNWFyRXE0bmlQd05XSDNZVGdKQWlMdDZNZlpVYjZ6QTBTTmpDQkE0czQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "12:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "수원특례시 , 기후부 주관 ‘제12회 그린시티’ 선정… 기후에너지환경부 장관상 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05d1NnVUdacF9QZHFOT0YtV1hnX3dFY0RhclpVbVFHZ0ZJeGIxQVVxYU82dFcwR3M2TURLWElob1k0a3VyOUdVN1BvSQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "12:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "유기훈 시의원, 자율주행 조례 개정안 본회의 통과",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3TnhLTld5OGZMLWNWamIxYTdnUjcteHp2YzF2NHNPVjZTOC1JUTZIUzJWRWNTVlI5VGRiSDhJMVNheFBLak1tdVVNbEJIdWxnc1JweXlyX2ZkZVlFZkltd1pwTU5UZzBuU0tVaUhabw?oc=5",
+      "source": "동북일보",
+      "pub_time": "12:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "[中 화장품 시장 리포트 종합] 중국 화장품 수출 30% 성장…수입·수출 동반 증가",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MOGp6a1F4YnlLMGM1S19mbE5VZ1ZZVDlWTTA4R3YyNzhONmY1RE9HeW9sYjdnbV9LMzc0N3gzX1JQZEpwX0tKeHJTX0g1Slh3U0w4c1FKZVd4QUhJbGVxemhnRGM4NUllT3c?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "12:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[반도체포커스] 삼성·SK하이닉스 메모리 성능 따라 규제?…美 수출통제 뜯어보니",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWGoxZTFPbGIycG0yRUVYVVl5d2xrU0w3VndoQjZnXy1NU3FWZGxRejdJQXJMVFZPVDdsbFNiT0VDbnlsVmxhRVVtN2V2cXc3dDNqanJpOGZlRnBuZmpxNzRxY1lZT1hmcWt4Z0wtTWotNm1ZcWxB?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "12:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 따라 해외 진출···하나은행 '기업금융' 영토 확장",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nNjVpY0p0M0ZwNllNX2RfMFlWamdpQlVmYkVTWURfN1lSQTNRSlZwbDVGTEREdEgwbjZEZXNQSFJuZkVKN1dBV2IwR2FORGVjX2d3SGFnbnozMHV0cUhxZ19CdUo0am92OVE?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "12:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "‘138억 부동산 부자’ 수지, 집안일이 취미인 이유 있었네 “깨끗하진 않아” (나불나불)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rNmx4VmNCUlNOUHlqRFVlNk05c2pHbnNINm1Mb2YyTWk3UVlYZVlSOTJvUUNYQUpxNnZjRlNPZ3NXd3JxYXhpNWwzUEhHRDNxQmFlLTN2WHhGNG53QlkxYjdPQTh0dDlVMVVZ?oc=5",
+      "source": "뉴스엔",
+      "pub_time": "12:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "성탄절 선물로 로봇장난감 사왔는데…안타까운 장흥 삼남매 참변",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IeldBUjhCdndKZG9IVUtHd2J1Ny14Rm5UV2NRWDF4eUhGb1Z2akRvY1p6cy1vQXB1V0pPMGZvSTBLeTI4aXRKVEFZOFlQdUdjbjBYLXpQTG4ydmfSAWBBVV95cUxOUzBWcWhGNXRoS3FIZHZnTHVyajk4c2RMQkkzM2NWTTVYRHVQcm9IbmhGbk9YMkRzZUJYSFdaRUJSVk5sNnhCRFBNV25tTEsxTnJ0ajdJUHUwaDdyYlVIYW0?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "12:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "통합 대한항공, 미주 최저 운임 29.3% 인하…주요 노선 증편",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd055SnQwQ1RVOFRvbk1mZjZXMVp2VFlqLUNVakw5MmhfeXVNbWtBZkRzX3VQNDdTVEJ5d19JaWRlY0JlaXQ4M2x2bHRjVnRuRVVQeDU2cFBDX1kzRjFDQjNadnVuN0RmZFZWaUFHemk2RmxjeEtmTGRUb1pyUkFYakFaQjY?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "2026년의 인공지능: 혁신과 과제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45eDdmMXR6dWdvZE1hN0xJVUNJOVR4VjMwWjBtRGtnNkRnNUpwSHY0NmVBU2ZMaU9tOTFXSnBsdzJRWlV5bEZpendlOXlGcmFZYzZKVVZVSEdSeVVwMXNyeU1HM0tGUk9XZkdRYy1MR000bTA?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[속보] 李대통령 “외국 AI에 목숨줄 의존 못 해”…소버린 AI 강조",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93di1ndVdxZzRuQmhTZG5FSnZTRWk5aF9Uek5nbUprTnlVWk1LU1MyRjFaUkw4ZEpnc1g3Slhsd0ozR2RtQWRjUzlUak5ZSGhEay04cUZSdVVfS2c?oc=5",
+      "source": "경기일보",
+      "pub_time": "12:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "꽂아놔도 배터리가 닳는다…갤럭시·아이폰 충전기 출력부터 확인해야",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSXRPREF6YXRpWnk4ZE5WLXlESVBRQmQ5MklnZjR3SDBxckJOaXdMek5YUExROUtHNVo1MVdPX2VqRlZpTzlKclVxWFBqZmp5dWlQU2libS1zUVVUWjYxZnRYeWJ6X0Rxd1E?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "12:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "한국마사회·바이오노트, 말 복지 향상 나선다…진단기술 공동개발",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNeFNxRFBTTjRObFMwNTlfd1BhTGFlck1vdkJYSFoxQ19adjZmSkl1aU9fT3NNWFpEOXp3U3ZsSmVWX0VmT1BvQmtXbEZFLVpDTzRNZU96LTlsQ2ZXWXBhMHFZekI?oc=5",
+      "source": "뉴스1",
+      "pub_time": "12:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "“이란 전쟁 없었으면 어떡할 뻔”…기후위기 대응의 역설 [이슈+]",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZk1OaGFjTXk1S2Znd1AyMGdtLUdDYW1ZejlCc05naWMzOFhvRnVKbDVPNk1sSHI2YnFlaENhS29wQm8zMTJJQWFWSi1hNGVjTmUzeXR5S0ZvN0swc2tIRldn?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "12:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "日 도쿄전력, 비트코인(BTC) 채굴 자회사 매각…온천 가스로 재도전",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVTRaWTVxSVkxM3VOTzJlMHNqdlItU0N0amJMSGd4aG1abEoyNlVnOF91YnJRbVhycmRfVERXa2FvRThHZERWTUppRV9DT2NhbWpIcVEtMDZ3amM1LWRUVjhSQnNPZw?oc=5",
+      "source": "제민일보",
+      "pub_time": "12:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "기업 신용도 양극화…조선·방산·반도체 웃고 석화·이차전지 울상",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkhkN0dKLUY0dmZFVTZrZ3lKNVRPU1hCbUFla1A5OXpiZjk5RVFaV0lOaXd2a3UzbnczaDdwc0RlczhGcGJwOGY0UkdxSFMxNVZmTXJkb3huOTdRZ2ZNOW95OFRzaWtReWtSQUhfeUg0NjR5TEZHM3JPY2ZPXzlDMzhxQVQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "여수시, 2026년 의료·요양 통합돌봄 유공 기관표창 수상 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yRXRxRHVUYWFYSkJkMGhEQlV0Ylg5N2VwTmhYNi1iTllSNVBZRDRsWmNSRXJPTkljZGZJdXNNQ196Zi15SjJlUUZKVQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "12:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "밀양시, ′에너지 자립′ 지자체 모델 자리매김…축산행정도 종합평가 우수",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rUE14cTMtMHdVVXdpVUM5RzZJNnowUG10VTdiczJYMGhOakdCdVlZNk5waERqLVNfLU5wN2c2RUc0M1Y1MGh4NUtiaXdwQi1GUVc4VGRBUdIBU0FVX3lxTE5SWWU1YmJOWHlZTGU2NUpJdmJFYnktUjJwb01SeHh3TG41NHI0SERNZTduaW4zUFBNTktRRllRSjluX3BMZTV2bDhFYUFpUnFwXzBR?oc=5",
+      "source": "KPI뉴스",
+      "pub_time": "12:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "[K-뷰티 수출 빅데이터 리포트 ④] 눈화장품 물량 ↑·수출단가 ↓...대만, 수출 단가 1위",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5reXVTdU9tbEYxdDgtdmRkcFljd0UzaWtHZzBDTHdHa2RoWGRfR1Ryb2wyTm9pRF9IVlExVXh6QjBraFFQRlUxRWxxSE5WWVZHcEQyTThZV0JSLW51WVhXeE5DSm1xbFp2eHc?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "12:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 신약개발 시장 연 30% 성장…“바이오벤처 지원 확대해야”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdmdwV3JlN25ReXVWMG1aZkRSWnRZTGhLeUYwbDB2R0ptMWNEa3d6NUhQS0xNcXEzUC1ETkdDT3ZGNDRYTXBtTUxnbWRoVnhxSWxtRWktMVh5SFNkdWdkdGctZk0?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "12:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[청산 리포트] 비트코인(BTC) 숏 69.74% 청산…세 코인 하루 2억3,355만달러",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Mb3IwdjdJT3VkQzF3SmN3Rk1teWdFSkI2QlRoQnhWS2RieDk2WWNET21qV3U0WF9rd1NMYzQzYVVNWGIxd2pBbjR3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "12:00",
+      "round_step": 4
     }
   ]
 }
