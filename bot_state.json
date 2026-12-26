@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "반도체",
@@ -185,6 +185,166 @@
       "source": "STN SPORTS",
       "pub_time": "14:09",
       "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[주말 오후 레이더] 삼성전자 중국 라이선스 31일 만료…中 ‘단호 대응’ 선언",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8waHBDSHNpWjctb0tZWVB3NXZDNXRMMHpXVWxsaHV1azA3R0NTZEY4N1lyY1R4UzB6TWZCMHJ1Yl9ZekF4U29Qd2NB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "14:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 ‘상장 한 달’ 신고가 행진…서학개미 3천459억 집중 베팅",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HanF0SlN0Z2pSbnBLZjdPVW1BRGNZWU1aLVdlNXJacWtpclFmdWxZaVpQREctVWxOSEEzcjF6WlRqc2NCZkE4VkN6c3NKb3ZHX3RGTWVBdGdaTERXdUNoc3ppYng1WXBTdzJ5NnRsX1hLR3RiZnNPMG5jeDk?oc=5",
+      "source": "글로벌에픽",
+      "pub_time": "14:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "한림대·육군 12사단, 국방 AI 교육 성과…장관상 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNngyc2pwemJDc2FwcEZobmo4MnJXdGhYWExJYmEwSHhGOVF3Nnp6MV9LQlMyWjBhYnVPc0dlQ25zelloTkczblVIc0JPYldPdUx1elNVNDh4SWo1clAwajY5ZzhQckp3?oc=5",
+      "source": "강원신문",
+      "pub_time": "14:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "14:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 공론화, 시민이 제대로 판단할 수 있게 해야 한다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wdjBoZ2VvelM4X0dmWGJtaUtuRkRNMHJkMDF3OTdTUUFaQ0VoWWxSLUlsRHJJLU1DRGxWeF9TZkpWdjN1bkZrdW84TUxWVU1OMDBpeWNMVmR4ZVE?oc=5",
+      "source": "강찬수의 에코파일",
+      "pub_time": "14:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "한미 외교장관 발표 온도차에…외교부 “각측 강조 요소 부각이 관례”",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YcmJaUTgwUWVidVRDdzY0R0ZEb1BLRkllREtwOHV0Q3pSdm5uTldGZzd2MDRLM1JmRlJaNDFqWGN0Ul80NEVudHU4Nm1NcVZIelBXRm1qTGV2ZHNmSmx6Yk1lb0lQamp1YTgxT2ZsSHJtV1FsOGlR0gFmQVVfeXFMTnZocGFUTnV2LV9Ud0d4Z2FKODA2bm94YmpjTFBRazlqSTRCYVFBYnh2NXF1dFRKZnFxSVFLaUVzaVBqSjZ5cWNNdWFOazVCTlhuQ01rZFJPZDlQVjNYZko4dlpaeG1n?oc=5",
+      "source": "동아일보",
+      "pub_time": "14:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "외국인 주식 팔 때, 개미는 또 빚냈다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NUJIQ1pxUW5OcDN1UTR3ajE4Sk9Yc3BMLUh2LUhhVWRUMTE0WFRUc2s1Zy1odDJ3aXJVNlhmNXo5bDVZWTY3SUR0SnV5Zk9tYS1Db3hRZWtVM3Zmdkh2MlZ3?oc=5",
+      "source": "이코노미스트",
+      "pub_time": "14:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 로봇·자율주행 기대감에 4거래일간 20% 급등",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Vd1RxUG4ydFdIMnRVSTd3YmtUSjhXenp5dFl4dUtEaklicnZQU1NMMm1OT3gwcDRNNDdyekVwMXpZVGtDSFNJVTNMS2ZidnhDQTcyVkJzaWV2TGVkUGdRR2ZmWENzSjRCYm5UNQ?oc=5",
+      "source": "센머니",
+      "pub_time": "14:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "이더리움, 2027년 대형 업그레이드 예고…확장성과 보안 두 토끼 잡나",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kejlEZ0NTYWFodFIxWjQyMy1NUllhalFJSnNxZkN1ZlBKa2Q2RXREbWtpX1ZaZGVQdmNjTC1MWFVSYURkZnBjMXhWWFJGQ1g2WFFhTUpieXR0UkFFN3ZfZWFPT0Y3cE40ZVJSY1BmWmlYam_SAXdBVV95cUxPTGRxaWRzVk1oTHNkNHh3Nmh3UUtfbkpsTW9iSVQ5S2g5S2YzTVZxMHpUREhCRXNqUHh6MTZlZlVlWkNqajZYNmJucTRfVmx1YTNVSEVLdEMxREhsOWM5V0h3VUJkczdxQlpLZmxJTlUzckY2NjRiaw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "14:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 주춤하자 XRP 부각…기관 자금이 몰리는 이유",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1INkxULWJqRk5BQ1ZSSl9PZWRFV0RYaFAwd01aX1BrX1I3MHJvRnhYR1hNN2NXZTVySGJyVFRtWk1qVmNIa2kySUtMb1dENXpMUF84d1FuY0VMZWZtdEpYVnlfTXFzYVpvSEdHV2d3RFd1Wm_SAXdBVV95cUxOXzhwZjU0eGNsYTNiQ3NFVWRoelhiQjM2dTBfZmx6VDJZUTJsN3BpUTV4eXdhcm5iaS1Wd1dWb0hPZ0NtZjhmZWdzODJXeTZmbTFSR2VhMGtnMDU5Rmo3djBacmNfSW9uNzFtajVSUFBZWlZ1bXc0UQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "14:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "KB증권 9000·대신증권 7500…증권사 8곳, 2027년 코스피 상단 제시",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3OW1mU1YzbVRvUW0yc05ROTR4bWV5Sl9ybzFieGhycGFTbDN5a3dxaWtDNHF2QnNGOHh5YmViYTlBQmlkUzJ0NHc1UmZiNjlIc3RzdjN2RGRaMEhPVVphT2w4M0J4LTBQaHU2WXJoVTh2NHpKUmo4?oc=5",
+      "source": "AMEET MEDIA",
+      "pub_time": "14:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "2005년 액션 게임인 ​​라쳇 글래디에이터는 에뮬레이터 없이 네이티브 모드로 PC에서 60 FPS로 출시되었습니다.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZjV0TWtDa0JGZW9PZ1IzOGtmeDk2X1ZPM0dYeUs5bW9pdVoxZHJqeUt6M0RIRXpZVm1PRHRBLWl0cW01Uk9Mb0poa1lzSkVKM3hFYy1qZWJZc3hodEJrUXNZNkExdTZkVHE2TVhmcDFCcFVYVmtfZDRDZ0ZrNFdNVDZmeHlnRVFDVG91d2VJcTlLY2RtWlhoaUtENG1TNzh0dHhINThpR0IxUDJZcG9tOUk4NWhvNkhxMUlmbzlMM0ZrcjVER3Qw?oc=5",
+      "source": "GameGPU",
+      "pub_time": "14:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "여수공항 활주로 700m 연장 재추진…남해안 국제항공 관문 되나",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UnNLVDNSQzJobWU0UU4zQTJfSGZ4ZGJTUUJWdEJUN0VkS3FYUEFxUnpsSC1IbVBwOUpIdHp2VmlqSERWdmd0WlNRakZZa1BmN1F0STkxaFFodFXSAVZBVV95cUxQY2xYWHR0eXFJbml4SzVmdmluQVhyUWtXNUI0WTNvRjFsRGd3VXVrZmxMRDVxRTJHdlVxSmZHR3RjTldSNkNkWWhvQkNnWTZRSHNNWkhsQQ?oc=5",
+      "source": "더팩트",
+      "pub_time": "14:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"브로드컴이 역전\" vs \"지금이 매수 기회\"…월가의 엇갈린 엔비디아 전망",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53Rjd1bFZvYUVta2U1d2dpb3gyb1cwOEo2ZHAtdjZRNDdxVlJPbHhVVV9COWE2LWExVXFIUU1fYi0zYTV3X1BmVW5JU3gyaGxOVEFlaXN1T0R4QQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "14:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, AI 연구개발 조직 잇단 재편…선행 연구부터 사업화까지 다시 짠다",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOcDhXWGktMFo5ZUlUNkd6NFlMdXFPV3pfR1dwTzd3eE92a1g0LVlsaWdCc1VmX1hXNHNiMWotcjM3cFlaNlVDcnMtMWRwYW5WMmc4U3B2MWpPRlBXaWx2LXNVX280NFdZYzlBbHo1cDVsTlVidWJqTkx2aUpISzFhMVhYY2lXdEdSeW1qd3AwMlotTXRNcmRqNHAwdjVYVGNnRDZwS0hDU2VlR3UzQXpvMGJuOHladFBoZ0ZmTENFQmRLV0YtUGlfQXRNcFZlekgwTGgzV2tIZEV6LVhZSXNtbURoLW1ZR0xZSDFLenlkRmRneFlyaDlyOEx0UjNpN0xrLVBOLTVTNEdqay1xaVVTcHBIMFBFcHRlSFVlX0poa2FzRkVFelhfWDNuZ2pNOFY4aXlIaDhR?oc=5",
+      "source": "뉴스필드",
+      "pub_time": "14:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "새해 미중 ’AI 경쟁’ 격화 예고…“칩통제법, 기술 격차 벌릴 것“",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80c1g4TzRONHU3Nk5JTjdraDVWbFBwYm9pNGRqOFJpb3Z1VHhYaWZDRUs3MWJkSkEzZG9ENTBlVmt0RTB6RjRWNWR0NW9RVmpxeEE4VkhZamtsM1hZTW1MOHRHdDVRRHM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "한미 외교장관 통화 발표 온도차… 핵잠 등 안보협의 향방 주목",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vVmlUaEhuREI4aVBjQlQzWXZRUVdMdkNDN2wtVmRnS2ZNbWYydVEtMkI1MkZjS0NOczlrb1ZXSkF1dm9qeVFDRmJHYV9pWV9zT1lERmxlNldKQQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "14:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "연세대·경희대 해킹으로 인한 피해…교육부, 전국 대학에 '보안 강화 긴급 권고'",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xVy0zdmRLQnU1em16aTZVWDJmV1FLSnVzLVBORVRXSmk5bU5DdWZycHVRUFFZekNKcmtZY0hyR2ZqWHpMRDhiV1E1dHgxYjNBUWRPMHhLYzdIT2NhN2ZFQlRwTlY1ZTFvWnJNSDhqZ9IBc0FVX3lxTE5Mc3dQQUVEX1FZVlZXRGFmcnZzZDN4YWo1VnBrdXU2UWRvaHZKV2ROYk5iUjJDNFlocnQ0aXlDR2Fvb3F1MWx1M1QzdU90akU1SXJ4OGdaOC1XaDE3T1BmSzVoZWxVZDJ3Tl9WcEE3SDBGc0k?oc=5",
+      "source": "뉴스웍스",
+      "pub_time": "14:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "14:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "항공안전기술원 이전 후폭풍…드론산업 기반 흔들리는 인천",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04VzhXM2l5V3dMYnNaRTdTLWxSZVZsZ2tfOVBKTjJJd2E4TUs3bUZLcjBncVgwOF9pWllxUEZuejRmWWhoOFkxa09vcEtOWkJURHdXSndBYkhXU3FyUm1xY180V2lpWk5VMjIzRnZHbw?oc=5",
+      "source": "인천일보",
+      "pub_time": "14:53",
+      "round_step": 3
     }
   ]
 }
