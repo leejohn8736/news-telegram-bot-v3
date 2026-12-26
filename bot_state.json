@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -353,6 +353,86 @@
       "source": "AI타임스",
       "pub_time": "17:38",
       "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "“내 목소리 학습시키는 AI에 일자리 뺏길라”…넷플릭스 맞선 독일 성우들",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2J6VW00aHJ1N28wZ3FLY3dSSmdoWTh6cnNieVIzMWVQZkMybDBtUldJU0tqZTlGLVNLRnZUZGwxVUxvOHZuNFhRc2k4bmtuWW1zV2RhTXJJR1cycVA5WWRrWWExXzBZRjVDYmw5bXdMb1hIeW14NkpHbG5xSnF5aDVR?oc=5",
+      "source": "한겨레",
+      "pub_time": "18:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "느타리버섯 4병 동시 수확 로봇 개발… 농가 노동력 87.5% 절감",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSEcxZ09JdHhqdU9XM1REMEkweHZiZVI5a0RKN0RyUVlyaFI2S0pGUXZzTjlGZldhYnZJYkJ5WEdYcmNlVC1HNV9BbnY4V2FfNE9na0hJekkydXdsU3piOXh4XzJCbENtNWpWVUJn?oc=5",
+      "source": "한국영농신문",
+      "pub_time": "18:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "하나증권, '하나증권V' 경품 행사 마쳐…8만9000여명 참여",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0dFVNM3I2UEdoa1ctWGdwTTVyNnlHUnFRcTBTcnZsSlo1cktwdnBERVRpVDBZUWkxU2JqbEhUNXhqNEc4RkhFZlYtTG1BcmMtNDVGUU5rdlNjZHd5bzJkeU1SMDZ3T29GT2c?oc=5",
+      "source": "비즈월드",
+      "pub_time": "18:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오의약품 생산능력 확충에 글로벌 바이오프로세싱용 실리콘 튜브 시장 2035년까지 성장 - 뉴스 및 통계",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHAzWUdXVlQ5eU1GWnJUMVctOFVkVDRUSmFic3JaNzNJdldvZi00WFJJRDNxNC1WX3U4djhHaDB1eFhBRmxteDhTSmhnQW9FYzhPaEhZLTBralBkNjZvcF9tUHNmQ0o1ejNZalFDeUpyZVdKekVvb0x1cW44U2pnUE4tczNTT3l0dENWTTVmQXl2dnFWMDFfS3QzR01yc05VNzBoSm5sQTlxZkkwQURUQmxVdGdhWDFpcEw5a3hQZHlRSXZLLXc?oc=5",
+      "source": "IndexBox",
+      "pub_time": "18:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MUTc3TldmRjRfcmZMYzdJX3F4V1ZrUnE5LXRxeVBZQm5hQWJ2OHp1RUhzQmFpMDFyNko3NGZRVWJITW1wSG9GOVhwVHZUcmIxX3dnNXVMOUNCY2lSbnBEQ3g4NUhLVWc0X0RBbQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "18:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tendMVjNST0RMTmxmYVR1WWxfZjI5eGF1dkg0UENsOHc4N0YyMUF0Q3dRaXoxbThWVGNWdVNBZXBhZExCTDRrZ2JTWjM2QkJhejhlV3hvVjhiLTU5VGxoazZ4bmU5Tl9ITGhhclRENA?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "18:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[분석] \"비트코인, 5만달러 회복했지만…현물 매수세 부족은 위험 요소\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTFE4ZHJ3SWY1QVpfaW5kUGxqR3BCdTQ4aHVvSy1NSmZpVml6N0NHUnlhOGZoOG9MMVNxQV9JR0pVc3k5M0xua3BVUDRBTnpI?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 기업 대출 앞당긴다…금융권 AX 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M3BlWHRUdXMxcENjZzJhZjNYQmh3V2lXQl96N1dTaDFobEpEclIwQkFkMXA5LWpfZzhvR3hBaTlWT0RBT19yQklISzA2QWN6NHd2WWtWOWNPenltSjBtYnk2NkRYM2c?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "18:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[사진]수퍼스 로봇 소개하는 서수길 SOOP CVO",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0FpOVpkNkZHQWxWb0tHYjd0N2RtXzd0WUZRSDVmTDBzWkxPN0JqekZIRUNFTTkxQnlzMjJzVkRYcVJLUGl6ano3N19tbUN0ZVhkQy0xejBrU0RDT0hfODAzdzBjYzlEd25ITzhXdC03bl96MVE3QmxCVkV2d2ZlSVVwT1FyMFRCcHFSa1E3R2t2VkZwWXJj?oc=5",
+      "source": "조선일보",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85UThFS0xGamVMeU1Pb3ExcGpyWTU1TUJ0YjBmdkRJUERpd2hOX1FZUnZnc1ZsdnJQYkNfRzBhVzFSanQ2bEwycldwUVkzNDZTem9vTjZiZkVZeUNTZ1hrNW5xWWtaWTk1VGwtag?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "18:03",
+      "round_step": 4
     }
   ]
 }
