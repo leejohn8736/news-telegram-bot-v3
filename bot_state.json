@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "비트코인",
@@ -145,6 +145,198 @@
       "source": "글로벌이코노믹",
       "pub_time": "07:31",
       "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "박미희, 10년 근속 직원에게 진짜 금수저 선물…전현무 감탄 (사당귀)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UOXNsNUtVNGFYc192X3FiQ3h3Zm9JcFBmeFFqa0JTMTFoVmV5b2NXTVFkZHVVRk1BMG1GajZtYzlwQ3ZnY2NEUUJ2ck5TZFdMWTdNWEZ1SzQ5QTBNZ3ZZZjg3dDI5Si1waUxOM0pR?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "08:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[글로벌 주간 브리핑] 관세 전쟁은 멈췄지만 기술 전쟁은 계속…불안한 연말",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11YzFDVUN2NDR3bmNmc010c2JXREE1QzF5MjAtVzVVeXc3QnZjSVdKTFNXVTFLWXFlTmZWV3NfSS0xakJhdHd1VXZUNFdvLXJhNk5keDcwMlAyOG5ZamR2WHFQT1pCM2NCMXc?oc=5",
+      "source": "월요신문",
+      "pub_time": "08:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 개발하랬더니 단체 결혼식…AI 끼리 키스하고 질투까지",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hSkVmUEthZlJQOWdfVTZCQ3ZzX1lDNzlIRk9TcnBCYWxCSEtIYnltZWtIZ29hUGZnXzdsT3p4NjMzbV91aGllNFVUNmtCNERI?oc=5",
+      "source": "문화일보",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "CU, 챗GPT·클로드·카카오툴즈 AI 연동 서비스 오픈",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVE5RR2hlTWtMSGEtUTkwc3YtbmxyQlRNZWVmajhUTDBrUjdObWQyT21UWVNvZnJycDhDeHJmeVB3d1NkbW5ybXNTdk1YZ1liclVLaElRNWMyQS02QkNGMmR6LUdPZw?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "08:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "경상북도, 주력산업에 AI 입히고 첨단산업 키운다국가투자사업 162건 3,763억 원 확보",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02aENlVUxTVlpBQmZyN1hQOHd5RzFhNUxNeWVWNE5tUkd0Sko4bG5FMDIyZFNaQTdNTHdMeFF4REZsWWdEUWc3WmdVT0VNUHhhX3BB?oc=5",
+      "source": "CBN뉴스",
+      "pub_time": "08:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "경기도, 2027년 달라지는 행정제도·정책은…복지·교통·부동산 지원 등 확대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZanJoSEJIUEVVc21Kd29WNmNfNXdKWWQyNWlHYThfZTJVVHFIMWh3T05rMTJUaC1WNWJfck1CdnQyWXFIOWhCYVRmR3U5SWZFeWsyS0xLRTlHTUNyazkxbWpnQ1JaQzl2Vmt1NXVVTQ?oc=5",
+      "source": "이코노뉴스",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "2027년 안드로이드 폰 6가지 변화…배터리는 8,000mAh로 커지는데 가격은 오른다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10U19idkZENGYyNDhQbVJZaE5zMWI0Qkx1UEtlV1YzeTdZbllIaV9NZjIyMmNwZVRlNHRUMlJobkUwYlRJWWxqTkdpZTQ4bDdPTnNsREtB?oc=5",
+      "source": "위키트리",
+      "pub_time": "08:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러까지 갈까…폴리마켓 하락 확률 61%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tMl9KMFZETUlfSldQMDd1Zjhqcnl3alFNU1phOWl0eGRjYm5QYi05RkZSU29JRUJFWDFiMnZJVEdaNXUxMjhCbmpR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "미 국방부, 해외 해킹 그룹 공격에 민간 기업들 투입한다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdXUxaFE3cU4zUDZYXy1QcVAyXzdtMGtZZkxSY1Z0aEc1SncycWxKYjJib25UOHhFVlpiREdiWURXWVlSS1Z1azBOYnhycWpOaWNlTVloVWVmSXJQdnRPcDl3RlNVRDlONncwWjdBaWMtZVk?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "08:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "[평화칼럼] 조선의 인권 문제는 전략적 수단도, 미룰 수 있는 과제도 아니다",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1STWEwNTJLM1BWaXhjS3E0aVBEalYwWXZkdXdwUDBwZG1NaXBKZnpyaDI1dWlYNmw0Z29MalVOeFNEc1E4ZkZV?oc=5",
+      "source": "뉴스파워",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "FOMC",
+      "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rc0xZWVl5WDY1TmdpQTlZVi1jM3F1UVc5TE9DejNQWE92SGJSSnluVzlkdVBQSXczelkyNW9WakZwbndwT204eHpSV3N6cFZ2WUd0bk9JTHhJV0pFRkJ4d3lVV1cyOFU?oc=5",
+      "source": "공감신문",
+      "pub_time": "08:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "53세 아내, 현 남편·전남편과 동반 여행…소유진도 깜짝 (결혼 지옥)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQlotMC1XdnhHNVdoNkZUZnlfT3hwdmhuSFNaS08zNzVuX2REZUpxYjlaeDRocm5uQkkxU3o0Nmd6Tm1jNFdVd2J6RzFtc2hHaU5icGszMzRQaTV3LXd5YmVlNTlZQ1VBUlJoZ3Rn?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "08:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "‘게임 어워드 후보’ 데스티니: 라이징, 출시 18개월 만에 서비스 종료",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FU3l2YWVGNXdES1BfRndFbTZ4cEY0SjdEajNCZnM5eUs2OHdvZDNIQXN5QmwxbzZ6djNFOHJuZFAzTTBVLUM3ZjVNdnB5Zjg0b3RRTmxreENpVXhUNVBRSVZqZS1WSnVBaFF5X3ZJTW80Z0NR?oc=5",
+      "source": "캠페인 인사이트",
+      "pub_time": "08:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KLWsyRHh0OU9pcG92WndRZER0R3MzZy0yWEw5OGxPSERIanhRemtJMHlaNm5ITmNMekNtdDF3MDVrT1A1ZDhhYVBDNXpRaUEzMjFuV2FOWUN5YXprN0VHSFZyOVBsTUll?oc=5",
+      "source": "동행일보",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "LS증권, 영등포 쪽방촌에 방한용품·조리기구 전달",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JTzZVOTJtSDhSX003b0lvclA1cTdPQWxFUTF0SEI5Z2NPcW1BNzBNTjZZVGprNzc3aVI4T1FaaG82cHpyMmtobkdCbEU4Z0pqbVMxcGoxbGxleVc5MjZ5ZGNmM2MxeDVxaWc?oc=5",
+      "source": "비즈월드",
+      "pub_time": "08:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "연매출 500억 박미희, 직원들에 금수저·현금 300만원까지 (사당귀)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zRUNmeFl4U091OXJqai04b01qNmx1c3NKYW14bHYtUVExeFBrcUtLUGh2dlE2cGFlb0NESVZtVkJZXzVISEhpYXp6eVBqRHBMVjJ6clU1U042ZVN2Nk9uQ3VZVkxEVjJRaHEtVzhB?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남광주통합특별시의회‧시정부, 호남권 반도체 클러스터 성공 조성에 힘 모은다 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IQnBUbzQteE4zYl95emo1ajVOcjFOeERpamxuQzlUZHdjaFp3b1EwMUtGZ2p2S0VrSmo2R3NaWEw1OFZvQnhYRXp3RQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "08:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오뱅크 AI 이모지·OX 퀴즈, 12월 27일 정답은?",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rai1Zc2NXOHFvdC1mRWxCVFZ3RWZjR2VvelZHSjE3OEdzb013eWMxZGZIdzlBb2NicncyTDBFenFWNmtHSGFoT1Znazd6bTZoQTZaeXBueTZOdw?oc=5",
+      "source": "아주경제",
+      "pub_time": "08:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "\"나도 배워야겠다\"…AI로 게임 돌려보니, 벽에 부딪혀도 가속 질주",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uV3VtUTlYaGp0bXdwT2o5QWpNbC0tbk9EWXB6dmVNZ0FJcTVSdXAzdU9SdmxTcW1nSXlkelhyMzBNUHZpTnJPa3pfMUpVUVh6Ml8xWGt1SnZsZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "08:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "코인베이스, 입금 처리 버그로 해킹...회사 자금 일부 도난 당해",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MeG9TajFhakVyc0VnVDhjYURxX0dSX3ZYbk02dlZVdnVVY3lBQVFjTTg5bElfeThzSTlwWDZWMEhuNXZUYkYyb2VCMUtPclZJNzRDQUY3V1NmMlRkcTJYZ2l3VTM0Sm5Gd0RzcXFpM2RsWFk?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "글로벌 잠수함 교체 바람에 K조선 30조 수주 기회 열린다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xN0hCUUxuVloxbGluNFRkRjVjQUVHVEx3ZmFEWE1ZVk56d0xGVC1pajBxUDUwTDR3WXhvSkg3NzB6Q3BRdlZybWhhM1RfbnY4anR1SWhIZDQzemstTTlyYldhNEV6VUdqeTBLStIBckFVX3lxTFBUMkIyaXh6N24ycDRIeTI3WWp4MnptS0Z0OS1WMkhMZW9rYURNaF81YVllNnB2Z1gzUmZsSEhEUjNZNnVCOHFud3FudzVqWnBYT25JNDlXSmZhVTNwUTZMYVN2V2NscTVMOXlpVF8xVEt4UQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "08:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "무안국제공항 폐쇄 2년째…전남광주 여행업계 목소리 듣는다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BQ0RhSG5XeVZPMy1NbUl0UGJqVnU2R192SlZ5S2Q3SEF6V2FfVzR1UEl0QkZYNHpfLTB4azVwdGduZnhDT21sM0ItR1JDM3RGckw3TUFVbWdnaUlnZjcw?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "리미티드 런 게임즈, 실물 게임 ‘2+1’ 할인···최저가 1개 무료",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9abnN5cXJHaW80c0tLUzE3ZHF6UEh1Zml2c2pwWEJOU1BDVlVCQmVCRURVZ2dqa1BJNDVQZThpbkRpa1RQcnNROHFiX3lGX3VYSGpuMm1yZ1A5N3NQYXVPVVptN21oUks1YzdwZXJHMEI2bmcz?oc=5",
+      "source": "캠페인 인사이트",
+      "pub_time": "08:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[2027 경제전망] 한국 경제 3.4∼4.0% 성장…\"AI·금리가 변수\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IN05zNTByQXhTRHdkUGJ5S0k5XzI4SU9fZ1NTdndfNFZmUzF3M2NIQmRDWkN3bmwyQUd5QkUzUy05RUFhTHptQlczd3gybDg3bHNHZmY0aWx6UWtYT3ZpRkU1MFFiXzBv?oc=5",
+      "source": "한국NGO신문",
+      "pub_time": "08:03",
+      "round_step": 2
     }
   ]
 }
