@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -793,6 +793,102 @@
       "source": "코인리더스",
       "pub_time": "12:00",
       "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "엔비디아 주식 매각 후 마이클 배리, 브로드컴 매수",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRFg5c1hGVnFsV3VtSGhuUXlBRjZMXzcwVWNOU2NMampJeWRGdzJqRTZGQjIwS2V5M3hNak5XSDZBWHZIYWpxeVlmVHJxV1B5bFRSb3M5RFV3clZlV3MwQVFfNVRKSlpsT1VUOXZLM2d6VDI3WFl3bVZVQ0JhMmVSQ1l5RWRJd2NvSGl5MDRjMXJIaXhfZUZPbnlfSEhsOVdmcm1CZWdCUmQtaElrZ0gxcXIwX2ZUWHlpRWFXV1JxVG9VS1FLLWVUTjJTaW40WGR1N0k2M0w3aGdtUWFySHlKVHRWMWxubGdpNDRkUkRYUE5jUlNjb3JBOGxKdWVtaXlZUlJOYnBGOVhWd0tSeUh5aGRXVXh2SXhMYl9JUjBVSmctZ0ZJX3hjNm83bWdCWEpIZFVuamY3UXEyTnJ1eDY5X2FfREtNemlPQjNPY0s4bkI?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "이재명 대통령, 이틀 연속 SNS서 “해외 AI 의존 안 돼”…모두아이 강조",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zRzdmSkYyTVdsc0cxOEYyallseFRTRENvY3VIWHFic2JkTG4tZFd1Mkg3Qm90dFZtYi1PWHV3OFEtMkRCQmp5RU1pTGt5NXVUZURvczQ0QWdTeE13MlNpVDR3?oc=5",
+      "source": "경기신문",
+      "pub_time": "12:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "2분기 증시 '불장'에…증권사 순이익 5조 돌파, 또 역대 최대",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NZHdLXzJjMzl1TE1GSTRZWDloekNPUmh0Nm82ekRIWGc2azFUZ2VPQnVTYW1zSURUSWdMVHcwMDFRRkdqc1FBRlNadzV1UndIU3c?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "12:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "국방기술진흥연구소, 세계 방산시장 연감 발간",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SaDRiV0hrWEdMbkFISEE0OGxMYXNYa216Y3FMZlo3b0lud2lEWVlSQldhcVN3LS1rb2tPZXVCeEhZLWNGRVBvN2RqN2VZbTY1d1llOXhTMjJuZ0VYYnhvWEliMmVPSFhHQUE?oc=5",
+      "source": "전파신문",
+      "pub_time": "12:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "[초점] NHN·KT 이어 네이버클라우드까지 뚫렸다…공공 클라우드 보안 허점",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUanh4TzZhaUY1MXl0UXhRWjBoT3d0MjBsSW1hXy1GOFZ5SGdrcFlWWTJnM0x5dU5KaEZLTTlXb0ViMEFsVTRCQnR0SEFobkZRNU91QXljX2c0LS1IdjIxdkU5N0NGUmFFTEY4UUNB?oc=5",
+      "source": "알파경제",
+      "pub_time": "12:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "［배터리 인사이드］ 中 광저우차, 전고체 배터리 양산 난항…K배터리 경쟁 변수",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnJ5UVJ4UmNSMF9IbmlOSTM2N3RyX055WFhPZ201Q2IyZU9WTDVjeWRGbU8wdkNOTUxFc2tnTDYwRzVYRk0waUpCLTdPUXlPQ2xFWjVHS0F4anRpOFN6Q1JTR1FvdjlQYS02Z3ZYLWVNc1Q2bUJ0U1k4VXBmRVFiVWJ3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "천안시의회 박종갑·김세환, 공공부지 활용 재생에너지 확대… 시민 참여·수익 공유 논의",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15SHR6M2NLOXFtZ3h3b2swMl84aUFYN2tqbFJPbUxqWXpTdXNDRWxIbUdVX29pN0tucnJWVVpiZFdsRTM5WTlqd0M1NXZUYWttcXNrWjBGTkdDWWQ1bHR1bktsa1k3Q3RreFE?oc=5",
+      "source": "천지일보",
+      "pub_time": "12:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "전남대 이어 조선·전북·목포·원광대까지…호남 대학가 총회 확산",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZFpJVVowNjBVcXJOVHo2ZndiaGVtcHFpcnlIbTNCR2hBaEZSQmwxRlZtZlpkeDNIYVVuUXlyNk9kME9ZRXU1SWJMVzZfUVNkX2FtTTFZY3ExZGkyR3h1MkVidGJNTVFEMWl1NVdpMW91V0xLdThFb2htaVZiNmdXYXlxZVhpbm4xUGJoYUZuZWV1VDVUWWJxXzV3YjV4ZVpQZUxkS0J3S2ZvOVZkTDhnVWplQ2ZCSXRrbTdxMUpUeW1leEkwdk80X2R6eVFTTEFsNHBXRDhwck45TTBaRmdiM1VCWFVpZ3JsbVJmUEE3MUpBenRWNGFIaUcxQm9IQjFrMkNWUEF4Wjd0OFlRNGJlelZIUWppa3QtZC1PZm5vU2tvWktyeFc4X0xCdUtiVm5xaU5uNUZRT0U?oc=5",
+      "source": "데일리안",
+      "pub_time": "12:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "외국인, 이달 코스피서 11조5000억원 팔았다⋯삼성전자 지분율 17년 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2R3BhZ3I1RlJPV2pMZTJVOUlyX2lUMXZJWGh4ci01NVh0NmhZV3FUQUg1Sm13cXYwRnhUMnpiTko2NTVkS2xpdE9tNDBxaXpRWGF5ckFFV1IzVHYtODNr?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "12:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "패션·뷰티와 AI의 만남… 청강문화산업대 패션뷰티스타일스쿨, 디지털 쇼케이스 개최",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NVFpLNDZISkxsMmw1MW5pOHpvZVBCYkRVQ3E5RU9rWUFPaFZ4bElsLTRIckQ2Zmw4RXg3dWs1Q2pVNml4U1FOdGJaSTBpZS1MMTVSNnhEQVdPbnRaZV9lTnYwZWE?oc=5",
+      "source": "외교문화뉴스",
+      "pub_time": "12:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"안 팔면 노후 지옥 됩니다\"…전문가가 짚은 '부동산 처분 시기'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56ZXZNZEgxQUdBU2JjYm9HeXd0MnZtb3RZeEtyVXRMeWluX3ZwYkJhSnVvY0lMVi1qTlc2UWV0ZU1SVWd6MXhnTHR4Sms1MVhDbEIxVWh1U09uZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "이재명 대통령 “AI 활용 못하면 생존 어려워…우리 목숨줄 해외에 맡길 수 없다”",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhSUFWUlpDaGxKci1ROUdTTlAtbTdXVWtoSjdUaUNMSDVhN0x2VEIzWEk0b1FGekJIbmVNdW1JYWtZWEREUW5NY3h6RWhxRmtqdmJhQWRZdktDeE1GaGpwRHFiSTdFMENXV0FSMFpVTnR2UkxGUEpaVFc5ZUlTUQ?oc=5",
+      "source": "비즈한국",
+      "pub_time": "12:40",
+      "round_step": 5
     }
   ]
 }
