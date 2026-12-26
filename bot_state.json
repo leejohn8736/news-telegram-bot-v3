@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "반도체",
@@ -489,6 +489,166 @@
       "source": "인더스트리뉴스",
       "pub_time": "15:13",
       "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "연세대 두 달 만에 또 해킹…대학으로 번진 사이버보안 경고등",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16am5WaG85eFZXeXVWREstWTZJRFZQZ2hVYUJyODNvc1FtQlktd0c0S2FiYVUzcWlJbVEyZ0EzUUdwYng0S1hkOGwzYkVCYzZQVkZuZ2NkM2FOdmdWNEw0bFpTT2Y?oc=5",
+      "source": "www.ppss.kr",
+      "pub_time": "15:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "연세대·경희대 해킹…교육부, 전국 대학 '해외 IP 차단' 긴급 권고",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VaXk3am9UeHlReEdiS01TV3RqQTFaQXZaUWgwUjhWREl4S3BwWVhnWjhWeTlIRENWbXhUa3NNMndTZW1OYU5EZmt0cFdRUDV3OGdzQjdEcUZfNFNp?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "[NNA] 라오스 중앙은행, 기준금리 1%포인트 인하해 6.0%",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mME9GTDNZWmcteW1HRDlfTGMtYmlreU5fbXZiSzhJbGp1cmZxYlhzVmp4UXM4RHNOUzh4c3g0RVUwQVg4YmNuaGZpVl96TVRTa2hHQ2hqTzNhQQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "15:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KWTNYWTk3dXRRWE5ZZnRCbzl1bUJsRmpVbFdSYWNiUS1wNTRoeHB3dWVVWEVnZ3JlQWxKMEF0V18yRGRmREdDdlR1YWpDaVJo?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "15:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 전량 매각에 주가 60% 급등한 비트맥스...DAT 사업 모델 위기",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVjYwX0VQWmp0dVBsTTViWGxzY1Jub1Y1cWNuUjRDWlB3Tm9tTzhXUnhIOC11WDBERkJWRnVOYVlKeDhsdC1EUXNKZFB0akYyMngzbzRMLXdDNDJ0a0VxWjNUQlVDUzg?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "15:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "쿠웨이트 안보 상황 악화…현지 교민·한국 기업 근로자 신변안전 유의",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05SnQ1ekUybXhHcUVjSEV1WG80SmVjMjl6NTl1R2U4VExlYm1iUzViQkFkdGFiS29Obl9BT2lxSFB0aHVqTVlCQXE4bk9pbERWVDQ1MXFBTmR1ODM2SW1MUkhvVEItRHMzVHRaZGdn?oc=5",
+      "source": "뉴스코리아",
+      "pub_time": "15:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "이 대통령 \"AI는 필수생존도구…주권 AI 필요\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCT3pQM2tEaEJ4YUYzUWtSZEJhYlJtSklkQk9jZ0ljQy1lRlVrMmt6eFV1MTVMYUVfVmdGbGl1OFRNM1pGZUwzRWNkSHZrT0pVT3hRQ1JYYW9lVnVXc3ZkanY1emJwbE0?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "15:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "전국체전 금·3관왕·3연패···대전 체육 빛낸 4인 우뚝 섰다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJWlVRZF8zT0hWcHlDb2thaUtRTnkzNklQUWU2dDA2Vmt1VXlYc3NNX1BKc0hLaE12V2tZZUFxOV9ZVlU5LWxxQmp3akVXU2J2ZlBKVmJacHhZOUI2TTRraU94MUxwQnM?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "15:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "마장호수 출렁다리, 눈 내린 호수 위를 걷는 파주 겨울 여행",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2RMM29EbGxpZlh0blNCMV9jR01MUTVtc3JfQ0NvR2ZwS2pqaWZMNXY2eEpWUWgzQWxXd0o5RlZMeXZqNHU1OWVwUDlyZ1NHLUtsbXNUQ2dGcGVRNGx6SG9mS3J1N1dkZ1FHOGJ0T2FMeXh6bXpxZXAyZjFRMWJJRXVuemlncG8?oc=5",
+      "source": "여행레저신문",
+      "pub_time": "15:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란, 전쟁·경제난 속 내부 단속 강화…“시위대 6만 명 체포·50만 정보원 가동”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80VlN1cm5weGc1MGRSRlVHOGxmdUw2VEpDSVZIMVo3RmUwNWhjOWd3Y19KZUVRNUNrcXN4c0ZwdTlJTzNIY3RZa3dnYVo2STRscDdyaFF5TmR0ZlR6Vng4d05aOFVQYW1UcXc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "15:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "[NNA] 중국 자율주행 산업연합회 발족, 가교 역할 담당",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUXVlZFZIdllDem1VbnBkd2k1d0xxWC1wSUYzbHkxSm9XWTNFbmhjM1dCUWlQeUZPbXl5SG5ibFNVV2ZDMmh6NExPMmR0RkdubmRNU29OZWhPUQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "15:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "한미 외교장관 통화 발표 온도차… 외교부 “사전 협의 거쳐 각측 강조점 부각”",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdFhHSTl2MXRsMHhfQ0xyMWU4UUJoM3E1TDZRMnBTaEtJcDNhVDJKNkxKYjdqNm1hMzJHbi1KTThfNUpCeVItblRfV1pIcUhmYlk1Q1ZxcVlUZlhPeHNpeGRZMl9uYl9RSThBdVRZT0poYWg0U1dSclhhRDhGOXFuUlRMSdIBlwFBVV95cUxQTmFEU2RtQWZlOVMweU1CT21IUGwyajFyZUhCTF9CVUNBSzhOVWg0bEJpRWJCYTlDbXR5eS1TdWhTNWZ2Q2JMUkt1dVhWejVmVVl0RWZEVVNsaW1EeGlzWGRTTHlkLS1BbUxoQWdacldVQ2lYVW9ZMUdxdXdNMlRjMzJEMF9oVUJSWWZRWFlIYjhFaFVBbF9z?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "15:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "저울속임 한 번에도 점포 사용 제한…구리도매시장, 무관용 원칙 강화",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53bndSVlFHcXQwYUhuRmp5bzB0dGRIeXpEZVJ2czVkWS1odlAyZjZHQnhxU3d4UEZKaWVWRm1OUHlQQmhUOHBzTjhtOEhzRU0tWGlFMV95dVA5Nmp0WDFTYXU0dGU1c0RMNnh3S2hn?oc=5",
+      "source": "한국영농신문",
+      "pub_time": "15:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "주식에도 때가 있다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT1hvZnJvZThVV0ZDLTFpbC1CRlR5Y0NPbVNuNWtCd21VT01jTy1ZM0hVck1lZU9YSkNMN3ZLcFJGeG5IZTFTaFJvZEpJM21qUkR2T3VxaVdVV04xSENWX1VwZnROeDBURHpN?oc=5",
+      "source": "시사주간",
+      "pub_time": "15:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "성남시의료원서 흉기 소지 60대 현행범 체포",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MMTdXSVRSN3BobWFWYW5HcnZYZWt0UGVfeFB3QmVGYXBkaU5HcXNJS0k2Q3hHR1hieG5SYXlXRGpTN1h4UDloXzMyYzFYREFZT2Q3YlJaZVFGWnM?oc=5",
+      "source": "경기일보",
+      "pub_time": "15:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공 인천~시드니 노선 취항 4주년…누적 탑승객 45만명",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fVklxSzVVTlRsRVBuU3U4LTJ3TWlvdEQ5S050NzNuaUJDQ3lkZDJudWl1b05LM2hCYVdNb0cweEQxLVNhTUFDY25jdUY4al94b0dSYkN2Si1Fdw?oc=5",
+      "source": "경북매일",
+      "pub_time": "15:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "익산시·한전, 농촌 재생에너지 활성화 ‘맞손’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bzJFTGMxdGZjRHRDNGIxeHZIUGJKUUUwUXZsNGRvb2h5M0M4UjRsVHpfakp3TlRfTUdpb3V0ZmVRQXVRTkdhTmJUWnVUS0JQZVcyTTNpREppZjZnQzg4M1NoVnZabDJUNGFnMUx3?oc=5",
+      "source": "한국영농신문",
+      "pub_time": "15:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "李대통령 “AI 활용 못하면 생존 어려워”… 국민 AI 교육·학습비 지원 구상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjN3loR0gyaHNBWUQ5ekp1SFlGNlB0b2t3TGVMUmVhT1poNjdDMUlERmZJXzdaYnRCMVVUbUdPTG9aSW5PX0E5b044b3ZQa0h6NjZFTFBCV0N0LXFndV9fUVctRDVNcUFZM1E?oc=5",
+      "source": "천지일보",
+      "pub_time": "15:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "성탄절에도 세계 곳곳 전쟁 지속…교황 \"인간답게 행동해야\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmSXpBT3RQc0ZPaUlTcU01WWoyUk5nUDlxZFdKV1QyLWduaWFFclNFbUR1ZTdBTDFJUHBTOUZpQjNsTVpMN3ZOaWtwd2k5R2dLdFU4QWluZUlpeGduVEtUNk5sNmN5b09WMlF1YjRB?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "15:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "통합 대한항공 출범 열흘…운임 인하·노선 확대 기대 속 ‘초기 혼선’ 과제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByT2lFSk5BQTQycFNfSXo2dkNGdGNKQjFCdTNvZng5aGw2S1VEMjk3djZTT3MxcDdMTG5jVzhBSVE2MWFSejFiY1NtNUEzejBuWF9ZMTh2N3R0QUhXUDVNSWg2NjZjdWR5QVE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "15:57",
+      "round_step": 5
     }
   ]
 }
