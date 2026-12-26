@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "반도체",
@@ -73,6 +73,118 @@
       "source": "머니투데이",
       "pub_time": "13:34",
       "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "美 폭풍에 연휴 항공 대란…남미선 ’땀 뻘뻘’",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cWlxOTltVm9HalVBUkJ1UXZhbXQ0aG56Ukd6Wl9CZWc0UkFHOFoxRHhiTHFMRy1oa25mOUZlSzB0X3Nzd0VDSFZYQV9oZUdueTlBZmtpazlIa0haalFKQkFQRGJfdjA?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "위덕대, AI 시대 돌봄 인재 양성…정보 검증부터 학술연구까지",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12SVBpLTVyQ0hHNjY1WU9UNGlpaXFGMjZyS2VKZ1NfYUJxMWgyZnUyX0xfRmNTcm94Q3NYNXBiNU83MUxET2lPN0xjOHdUeE8zRERGLW5aOFl3OGt4NjJGbVlHWQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "14:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "14:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[현장] 영동 유일 ‘상급종합’ 잃은 강릉아산… 의료 공백 우려",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5USUQzQ095ejdWZjJ2UWc5V3N0M0dxWjFrck56UnJLTUg2M25uMmQ0UEVtcGgzUnUtOGctXzQySFdQWXktU1BZTWtnM1FzOEM2MmRvWXhkOE9XdG9RalNWdmc1VEpPWlU?oc=5",
+      "source": "데일리톱텐",
+      "pub_time": "14:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "건설부는 남북 고속철도 사업을 승인했다고 발표했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN1FHM09KUU1UUjF6MlZyS292MF8wLUdGRjhUb05vazlZVE5KVl9tWExzTXI3aFUzcFB2RzBQdVd3ZENQbHg4UUdqUGFDV1ZIWS1HcTk5cXVCYjVlc0xKZDNIcVBmN2hBZkdKSmJBcHJYMEEzUzhjZzFTcTVuQVlYUmZpTnhISm83M1RJQUlVYXZwdXd6dWc?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "14:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "주낙영 경주시장 “원전도시 경주 홀대”…공공기관 지방이전 재고 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jYnhDRW9RTFNfUGtRUnk4UUN6dEZGRWQ4dDVrUGttSTM4RVYwRDhPdncwaUFjcXo0eEZ0akdNWEFmOHR6RlYzS050LVdrOGl4MGZWRWJzdGg?oc=5",
+      "source": "경북신문",
+      "pub_time": "14:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전 세계서 가장 떠들썩한 美 성탄절…파티 후 시작되는 ‘반품전쟁’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13R0RObVpZU2dWRElGdmRYYV9Rem1mbmpnZVl0OGs0NUVzWTJPX24xNWJ6eVlEOTkyZS1WbUpNRUZFUUlGcXB5T2ZjZ3JuMkRYRFE?oc=5",
+      "source": "매일경제",
+      "pub_time": "14:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "모델 김자연, '25살 연상 남편' 손영권 삼성전자 고문과 첫 성탄절",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjYyYkcxbFBHYi1kYjVlVHU4S0tyMkNsYjRydDVnaExxbV9lX2FLS1ktd2x0Wml2LWczQWY0U3d1TzdxUkRKZVN0OEpDWFhPWVpzaVdwTl83MHV0dGVXbnNPSE5NZ3lmT3R5dnptb1V1WnNsSFpDbzgtYWJMQVFTXw?oc=5",
+      "source": "이데일리",
+      "pub_time": "14:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "크리스마스 연휴 뭐 할까…스팀서 할인하는 국산 게임 5선",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tTTJjb21lS0Rpc1dOaW1FdGc4Q0lpVE1BamFjRlVURWtTMFBRSVZReVl6WlJ1OEVjejdVNHZkZDhuM1ppT1RLZjE3Z0pDOUlFcHBDb0Z3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "14:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "인제대, 웨어러블·AI 융합으로 산업안전 혁신…글로벌 시장 진출 시동",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lT3pJS3NDOWpoQkx6YnFTeklyUzF3dEFpQXdkQ1NXLVdFTHltZXFMOG9ZVDZmMHBsVDgtSVdkZ3RXUUlMY1g3NndGNHNZMHMyUU1JZzk5ZWU5cnU5VHpkNHFxYw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "14:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[지역의료 심층진단] 강릉아산병원 상급종합병원 탈락…영동지역 의료는 어디로 가나",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MMTBSc3NRdzNoT1I0UmNLTWMwRGVtbHBWVnM1TS1WZlBHV0JfT2Vwa29OeWkyYjB1NjFvUnFLa2JYTlZtZHpiRWZkbFVCWXRESTFMX0d4X0V1UTJpa2RIS0xGMVJCbXNlcW1FWE5YNA?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "14:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란, 전쟁중 내부단속 고삐…시위대 처형에 대규모 감시도",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uZmhvc0UtbVhfVW5BUkxhU2Zkem1wckNac1VzOFJqVzdRdGdySldTcy1zZXQwTWVudGdhRWZpUjhQaTA1NjRnUi1sdlMzdXFoZDdBSDQxcjJIUjFDZXBQNEJMQ0picE0?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하는 이유를 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbjJhd1FpWDQtQ1pmR3ViNFctVC14UEc1cGNTZEUtLVdPbkNrbERMSEstX04yUEtGRkZZV0k1MWx1bUhNN3cyY0plcms1TEJyZ0lxbWpnZlZQRmxLV2c?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "14:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "'아시안게임 金' 명장 강동훈의 귀환... DN 수퍼스 4개 종목 지휘봉 잡는다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQdmhnOTFoYU1LcHJ5Q2tVajd3VzNKTUJKSnpYUDMtV2VlT2ZaT2N5ZEIwNzg5LW43WHJXY0txRHhpbFZFOHBLWk1Dam51bGVraWk1cTQzNENnV29pbFZNTXJHM2ZxZWRJQUxOZkFVYw?oc=5",
+      "source": "STN SPORTS",
+      "pub_time": "14:09",
+      "round_step": 2
     }
   ]
 }
