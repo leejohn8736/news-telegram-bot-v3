@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -257,6 +257,70 @@
       "source": "AI타임스",
       "pub_time": "20:33",
       "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[야간 브리핑] 삼성전자·SK하이닉스, 중국 ‘보복’ 경고 28일 첫 시험",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xeHdiQzUwbXFkU0wtdjRGYWg5M3pEV29VQS1VM3hMbXZNY0dpODE0dWFqWWYtWlEzbHZ1b0xybkRQZUY4bV9XR3pR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "1256회 로또당첨번호조회, 1등 15게임 20억…자동 12게임·경기 5게임",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GeThWNWd0UFAxMHlNX3FSVjg0RzhtM2JhN3R6RWRSZDQ3YkJTSFpxQlJQa0xfSWs2N0tRTU9WR19HRTBJMmZ0WHdSNUpKTXdIODRyMVlLVURaQmlKQTloaHZuZ09DQmhPbEU4UG9GU3B4dw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "北 의사들 러시아서 로봇 수술 배웠다…보건의료 협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IcWRwZWxhekNWODNWNUhxY3VRaUJsRXFEdGNvMnlCNzAtX2pONVJqVlBIaXItTmlsc0NvNC04SElWRmt6S1UyRi1iRkFCMXJUbUHSAVNBVV95cUxPbkdhNGFSR2Rva1hmU183RjVHQkxxS1Bwb0llNndIVXlhczZDMTdLWHg3SmhaQU9hWHotcDVBZk9KRWdVTUc0dGlzWjJLNDFDeHltaw?oc=5",
+      "source": "서울경제",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "SANS 전문가가 전망한 2027년 사이버보안 7대 변화…“AI 해킹 속도에 맞춰 방어체계 재설계해야”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RUEZlZ2p3dmRwdjlYRWVuVHNBOFlpUmFUczhPN3M2NzJKV1cyZTd0LXRwTkZHdktMSEZNSm42cUNTSFlxNWZkVWdWZjNnaXFsTVFVa3lXZVJxUG9hTzFQS0VQUEhIaVN6VkZEQQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[서학개미 레이더] 엔비디아·SK하이닉스 28일 시험대…중국 ‘단호한 대응’",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RRFFNZ2RYdWdfLTBWcXlqZGF5a0hwRFdYdElLOXN0Q2FRX1NvN1RsQ0N0N0xFdUVmcmpHVzN5eEhTcmpYb2ZNbXZR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "'경영 효율' 내걸고 합쳤다가 6년 만에 쪼개는 카카오엔터…IPO 셈법 달라졌다 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2RhaE8yNU1ILWpvS0NCV3cwTU1aOTV3MUVRWHY3Y09Pc09ycEhEZzlmU1NOeU05bGxJb3h6SnFwcW1jTWtqUzhqM0EyeHBZN3I4cE1pQlBaX0NZOUVEWktBVXZmcDBzS3dkYlpuN1VHYno0MVRSek1GLVpPaXUzcHZBQ2otYUhuREVHOGUyUQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "생성형 AI 확산하면 2035년 GDP 3.2% 증가, 고용은 감소",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40eEVqYk50aU9WMGhEdU1Hci14TW5XaWZ3NEZ2R3lnV3VJOWkxeFYzRVF5SHV4NmJGX1F3ZjBCN0lvRWZ5TWlnYmNFZw?oc=5",
+      "source": "재경일보",
+      "pub_time": "21:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 엑시노스 2700 양산…퀄컴 의존 낮출 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJalFsSG5kX0V1c3JqMXVELXMybHFJS3lSTzBSMjVfb2dvZnRFQzZFOEhjLWlSSG5WY1diakFDTEhndnNBWkVVd0NzYThkUzlMU0M3TDFJY2hreTFERlNmZ1dRdWxvc1I0Vnc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:10",
+      "round_step": 4
     }
   ]
 }
