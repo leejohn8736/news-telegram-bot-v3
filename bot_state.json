@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "피지컬 AI",
@@ -169,6 +169,158 @@
       "source": "매일경제 마켓",
       "pub_time": "05:47",
       "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "연말연시 해외여행 절반은 일본…중국 인기 지역으로 급부상",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FWlpYXzFUaGw5am5nVjNOTHlEUWl1TEYzZkYzQUVvSUxycGQtUElLdE4tVXhYRWg0T3JsWm94OUhsX19zRS1hMUN3Vmt1ZXpDUWc4amQyaGJscGfSAWBBVV95cUxPUVR6Y1d4eU1rV3J5bnpPdnE2ODJaa25ta3RyOXFaOXlnc1dMVXdqN09paFY4V1NfTlZlWE8tTk5INDBkX2Z0TWxlN2RwTlRZa2VoXzJ5SjAybWIxTzU3TnQ?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "블랙보드, 보안 사고 조사 이유로 LMS 전 세계 중단…원인·복구 시각은 침묵",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JSWVFZng4Z1lIc1NoX2tGYktQaFZMekRVVUQ0MUIyN2k1dzJNMTJhLU52U0xjai11UndTZkNBTXQxdkRSQ2lkeEJ2TDhycGJ1TGJlM2xB?oc=5",
+      "source": "위키트리",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "“동전 던져서 정하자”…13년 ‘샅바싸움’ 조선의 수도 이전 전쟁 돌아보니",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XM213dURIWTJnaEQ0cGdJYzI1b3FPR2p3Q1BIVU92Y24wTzlZSGM4a0Z5RE1NU2JFOVZtdUpaTVVLbFVLVnBGS3Bzb3FfbjQ0V3BsZA?oc=5",
+      "source": "매일경제",
+      "pub_time": "06:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[오전 브리핑] 비트코인 6,658만원대…5만달러 밑돌아, 연준 의사록 주시",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CZ1p2QVRoMTV4QUFieDJybWN0cTRsYWJMV1k0R1ZueWMwQ3QzMFh5QTVBd1ZLUWpTVVJLQk9rUTBSTXJFSnFtMWJ3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[인공지능 줌인] 미국의 독점적 선두 경쟁 vs 중국의 보편적 확산…포스트-AI 시대의 승부수는?",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jWkNYMXBqZkRKZTdqVUZFcWlGbV9EbmpDdVJiaWFsQVpBYlZqd0FSQkpaYUdZSE8yNUhBaW9Md18xVUJnLXhZZ3BndGlTWWh0Uzc0cGVsbUxLM21MZnBkUmVWdk1OckhtaUpXU1V5X0k?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "06:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "연체액 16조…中企·소상공인 금리 부담 낮추고 성장 사다리 놓는다",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xb1FiMnVMang3aUtGSGFCckVuaEIxLVRTZXBad2pOOEtiSEI5M1VXbGplYXVfTEpiV0lXUW80ZjhNNDZIbERTUTFySmFhbWUzX3Jtcm1mUFJuZ0Rt?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aRWFjQmJOQzdvWmNSRmExMF83WHZTeGI1YmxFcl9XWi0zcWRRZTdWRUtJMzV5SlNqTF9pcVZ4eDlHY1RRMWQyam43c2JfZDRIb0E?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "'불장'에 급증했던 자녀 주식계좌, 증시폭락으로 하반기 개설 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtNFd3OG11RjExMzhtTU81M1lCNDZSZGlPcjJJU191aEVSbTMzYmVlQ2xacFNNU25LZ2NRUlFTUGhuNF91dUlISkVVNktmckJ3YkE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "\"중진료권 70→50개로 재편하면 책임의료기관 60분 접근율 99%\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdVVWaUR2VnVkVXpCZGg5RGhNX1JYMWxYYWVELThzN2NiaVRUM0xTdFlpcEF4SHVIZlp2c3d6OHh2d3J5bGtzVU5yLXdEQmc0dXhCclhBOXk2Zm_SAWBBVV95cUxPcHV3TmdkbjZ2V19KeVl6TUQtZ1NZS3pmQ3VsSDhaLXF2WjBIbkNkTmdqTm9JeWlHMl93X29GMWMxNkl0LXo2dEVMUWJDbE9SbjVGUmxsUGdhUEd1dEVZMXg?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "정유업계, 석유 최고가격제 손실보전 불복 움직임",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DZ1FWU3ZwYW1LQVdhRDhLWnAzMzZoMHBKcWJaRmt6cEx5ZFNQZWJjX0dVNDg2Wjk2RlphWUx2UXNac3YtRFUxVVF0ZE5rQ0wyQjJNM1dOU0d1Zw?oc=5",
+      "source": "경북매일",
+      "pub_time": "06:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "[배터리 인사이드] 알루코, SK온 헝가리 계약 85% 축소…LG엔솔 납품 일정도 5개월 지연",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRm0zQWhvdHJGZm9vRFJZUjkzWVVFazc1MXF4OEpJTjdPTzJ3dUV3end5N19BcTAyMzJ4ck42Y3ZjR1I0a1h6R0xFeHd0bXV6cjM4Rk9kcFo1WnN2RnhCLTFlTUl1LUFUemQ0V3RpaTkxSlFVejFrZVpGWjctNTZlYkVn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "\"AI 토큰값 비싸죠? 돈 안 내도 돼요, 대신\"...美 마이크로1의 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82RXNoTUtKbGN0OV9fOURWWkFLS3VDb1pXM3pDaDZMNnBRNlBWSGhPRTB2ellheERLaVJXQmxrcXllWnFIR0M0ODBaZG5YOGotNWQyNHFSOGFWN1liQWcxdVcyN0oyT0U1TmfSAW9BVV95cUxNdHpWcjlCWU5OWkVzXzhGSEN6MFZmaEU4VmcxTUJ5LWl1VEgtVkVDNzV5Y242Ym1reHhxaEJmV1ZyMXpzSkRha2lZaDB0MFZXbS11OXJNTUk3Zk5iRS14N1NhR2NLR1pvaDFVdW02S0k?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "항공 기상정보 사용료 원가의 23% 불과…2028년 인상 검토",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sS2ROUERHSmwzR2UxY1EtNXFiMXAyeWVyOGdLNjU3UHdZcDFEVEYtX1BpWXVlTWxaZ0NOcFNhZ0pZV0E3Q2ZydVcwODIyYXNKRHc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "북한 해커, 미국 AI 서비스 악용해 1400명 이상 피해…FBI “4억달러 이상 탈취”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybjNEMmZCYU5CRlJVdU9sa095U0tIbndhX3RMOTFlTG9YS25CTm1XNzQ5R3dQZVFrbzl2b2Vzc2xKaS1icGVBSDZybkkzLTN0NTJWclltam41eW5pNHdXdm1JUDk2TGYzeHFvRjN3?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "06:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "3배 늘어난 반도체 수출, 85% 5개국 쏠림…\"아세안·인도로 저변 넓혀야\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kS2pnbzBLUXpXTjdhckRLdzdDVVRSSXl3ekdGUTRKS2RLN0kzZ1VEYkRRZ24xSVpnU29rM3AzdjdDT2FHS1FVS0dwSEsxMk1mZ2xIam1GRnJYZThoanJvNTg4bHZZdXJHeWow0gFwQVVfeXFMUEFhRnlyVG51RWVtclhmcmFMdnE4cHk5dV9haHRTTElyNzVaSDR4NmVpc3hBWmRxMTEwU2RQeFIydk1CU1FlSXUycG1KbnpaOFY5OTBRWXpZcF9LLXF6QXpKQ3NDbVgtdmtXMTI1d1hCRA?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "금리 상승에 더 취약한 중소기업… 차입 비중 대기업의 3배, 차입금 84%가 금리 민감",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcGJhT0U5am9WRkZJdUZ1aFotSzRRQVpMbTZBeUc2UjVmTnlXVEJPSHBaZXVoSnpraUZuMnRIZzBlRDlsYkJCNGlVSlpmQTFYRFlNOGpKeWQ1RmkxUTdMN1piZjc3aXNP?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "pub_time": "06:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "대구가톨릭대병원 수술실 간호사들, 취약계층 의료비 지원",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yQUxIWlVtM29mcVQxcURoWS00MGRoYjRNUi1rMmdUN0RBcWQ1UVFVM0xteGhaaGg1QWd4QXpFOGpTVk4yWERVekFScm10alBENDVqb2FJMkxfWTlIa19kRlFrcFkzVU12Tnc?oc=5",
+      "source": "의학신문",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[월드 투데이] '주권 AI는 핵 억지력'…영국이 동맹으로 부른 韓, 모두의 AI 점수는",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSlNUYjBpaDlhQ2NwTTBUeUVlNU5ad0FXSzdfQmlOLUplRkNZdlhxUzRDME9kUkh5dmt4NDQ0SUZTU1h4VTVpa0Jkb1gxSHdxOHdSNUxubURXS3pSMlRnT19BaWFkNi0tNWpUUUhKZ08?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "'10년중 7번 상승' 증시 1월효과 내년에도?…\"美연준·반도체는 변수\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lVnlhWGR5Uk1NaVZ3a1FndW40czNPZk9HM3F4YVZBcHR4XzQwQXdYcUEyai1GWGhqdzNpTjJ0d05QNklWa1RkRnh6c1lFNVR5T3c?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:15",
+      "round_step": 4
     }
   ]
 }
