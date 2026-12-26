@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -129,6 +129,134 @@
       "source": "재경일보",
       "pub_time": "20:20",
       "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 채굴할수록 손해…2027년 AI 데이터센터 전환 가속화되나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81c05aUnYtSUo1N3lKZGdhbUVzbng2bWpPWWxPVjlvUENsUjNlR1BCSk5CMjJLUnNGcU8zOHo1RjRBdmpTNk1iRm1R?oc=5",
+      "source": "코인리더스",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[기대위 부동산칼럼] 구리 아파트값 1년 새 21.8% 상승 거래량은 65% 급감, 왜 그럴까",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnS0JpcS1peDA5blRHMHpwS0h0cDl6NUhkejZrS21MWTFneVdDbC1mMUltbXFZbkdVUS10OENjVkI4alFDWjVZLWkxNlE?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "20:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "북한 의사들 러 대학병원서 연수…북러 의료분야 협력 가속",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55RHREYlRYNkxzS3RfZ1NQQkdTY2lPZWRPRkdJLUFjQjB6MHh4dnRsUVNyb2tUemZiZ08yNFhHdm80QldjZzBoQ3NKWnRSR21UZkI0ZTNHR3k3cm_SAWBBVV95cUxPU2VaSTctbVdlU1l6OWxGYk82WTNnUzdZVzJqOHA3clJPZGVfd0hNSVlSczhNVEctTjI5U19fQlZCMElFRmNBck9QZWt0bHN0UUk1Tk9Ud2dWWV9KWHk0dXM?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "20:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45UVFNalRPb21HN19qRElOT0E4QXRIMXhHWWVLWTdDU1RzblQ2eGkwX1FFVE41OGNuZGxGMVU2QWkxUGdsSUdBTDRfQlg1Y2t4UjVocUlXVEpJTlkxQk5aamlzdnFnUFBoSFE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "20:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "변동형 주담대 금리, 5년 고정형 추월…지금 갈아타야 할까",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93T1NNMDllWkdFT21QWU5WYXlPV0dEWlIxZGU3eFVEekhUR3M4TENNT1RTSGJJUElQR3JrOFg5MGtRRi13WHFIR2VxOHk?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "20:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "국힘 \"한미 외교장관 통화 발표 엇갈려…정부 설명해야\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oX1FybllCQlQ3M2pJNW9xcXpiMWJpQWJUbmVTcTZUS1BJcnZTRVpuTVMwLVNyaEhrbE5teWZIZksxM2RERFhWMEh2Mkg0S2RpWllMeUg3Q3A0TG14ck1DY0xqV2pPODBmcjMwcjR3SQ?oc=5",
+      "source": "대전일보",
+      "pub_time": "20:33",
+      "round_step": 3
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "숲 서수길 CVO, 피지컬 AI '수퍼스' 공개 \"스트리머들의 방송 도울 친구\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lQVdOTG56QlBIek55NFBMSTJ5ck5UTFdIUkh1NENuTUdKekctU0tXMEpMNFJqeXdNS0V6VV91RlBad3JaUDkwZ3ZqVC1nWmtVM0VXMDdYaHJfQmo5QkhnYnNsQWNsdU16UjU4aUl5RVdiS2Q0cXYxQzRKWQ?oc=5",
+      "source": "데일리게임",
+      "pub_time": "20:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "하나금융, '3총괄' 체제로 재편…책임경영 강화 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSENYVTloaDVxY0NnbEZnMmp2Z2x6OEl5TVM5a1dYS1RoS1AtNXB2WDAwY0EybUU3MXVJeFYxdEp2NU9mZElsTFF3UFhKUjFHOFQ2dkhJcE81dDdDWlFlNVJFZGVjQUFFZmlDaHBZb1BweWpOSmxRSUpMQzRyUTRaY1dZZkdqdzhwLUw2aXl6VQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "20:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "IPO",
+      "title": "[데스틴파워 IPO] 공모가 3배 찍고 8670원 마감…데뷔일 롤러코스터 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGpmMGtUX1hqNmx2dW05eWkyUGRrQlJyV1NPcW1YNjZLbHE0ZUtmQmVsVTJqODEwdDE1c0J2V19vRldvNldyaWJONVlSWjNvWF9JZE9sT2xWQk1ZZXNlMU5mUjdHLXJlbHZNWC1PQnNJb0hZN3dpNHI2M1NJTGNEcDdsRmdmR1ZUUE9kMHVWaw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "안성시, ‘스마트폰 여행 사진 공모전’ 수상작 발표",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hS19Xd3JZODU2anhBTE4zWGk2aUI2OE9WY2ZzemZzMERCbGhleXN4NDIwMldTRmgwS3VrTHl0U2FHMmg0OFItaGk1aDRhZElsbjliQ0ROcXNtVkxQYmdBLU5VR3NkZXBQ?oc=5",
+      "source": "광교신문",
+      "pub_time": "20:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "[가든라움 부동산금맥] 광주 자율주행 실증 본격화…미래 교통환경과 부동산 시장 변화는",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hemZ4MDN4UnhCVk1Jcl9ySjZtRkNjd21RamxxS1ZUTFRKOXNEdVdEejVFdXNvSEpKTnAxTTlFUVEwdDIwdlpnbmJLSzc?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "20:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품 바르고 열심히 두드리기 '소용없다?' 전진주 노시술 동안 루틴 '눈길'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00QnZuSFAwRFVvdVE3MzRjYjlOWFhXZ2tYeDNIYjdHbU4yMTl4RVoyempIcVY4VU5HckVGZ0FUSFpiN1p5UWxHZ29Pd0lhcG9iZy1KaVdzZ3ZGaFd3M2FCcTFxT2NnODQxNm5LMQ?oc=5",
+      "source": "뉴스버즈",
+      "pub_time": "20:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"양자컴에 취약한 비트코인, 27%에 불과…역대 최저 수준\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTYWJaM0FpbUFMSVRCYjIzZDdaMUI5VkxvSFI3ZUNrcnNOa3h3RVpaUlBwY0JjdGVRSWloa1NPZ2U1UURnb3Mzb0R5OEtBR1hv?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[가든라움 부동산금맥] 공공임대주택 입주 문턱 낮아진다…3개월 이상 공실 소득·자산 기준 완화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3WkV2VnVscnpxblpzRUxidmJNUFVjSTB2NjlVZGVIbUV4YWg0ZWdEV0R2dHBoWnVja3JnYXN5ZUFpNWMyeDJyN09aY1Q?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "20:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSFNfNWVpVFlkTUM2NGh0TTQ1Qm9MblU5cmhXTVBmUW1qMjJ3cERCc1BnUXRDaUlqQ1B2ZHNlU0tTNEJzVzlqc1oxbVYwX085dG91RkFIOFFYSk85ZTNPTWVWdmpOYVNWV3c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "20:33",
+      "round_step": 3
     }
   ]
 }
