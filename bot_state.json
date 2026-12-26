@@ -1,5 +1,150 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "비트코인",
+      "title": "미국 비트코인 현물 ETF, 출시 후 첫 연간 순유출…74억5,000만 달러 이탈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BazZkaGplQ2VTOFE0WlJnel9KT20ydGJwMVRSMHFhT3RFYzU2bFJuUWd1LTRSQlpVNXlseEhteXFkdnZQRkQzQ0lNQ1V6Skp6VVp6THdFLTNjaUk2djd2Rm01MXBkSXJSWjRPZFk4UW0?oc=5",
+      "source": "블록체인투데이",
+      "pub_time": "07:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "[2026 항공결산] 38년 양강체제 저물고 ‘메가캐리어’ 시대…항공업계 새판 짜기",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHlVQ0diY0tLRWJpaU9scWo0QzFXbC1zdGU3WkJTeWI3ZmFFVXBnUEV2Q3JucEhsQkFTdUlBZHJqLXdSVkczcGl6SHNMeENiV1RLSlRGWDJZOGQwenhGYWV3cDFhR0d1bUlJ0gFvQVVfeXFMTVNJMU1LVGZ1MEswanVMaVFpRGJzcVZIdUZfY05hamZmSjRfbk5zdnZXTktsb2taVGhmUW1QZmVaMkw2Tk96ZTQ5SWZpWldjSkdLZDBJZjJSNjdMVHFHYVZSWTNVbUZXd2h6WktJUGlZ?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "갤럭시 A16 5G 12월 보안 업데이트 국내 배포 시작",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lV3dIQ1lndWREQXQ4dWpVLTVqT2VpRE91UFFScF9INUtkRUlmdXNCQmJrY0NKNkhLeTRMTkhBN2lOWTdlQWRuSzhTU0ZiQldScVhSU1lHT2dKVzJpMkc2aGxRZHg1WXJrV3JwQm14YkU?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "게임보이로 MP3 듣는 카트리지 'anyway', 킥스타터에 등장",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jUkdiT0pMMURkUGxmRk14UndDVngtcmFROG5uNmNDZ3hKZTBKMmZnUXpjMlFFWVdMRjhtNTU0eHVVc0ZHODdHbGkzNVhYajltLUlWUmppTjliaElRZEk3ejRfd2ZwdXotZHpTVDhoVUg?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "07:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "KB·한화·삼성·유진證, 토큰증권 사업 맞손…공동 인프라 구축·교차판매 추진",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nc0M5elF6MVpSWTAtNGRFcVJFTmdWUGNHbk95bWNlRXJsd2ZBUWRtSDJSZkNwcWk3WFloWGtXSjVJY1U0OEZITjRTeGxDVERieC1jQUpNSTk4eWJTckE5NDJmQXNHUHZpajAw0gFvQVVfeXFMT2Z0QWljbUZoNGMyd3F6VXZqTHhpUWhvemlueGRFeldSMnI0VEJTdFJGTzR1UDdxSlZaUk52WnBrQUlMSUlGdkxYcl8yLWhVUXk5X24tYTNlZDk5ZEdabmRxU1M0YnFESkxkY2oxdHFJ?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오뱅크, 글로벌 금융 AI 학회서 ‘상황 예측 AI’ 우수 논문 선정",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mc19Dc3h3SEl3eEs4NEhLX0hndUphOU55aTgxLVVvQmswZlhTbFlIRjNCWUt5TDJ3YUZBdEtjbzdBSGh5S2dYYWF6VFFGX3dkWWxfcGF6aEpOUWdsWk5YbFVJekpIaTFwdWxr0gFvQVVfeXFMUHhLR2c1ZGRIWW5kWHcwS0NhX0xKRjZ6UWJ0V3JscDdWdDhQV1RoWERxMVRveGtxU1duVk9fWFZsYUlMMXRFRVZqRVNKaFlvV05lTEJFZkdiTXBCc3lHbTlraFdYWU9wWjMzM1pYQ2lN?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "07:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품주 약세…실리콘투 5%대 하락, 에이피알·코스맥스도 내려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rRjVqb2JMRGV2eXZ6eklhRzFlSHlTTlVTRHVHbFdsdEh3eHZRQmZUZmhIcnRTS2kzVUVvTFFLVHVxVkphMzlkVkRMUTIxM05NZTQ1NnFQaFJKaVdVOC1XMEZ6dm1EVVNE?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행칼럼] 봉정암, 오르는 것만으로도 기도가 되는 길",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TM1JUa2duLTI1bkRJVERVeEs1Qng5V1drNzd0VGY4d01mNXpEdHowY3E1OUR0YmFZX21vaVI5STN3NXVCYkw3RW5LdURyS3RoOTlSWHlrOTlyZE1mcDBlXw?oc=5",
+      "source": "조세금융신문",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "KT·LG U+, 피클과 맞손…AI 서비스 고도화 지원",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjNXdzh6XzMxUHRhaXhWWndod2VoVzNyZEw5NFdGaWZTQzAyWlA3dGlHM2hBRl9OV0dVNlVlZjcxd1dzNUd4blNUdWg3X2hzU2l2bEpwb24wNkVLUVlfdFpVQnp2ZEE4QTlfN3IzZ1hST1MzU1BRVmE5bVUwNHZjQVBGQlZxU3Yw?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[국경 없는 인재 전쟁] 유럽 IT 공룡 소프라스테리아, CEO 전격 교체…조직 통합 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lRlljaV92aHNXVjg1MmJsNWUtUnZ3UXdBemEySmxMYU9jN3k2Z1VuX2huZmZOTVBLMkhOdlJTSkdodnl3ZHZKQlpRcGhnUEd4MmF6MlY4U1NyU19RYWtmX3ZzMA?oc=5",
+      "source": "더구루",
+      "pub_time": "07:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "의왕시청소년재단 의왕시진로지원센터, 백운고 학생 대상 인공지능 진로탐색 시범 사업 운영 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MMWFsempWOGdrek5XWmhCRVUxX3o0YVEzS0hoX3k3TTc4eWhzM0tEbW9XVG01dUxQUExoV3ZLcW9SNm03bG1Rclc2MA?oc=5",
+      "source": "더코리아",
+      "pub_time": "07:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "자영업자 대출 1천97조…금리 0.25%p 상승에 연 이자 1조9천억 늘어",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uem9NMW1YQmdIRFJ6cWNhR1ZxcHFJdHVYSU05OXZWMWdJU2FOZndNTXZ4WHNtVUtEVGhULUZUTU40WDhRalRzVmxrV1VRaE1MUkdUZlRucHM2QW1MQWhBU0RvUjZiTk5l?oc=5",
+      "source": "공감신문",
+      "pub_time": "07:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "아나운서 소슬지 “기침하다가 갈비뼈에 금이 갔다?!” 충격 고백 (세 개의 시선)",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zNWpYcjIwWUJ1LXN6TjcyZ3FMZ1NCSmRsOF9zRFpZaWlxVlpQOWxROG1WYThEZkhpV0gwbVF3aVN2Tk82MEk0N0Z6bVFEOXAwd1VOSUY3NGhWNUlOcFHSAWNBVV95cUxPb2NXZV83cUJTeVNDcVo1NlRWdmRPZmhiclNoYVFON0M1dUQtYmhGOFdncFlUYWpiYnA5cjBRWWRFTUZoNkhNNDUyX0dWTTRMZWJ5ZWRpR0V2TXRDR2hMVGJFcVE?oc=5",
+      "source": "스포츠경향",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산 자산 34억원 넘어야 상위 1%…6년 새 진입 기준 9.4억원 껑충",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBbWVUaHBaUjROUWx3VlNRV200R1UtdDJzSlFjT1FnZ195QWhYOS1OVUxadjVaOVBqYm1uNl9VMzFDYzRuUHJpOUpPcWtBZ0R2U2sxODFjemRNdFdzMV9vTFJEZDdpUERrZk1fS2Frdw?oc=5",
+      "source": "조세일보",
+      "pub_time": "07:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) ETF 2.8억 달러 몰렸는데…5만 달러 왜 못 지켰나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZcGJ4S0VCbUx1TW02VUxZb1A1RTlVOU94Q2hVem5qbUhSMnF4YTRTdUw0WFBGdDVqaVdYTnY2eUxzT2VwbjNmWklR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "07:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "연말연시 해외여행 절반은 '엔저' 일본…中 '인기 여행지' 급부상",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZSC1lS3RrT2YxSWQ3enBWbnlnaXFtd0d3aVJscU9RRVN4UzdaX0l1ZTcyNGRrNm5CczdTYXlUT2YzX20zMFR5SHctZHNJcElnSFdWSlVwRGtYT1hBNmRTdUVEb1NQdw?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "07:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI로 CT 판독한다는 북한…의료용 진단기 대중국 수입액 3.4배 늘어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zQVI4T1FUcWdGSlFwY0oyX1JDS1ZDUjVndVQ0RlRVZUd0MDM0UUdpY0RLNnFSWlc2MW95TXVNZEtSb1lUbXdnTVV6anhQUUlVOVJfQlNLVERhSnJJa1QxVA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "제조 넘어 클라우드까지 좁혀진 포위망…싱가포르 법정 서는 인공지능 칩 유통망",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGROcTVVaTNaZnl3NDVpZnhaVk5NYVFuQjZsem5YMXFwSzFYSmpYNEEwdXhtUDhhNHBjRHpaZ0M1ekxrVURkcHp5dWVTb21KWFZjT1RUTXhwYUNMVnZtUmFXbTVfSWFaZDZOUUZKR3ZJU25mT2pLajYzNVdsRk56TUxn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "07:31",
+      "round_step": 1
+    }
+  ]
 }
