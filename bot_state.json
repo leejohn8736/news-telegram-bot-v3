@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -121,6 +121,174 @@
       "source": "전자신문",
       "pub_time": "16:43",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "“北해커의 비서는 챗GPT·제미나이였다”…가상화폐 탈취에 AI 총동원",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zQjluemhYSThhQ2h5LVZQcXRzakR0SHcwQUVwbk9Qb0N6TGhKTE8ybFZ2czl6cWMxN0c3OGNQX1I2QUktaS1ZbERxVlZhZXQ4dUHSAVNBVV95cUxNWFNXbFl3ZWVrS056aWlUVHJsQ3pFaURZWi1ZeWYzRVNIeUZtZXNIVTBWdkF0WWEtdFZ4X3h4SFpfc2lyYjBKb0pJNVJYM1dtaFFHYw?oc=5",
+      "source": "서울경제",
+      "pub_time": "17:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "연세대·경희대 잇단 해킹에…교육부, 전국 대학 보안강화 긴급 권고",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KMmg4TXh2dU16T0JXRDVwd01feWZxMUNoamJaRGZmY191Um5UUklBQUc5SzY5TjYwMnlLXzQycVN5aG5Ba1NkN3h4V3NtT2wxcjBuQWplS0tMcVRsTWQ2Z0d6WFE?oc=5",
+      "source": "아시아경제",
+      "pub_time": "17:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "일본 폭설로 일본항공·ANA 항공편 117편 결항",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50YjA1R0dsZ3h5MHV4cjVoN0VuTHpSdHZWTG1rY2MxZDdGRHlGdTE4VHZCS2w3ckkzcnVQN0VXa1NDR3VmQ0NZYWZndkUwLU8xRG1NSVIybmVXc1YxUEFNcHB3bXVQR3lVbUs2dGROZ1Y?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "17:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 가격 $48,900: 크리스마스 5만 달러 상승 시도 무산",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45YTlpUlRvamxpWmdWaFM4LUVYSU1hTFZzcFkyVGc4em1PTFV4TDhNdFRBdjRlQXVEUW02elZzZ3VIMVF5b1BwQ3B2bUVuay1hU3ZzWDhSWlprT1lfR1lfNWNQUVZScXJCSWlLMlI3eFF3MVB0N1dTYkxXNDU?oc=5",
+      "source": "FinanceFeeds",
+      "pub_time": "17:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "AI·권리자 협력으로 IP 침해 대응…네이버, 아티스트 관련 상품 약 16만 건 제재",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xaVpSZC1nb3NtQUhrcm5MTUVlNXMwdUgya3RoQm9KQjQ0TmRDNzNxNEZUV1p3cy1EMW5pa0haM2l3SlZuUlBMc3gxanZRWVRFb2xPTVF3S2NYV0ZlSFJNeUlIR3JtTllsZjRn?oc=5",
+      "source": "산학뉴스",
+      "pub_time": "17:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "바이낸스 금 무기한선물, 휴일에도 24시간 거래",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VTzNEOGo5dFdtdGZlRXFCbXlzQmgxX254bDh2N0tueDU5bVdpWWp5R0lwNGgwZThLRGRRZU85clVuRmpyLXZCWTN1a25mMDNOSFVxcld3dTZ0aGdTRVRPNtIBZkFVX3lxTE5nX0V4eG5YMWc1Ym1FY3pvWHZaUG9TQ3lPQ3JTdGMtWUhFcXBFelViWG55cXdTcl81aWlIbVBGWkVZV1JUVk12TDR6cDJkMzI5dF9uX2N5eF9OYi1RUnA2UXlkVXdLdw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "17:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "토큰화 주식 시장, 올해 6배 성장",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzRmJzOHlTRjJRVHQxVzFkYXM0N3hWVVg2SXZSQ2JUaGRSZGVyUUdfVVRyWGU0Tld2SlRoOHZENFdYTDNBcFdtMzlTQ3FFVUts?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "17:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "보건의료 공공기관 지방이전…강원에 연구·건강증진·의료기기 기관 배치",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3dHhrbTA0bGg1dXotRjlCNnQ4ZVd5Nl93c2RxbEExQTB6M1Z2N0EzLTRfVER1TVRyaHdTN0pvb3Z3V1ZTQUhWeHlZRTFZX1RIVzFBdTQ5Si1TTWJTMlFiaGo5TEQ?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "17:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[증시 PICK] SK하이닉스 100주에 배당금 200만원…삼성전자처럼 28일에 사면 받을까",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BRVNVTDJCLU5uSUhmUTFWTFhnNGw3RmJqRTc5VzIwTEdkcEhiT2dhSHZnUWtQYi1jQW5QRTU0U3VWUXBXRGZoLW83X0xBOWE3cmZQNmU0ajFhRWJNeXFldEtQZGhDTHQ1c0FLSTZB?oc=5",
+      "source": "데일리25",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "주낙영 경주시장 “원전도시 경주 홀대”…공공기관 지방이전 재고 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jYnhDRW9RTFNfUGtRUnk4UUN6dEZGRWQ4dDVrUGttSTM4RVYwRDhPdncwaUFjcXo0eEZ0akdNWEFmOHR6RlYzS050LVdrOGl4MGZWRWJzdGg?oc=5",
+      "source": "경북신문",
+      "pub_time": "17:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 생활 금융 입문서 『금융 워크북』 출간",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNlVMajFPSWJ3SjZ1YXZxcXJ3NnllV3k1STZpMjh3T1dBZnctbmRncGVfSjBmNEI5ZjU0NU55by02MmhzRURvUGhIYjRBenp5SFd6VDhEWU05X010UTZNUmlpQ3hNYm5FaC1MaXB5eFpEaDg?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "17:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00SkNtYW1HUER6cWVjUjl5d2JDNkhHRVY2dnVDb3RLUE4weXkwRUxpUHk4YnM0Z2pySUR6MFNNbktBbjg0aTVSR1Y3N1Vqa3VSVFowMGJSelB5ZFU?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "17:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 주가 $141.83: 칩 수출 법안 서명 마감 1월 1일",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaWJkOVFvZ2FucFFwM1d5RzE4eENuS2tCZ2FoWjFoVnVGVUpNempseU8wX1p4cE5EbC15MGR0d1RyWTJVTnZyOXlTYkJ4UXQtNVRXTGZEc3VCdkpfUHVQaUNKUmJ6U01BSHRCb2Nud1NuRDR6ZktlQktYNUowSFNvWGdRcHNFYzhy?oc=5",
+      "source": "FinanceFeeds",
+      "pub_time": "17:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[친절한 경제] 내년 말 미국 금리, 지금보다 낮게 본 투자은행은 10곳 중 1곳",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VOXRzZFFyZTBMOW5UT2dRSjJKUjJCMEl1a0R3SXhaUUpJWkVkWFNpQ2ZGdXpjTG16VllSZGpTZWw4Nk1xS2c3cTJRNXI5VFp4akxqdVhfb21udFlXMTU0QXRaejg4M0xuWUFv?oc=5",
+      "source": "www.standingout.kr",
+      "pub_time": "17:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[두바이 여행] 바다 위 초고층 도시, 밤에는 크리스마스 빛으로 물들다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EdWJjUkxRdnBQd1VpUTMySy0wZmRfRTc2MXVOYWtUYXVyWVdMLWpmNkVoQWg4SEtzdndyQlN1OEt3Sm9GR0hHY2VUUUc4RGZ5VkZub3hraDFUekVJWkxDV3IwYmdaUQ?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "17:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "'인맥왕' 이영지, 최예나에 손절 선언? \"같이 게임 못 하겠어\" (카우몰)",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW45ZjhPYklDSVBDaTN0V3RGMUZNRDdWaGhRbkZDS25TQUR6TU9XbHV3N2ZJR0NZLW84a3JlUUsxckVhWUhFdUEwSnpSZG5hdnoyVUlMZ3VFZlFwVlFodWxjWERaci0ta2xWNDhXRHJCTWxrZTZKR0daZmZGWC1jQ0dDdmLSAZgBQVVfeXFMUENzeHpMaTl0cE9SUWdTMDdLOGIwMUt2ZmUtY2llLXRfSXhZeWxWY0hES3drdkhWMktnOG1hTnFfUkc0UHdPN0V0alhtOUczeUlSOUo5dVpDTGxJRzBxZU43U0FWbEVzckdIZmR1Z1E4VWZoY2ZhTTVNUHhaZzVld2h4WlYwSGw4b0FoejJZRzdSRG1ueHZVWTA?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRmpNZDcxZ2Y1aXNzbWJselZRQm1LeFNKNWxudVFHSUJyZURFLVhFUm5BckRfYzBqNE9ISjg1ek4ycmNCWXhOTmxwbG5iMGxEeWZfejllSHJJS052X05WdV8xMDdUdFE?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "\"아끼라던 말조차 후회\"…제주항공 참사로 아들 잃은 아버지의 편지",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdS1HdXNZX2VBdFBLSFVFbElRQWJDZkJrcFVmV0RGODVDc0ROMndUSEpMcTBqNTBDMzNZX3U0QU41V2lYQkxXcllGeU5uTG94LTcyNnlROWhVbzRQc2Fj?oc=5",
+      "source": "뉴스1",
+      "pub_time": "17:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "금 가격 오늘 $3,639: 하락한 해의 마지막 4거래일",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWm9TeUVidXpFZmpxVEZ3dUdFbjNZdmd6N3RmYU10N1JKNHFNVldyMzQzX2djMFRySkZ6emxaMUQyVElyMU1TRTFENGZOUmIxQlBDc2JJTUV4elJVbzRpQkV4ODlyNk1BMlZENVVPVXdsMkNON05maUltQmFmeHNpcEpWT3pvdw?oc=5",
+      "source": "FinanceFeeds",
+      "pub_time": "17:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "경기 광주시, 2027~2030년 지역보건의료계획 심의",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDSmhMY2hXN1FTTzZxVHUwbjFEc1Yza0hsQU8ydng1c0FNUjEwcWp0bkxjSURmdGVQdEhGU1JTWGI2WG90aFBmUkx4UzNjOFVhc3ZZbU9aUGRWYldaNUdzLTdwREU?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "17:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "교육부, 전국 대학에 '해외 IP 제한' 긴급 보안권고",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02a3I0aW95V3RlS1drWFZGMEdYeU5xZVd2bEZKZzh2MDh4NU9WejRFdHpXWjdvT2JxQU9iMTF6aHVKN3EwVVBPQ1ZGU2M1ZmhJZWp2aWluX1A5VF9PaUtvTml2OURIN3JyRUE?oc=5",
+      "source": "천지일보",
+      "pub_time": "17:16",
+      "round_step": 2
     }
   ]
 }
