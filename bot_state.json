@@ -1,5 +1,174 @@
 {
   "date": "2026-12-26",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "AI",
+      "title": "공공기관 AI 서비스 1,118건…동대문구는?",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RdDNUbEcxQUprR2FfQ283a0RYaTlsWWIydmVHUGlXbFVLdDI3Ynp3MGVKdjJFZjgxSTNuUzU1MURqNTM0YW84Q0pWV1Q4bkNkd1hnUjFYbzVJeVN3bm0xdFBR?oc=5",
+      "source": "동대문 이슈",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "`손나은 동생` 손새은, ♥임찬규와 하와이 신혼여행…늘씬한 수영복 자태",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUzJaWEJyWExBN0pYMU9iclNzaTNQelVUUmRUNkVhWEFiaDV3Z1paZmo4QjBSYzJpRlY3WmduOEdxTWM4OVlnMWNOVmVNRnRvZ0pJLWJXdExyRFJsSE9Ccw?oc=5",
+      "source": "마이데일리",
+      "pub_time": "10:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "순자산 불평등, 부동산 기여율 94.3%…청년 상·하위 격차는 58배",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GaElFUE9lbHI2U01wV21nak95UUV1RHZPdy1tS1dhQ0RENGxXRkpRcm5JRFF0bnUtSW1BV2pYaUs1QkpHNXJvYUNZMGVXUWpsWTdQZHdQMjVSTDk0V0tqeUNmMF9veFhDZDFLazZVckVxQQ?oc=5",
+      "source": "고령자주택신문",
+      "pub_time": "10:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcUJMbWtrT3ZHdGdfRWNxT25vbHVGZlU0NW1pdTcycG9OdlNHVThLYkwzODBTTVpxV091TGF4VURlSjVka2Y2UkU0UUZpWFp4S2gwaDEzOTZmSk5XSWRjYUp1ZzNHRVN4d1hmXw?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "10:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "핀란드 영공서 러시아 미사일 추정 물체 격추…북유럽 안보 긴장 고조",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93cW4ycDdOSmZuVGFRZmFaZWVCUEpjSWN2ZnFlZHpYNVN4Z1JGM0JuYnV1bnJPUFhuOUhubXhuWkhPTFVoOVB1eEFUODdLX1B0QXJQX2EtVW5TNXJheEFoa2xIMUxleTcw?oc=5",
+      "source": "한국NGO신문",
+      "pub_time": "10:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sY2F2NFZsRDk1MlBNZU9zX1ZZWnR3a1NIZ2FPRzJMTGt1ekVIOG5IV1ZCNk9ZWXFKdGl1WW5aTHQydGZsZnRjdDdkVW9CNTJsLWhJRWV3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "사냥꾼들 우크라 전쟁 투입...러시아 불곰 습격 사망자 2배 급증",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nQktpdkYtS09GR1pKR3doR1R1SFNKY3B6YW0xckliSDJmOG5BLVJMQlVvOVN3R19GOTh6dDY5M2RiR3c2VTFVRmFfZ3FfMWFyOWk4VldDcVhXaV90a3c?oc=5",
+      "source": "YTN",
+      "pub_time": "10:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 연구진, AI로 3D 자동차 경주 영상 제작…602만 원 들어",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZnVmNFhlZTNnMVBKTHZGWXhRcWMwZnM0aVA5YXI2Ymhod1Z0SG1mRjQ2QlNfcGxJZndKd3VRM2dST05hWFBSUWgzYXMwdUcwWGh0WA?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "10:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "[글로벌 방산] 슬로베니아 독립·통합의 날: 나토 산악전센터 이끄는 나라, 한국과 국방협력 협정안 마련",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EcFlIM1QtSDFYTUtPMlFrVHA0Um1yNEh5SF9ScjFOQ19rTjZIMmR1bzlXLXRoS1B6bzJyYTA0VU8yQWtIZjkzZ2FsX3A5QXc0Y05wNW14MkVWMk1vOHhFMnhTUUVxQ3E3X1hQd0ln?oc=5",
+      "source": "디펜스투데이",
+      "pub_time": "10:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체 수출 규제 강화…\"미·중 기술격차 2.5개월 더 벌어진다\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TmRCRDJTTW5wX0JsMFZvbDFzRzkwSXcyLWthcWxyVE00eWtsTC1tZG8xTWd0X2tUNVJvLU0xV1paUlpueWNxNE1SMDAwZ3ZZb2hFeklkUmk5Q3UzUjVyUU92bGRBTjBr0gFuQVVfeXFMTzhLOXRNRmtLNjVBSlBZV1ZWTUVQUG5ES0ppWWU2WTFsc00zempDeHQxWXNERDE1WU0xeE11Q204NnRmamlvejdHTmJZUDVpZUdYUjYwbXAyWS01NGV4QzRNcnNfN2pOVjJ6Vzg2R2c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
+      "source": "산경투데이",
+      "pub_time": "10:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "제주 산지 최대 17㎝ 눈 쌓여…항공·여객선 운항도 차질",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tN0NfQ1VLcnZLTmNmZDRlWXNJY24wRTVVWlh3b3NWTk9vOU13OWwzMnRTMjFIVnFEeHZ6YmVYX0dWS0ItNEQ5Q1pXRzM5OVpUaW95WXNta2Q3dw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "10:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "[로봇 이야기 ⑦] 실험실 박차고 공장으로…피지컬 AI, 2027년 '상용화 확대 원년' 질주",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBeDE1MGFUckM4cTFzczk1Zm5ERkEzbndEdWpQS0RoWmpEdGdpNjVaR1RyVWxVb3NsQ3AzX1dDakJ0bzVwcDRuNlFlQ1psR3lmY0dHN1RIZG1XVHJaT0FvVHFYTXUtenNFTXBuSmd4Znk0WFZHampF?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IQ0gtRWlGRDZ5djdjUUxzS3VmbHZ1MGsxSi1FR1V5OWNrWWM3WHVxc1dMNHdvN3R0ZTAtaFBSUWdnOW9vcktIX1p2TUk3MEs0NzdLTDR6Qks?oc=5",
+      "source": "블록미디어",
+      "pub_time": "10:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "엇갈린 한미 외교장관 첫 통화 발표…국민의힘 \"성과는커녕 '국익 훼손' 입막음\"",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNcHBOeW9MM1pVS1NuVVJBU0IxTmRiOWtzYU5ncHgydV9GaENZU3hXLThZMjdwMHJia29ueEVSaEx5aXBjbWxCTmZIcW1vZzZHVFlfM2tuSVk3RkRMZmtjU0twYVhVZjBuakRBamVJWGFqeENHRHkyeGdWRFp2Y2pmd2VaTEg0Z3g5N1pveHh3cF9uYnI1Vm9IWU9JWU9INTFSaVVHMjYxTWVMSWJadXllYWl6NFR2cnhpVDBHNHN5c0ZIRjFZeWh0TXhPSjg4Zk1ndkE0RUNxR1JzcWRxVVhEUG5Fd29qN0oyRmdqczVsTG1lNEkyend2RHJQbXNGQS1jQm51Y1RxQmxCQXFPSExsMkhvMVJDeTJl?oc=5",
+      "source": "데일리안",
+      "pub_time": "10:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "박규남 시의원, 동대문구 특교금 32억 8,800만 원 교부 환영",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tLW5rQ1pLdVc2NXZXTUYzOTVEU2s1T1RrQXYtM242azdIT2ZaeUxTQXBQd01mMUlDZFRPT2hESFZnc1ZRMEl1RmtZTjNJMXZKV3k4WmhKd0RUWEM2UnQtSUdB?oc=5",
+      "source": "동대문 이슈",
+      "pub_time": "10:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[기획] 28일 삼성전자 배당 막차 놓치면 끝?…배당락 이후 주목할 종목",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MekUxMWRZLUhkM2FHRHNQZFZ1bTBTekJvV3dGUVJ5MkZBWXozcTdqM2pwTlZCdk13WFRUM0FlYm9LaGFtOU5VTEdqSXdxYmE5LXFJcFFMYWh5TEh3dmxpbVZ0QVJVRU44amEtcXFkYXBBZ28?oc=5",
+      "source": "오늘경제",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "李 대통령, 소버린 AI 강조… \"모두아이, 클로드 부럽지 않아\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HQXE4S01vVlhiMFJNYW5PeGd4VWltQnRqU1E1TXYzMWN4V0dralpnYXVPWDFCWFBoNVV6QzV0Rm9uaXYwNkxVVmlxa3g3QWFxNUlDYXo2RzB4VDdydlAwcDVR?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDBfYnNPY1U0UUtXNVRTVFdXY3haMzkxYmloeHIwN0hxTWpfOUNKOWNrU0xPaV9pYlVFVHZJNEw5TU1Xa1M0ZHhRT2E2RzBhd2lPaEZuVEFUelJzWTlBOFdMeXR1VU5ocW9vbVZVcktnZlo1OVIxUTdzdGpnZHA0MQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[속보] 비트코인 5만 달러 돌파…장중 5만651달러 찍고 5만 달러선 등락, 이더리움 1.7%↑",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USVRmNndkUGdDOS1JM2ZDREoxN3V2ZXlMS3lxSzFHbmFBM3FqeFE1TEEtd0pZVVVqYU9UdjloX2k2U3E3YjNNNmY0LWZtZ3ZUeUh1UGhjNlV4NGxCZ2V5UzViTExCWVky?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "美 성탄연휴 덮친 폭풍…항공 대란에 정전 피해",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fRG9pTnZkeXREb1FSZjZqbnM3UXJabUhPbGhNcWwwdDN5TS1xWFUxMl9YcXpUX192WTFWSkFIZzJrenE4NFM4S3E2bF9mU0dxZi1lcDR2Z2tvamRnMld6bnpNbjJUUDQ?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "10:45",
+      "round_step": 1
+    }
+  ]
 }
