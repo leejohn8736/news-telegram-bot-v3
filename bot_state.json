@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -529,6 +529,198 @@
       "source": "ABC뉴스",
       "pub_time": "06:04",
       "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성에 1위 뺏길라…SK하이닉스, HBM4E 양산 앞당겼다｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrLU0wUlpYLUtoMWdzZ3psdHMyWjBNUThnMXVqOFNCZUtEZzBxaWlobWJRMzduYlFMUUJ1cDRZY1N4NW1LN1ZYYmNVMHloMkN1bXVpeTVKZ1llZ00?oc=5",
+      "source": "중앙일보",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "세르비아 대선서 '학생운동 지지' 화학교수 사이치치 당선 전망",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZDN3bU1PY2Q1Y3dvVnBNemQ5QWNZcXNPR21fRzVnakZXM040b1NDQnpGNmd5SzRhYko2UUpNRDVnNTZZTDF0M0gzVlpwX0tDWFpkLXp2bWEybHMtUm82bg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "06:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美 비트코인 현물 ETF, 주간 순유입 전환…출시 후 첫 성탄절 주간 유입",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YUUljQWc4OFJHSmZCeElMN2pkTE1lVjUyQzlMWmRCMGozcXAzWFFMcnJXNXFtNkpJTzM2OW5kSmJkRnliSGVVZlNDWS1xVXV0?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "철강",
+      "title": "[격변 2026] 철강은 불황, 조선은 호황…엇갈린 실적에도 ‘나란히 파업’",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT1V2THlQUXVBdDRpcklIWjE3UnNDWXZFdUtNSlNjZUU4ZzlRSDRBMmJqSFJiZWJJMkJUUlFBdkRZWlBrQ0RwSDBHbkRNdEtKMDlzbXFuWmFvcE1BZjBkVzN1WkYwZzR4UUFxc0xhYzM3enFURW9TdnQ1dmNRWWc3enJ2d3lVV1p1LUc3SDI4TnFZYlh5M2NFcjhLWFJQTTBubEN5NnllNV9Xbl9RWUpkMlc5aGdVUHNERHlDUGJrclhUZC04bHZhTDNFUmVxaEZsVFN4MnI5a28wUFl2Q3JGSjdGOEoxS3d3Q21zdk5B?oc=5",
+      "source": "데일리안",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 반도체 협력사 해킹에 임직원 개인정보 1,625건 유출…토스도 4,507명 피해",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hY1p0RUs2T3NabVpSc1ZkYWxvOE9KZG9Xc09TemZjdVpfLUxSc2NaMS1SU1ZqeEEtX25taS0zVUQzV0dqalZ3d2FJNjl5dHdkcE9wSWFfTlNZNHNnclkzb25kUTJMVzNMTTBsZ3dSZw?oc=5",
+      "source": "톱뉴스",
+      "pub_time": "06:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "기업 몰래 쓰는 섀도 AI가 보안 구멍…지니언스·안랩 눈여겨 봐라",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xMG1yNG9Nb0lfTFAzUk9XLUhtS3pZX0F0Mkd0ZV9NWFZXc0RGTmJqaFcyTV9EWkwtUlduLVdMY3N1dVlYaURQYU5oWDdoMjM4T1prWHBSM01uUFRERkhuU05fWXlWNnhqNlZSX3ZPbHFnSHPSAXdBVV95cUxOWWxjRURJS2VCa1lkZnJ4LWxZQ1ZTeTl4aDZYbWlvM1RvV2hIMHJmMy1JSjJzaEI1Ql9KdS1vRThGbWl0X19oaDhYSzRqQjZQcWR1OE55WmR4cWhhV1VhSUJvbzRRNFpSUzhSX0hlRHNqUjJYb0wyaw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "삼성바이오에피스 '임랄디' 80㎎ 유럽 허가…고용량 경쟁 가세",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qY2lzTGpDSzRMU0N3WVFKaDNhNTZHUjZCQURRdFBkQlJ3cEFEcjhoX2tMa0hRdEZvbFZ3SVhCWVptd01GaTI2SGNTWldnenBJWEVfYW9adloxWGZtcW5Ec0RrSmpCT0I0MGlIQ2ZXc1JOQQ?oc=5",
+      "source": "메디코파마",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "반도체 공장 돌고 택배까지⋯현대차 로봇의 '공장 밖' 청사진",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HN3lJbW85eDlJbWZYTGM0ZVI5bXJGZG00U09UUG9HYktTQS1SWDJoS293WGhZVDN5V2JWUnNqd3p5MXlkZlNMWHZ1Y3k?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "국토부, 자율주행 실증사업 참여 지역·기업 공모",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaNjJaVlJFUno3bGIzZWRMQ2E3UHNTNUctb0JULWNfdkdqZWlkak45Q1RWajVCVmFEYkNKYmRyZzRZcGFBTktGck8zY2kyeGp0eEpIMXJn?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "06:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "화재 관리 못 하면 허가·보험 문턱 높아진다…대형 에너지저장장치의 새 조건",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFMSmh4dnFlS0tzU2d6ZDFVa0FXRGNhaXB4aEVfcnVvTU9VQ3lBUDd1cENLQkE2ZUEzLW15bUpEb3gzcDBVLU1hejBBNUlyUHFNa1BnMl9ydGF1Qkx1UHFOWElMZ2dVcENBbGwyYXYwMGpTZS1zMWlIOTFXMndFMGxR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "인터넷 전문은행 브랜드평판 12월 빅데이터 분석... 1위 토스뱅크, 2위 카카오뱅크, 3위 케이뱅크",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HdW9LV3RpZmg2QU52a3I0UTMydHNBY2FYSDJMdnhBd3BYRi1fZmM0eTdTRTNpdDRYem9SUlFZNS1janVDT3NadFF2Q3Z1ZzRDdHFJUzRNZUlncTU4OWVkTVlpMnFjTklWVkQwdXY5VjFSck3SAXdBVV95cUxOb1RVaUFsSHh6WDF0cko4eURTWkh0OUJ3TVJGZEVjSjRMeFB2V291Vl9icW1oSTdlc0RvRzh6T3hsSHRYeGNYMlIzNXpISlBLSUpneU43dGtFUnh4NmpmYzNycF9oRUVDOTRwZ29faWh3MTNVS2JCWQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 아반떼, 클랙슨 눌러도 소리 안난다...소비자 신고 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tWGxKdHNEaTB0VHUtSGlxYTVUVjBKdGw4SU45ZE1wMGZWcERKNTl4RXRRYnpNUjJhQm1ZaFVVc19OSzZnM2dnaGJPbS1fSldjamNINFJmT1QyVm83TEdvV3pSY9IBZ0FVX3lxTFBJbXdUWVQ2V2xaTG1GcW5ITUFCTTBlQzhGNXE2djktTjZzTkpsWFZQZTNEX0kweGhROTVxcWVlRllBMDhhTWQ1WHMxN2dzeW9CdkRORkVxMzc1SGhJR0phdjd6YVZPTDQ?oc=5",
+      "source": "ABC뉴스",
+      "pub_time": "06:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[2026 ICT 10대 뉴스] AI가 불러온 기회와 위기…ICT 뒤흔든 이슈는",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YeFprTWZuc3owUm9IWG94d0Z4OWZrNGwxYi1paS1fNWhpVzVIMmEwRVRwWjNlV29CWUtaQ0xXeXVVVFJyeUl6NHBFdw?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2026 금융 결산③] 부동산에서 산업으로…생산적 금융 전환·디지털자산의 명암",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uclZyTnhkVGEtYzVlRTBEQjlPeTNPcFE1ZHFDOFRQU1A3dFplYUN4STNHaDBscTJ0UXNFb3pmcUhRRHVOLXVaLUk5NVZmU19CNGdHemdicmRVT0hURnRFb2x1bWUzZzJJT05vOA?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "[2026 건설실록⑨] '하이테크'로 체질 바꾼 SK에코플랜트…상장 대신 반도체",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3NXFCT18yQ0RJbWc4Z2RVWjMyUm1QM2dpYXBJNEswd3pfZG1HLUhjT3Noam9hNFZmOFUzRUNlcThvSXFUY2NTUzZ2WlY?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 테러·핵물질 도난 막는다…IAEA, 5년 만에 방호협약 점검",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBscDFjRy1JUEtyakxCVUJKR0MyRG1HTUdNQTlUSlh1WTNtQVRqQV9leEZDbG1VWndhbXhwMGtaM2lNWVBWTUhxOVVEZkQyTHFHQTFqZ20zbWRMbEZtUXRDOFpXNWg?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YNzNEWGtMOHRTdXFzRklIQ0hwWXpjMXdCbkh6dkVmT2REeHNfMEtGVmVkUGoyT0pNNHBJLUtleVBjX3BIZS1zRUVjWm0wZnVsVEx2X1pnb3NCMWhHbUxDNFBTV3hGSXpOY0t0YU5CT1JXdVhV?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "[빅데이터로본다] 의료기기 상장기업 2026년 12월 브랜드평판... 1위 파마리서치, 2위 클래시스, 3위 인바디",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nV2libXgyNEtSc2ZVMDhHcklmNzhjdWgtYm5fLUlJcWk1MnYxZWRmZDUyd3lEWGM4Z1dfQzFCZldJODZtc1Y4c0o0T0tkU3FmVTd1bXFiTzVYMTBGWEZUZ0hna2daX1lkUk5v?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SamhCcUkyVVVDNjNBY29QQnY2eWVLSThsRl9Nc0otVlJfS3RUb1ZsVzVtUGxIMTBZOHVGNkJCS2ZYb1pjRW9sbzNQRFJqdmk4bnpqX3NvQ0xYTnfSAWBBVV95cUxQVF9UclhJYjhBVS03SXBCS2tXLWJ5LTdWbXVjUi1UOWp4dGlEVzk3RW9vSGd1VFAydC1DQXIwM0h4QnB4WVVFWHlETmE5UEpOX1h2NEhUMXdEQlprcGg2Smg?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "[기상청 강원 오늘날씨] 양구 방산 18.5㎝·화천 평화 16.1㎝…강원 아침까지 1∼5㎝ 눈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yVXZrcUlQZW1LSmM3R0JyaHNFVUQxcDFteDl4MjZMMkl4a1Y0Z3BpaWpoTFRWWjN3bVB3c1dSdTY5NF9BczJlYnUxTVlXZzNHTFEwYmJMQzRxN2pBVkt5emsyUFh6UkNPNkY1X04taUJPZknSAXdBVV95cUxOaG5uSnF4cGVEcjBmSV8wU0FmUkFOa2VZV3BaYVRrdDVJUTlQUDlzM3huYTk2WDFYZG1DZ1NuSUdiMzJjd2s2Z0xZRXdDOFNxV2dnU1lIbHRDVzBjX2t2dmdrbW42cG5Ya2JRYmdYTEh0VWpNN2RZaw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "[2026 유통·바이오 결산 Top10] ‘재도약’ 나선 상미당, ‘거침없는’ K푸드",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMU3NIbXRQLTUzaVB5TkdjcjRrSi1IaGlkNk9FNUhraVBvbGpTYkJFekhueGt2T2RJYlZabWpMajZ0MjVwU3ZlWjBrOGxVbmVMOHYwUjRyMDBuaVctb0lmM1dQYWdSSHQzeHdQMg?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "06:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "EU, 오픈소스 유로파로 美·中 초거대 AI 추격…주피터 학습 착수",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVJOaU9RWmtvLVlUYWNyU001YlZDOTVWWFBNaGFpRmxKN1l5ME1NUW5tMTNCRnhqdVUyMzNqLUk4NEFaa1BZZXFUSEp3ZzBOOU1wTWo4Y3E3QUhITjR5cVBzVlNKak1NN1B2U1pNMHdvRlBMdFk2RmhMX251djdKNHpR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "[빅데이터로본다] 해운 상장기업 2026년 12월 브랜드평판... 1위 HMM, 2위 팬오션, 3위 대한해운",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01UlpTWGJiT2lQeFJZLTlGTDRzbnVqVV95a3RDMl9kM0wtVk0wR1k0Z0NmbTkwWVNMTWw4a191LTNBdy1ubnFFNkczWUFfVVFVR2EtTVdNRGlDWTQ0bzNsVXU5UU4zY21zUEQ0?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[속보]트럼프 \"대중 반도체 수출통제법 서명 안 하지만 발표 허용\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xZlVha2pwbnA3RDV1UEdvYlNaWmVyQzNMYmd2Y1BFYmpUTldlSG9oN0JvVUx3azk2N0hnV3hTczNiTlVuZWdCanhFNlJ5RVdyYWo4bW5HNEZLMlU5NmN0YQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "06:51",
+      "round_step": 5
     }
   ]
 }
