@@ -1,222 +1,54 @@
 {
-  "date": "2026-12-27",
-  "cycle_step": 2,
+  "date": "2026-12-28",
+  "cycle_step": 1,
   "cycle_articles": [
     {
-      "keyword": "비트코인",
-      "title": "비트코인, 2023년 1월 39.83% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fcXdUdE9hTFItSmRFSWFZY2FsdG9sY3BiWGpHakZUZ2dTMFJWXzBYVnVaYlNvaGMxQ2RMQVdQb0NleFF3cXIzT2ZKb3dHNVg0bmhzZ0s1VmNYdHZLZmtYcNIBZkFVX3lxTFA1QUE3MHRHSFlYZC1uUlVCTldCUlJ3eWlySE13cVF4OVpjbFFHYmtVVDJPMl81WkJNd0Vsd25EcGNZZUdLaDVPa2dyOVZRSG5OUlQxUVJFY2NzY0xzZktSdExJVG9EZw?oc=5",
-      "source": "토큰포스트",
-      "pub_time": "22:31",
-      "round_step": 1
-    },
-    {
-      "keyword": "화학",
-      "title": "유럽연합 올해 반덤핑 42건·세이프가드 4건 사상 최대…기계·화학 비상",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUmR3MkVlbm43cHhfSWxPZUdQTUxpYXBwZXRZeUJjbTlZT0g4YWV5Sm5PRXpLWmxFMXJBWWFoSzlId1EwYXZ5U3hzaTJYODBsdGVNeWxIdTNPNmNpcGt5YzBLbEZLd21zWUE?oc=5",
-      "source": "https://www.sisaworld.kr/",
-      "pub_time": "22:30",
-      "round_step": 1
-    },
-    {
       "keyword": "AI",
-      "title": "경상국립대, '피지컬 AI' 실습 교육 운영",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jT1FiQWNZWDEwSklrV0NNZUx2MXlyR2lkcEttZHgwZnJFcjBfaEJoVUNnZ0RlUUJ1Q1dsZnF0NWJDNy1ZNkxOUkxwTW9UTk10QTR5SS0wSVVsWWp3NVFIZjBQMGVBMTB0?oc=5",
-      "source": "경남매일",
-      "pub_time": "22:49",
+      "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+      "source": "데일리25",
+      "pub_time": "04:45",
       "round_step": 1
     },
     {
-      "keyword": "안보",
-      "title": "성남시의회, 안보활동 결산대회 참석…재향군인 예우 강조",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42UUdkV3pRNmpXbHFVdk9GNDNlTkE3ODRPc1EtQi0xWFNZY0VGUUN6RGlYclkxVGFZQVBOdXZWRGhhX1U5eWFyUjdnT3ZBOTBmQkNXdXpBUzVabEctTW9uc2JEa2JLVEJpWkRqUlBn?oc=5",
-      "source": "뉴스타운",
-      "pub_time": "22:47",
+      "keyword": "네이버",
+      "title": "[ 2026년 12월 28일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjR1cVhSZGloMGpLbW5xbjYxSEwzRGJEaHhDUTRKM3lWTkpGMnMzNmN1Q0FRYXFfWE9UT0tqLXZmRFNYaDIwWGxvMGZJM1hpeGNIazhhQXRiLTAxN05yT3VZcW5FVElVa2djb1VvdVBKMHZERDlnTk8xaG5YR1RpT3I1N3YxSm05NzVwQ29R?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "04:59",
       "round_step": 1
     },
     {
-      "keyword": "에너지",
-      "title": "밀양 '햇빛마을' 4곳 선정 에너지자립 도약",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XdTY5RFROdHAyM0x5TUxlZzRtREg2c09SZVliYzEwbko5VEdoZFZ1c2VmYkNfSTFVbGNhRXV2UWVYbnl1Zk05U2haMElSY2NqZjU5dm9UZWEwREZGUWl1UDZ0dG1URDZZZXc?oc=5",
-      "source": "경남매일",
-      "pub_time": "22:49",
+      "keyword": "반도체",
+      "title": "[데스크의 눈]벼랑끝 절실함이 '포스트 반도체' 키운다",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUEdibEUwa1pwX3VJR0hvLWFTQ0RlTW8xX2tQWTJBdU9BYVdycjVuS2l2Q2thQjVXYXBpNGZqVElGbWpoZlA3Y2F0SXhSdnZ3YVR0cnVfcmtZU3kzYjdkN01OTlZkMld5NEhmLW9ieWlHY3BaTExGd3FfZVJtZkFnSA?oc=5",
+      "source": "이데일리",
+      "pub_time": "04:49",
       "round_step": 1
     },
     {
-      "keyword": "금",
-      "title": "이원석, 알고보니 '의사·변호사' 금수저 집안 5대 장손..화려한 가계도에 깜짝 ('미우새')",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRy0yLUtyVjVFMWtUcEs3QkpmWlhOUVhicDdNRzRfZU5jZ2RUOWZGa3R3ZHVhRjJDNXo2TkowY0lZMDI4YlEySmpQXzhDZlV3ZWZNWjZSMXZ1ZTZQR25odzdBY29paFFtM1owRWVoZXFNSTBDRFJLZ0hCLWctQWttUzZBdUs?oc=5",
-      "source": "스포츠조선",
-      "pub_time": "22:42",
+      "keyword": "현대차",
+      "title": "［자동차 인사이드］비야디, 300만 대 무료 OTA 착수…현대차 SDV 변수",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHJLbEtRSXRDb3hIbWtKOVJobFlzMXY2Z2ljQWtrN0xZN3pvWEJUdzJyWXo5VFFtck9MSENMODhJeVJWdjJuaEVfVklXN0pTY3NUQU5CTzBKX2pjekpGZFNWdU9lMTNqeEI1Q1BibGxkM0JRelE5QS1Yc05xdkpicXNR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "04:53",
       "round_step": 1
-    },
-    {
-      "keyword": "자율주행",
-      "title": "[공유+] 우버-위라이드, 자율주행 협력 런던으로 확대",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vZThjbmdWZndBbVZlZll5dnltZ2dMZ3J0b0RPcVhTbWpzODJDdUd1dHZNcGszdlJhck5fTjVKUVh2VTQzeDZUOEZSNUlBX2NUeFdnR1loRHNGZjZCd0xkek93VU1CNXI2VnRIRDQzSVo?oc=5",
-      "source": "비즈트리뷴",
-      "pub_time": "22:43",
-      "round_step": 1
-    },
-    {
-      "keyword": "원전",
-      "title": "창원대, AI 원전기기·부품 연구센터 사업 선정",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yNHpfS0lZZXpKeEg3dklmRklNZ1Nzc00xSnZITnZjX29FMDlkZXJhNEVYd3QyUXNnRzZseXI4c2xBdWY5bWlGTnZBWExaRmxhbDAxdzFNb0ltUHNYSWEtcjVVbGJDQ2xkdVE?oc=5",
-      "source": "경남매일",
-      "pub_time": "22:49",
-      "round_step": 1
-    },
-    {
-      "keyword": "여행",
-      "title": "[주말여행가이드] 2027 영동곶감축제 1월 22일 개막…공연·눈썰매·곶감 구매 총정리",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40OC0wMi1GZ1JJOGozQ25NQ3dPNDQ3cVBDM2hJUUl1cTJLMEhkQ09IbTd6WGg2MmxTRkliYXR1RkNnMXBtdWxNbUdSS1I4b0NXUjhpT1oxajFfU3VpLVZZbEc5aTRVS1h2RVNxWTdQaw?oc=5",
-      "source": "강릉뉴스",
-      "pub_time": "22:47",
-      "round_step": 1
-    },
-    {
-      "keyword": "인공지능",
-      "title": "포천시, 인공지능(AI)·사물인터넷(IoT) 기반 어르신 건강관리사업 ‘자기건강관리 실천 선서식’ 개최",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83aUFBWVV0Rk1qTHBwQ01IbnRJTjdkRC1aNVFJd1BkR0tsY2FmZ1lLalhNYjNtLWg5cWxYUDFUWklyV1NGNXBHUG1VZw?oc=5",
-      "source": "더코리아",
-      "pub_time": "22:44",
-      "round_step": 1
-    },
-    {
-      "keyword": "게임",
-      "title": "“청소년까지 나서면 끝난 게임 아닌가”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Q1ZnYThkRXBKM0NDNy1YOHVCUXFSQWhiSzlib01VdUFDT3dXLW44RWluLTVfcWxIRnpiSjRFa2l1Yk5IaVFQTkRHUUpfT05RVnlGYXJoMUdHQTVISFRQeXJJRGVTWVFwQWhNSQ?oc=5",
-      "source": "인터넷타임즈",
-      "pub_time": "22:46",
-      "round_step": 1
-    },
-    {
-      "keyword": "생성형 AI",
-      "title": "예금보험공사, 생성형 AI 안내 서비스 '예솜AI' 오픈…일상 언어로 대화",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZRHpJbjRmQmVOcGstM014SHdfdkw2bEhPQ2lvY2trbjBzUXIyb2dpM2dreTY5N2t5SFhiNmNmcnhSdHVrTUdBVmFYd2xhRUxOR2k4Nm11aGkzcVFmVHdyVnd0NDMtREpKZTJONHd3?oc=5",
-      "source": "국제뉴스",
-      "pub_time": "22:48",
-      "round_step": 1
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "\"삼성전자 1000주면 580만 원?\"… 작년의 10배 '역대급 배당', 내일 놓치면 끝이다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OVkpyNTFSTVlqaC1sZnBVR1A1eTFRLThRVFRocm96NW5hd3F1d0ptQkJIV3laQzJ6LXN0alhzMEVkMmlldWR4Z3hUY1RIcXpfRk5DRGNHTkNVQQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "pub_time": "22:31",
-      "round_step": 1
-    },
-    {
-      "keyword": "의료",
-      "title": "[사설] 지역 필수의료 붕괴 막을 실질 대책 시급",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5a0tLWDJjVE9ILTJGQ2VXcWZycjk5dUJXRGtuV0IyUmtrTjdMdC1rVzkxOWNQV3M0X0VuVDJaejJNWFVpblVaaktOZzVQbkpVN0Q2cWZEYTR2dUIxMmRnaHV0ay0zb1hQRVE?oc=5",
-      "source": "경남매일",
-      "pub_time": "22:53",
-      "round_step": 1
-    },
-    {
-      "keyword": "구리",
-      "title": "구리시립청소년교향악단, 제25회 정기 연주회 ‘겨울, 음악으로 피어나다’ 성료 > 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90Z01fZFpkWlVWVmlQMTlyZVFfMDlja1NXLWhuQ0JiRHY2Zmc2bk5CSGJJOVpIbEhEUW5ISEdpbnpFek4tdl9kNHlraw?oc=5",
-      "source": "더코리아",
-      "pub_time": "22:40",
-      "round_step": 1
-    },
-    {
-      "keyword": "항공",
-      "title": "영국 항공편 2천여 편 GPS 교란 피해…하마터면 대형 사고 날 뻔",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CVVRuOHhGWmFKc0lUemJEazl2eHV2ZVV3cVEyZV9RS05WYnlqQ20yeVpNSWhrZ2pZMmhHNmZpSVF3VHhCOTR3ZXNmSWFKVTNLdzNPcHRBVm4zTUpXNEJxdA?oc=5",
-      "source": "KBC광주방송",
-      "pub_time": "22:39",
-      "round_step": 1
-    },
-    {
-      "keyword": "에너지",
-      "title": "경남에너지 이웃돕기 성금 6000만원 기탁",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wZW1Yd2MzbUhrMExLTTk0QlF2aXFORElDR2hMM2J2M0RBbk9mTklvOUhMZzF1eEtWb2RrNFlfMnprUFAxMFRpNW1rd2JxNjRBSnlDXzhlemVpT0FtTDBhM3d0SEk1WUIyaVE?oc=5",
-      "source": "경남매일",
-      "pub_time": "22:32",
-      "round_step": 1
-    },
-    {
-      "keyword": "여행",
-      "title": "종소리부터 첫 해돋이까지…한국에서 맞는 2027년 새해 여행",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dTdoNW5JajJhX0l4eDRMTTN6VGFyU1dTX1NFOEZvSnJhbVFWMGJkeWxBMklNV2RNMGV4b1Z6WjV5MG1ncllpQTJNWjU0d1BIck9ibUlocFRjZVQzQnFKS0M0TFRCZw?oc=5",
-      "source": "뉴스트래블",
-      "pub_time": "22:46",
-      "round_step": 1
-    },
-    {
-      "keyword": "의료",
-      "title": "하동보건소·기관 3곳 의료취약지 원격협진 협약",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vYlc2ZGw3WjVva3FLc184OXQ2ZXc1Y2V2SWVlUzhXbGdrcFFHTGRHc2pHMlg0WnpFSTdfQnJGNUlpeTNXdjV1aWRtcWtEcE9qamdoQVhoWGxaRXp2ajdxTmg3UWZZRkpueGc?oc=5",
-      "source": "경남매일",
-      "pub_time": "22:50",
-      "round_step": 1
-    },
-    {
-      "keyword": "구리",
-      "title": "구리시립도서관, 독서와 체험이 함께하는 「겨울방학 독서교실」운영 > 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UWTNjUkhvdGg3YTRwdUJhY3QxS2M3WUI4M3FrNWpPcHVVeFhsbHdlNjFrWHFDUGJ3OUNxbjB4Y3p2Tm9YY2hVZ1hVMA?oc=5",
-      "source": "더코리아",
-      "pub_time": "23:08",
-      "round_step": 2
-    },
-    {
-      "keyword": "전쟁",
-      "title": "아르헨 취약·빈곤 청년들, 러-우크라 전쟁터로…인신매매 논란",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2aUgtTDJZbmxxZ1FYUHZFb09zTFBhRUpBaTZkUFZWaHE1TGs1dC1PVmVZVDNwTFZQWVM4NThtRUg3WE8zVkNiaTBQdkJrNlQyTG1ocUxUNkdwelXSAWBBVV95cUxNVW5FNDhjaDZ5a0QxNy1aSTNBa1dpSGJ4ZExaWFhGaV9XdzRvaDc3QWdUR2RNSFdpVUZIUVpsRGI4clQtYlNYRGcyTlphaF9QZ05rQXpYd1VsdkZncjM5TXk?oc=5",
-      "source": "연합뉴스",
-      "pub_time": "23:11",
-      "round_step": 2
-    },
-    {
-      "keyword": "AI",
-      "title": "[광화문에서/위은지]AI로 쉬운 일 사라진 일터… 흔들리는 ‘숙련 사다리’",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DS2Njb1JjNnlpQ3pfbm1KQVB2UEF1ZnlTS05CdWt6UG9TTklZNERjd2VOY1R3RGUzWGVLN2tyX2g0TlVjX2FGeEpTbWRXanQxWU1hU082RExhTlYtRkp3OVh3Q2U1YlVTY1ZCTU5LV1BGenV6MmfSAWZBVV95cUxOZTBrRC05ZElKNDVwdXI3U0pCdzB2YTRIa1pzXzNERm1ITmxsQmd2TTRXaG1ldW05cmVMMDBsdXZSZGZfalBmT2hKZ2ZNR1drX1pnWW1DNFhLSVQtT3hlR2kxMllyWWc?oc=5",
-      "source": "동아일보",
-      "pub_time": "23:09",
-      "round_step": 2
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "오산시의회, 삼성전자 하수처리수 재이용 관련 간담회 개최",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTGJUcWVrNHYzMkI2NnZ0Vk1rSnRQcUUyRjlnQWFmWWdEYVIzM0l5Uk5oRTdCcE5RMU5SYTNDalRxbkJJOWc5NTBWXzc2eXJ2ZlRrem1XcEFmZ3ZZV2o5dGRCRGxVX21ONFhySmlVU1RmWm8?oc=5",
-      "source": "동방일보",
-      "pub_time": "23:01",
-      "round_step": 2
-    },
-    {
-      "keyword": "보안",
-      "title": "토스 계열사·제휴업체 임직원 4507명 정보 유출…지키려던 보안업체가 뚫렸다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ubGtLWWJVaWl1T0lTZUg4dXVmRzdZMTI4ZkJSMkdjdGc5X3R0OEIzOC0wZE1Pa3R4XzRMREkxcnRKeEpzZ2pWTEhva01lSzJiaDJ1SjJR?oc=5",
-      "source": "위키트리",
-      "pub_time": "23:01",
-      "round_step": 2
-    },
-    {
-      "keyword": "여행",
-      "title": "바다가 내어주는 시간표, 2027년 ‘바다갈라짐’ 치유여행을 떠나자",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xRkU3dHV2M3Vlanl0Q1dOQm1ZU2diRkpsTms0NnptYTkzMTQ4eTlJcDEyaGVNald5cU00MXcxNEh4ZWxyTnF5bWxvZmNRZ2RDSTFN?oc=5",
-      "source": "유스연합",
-      "pub_time": "23:10",
-      "round_step": 2
     },
     {
       "keyword": "배터리",
-      "title": "사용후 전기차 배터리 용량별로 묶는 이유",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4UnBrakZINWNnMmpncy1fVFRSMWtmQlNXYkVGdVJXZG5hVWVPTFZvTDBVeHhJcFFqdTU4VG1zSEFvSzhTWm9lRGRQbDZTUUtLUHZ0MnBqZ3hxd00ySVA2TFRWXy1BQQ?oc=5",
-      "source": "비건뉴스",
-      "pub_time": "23:10",
-      "round_step": 2
+      "title": "지붕마다 태양광 얹은 인도, 역전류 막으려 변압기에 배터리 단다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSG44WTJNYlhfTnRDa0c2Y1FUVF9RTnRORXVRQUF3X3B0ZGRGU1VPR1kwRXBGNWlMZnlzanpzZHFoQmxMSHN1VnFUR19JMS1VeEwzaFF1bmNjNm83ak55bkFkUi1za0xFQUp0UTI0VEhQQ09uNTQyN0ttQWtrOHVuaV93?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "04:44",
+      "round_step": 1
     },
     {
-      "keyword": "구리",
-      "title": "(사)경기도지체장애인협회 구리시지회, 장애인 전용 주차 구역 계도 캠페인 실시 > 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDVGFFWTJIeXM2bFBtNG1hTDNTRVQyX3d0VDl2bm00MmhNVFExeU94bEs4YkFhQlh2T3RRZ2VSdG5SM0hzUmRaNDQ2OA?oc=5",
-      "source": "더코리아",
-      "pub_time": "23:07",
-      "round_step": 2
+      "keyword": "AI",
+      "title": "홀로월드에이아이(Holoworld AI·HOLO), AI 에이전트 플랫폼 기대와 락업 해제 물량이 변수",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XSS1kbTd6LUY1djdtZ0xFQTEwTi1nd3dwZUxzc3BzR0FLRTV3dG9sQlBhTGpYaWNYamt2UVZXRzJtc1lPQUFSSWFSQmcwS0hzZFpMQ1NQRFhoellzRmxWMjh5ODJNdEE?oc=5",
+      "source": "제민일보",
+      "pub_time": "04:44",
+      "round_step": 1
     }
   ]
 }
