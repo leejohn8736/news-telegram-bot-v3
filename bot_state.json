@@ -1,5 +1,246 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "인공지능",
+      "title": "‘2027년 새해 농업인 실용교육’ 운영… 인공지능 활용 등 12개 과정 마련",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DaG5JaldHQS11bFZlU1JmVkdKQVdpcWhXcnFOaXpsaXN5R05HMVp6Tk1BNlFFY2IzZ1Boc2xWeldkYVFlcnF0aGoyYmFvWXE2VTlLd3FRTlVNVFoySWFrVTc4VzRuMjBKMG5nSHR3?oc=5",
+      "source": "서프라이즈뉴스",
+      "pub_time": "07:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 1시간 만에 7% 급등해 5만 달러 탈환…숏 청산 59%",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra3Z1c1RHSHFMd0x0WXR3ZWgwNUhXcnFtV2JjbXRMLUNnczQ0RldTMXAwWE55UFZGWmY2YTFlOXVTeV95VmJqWm9DMEEzYkRhekdhM2ktN1F0QzRyNW1lOUFoak9tZjctSzJSM1U3ZlY?oc=5",
+      "source": "블록체인투데이",
+      "pub_time": "07:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "1세대 게임 거장 김정률 회장, 그라비티 4000억 매각 비화 공개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQS2FCTFZlVE41UndmTDlhRDZmWVlJX1JpR3NOdDJQQ2RteHRieFU3OVRSVU4xdVFnNTNfVWRLdGFpekZhVVlQaElheVN5SzZMbVZEUXZHcEZmdFdmb3Zpc1NqX25uT18xZW9RVg?oc=5",
+      "source": "데일리경제",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "미국 배터리 수입 안보 조사…K배터리 기회이자 부담",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzT2N1LWRxSXdycjQxc2JMWG1IbFNjNllQeWpaTHplaUJXM2NTSm5fMzdpZnFubURuZ2liTlRoeHlpNE5jTl95MzQyWQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "07:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "카카오",
+      "title": "검색창 대신 대화창…네이버·카카오 AI 비서가 바꾸는 이커머스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TMmEtWWVoWmhPM2k0RjFTR1NkLWJYcC1ibnhzTHdkLWxMTGctVXBOenpMczRIYThGX3JxNmJwSk5oM2hjZnF5OTM3ekxsRG9vdTZTbnJMLWFDNUU?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "07:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "[CES 2027] ’AI 환상’ 걷고 경제성 시험대…반도체·로봇·OLED 판도 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VbnpQb2R2bGV0UnQxT01EZjE3czktSUcwdnp5aHJuYmFLSjFxTHhxN2NfRHZBMzhSdmxsSmlja0ttdnVyeURzT0lsQzdDdkpGZXFPZFl4RnZzcWVmUTZUODJZaVRPUXhsZjhMMmZ4Tk4?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "[2026결산⑪/보안] AI發 해킹 대중화...통합 보안 대세론 확산",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yUXhQS3M3alNicFl2SFZ0emtxZzd4djVuS1hXVTVXM2lXbmtPeC1lQm5Qcm1OZVJ3VHNBUHhaenRyaGlPem1MR0ZueGJrOUJaLTZfSGd5UmdCd0hjRi1GYTA4SDBqVXd2MThwR2pSejZWSzg?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "기술로 상장, 실적으로 생존...시험대 오른 바이오 기술특례",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MWjRRUVdUQUY1Yk0tY2Vjb00wclVxZ3BKTWxNenVPbXh3ellUSFFWVjZ0NFMwTGhIanZQSW13MmRPTGhzd3VjQUhMTE95bEE2WXM4UVhReHhSbnZSckZkZE1ob3NQQUluaVE?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "07:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "하나證 “SK하이닉스, 4분기 무난한 실적… 미·중 갈등·출하 변수 예의주시”",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVRwbUF3Vy02dVQzd1hJcHdPSmpDSXE0ajh6UnA0azZqaXRocGk3bm9CbzhsRUQ0Qk90dV9Rell2Q0pJV2FFZmJkMHl5TXZHTUdWZVZUOXVSSElrS1g0WHVwQlRGaXMwTkk1bFFoU0xYa200bE82b25GNk5MLXE1RTg4LU9TLWIx0gGcAUFVX3lxTFBWQndnWFJodmRNblNMOEtZT3ZVWWs1ZXZnb1JpQ3RCNVRPTWw5R09kMEJWb3JTRXJka1FQUmtjTmZoQnNFR3g2MFFiZTNsNjRYRnVHdy1aWjB6cFI4U1F6SjJGcFFyUHk1Rkl6clc0TE5zc3ZqX3JsZUhsdGJ0czFkcEJ2S1J0UUlFUEl6TFkzUlV0NjNUU0YxdzV4Zw?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "07:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "이더리움, 기관 자산 토큰화 경쟁서 우위…수수료 수익은 과제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ibHNPbWhkdHJJRG53WmxBdDBYdHpqU0psNk1CWXprZVo3OFF4d3h2TWV5Y1UzWmNHNEN2SG9MS01nVVg5Q3RmTVFhN08tYlFHS1FBZ1l1LUUycFJIejhVLdIBZkFVX3lxTE11ejJRT2MwWS1SZ1dzYzBHTHkxYVJaeFprSF9XaGttZUxjLXdkNFUyUzByNU00VHAzUEFya0hDZlppV1Z1RjVfMjNvSTdwSG9aWUZfcEJ4WGVVNGxwRDY5bTUxd0pPZw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "07:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전쟁 속 크리스마스…방호망 씌운 트리 앞에 선 시민들",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jU3VyVVNPU1EzZjB0SDhkdHZZWWZwa2FROFF2bElpeVozelBBZVh3elJFNy1oRTE3anhKMUw0bHJXb1g1cXkxQkpnbTQ1YlpweWY5Q3RESWZFUVpzd1pQRWRTeWI3YU53OGVySmVkbEVTOHZUbzFpUg?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "07:33",
+      "round_step": 1
+    },
+    {
+      "keyword": "FOMC",
+      "title": "[투자 체크포인트] 트럼프, 반도체 수출통제법 오락가락...31일 FOMC 의사록·배당락 주목",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xb21tdVJCS3U0Y0JQeWVYM2s4WnpCV1hKcTRiaUZ5clRMRFotaWFPR3pEZEtQNDBxc3pNUGpiRFBRSEZIT250aURZRGNES2V6bC12YlBIYUI1VFlIWk4wTEVMamVwVHNyUFE0UjV0TEh0UFBt?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "07:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "Google, Gemini 암호 해독 방지책 도입…월가 AI 보안 우려 확산",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbkpHaGk5TFNZRzVtNDVVVkRYTVdjUkkySDF0V05BYzh5Y1dvQS1hRkM4MU9pN1JrcXUwSnZ3Qzh0RjhYR2pHbElZMF9LTFNsNjdIN3hjdlh2ZldNZDk0WnhYdkhQWnVSU2hjejVKV1c?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQUxWLTJvTXc0LVFvWjNJVmtLdUpoZl9BM3k0Qzljb3ozNkkxMWhqX2IzV3NIV21oX3NfdTFfMmRYWEE3Xzk3eWUxNm82NWlic1Q5d242SktKRkZPamJtbXZPTTJlcFNfV0ZJb3JZdExxdw?oc=5",
+      "source": "KB Think",
+      "pub_time": "07:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "트럼프 “中 대만 공격 불가피해져”… 美 의회 반도체 규제에 반발",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zZUtOV3JUNzNKa0lUVnFtLUFXU19BaU5MWHJ5MTRoakxyQUtkcTMwZmx1QmE2akVibWlGU3pOZ0VpcTd5djJka1BqSnMxdWM4T2pZQnZsbE1ETDdXSXBab0lGdWFYMkFwZ2c?oc=5",
+      "source": "천지일보",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "트럼프, AI 반도체 수출 규제법 서명 거부…\"美·中 관계 심각한 훼손\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PbXQ2Z2dNX3VyUVF3ckgxcGtfc3ByZmJ0cUxHWGZQX1g5N090cDNzTjUtN055Z0dyUllWRDJObGhpVlRxbFNtcFhTYXhnYjBx?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "07:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "김종철 새울원자력본부장 취임 “최우선 원전운영, 지역사회 상생” 강조",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kcUV6TGxNZzJCcEtnT0k2dkxoZ1NtZ2VWbXVicU42LTZ2UThrbmxQUnpoUVVOeWpVZjZNSjJiWnB0VV9Kc05IeS0xeHlVOEJscWZ6SkZ6YVVkQW1XeDVSNVYxZUJkQQ?oc=5",
+      "source": "인사이트N파워",
+      "pub_time": "07:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "셀트리온 파트너 美 에이비프로, 나스닥 상장폐지…29일 증권 등록도 철회",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UFk0dkQ1aUx3WWt3WTd6QnFwalBfWXNUTE12S3RpNGNoZ0hqRjJDeXN4MWwxY1V4emNtMGNxWkFXemllaG8xbF82TTJWSlRpMFVFMUwyWG43aUlwcmdOOXhQWm5lTExNdTVBUFVPMlZHQQ?oc=5",
+      "source": "메디코파마",
+      "pub_time": "07:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "[2026결산⑫/커머스] 쿠팡 vs 네이버 전면전...배달앱 퀵커머스 확장",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5va29CR2VIUWJfTnhfeE9pbXRBbUo5WVpWUlNRV3kzamFhT0lCdTQ2cGZYdm1GYjBSSUlrckdISmtxNU1ucjF5ZnhsLWM1OGtTa3F2LXJ1SW95bzZuVENlT0R3eWVtUlVrVlR3Nlh2X0FBaEE?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "[쇼츠] 강풍 속 복행 끝 다롄공항 안착한 대한항공… 기장 판단 두고 찬반 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsZ185MWo2WkY2Y2dwOXE3N2tPQlBOZ2Z5VGhYekU1N0hLVGEwSENzTXdQbWZUNWhhUS02U0ZzbDdBcmI0bklRMTZXbTFDUmk4b282UERzUXpRNEdqZG9zUWtQb3lNZ0ZKTnc?oc=5",
+      "source": "천지일보",
+      "pub_time": "07:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[아주증시포커스] 연기금, 엔비디아發 투자 리스크…'글로벌 주주권' 시험대 外",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MckFZbXhCSlExOEVfc3diVDhqaVlqa00xUlRTRmltbVR4cXAyLVlBS2JUdVZ6eGdGb294OUxsQlZITjNxR2t0dE9fN2xJTWxJay1iWlpnOG05dw?oc=5",
+      "source": "아주경제",
+      "pub_time": "07:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "튀르키예, '360도 전방위 외교'를 재조정하다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnZ1A4ZlVzdEdkS0FoMEE2TkpPUUc4VjA0T2pPLTVIS2MwdUYzbGY4TWQ3SjRGSXBiYXkwMjY0MkJ0MHQ0TFh0ZkppNV82NUgzNkpTakVZNUVZaWo1Z1dFelRkZ0dEdUJvQ2c?oc=5",
+      "source": "www.cn-insight.kr",
+      "pub_time": "07:26",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fOVRLcFlLSEh0ajByNGY2djYxVDdxMzI3bVRSaVhITVl6VDlWNHU5M0pCY0VzejJRbzFFdnZyQXdkN3J4OTIzajlpYWpNZGRibGc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "07:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "지캐시 현물 ETF, 성탄절 주간 유입 1위…비트코인·이더리움 ETF 제쳤다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTGplOFNXQjR3SGcyajFsdjlRTElDT21BUTYwUmRWOTgtbzlJYm0zUS1TMFFrWHlrSjhTQjF6dkREMXZjbEszTk1ZZlNQcm1Qb3Z0cTNMU2x5NDVpUldhbEdMTzRNUU84WlFyRzZ2dXE?oc=5",
+      "source": "블록체인투데이",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "[G-IT템+] 장수 게임은 새 단장·인디작은 콘텐츠 확장..넥슨·스마일게이트, 팬심 공략",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6eXRlakowOUxRSjdQVlY4TDlHakM0OXU3blVjUnlEYmhsUW15V0h4bVFlbmNfdTdwc01PN3liaXBEeUg2b3RQMUlwYm9wOF9uZEE?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "07:18",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "CES 2027 AI 실용화 불꽃 경쟁…K로봇, 기술력 무기로 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HeDRtR2s5dnNuTllUdXk1ZDEtWmZBcEZBalNUcTBBdnFmeDgzVGtreTBqSW5ZWDBUY1B6ejVHS1p6eXk1RkpnSGsxOWs1T1A5d0Fmdld5UEZXcEhxM3BuMkJHMkg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "07:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹 피해 없어도 즉각 보고…금감원 핫라인에 보안주 관심",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54b0Rlem9wYmk0M1BOV2dRX1BsRTluekRiU1FCbE83ZTB2VWhLT1h4RVJzQk8yWUUzemRjQzdxSW5XamZxZjBqWGNKQ3ZzaXY4N213UmtGd05LX1Z1aHZKYTlsTW8zWHRhX1NXdVBRNGJuYW_SAXdBVV95cUxQcVMwa1gtN0kwOTVMNUlPSmxCbmYtbDJseDJHRVhmZHdvLUkwdENJaGJKOTJkT1hLSHhuR1Q4bW1wREw4dGdreEVuQWRjMEo5Q0JJX1lWRXMtbVZNMUQwRktGSmEtWVpiTVNmWnVtbER1T3FJOXlWRQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "07:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "비만약에 몰린 K-바이오···후발주자의 경쟁력은 어디에",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51RGM0ZGduVVpwZXZMZE1KNFgwV203UjhnSGhtTmw4UVo0eG82VWFzTDRyZzhkbFNhTWV6eHRaRUVHQmQ4a1hfdFROM0RVaUZuelo0VUJGQkdpTE1nM1NJM2RobGpjVWVmM0E?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "07:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스가 168실 통임차한 청주 비하동 신축 기숙사",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdHhrOHdqbHlwLXFlMWNxbDVqXzVGaGdMVTRmZnhEWVJxWTJvcE9JYkU4Rl9iMjViREtmdVZxNDc2N0hJTDE1eUhGcnlZbkFvSndlUlVVbVpxMnZtT3VJcGRSSDM1OGRf?oc=5",
+      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+      "pub_time": "07:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "‘미, 이란 전쟁 실패로 중국에 취약’…미군 의뢰 비밀보고서에서 평가",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOME5qUUlvOC02ZkJPM2x0Vzl4cTl1X2steEk4dy1mVWVnbFBYVmdwaG9FS3VKVEgwUVBfQU1jeU50aE9PTFE2R1padi1hXzlnUXFaT3l3enVCTy1BbFdjajhzZU5XSVRUY0ZneV9tTUhBMTBMZFVnSDBHVkFRU0tzdTdn?oc=5",
+      "source": "한겨레",
+      "pub_time": "07:31",
+      "round_step": 1
+    }
+  ]
 }
