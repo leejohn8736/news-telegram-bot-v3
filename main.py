@@ -69,10 +69,14 @@ MAX_KEEP_ARTICLES = 200    # 브리핑용으로 보관할 최대 기사 수 (30�
 LOOKBACK_SECONDS = 1800    # 최근 30분 이내 기사 수집
 MAX_PER_KEYWORD = 2        # 한 회차에 키워드 하나당 최대 기사 수 (키워드 쏠림 방지)
 MAX_PER_ROUND = 30         # 한 회차에 발송·누적할 최대 기사 수 (브리핑 누락 방지)
-REQUEST_DELAY = 1.0        # 키워드 요청 사이 대기(초) - 구글 429 차단 방지
+REQUEST_DELAY = 2.0        # 키워드 요청 사이 대기(초) - 구글 429 차단 방지
 MAX_RETRIES = 3            # 429/일시 오류 시 재시도 횟수
-RETRY_WAIT = 5             # 재시도 기본 대기(초): 5초, 10초, 15초 순으로 늘어남
-FAILED_PASS_COOLDOWN = 10  # 실패한 키워드를 마지막에 다시 수집하기 전 대기(초)
+RETRY_WAIT = 10            # 재시도 기본 대기(초): 10초, 20초 순으로 늘어남
+FAILED_PASS_COOLDOWN = 30  # 실패한 키워드를 마지막에 다시 수집하기 전 대기(초)
+
+MAX_REQUEST_DELAY = 4.0    # 429가 나면 요청 간격을 여기까지 자동으로 늘림
+DELAY_STEP = 0.5           # 429 한 번마다 늘어나는 간격(초)
+COLLECT_MAX_SECONDS = 360  # 뉴스 수집 최대 시간(초) - 워크플로 10분 제한 초과 방지
 
 TELEGRAM_LIMIT = 4096
 SAFE_LIMIT = 3800
@@ -243,14 +247,19 @@ def pack_blocks(header, blocks, limit=SAFE_LIMIT):
 
 # ───────────────────────── 뉴스 수집 ─────────────────────────
 
+current_delay = REQUEST_DELAY  # 실행 중 429에 따라 늘어나는 요청 간격
+
 def fetch_rss_xml(keyword, rss_url):
     """RSS를 가져옵니다. 429/일시 오류면 대기 후 재시도하고, 끝내 실패하면 None."""
+    global current_delay
     req = urllib.request.Request(rss_url, headers={"User-Agent": "Mozilla/5.0"})
     for attempt in range(1, MAX_RETRIES + 1):
         try:
             with urllib.request.urlopen(req, timeout=10) as response:
                 return response.read().decode("utf-8")
         except urllib.error.HTTPError as e:
+            if e.code == 429:
+                current_delay = min(current_delay + DELAY_STEP, MAX_REQUEST_DELAY)
             if e.code in (429, 500, 502, 503, 504) and attempt < MAX_RETRIES:
                 wait = RETRY_WAIT * attempt
                 retry_after = e.headers.get("Retry-After") if e.headers else None
@@ -356,9 +365,13 @@ def collect_new_articles(now_kst, sent_links):
 
     fetched = {}
     failed = []
+    deadline = time.time() + COLLECT_MAX_SECONDS
     for idx, keyword in enumerate(keywords):
+        if time.time() > deadline:
+            print(f"⏱️ 수집 시간 초과: 남은 키워드 {len(keywords) - idx}개는 이번 회차에서 건너뜁니다.")
+            break
         if idx > 0:
-            time.sleep(REQUEST_DELAY)
+            time.sleep(current_delay + random.uniform(0, 0.5))
         articles, ok = fetch_rss_news(keyword, now_kst)
         if ok:
             fetched[keyword] = articles
@@ -366,20 +379,24 @@ def collect_new_articles(now_kst, sent_links):
             failed.append(keyword)
 
     # 실패한 키워드 재수집 (1회)
-    if failed:
+    if failed and time.time() + FAILED_PASS_COOLDOWN < deadline:
         print(f"🔁 수집 실패 {len(failed)}개 키워드를 {FAILED_PASS_COOLDOWN}초 후 다시 시도합니다: {', '.join(failed)}")
         time.sleep(FAILED_PASS_COOLDOWN)
         still_failed = []
         for idx, keyword in enumerate(failed):
+            if time.time() > deadline:
+                still_failed.extend(failed[idx:])
+                break
             if idx > 0:
-                time.sleep(REQUEST_DELAY * 2)
+                time.sleep(current_delay * 2)
             articles, ok = fetch_rss_news(keyword, now_kst)
             if ok:
                 fetched[keyword] = articles
             else:
                 still_failed.append(keyword)
-        if still_failed:
-            print(f"⚠️ 끝내 수집하지 못한 키워드 {len(still_failed)}개: {', '.join(still_failed)}")
+        failed = still_failed
+    if failed:
+        print(f"⚠️ 끝내 수집하지 못한 키워드 {len(failed)}개: {', '.join(failed)}")
 
     per_keyword = {}
     seen_in_run = set()
