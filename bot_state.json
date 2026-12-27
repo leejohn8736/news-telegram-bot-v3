@@ -1,5 +1,158 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "보안",
+      "title": "[속보] 토스, 임직원 개인정보 유출⋯외부 보안업체 해킹 여파",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rXzBSMTY2M2ppYkp3dlVva0VhOXlLMllJV2JqOEpSWWJhaVVqek03V29aUWZidmhPV2FJSElwbGdBNFdfNzFSZGl2RQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "19:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQjV0c0E0dnRBTFVtbGlwR0tOc05YSUJTb3VlZzZWdE9sQXl6MXJxRXNzaUJiZU91aExMQjA3UHkyc24wT3hKUk9sMjhaR3pvX1JKaGswQXEtQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "닛케이 “日·나토, 첫 방산 조달협정 체결 검토”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jNDBjbVlORHQtMUlucTBfb3JSY01NR2lVR28zWHRmNEZXYWRsZHRTbUVxZnVCY1NnTUI5WFBlcDVnbE5CRmpSN1pBZENUMDNUcmfSAVNBVV95cUxOcm4tQlRkYkFDUGdFd3pMandoWXZzb2RlT00tdXNvQWdmZzgxeEZEVGl1LXhnQy1SLXFpeTBreGYycDROb1pNT1ZUeXREQ2NaWFJBOA?oc=5",
+      "source": "서울경제",
+      "pub_time": "19:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "가상화폐 가격 소폭 반등…비트코인 1.8%↑·이더리움 2.0%↑",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcmJKX1gyaENFZ0FrQVVXYTduME8xa2NwVi1yNFp3NmJ2UWdVcGtXc3V3Z2t1TFczUDB1SVFvMEg5S2dzTUhkRmhldWxpU25ZR2p4X1Q1ZExRQQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "19:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "북한 의사들 러 대학병원서 연수…북러 의료분야 협력 가속",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YeTdpYWxWSVhTOXpaUmFhU1lUY0FlZXhxM2ZjMURtMGVLcGl1NHZPZnZnZUplOEw3akxFdl9rc29lWXIyRnVwWTI4UENjdENOSDR1MUtyejNQX1JNbDRvVFhfdGNUd2ZJSFpB?oc=5",
+      "source": "한국의약통신",
+      "pub_time": "19:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "이재명 대통령 “집값 실질가치 이하로 떨어질 때까지는 정부 부동산 시장 개입 안 해”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YdC1zVnA4YlZjUnJkeDl6UmJhU1gyTlpMUEJNVnJPTFpBZEUzQUlqX1dyVFFmZEFaVHBBZGI4SFktVWdXam1ZcWlUWERldUFiRmVTT1RmUzZKUlU?oc=5",
+      "source": "경기일보",
+      "pub_time": "19:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "전남광주통합특별시, GGM 경쟁력 높여 현대차 추가 투자 뒷받침 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qU0ZrcGpwQ0ZxVkg2b3JtSmlENE80OUl2Vl9VUDRUVU85YzBJWEM4OXBRY2xVRFpXQS1TSUpsNWVCQnk2?oc=5",
+      "source": "더코리아",
+      "pub_time": "19:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5bThFam5zWTUwVG1fWHM1NXYzanRuMnlndUxyOERSTWpGNVpjYmRabXhocm1fd0ptN0xONU5zVHh1S0hJUEJHaE5Cb3VrdTBLMkt5QWpoQmhIZGxURnBpdDNxd2tOUm5ZVnpfUXZjN25meHc?oc=5",
+      "source": "마켓인",
+      "pub_time": "19:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 경쟁으로 불 붙은 미-중...중국, 이번엔 반격",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55UE9LcEZ0WU9IbDdhV2ZlemtFQXduUXFzdGpjblY1bkVGdDdjUUEzS0lKQWVuNkUtYUI2NUZTUHNjcG80T3Fzd29ycEZnYzdOR3YyX2JMa3VtU3NFYVNQM0tR?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "19:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNaUM3eE1XTnFSQm1ZOGZCNnpubFBBaF81dE5JMk1fd0pyODNlajB3XzliQmw3eF84SUZfYnpaNWVJbFJvZF8tV21fZm5pYkFlb3k3LXpWNmh5LXNQSEtPZ1ZPTUFOZw?oc=5",
+      "source": "디일렉",
+      "pub_time": "19:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "실외기 한 대로 냉난방 동시에…삼성전자 ‘EHS 올인원’ 국내 출시",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUREhiUEU2V1JZVE04UVRUNkJzNVZTV25kNzJ4ZWJrQWxSbm1YMG5TcFg3ODREd2ZTRGF6N29ZOHlfTFZTYUNQRE1KaGxNSGRNZlR1SEVSMDM4d9IBX0FVX3lxTE1zWUsxanl3ajJtb2RrblYxZ25sUXdmT2ItZ2FIMThNS3JWNFM5eDN6eHh6ZUlGalktbTZsTHdvS3NhdlNoX3phX3BMaEQ4OE9xdDlOT05zWXFVS0pWUXRJ?oc=5",
+      "source": "경향신문",
+      "pub_time": "19:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지바우처 31일 접수 마감, 겨울 지원금 내년 5월까지 쓴다",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HeEZlSWdjeUlmM0VTNmo2WjJjZl90X3JFUkY0cFR6cndwNjVHQk1pQ3dZazh6XzhlX2hzUlJKM0ZNVWgxV3VWdGF4QmMyRkU?oc=5",
+      "source": "센머니",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "연말연시 해외여행 절반은 일본…중국, 3위로 부상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzM2JSeEp6WWgzSFAtRXl1LVNKLTRIblFXcGVqZWlsNXlYTjNEMUVROXBwYU1aRW8zOW5iMVhGaHNOSGlDcEliYmp4SDhHUDhZbDhNbnFyUVZMMGVyTjlheUlTSTBQU2s?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "19:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "주피터, 초기 토큰 100억개 배분에 분석가 문제 제기",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqYUFEUXl3RGpkUDNZTVB5Sjl5d21QZUZtLThsLUpjX0FzWDloUkN1Zm9URjhXdXRpYnptekdGZ1FxRmJRRG84WTlJRGZVLXpUMGRaQmg0RGV2WFhNRFE2VtIBZkFVX3lxTFAxMnNyc0NEVzF2YUdQYmJPUGUxTlZvb25Tb3I4VHZMbW1aeks3YWJCTWt0Zi1SYzNmQVZwU0FJU2dFcEozVmtqa1M1WEpCaGxXd3VrVUotTjhJU2hQUVVVMm5XMi1sZw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "19:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "오리온 협력사 포털 등 해킹…개인정보 2,440건 유출",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zX29ZMEdwakszcEgyZk1lUkZacmFSaUdETGN1Y2FPQkZyUmE5UHE4cjhWckNLNVpYR1RSZXZwX21MSWNWRVVJOEZiNHB3VnVxc19tOGtqWFVhbEFwaGJfVkVZOWliWG8?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "19:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "이 대통령 ‘경착륙해도 시장 개입 안 해’…부동산 투기 청산 재천명",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45RGJHak1FRzNZNGllRzRvSTRYSDhDYVNpenVmNE5pYjB1THdoTzdkN0VYZ0Vvb2ZQcnJFYjRMWmxIQURudVRHZTFOcC04NklWRU5KcGtZbkVsaHlUbW9qYllmSzJ3TXEw?oc=5",
+      "source": "공감신문",
+      "pub_time": "19:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xWjlkaS1ha0pvVlI4bUhYUlg2STB6TXJmNlh3MEUwNzlDam80LXNPQzRSMWRIdEwtMnJnZHpjOTVmQ3hwNUFVNnlFbjhaTFM4MWxPOGxvTVZXaldkcTFYM3l4eXM4UmV2SHc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체·가전 ‘맑음’…자동차·부품 ‘흐림’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qejV1ZkJ4YVY4bG5CNXAycHJRbm1JMVcxb3VWSzVvMVR4QkhrUEQ3Z0dJcUhxbUNOTV9NMVUxanA1eDFPVF9hV2lUMWxfdGNfY05FM3lDQnB4QdIBX0FVX3lxTE92MVJQVkxFMU12a1JoZTBmY1dnU0o2cmdTUTVOU212X3hWY1NjV2ZHZkNIdmx0RF9BcGVrY1VtV1puWmJjd3VRSFZYYy1jYmQyQXhWSGpSZ25iMlMyT1RR?oc=5",
+      "source": "경향신문",
+      "pub_time": "19:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[에너지이슈] 승진하면 노조서 빠지는 ‘발전공기업 3직급 차장’의 서러움...현장 베테랑들의 권리 찾기, 해법은?",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rVmdaSkhqdHNQZUozbzFsMndSYXcyUlNRT2hhcU5WcmYxeUNYNnYyZFJpcUZvdGthMDNYR3V0cGdqcUdQYWJUSjh1aWlWc3FzOEdwTmxTR2lqT2hTTzFFZzgwYzhHZ2s?oc=5",
+      "source": "산경e뉴스",
+      "pub_time": "19:32",
+      "round_step": 1
+    }
+  ]
 }
