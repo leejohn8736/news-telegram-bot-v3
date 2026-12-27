@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "보안",
@@ -441,6 +441,174 @@
       "source": "한국일보",
       "pub_time": "20:38",
       "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "이주원 대표발행인 “진정한 외교는 사람과 사람 사이의 신뢰에서 시작됩니다”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kRTNuWDhLSXN6NlRsdzUzbEJJbmQxdHV0Mi1rQnlOQUVFU1YyUjU1TWtaQlFWQlFDQ2VaS28tamptUTZodHN5ckZIeXdjVjMzQ0YxcnVRUGJIek80TG5HTTRYTXM?oc=5",
+      "source": "외교문화뉴스",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "27일 천안 반도체 신축 현장서 노동자 2명 추락사",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JNVF3Vms3bTZrNDBuS2Z4aG1lbnprdFJaY2x1UzQzTTJoMlRlai1rS2o0bFI1Ung0eXRXZUoxZGhiRU9QQWJtM3dXVG1MYkIteXd2aGV2dXcxdGd4c0MxRUV3eVRPMzBjdzhqTw?oc=5",
+      "source": "백제뉴스",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "12차 전기본 내년 1월로… 원전·석탄·송전망 계획 순연",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfNWZUM2dvWHE5Mko5ZW5STW92cTVPa1lvd0htY1dQdGxzX1lZOVpsT0NNbUtpUzUyRUxSbFNONlNLejR4dkZNclhScXZVZGIyeHpHcldiRWFxQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "21:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 기아 해외 생산 367만대 뛰는데, 국내 생산 410만대 갇혔다",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VMy1naUpFbWpVODd3OWE2RlJQMElYUUxHbHcxTzl4SzV1b09GeGVoR1FhWVRLby0yN3BqcVE5Y3hkSHA3WWd1V2gwS2ZUMzA?oc=5",
+      "source": "센머니",
+      "pub_time": "21:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "'스맵'의 오브젝트 장악⋯'낙구리방범대' 우승까지 한 세트 [현장]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CS1dlbHpXMWVhcU4zWGdTUmRLTHpNdVJpT0RWRmZnLV90NUx0RTFpT29IdmgtUXpRSW1OUl9xbllzZWduUFhfeTNSSWVabHBiS0ZsXw?oc=5",
+      "source": "이투데이",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "서울 심야 자율주행택시, 셔클·카카오T·티머니GO서 호출",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbEljS1ZWendCekp6WTkyRXFHdFlSUFcyZDlERElnTG0wZUd4UXhhb3piMXpUTUlZV1pXaGtDSzlzZzgwYTBPbG1Nc19Oc2ktMkhMRkUyQzJXOHJId2N3ZnQwSQ?oc=5",
+      "source": "뉴시니어",
+      "pub_time": "21:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "현물 비트코인 ETF, 첫 연간 순유출 눈앞…올해 74억 5,000만 달러 빠졌다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXgtRjNzZ0lXS2hDRVlCSFhnVVdCaV95QThpRmx5S2I2aGlfT2JTRWlwdHJtM2ZwZGZmNmV4c3dGSE1MRi1WOGVsTFR0SW8wMXVUcmNR?oc=5",
+      "source": "위키트리",
+      "pub_time": "21:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uY3JfVTB2Z21EbThmWm84ZTFUdGtYMFp2TWFzR1dnVWRSSWZyb3l6NVUtX0JXckZQRTlpMzl0dGRfQjk0RDVlN1RrM0JWZUFJOFdHMV9R?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "21:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "\"AI 토큰값 비싸죠? 돈 안 내도 돼요, 대신\"...美 마이크로1의 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82RXNoTUtKbGN0OV9fOURWWkFLS3VDb1pXM3pDaDZMNnBRNlBWSGhPRTB2ellheERLaVJXQmxrcXllWnFIR0M0ODBaZG5YOGotNWQyNHFSOGFWN1liQWcxdVcyN0oyT0U1TmfSAW9BVV95cUxNdHpWcjlCWU5OWkVzXzhGSEN6MFZmaEU4VmcxTUJ5LWl1VEgtVkVDNzV5Y242Ym1reHhxaEJmV1ZyMXpzSkRha2lZaDB0MFZXbS11OXJNTUk3Zk5iRS14N1NhR2NLR1pvaDFVdW02S0k?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[포토] 출연연 로봇연구성과 볼 수 있는 로봇연구실",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SQ29YMmp2RWZJZzJUM2Y1SDd1d3FibEJIMHBKeXdCZVo5TWtBYWh2OGh4VzZHeU9rbWRhODJkbmRqVlEtY0J5THJzU0xrQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "21:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "토스도 뚫렸다…보안업체 해킹에 임직원 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQellUbXNub0M5dnk3VkFPTVpMcGJIR2FfdkJoUVl3WG9vQUdfRWNSdzVYYnNoLVY5ODdVT296Sm4wZl9IYzFZdzE4Y3pTdHFjdWRwSWpNVll6eGFSLVRpMlNZZw?oc=5",
+      "source": "쿠키뉴스",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"집값 경착륙해도 정부 개입 없을것\" 부동산감독원 직접 챙긴 李대통령",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZUV3WkVBMi1PSzEyVnU5T1daeEtRYzkzd1dKcmlWUldvN1dPOF95T0JWU01Rc3BIN1dHUkZLVnFlVU9FcU1tRkZ2bGZfMTA4dHl0LU9ycGI4Zw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "21:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "아시안게임 금메달 후광 사라졌나...박승수 끝내 올 시즌 EPL 데뷔 기회 날아갈 위기, U-21 출전 시간 감소→겨울 임대 가능성 등장 \"떠날 수 있어\"",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yRDdhMi02bTlCMGFwOVJROWVXcExSUmpKWXh0RlBxb1BLVWN2NlFoTlFyUnQ1dWRuNl8wVXZQLTRvc2lOM2s0S0VlVTVISFdMb0RMdkpxMmJMcXFlVXl6eEhFekpjb01HY1lEdTBHSko1dG8waXQ1QThJM3F1UQ?oc=5",
+      "source": "스포츠조선",
+      "pub_time": "21:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "주식에 쏠린 자산, 이제는 채권으로…전문가 \"수십 년 만에 찾아온 기회\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03dzVFWF9kaDlKZkNxU3MxWVZFeWxvTzB2NThzTHBOWk51UWpiU09JSWNWa1RzcUppVjJZcDZSbGdqWEdRUmVxQkhxcTdQUlJxc3pRZGFjQ0JaS0pZdzhretIBeEFVX3lxTFA5SEhuYmtjczJrcVY2T0RRRFV6aHkxTzQxU2lWbDRhTElhRmdJTV8wSnlGaHU5czZDazNfRElVYTB6VlJLQ0k5WTNjbjc5U2NnMTdRMzhxRGlGc1otdHBBT3lRZDZPdV9NYUtqVEp1SU81OU5ienYtaw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "아일랜드, 나라 전기 23% 쓴 데이터센터…“재생에너지 80% 직접 확보하라”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JWU9aZU9OaUI2b0FnUjlWTHFreE5JNTJiMEp1bWJ3SkNFVkZyakc0cm11RGV1bHFiN3Z4Tm9JLWVubjM5eC1HSGJ1TFEzdHN1TzVFcXo2eTJRRjJzaktPNVZ0ZmRwRlNn?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "21:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "서울시, 제야의 종 행사에 한파쉼터 겸 의료부스 6동·구급차 13대 배치",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sWnJhclA2SnRVSkhiX2pSbEZfSDNidmZydFg0MF92bUQyQmoyOExwNExIOGZUTjl3YWhwS3dITDFpLW1YbFBzekdBdG1NQktTeXhYbzk3RldXdkxDVFAzQ2FkYjk?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "21:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "이해민 “독자 AI 기술, 핵무기 보유만큼 중요…국가 생존의 문제”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWjBleXBaTUoyYWl3WGphdEVaSjlUd2ZmMjZMQ3ZRNi1JbktUWFF2MnlVZ3prWjhzRjNNeVZtZ3RMaDEtcmNrT21xelRQN1BBMzd2MFhZU3BzWUdyRjdpeVhkVTVCUzdmZHc?oc=5",
+      "source": "www.sisaworld.kr",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "[포토] 국내 소부장 기업, 차세대 3D 반도체 패키징 기술 개발에 매진",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rcE9MQllHNVhzQTUwRndqZjVmS3djZmN5S1ZvMW9EbWYwbnNhT3JwRFFjZVp2SzI0bXJYNWFLVmRDVW43djFmVVh5NzMzUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "21:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "아마존 야생 카카오에서 기후 적응 유전자 탐색",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yYjBhQVZWQThEYUN1OG5SSWFiNUR2VXp2enRXLW4yamNTSHJzRF9OQ3VxS2ZxUjJjTy16UnJMamRiU2QtRmtqbFY2MW9YUV8wS18tb2VoUDlnVjloR3NUMEcwOHJkUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "21:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "대구시, 지역 필수 의료 공백 해소 위해 197억 원 투입",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUdHT2FlR0pFSHhYTzVBVHZCX2VORVF4bHFlSVpvWUdUSDh4OVhERUFSNUZKTTdQZ3U5Wi1lUHhVbE5qdngzbHVBNFZvb2tiNmtPdEZUdlA5alJVeWkxY2FObVlta2l6WWlpMGc2Q0lYLWJPLVR0eWtaUU1vb1ZJVXgxOWZ4dw?oc=5",
+      "source": "Tbc.co.kr",
+      "pub_time": "21:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "강진군, 공무원 AI 지원 체계 주목…\"4년전 이미 시작\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BNzU1SUdsdUlwaWtJdEoyNW1FcWJfNTV5c2tZVDVvTkJVcThPUUdlNUU3RktEclFRWG92bnkwV1hJZXd0SC00c0lxcHJMOFMxOUE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "21:02",
+      "round_step": 4
     }
   ]
 }
