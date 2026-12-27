@@ -27,6 +27,12 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash"]  # 앞 모델이 실패하면 다음 모델로 시도
 GEMINI_RETRIES = 3         # 모델별 시도 횟수 (503 과부하 대비)
 GEMINI_RETRY_WAIT = 10     # 재시도 대기(초): 10초, 20초 순으로 늘어남
+GEMINI_TIMEOUT_MS = 90000  # Gemini 1회 호출 최대 대기(밀리초)
+GEMINI_MAX_SECONDS = 240   # 이 시간이 지나면 Gemini 시도를 멈추고 예비 AI로
+OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "").strip()  # 없으면 예비 단계 건너뜀
+OPENROUTER_MODEL_COUNT = 4 # 시도할 무료 모델 수
+OPENROUTER_TIMEOUT = 60    # OpenRouter 1회 호출 최대 대기(초)
+AI_MAX_SECONDS = 420       # AI 단계 전체 시간 예산(초)
 AI_FAIL_REASON = ""        # 브리핑 실패 사유 (대체 발송 시 메시지에 표시)
 
 KEYWORDS = [
@@ -458,17 +464,7 @@ def format_news_list_msgs(articles_list, label):
 
 # ───────────────────────── BR: AI 브리핑 ─────────────────────────
 
-def generate_ai_briefing(articles):
-    """1회차와 5회차 뉴스를 우선 반영해, 5개 블록(@@@로 구분)으로 짧게 브리핑을 생성합니다."""
-    global AI_FAIL_REASON
-    if not GEMINI_API_KEY:
-        AI_FAIL_REASON = "GEMINI_API_KEY가 비어 있음"
-        print(f"❌ {AI_FAIL_REASON}")
-        return None
-    if not articles:
-        AI_FAIL_REASON = "누적 기사 없음"
-        return None
-
+def build_prompt(articles):
     round_1_5_items = [a for a in articles if a.get("round_step") in (1, 5)]
     other_items = [a for a in articles if a.get("round_step") not in (1, 5)]
 
@@ -518,7 +514,15 @@ def generate_ai_briefing(articles):
 3. 전체 제목, 인사말, 구분선, 링크 섹션은 쓰지 마세요. (코드가 자동으로 붙입니다)
 4. 기사 내용에 근거해 간결하게 쓰고, 불필요한 수식어는 줄이세요.
 """
+    return prompt
 
+
+def generate_with_gemini(prompt, deadline):
+    global AI_FAIL_REASON
+    if not GEMINI_API_KEY:
+        AI_FAIL_REASON = "GEMINI_API_KEY가 비어 있음"
+        print(f"❌ {AI_FAIL_REASON}")
+        return None
     try:
         from google import genai  # NW 모드에서는 패키지가 없어도 동작하도록 지연 import
     except Exception as e:
@@ -526,9 +530,12 @@ def generate_ai_briefing(articles):
         print(f"❌ {AI_FAIL_REASON}")
         return None
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    client = genai.Client(api_key=GEMINI_API_KEY, http_options={"timeout": GEMINI_TIMEOUT_MS})
     for model_name in GEMINI_MODELS:
         for attempt in range(1, GEMINI_RETRIES + 1):
+            if time.time() > deadline:
+                print("⏱️ Gemini 시간 예산 초과 → 예비 AI로 넘어갑니다.")
+                return None
             try:
                 response = client.models.generate_content(
                     model=model_name,
@@ -536,6 +543,7 @@ def generate_ai_briefing(articles):
                 )
                 raw = (response.text or "").strip()
                 if raw:
+                    print(f"✅ AI 생성 성공: {model_name}")
                     return html.unescape(raw)
                 AI_FAIL_REASON = f"{model_name} 빈 응답"
                 print(f"❌ Gemini 빈 응답 ({model_name}, {attempt}/{GEMINI_RETRIES})")
@@ -545,6 +553,89 @@ def generate_ai_briefing(articles):
             if attempt < GEMINI_RETRIES:
                 time.sleep(GEMINI_RETRY_WAIT * attempt)
     return None
+
+
+# ───────────────────────── BR: OpenRouter 예비 ─────────────────────────
+
+def get_openrouter_models():
+    """지금 제공 중인 무료 텍스트 모델을 제공사가 겹치지 않게 고릅니다."""
+    chosen = []
+    try:
+        req = urllib.request.Request("https://openrouter.ai/api/v1/models")
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8")).get("data", [])
+        free = [
+            m for m in data
+            if m.get("id", "").endswith(":free")
+            and (m.get("architecture") or {}).get("output_modalities", ["text"]) == ["text"]
+        ]
+        # 긴 기사 목록을 받아야 하므로 입력 한도가 큰 모델부터
+        free.sort(key=lambda m: m.get("context_length") or 0, reverse=True)
+        providers = set()
+        for m in free:
+            provider = m["id"].split("/")[0]
+            if provider not in providers:
+                providers.add(provider)
+                chosen.append(m["id"])
+            if len(chosen) >= OPENROUTER_MODEL_COUNT:
+                break
+    except Exception as e:
+        print(f"⚠️ OpenRouter 모델 목록 조회 실패: {e}")
+    chosen.append("openrouter/free")  # 마지막 예비: 무료 모델 자동 연결
+    return chosen
+
+
+def call_openrouter(prompt, model_name):
+    payload = {"model": model_name, "messages": [{"role": "user", "content": prompt}]}
+    req = urllib.request.Request(
+        "https://openrouter.ai/api/v1/chat/completions",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+            "Content-Type": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=OPENROUTER_TIMEOUT) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if data.get("error"):
+        raise RuntimeError(str(data["error"])[:200])
+    return (data["choices"][0]["message"].get("content") or "").strip()
+
+
+def generate_with_openrouter(prompt, deadline):
+    global AI_FAIL_REASON
+    if not OPENROUTER_API_KEY:
+        print("⚠️ OPENROUTER_API_KEY가 비어 있어 예비 AI를 건너뜁니다.")
+        return None
+    for model_name in get_openrouter_models():
+        if time.time() > deadline:
+            print("⏱️ AI 시간 예산 초과, OpenRouter 시도를 중단합니다.")
+            break
+        try:
+            raw = html.unescape(call_openrouter(prompt, model_name))
+            # 형식(@@@ 블록)이 어긋난 답은 버리고 다음 모델 시도
+            if len([b for b in raw.split(BLOCK_SEP) if b.strip()]) >= 3:
+                print(f"✅ AI 생성 성공: OpenRouter {model_name}")
+                return raw
+            AI_FAIL_REASON = f"OpenRouter {model_name} 응답 형식 불일치"
+            print(f"⚠️ {AI_FAIL_REASON}")
+        except Exception as e:
+            AI_FAIL_REASON = f"OpenRouter {model_name} {type(e).__name__}: {str(e)[:150]}"
+            print(f"❌ {AI_FAIL_REASON}")
+            time.sleep(3)
+    return None
+
+
+def generate_ai_briefing(articles):
+    """Gemini를 먼저 쓰고, 모두 실패하면 OpenRouter 무료 모델로 브리핑을 만듭니다."""
+    global AI_FAIL_REASON
+    if not articles:
+        AI_FAIL_REASON = "누적 기사 없음"
+        return None
+    prompt = build_prompt(articles)
+    start = time.time()
+    return (generate_with_gemini(prompt, start + GEMINI_MAX_SECONDS)
+            or generate_with_openrouter(prompt, start + AI_MAX_SECONDS))
 
 
 def format_inline(text):
