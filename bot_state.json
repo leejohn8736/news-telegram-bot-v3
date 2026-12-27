@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -49,6 +49,78 @@
       "source": "제민일보",
       "pub_time": "04:44",
       "round_step": 1
+    },
+    {
+      "keyword": "IPO",
+      "title": "연말 고전한 제약바이오 IPO…새해에는 반전 성공할까",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZZ0lzU19BRVM5c09sM2ZnRUJWdmVnU2ZiM01hQ1lpdkVLMy1aOUNWUXAzZFNaNTJHZXBLQkRpS21HeXVBZzhwdmtqdmxhU3Mzazl6b0J3XzItZ2R4QXE4WXdzc1dBRllFeloySTQ5aDU?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "영토 넓힌 K의료 AI 글로벌 빅테크 공세에 진검승부 예고",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIajNBbmNIUjNobndnLUhPNi1aZVVSbnZ5SEprNnNJN3RXeGpyX3JfUEwyenVfTk5pMmM1aUMzS2h3WkFFWEVkRnFVVFd6VTR5OC0zdU1lemxkQ3hJbTVTamRDSmFFMzlXVnUweUt1aEU?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "의료혁신 2045 정책화 총력…추진단 '실무 콘트롤타워'로",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZnVlREJhWi1JMUlDajYzcmZmaWI2SUtwcGlOLWFwZGhMZEU4QXREMEpJX1ptMF9zSFdPaHk2QjRaakhtcEFLaThfS3pyaUpCZjRqSGl0b3VQaldsVmU3VkdteHdVUWMzTmRPOWZxRGVRNUU?oc=5",
+      "source": "메디칼타임즈",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 활용 책임 떠안는 출판 노동자들…“노동권 논의부터”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiaGoyNXZtTHZZeTBnR2FhOUZBWWpPZ3lRYlNuanpjMUlaR0poUVpyaGVoSWZCYW1fT3lSSzZ0ZFZKQm9zeS1vT0xLeldKMTRtZXNpZk1Ja2g1X2pOMTlUTVhsdEM?oc=5",
+      "source": "한겨레",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[경기도 실·국장 프로필] 현병천 경제산업실 반도체첨단산업기획관",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZMjBfRUZ3VHRVNGRFMV9FR3NEdFpYNE9hcmxCODNOR2pnV0VoUnRtQWRFNE51RmlSV1B2bnByTzN3dGhRZW5pWEtOcG5hbXQxbGs0SVNPZnR4WV9nQ3F4TjF4NnBPZnNGbXFVbHNGaw?oc=5",
+      "source": "기호일보",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[WHY뉴스] 국제통화기금(IMF) \"비트코인은 화폐 아니다\" 공식화 파장",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMjItcEViSWtXYVdTUWNud05KSWRzY0wxWVdYQWFnN2VMcjN5OGZ4dTFWV09OdmdkSEF0X2xvRmc1YnZKdlRCQmx0QXpaRTdQT1pmQkc1NzlfQ0J3NG5R?oc=5",
+      "source": "저스트 이코노믹스",
+      "pub_time": "05:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "[국제 경제 흐름 읽기] 구리 16만t 광산 멈춘 칠레⋯'물 관리 실패'가 기업가치 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LR0JtRE01aTVVeTRteVFsYThoZ2I4NTdlc0VCNXhmQXczLXVPb0V1X09xbUx1aW5FRDhZSmdCWjlRVEVMX3YzaEVhUlJjNUFsbS1Kc3JBTmtCN2VlUGpr?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[정영훈의 AI로 세계뒤집기] \"모두가 AI 팀원 거느린 '관리자' 세상\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pekZjS3VuMV9YLU10UGEzM2JEOVN0VUwxRVY5cjBOODNqS0lTaExqLVdYSUpXMUk2a3pzTzhEZEpZb0xJZnZ5eFZZR3VVUE9wZjRjbXBaemFuTW5RU0FVdzBCY2diVGt0Qm1UVmV3THk?oc=5",
+      "source": "신아일보",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 50,043달러, 이더리움 1,604달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53OHRUQ1BkZjdkOUdtVDhNNFF4MHJsb0tXZGFpN2R6dW1BTnkwcG1raDJlUkZoODB4cXlzUTlLWUQzSzJPRWlKQ2l6MGF4czZlTDJqV1B3eTPSAV5BVV95cUxQWGZORFNReVBMX05ERXJrbjdXNlB6NnZOX0l4TkZCSnd5RVFQTEh2YjhsQnlTTUFEZThidnpTYmxGOFIxTmFwcGZnTEZTWk92ajBCemtrU3BUd0tER1ZB?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "05:02",
+      "round_step": 2
     }
   ]
 }
