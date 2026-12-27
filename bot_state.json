@@ -1,5 +1,246 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "해킹",
+      "title": "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85dHg3c0t6ZFMyWHY2aU81VnRJc1Z5dTBaWXE1U1R2bE5PdlVzek1VTUt2VEFlU2pCSzVSbXpkVUlFY2hMVHoxSmxZTlhEUVdyU1RqUG5wY2JqbkJrbWJUN3Nqc1ZRVkFIdGU4QQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "10:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 가정용 히트펌프 ‘EHS 올인원’ 국내 출시",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWWs2QVRtWkNHUGpiQi1BMXk5LUpMVDlObGxVX2pPZ19meE5yc1FHcW5rcWVIb3ljZHM0SlAyNTVQVXloQVU0M0RMQUFOZHpHSTRiY1BKcF94MWdwSXRjanZTa0Y?oc=5",
+      "source": "매일일보",
+      "pub_time": "10:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "데이터 센터",
+      "title": "[싱귤래리티헙] 데이터 센터가 이제 미국 전력의 6%를 소비하고 있으며, 이에 대한 반발이 시작되었다. 데이터센터 수요가 한 국가의 전력 공급량의 5%를 넘어서면 강력한 반대가 발생",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ma1NFY0o3aXRqLTQyRWJtclFBQnZMZXJUenRMczFaVktVWTczVHM0OWRueXZnc3NSdnpvck5uaWw?oc=5",
+      "source": "AI넷",
+      "pub_time": "10:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "대설특보 제주 산간 도로 통제…항공·여객선도 결항 : 사회",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIRi1NOFZxTHRULVRCaWVTYXRUTGFFLWdYMEtta1VyRURKa3hxMDkzLTBPUGIySHlTdGZySmRvSjluV1QwM1hFbURDcUdJalZiQmkzQmZ3cw?oc=5",
+      "source": "기독일보",
+      "pub_time": "10:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "자영업자 금리 0.25%p 오르면 이자 1.9조↑...상환부담 급증 우려",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByNHdtQkZLbkpWWmFaZlFGZHNPUTZXSG9WSzdyajFMYWZWRHMyZFpoWVVPZmxSeGpqbDYwMGdFY3I0RlR6NWhWOW5pR2NkdEpsMGFhQVdNdG9vS1NDQTE0RVJWNGkyU3h5TEE?oc=5",
+      "source": "금융소비자뉴스",
+      "pub_time": "10:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "오송화장품뷰티엑스포, '국제인증 전시회' 인증 획득",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hX0U4ZkV5UGhUdFE2RlNKUFZpNFp6MUhYYVQ3Q3Njalo5RWlFM1RvQWt1NC1nUks4RFdPOTVfMnl1UkZneXpwYVdiZy1xWEdNV1c4UWNwQmkwLU3SAWBBVV95cUxQZ2pST1RQT2JaOV9YRTJqclNvOXphOHpCR2p2bUV5OV9TUXZEaGJDbUh3eDRmX3hkOHh1OFlYN1A3N28zbE1jdXJVTHd5ektlNi1VVmNEalJlbnlEX2dOVDU?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "10:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "FOMC",
+      "title": "[주간증시전망] 5200선 되찾은 코스피…연말 배당락·美 FOMC 의사록 주목",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tQ2U5a2o0UGNQTndJekR0cElXMHBOdWxLOUFkcXNuNWk3WDBnRkEwOXNZMEMzTWg2cC0yNFZzbXZvUWZWVkdnTko4N01UX3lXRWtKUzhFa2w3UQ?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "10:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "무상증자 검토 공시만 보고 산 주식, 미공개중요정보일까",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mVk5MdjdBOTZSd2VfdEpjVS1ZNl9rcGw3Nm1GX3dleE1iSXJUVWVOcW1MZ25VVy11dkpXSVNmYkZUenhLazVDS0haRWdGZG8?oc=5",
+      "source": "로톡",
+      "pub_time": "10:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "이재용, 내달 2일 사장단 새해 첫 만찬…AI·로봇 논의 전망",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUExyeDNVLTdwSlUwLURyaHUzWVNGTVppV0hxTGRxMzczbjZLMFlTQThkb2dPTXZ5b2JTYmVCamo4R3UxUDFJSGRHYmt0UlNZc2ZSVmo3SjZUbFlaZjRBTw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "10:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "호르무즈 LNG길 다시 열린다…운송량 전쟁 전 절반까지 회복",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zc19IWXZna0MtdHRWcmxDdW4tTXA1MmV4ZmRKa0tnYVhzMHhYTU5XLXNRQ0Y5WFBfa2pPTTdBMG9pbHNMcmlZLTNFNkJrU1FKWnptLU9kNHFRU1UwRXNmVy1EbGtDT0FQZkdVOFl0SjdCem8?oc=5",
+      "source": "마켓인",
+      "pub_time": "10:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "괴산군, 의료·요양 통합돌봄 읍·면 담당자 역량강화 교육 실시",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13eEYyN2dQRlVyZFJBUEJWN3Jrb2ZRYTdncWlVYWFzb3NIUWZxRUVkcVFDVmgzU29PbWFob09EcV9EeGw3RjVYU1ZHUlV1OG5YcVRVdmpDb0NvWThYZ2ZXdDhPMWlQZFdCc1E?oc=5",
+      "source": "금강일보",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "전북인공지능고 학생들, 원자력 발전 현장에서 에너지·안전 배워",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEN4VHAwTm5JVzhvdjRELXU5NVhrdkNJaC1GbkpscDlwUkd2ZXBVdkJXbjZpNjU5bFdudHdhdmJfVnFlaGtDZU91cVprOUx6M2ZmS1VlSWZoVE0wUmdiaC1UWG1VdnJMUVdnZnZJZ19wUmJfOVNZZ01YQ2ROQVlQWU5EQ1BaT3M?oc=5",
+      "source": "전북도민일보",
+      "pub_time": "10:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 'HBM4E' 개발 완료…8단 제품 양산 시작",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91X2JDS0VxMkJnbXlLdDdwbjlWc2YwQjlXbVV5U1hhQ1Q5V2dGRlR1dy0taVpQaHQ4Z1JYbjZQRUdsOFpKM0Mxbk9XQkhwUGZySUtoVkd1bEtmYUxXV29v?oc=5",
+      "source": "MTN 머니투데이방송",
+      "pub_time": "10:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체가 이끄는 수출 호조…내년 1분기도 기대감",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oX3pHX1VYM1kzQmFKYTdUdURtWC1wMjZUN212bjR2T3p2cUhiSHJvbE5HNEo0OTRHQjRvR3poRndMcDdVMmw0aUphbUVfUFVXc2ZLeTNwNnZsMFBx?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "11:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "한국 최대 비트코인 보유 상장사의 몰락…50% 손실에도 주가는 왜 상한가?",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RakJHV2thT3FNNlZqOUJMX21OWVhIN3dFUGczZDJCUThSY2FlcGRxTXE4ZEpxaVVGeUx4WFBtRmRTdHgyTGIxSWF3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "10:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "충북도, 분산에너지 특화지역 선정",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KWEIxWklHSUZNYnVXOG13NncxWWRsWExvR25TXzkwOGpZRm1kdUw2MmRrZEhpR0JzWndpYVlfdzZuUGJkVUlWanVpcEJXZk1VVG5YTVZ2U2J5Z3hlMFYyNm5IdXVySV8yc0E?oc=5",
+      "source": "금강일보",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 HBM 비중 43%로 하락 전망…삼성·SK 7세대 경쟁 본격화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15SmJHN3dOeWZRT3hoZGdaQ3VZQkVUSEpINjJiSjh1a0U4U3FnOXJ2dlcxQndMSm4weUFWSmdZcDFJTkFoSlJlb2NNN053Q2FSc1prMXJLYW5nSWhSdjhqSGVBcFBfQTBTYUkwOGREZjVzSE0?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "10:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "경기도 고등학생 수학여행 50만원 지원 내년부터 전면 중단",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LazhWMlpNN21ZSGxpUDgxdzNVdHFBd0JleDJLSUZWQTBIaGUtaTl0WHpiSFp5cXJwcEZwd3pKQTJlYVR2ZFRhRVRHcElUOWR3X2dvSEF6VnhaMkZib2pGUTVpLXBSbXhJ?oc=5",
+      "source": "일간경기",
+      "pub_time": "10:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "경기도, AI 부동산 권리분석 ‘전세+월세·매매도’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QUlVhLUl5SUxRMUE2dXI0R1FCQmM1S2E4Q1BfaE5fMVdKMThfUTBrQ2UtdlFDS0Z1WnlzWm0yTlJ0VkhzbEo1amtwVnozOG5FVTFBLWtoZ2loampCdzlLc1Voa1NZZ2JvVXZtV1NB?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "10:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹조직 아누비스 \"프랑스 대형 로펌 자료 991GB 탈취\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83S09vdWI5aWNuZmlkTUJLU3VYbnVwWW5lVnFPUXYzbGZvX2YzcnFQb0dFbnpBa0lUV2RoN3lxV2hPX2hWREV2R0ZTdEVUNEJNOVVKN2Nn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "10:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 실외기 한 대로 냉방·난방·온수 해결 … 가정용 히트펌프 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZGdndWp4Z2dtQzlTRXpiRGJSMjg2RjE1djNOLVhfR2F3R1dwOTdFVmo1UzZJMkNDZzdkUUM3T3FsbmNrby1GaGo3ODBDLU53dDloV2FSSUplYV9CNTdwaFdjYUNxY1BKMFZRbQ?oc=5",
+      "source": "워크투데이",
+      "pub_time": "10:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "LG씨엔에스 주가 전망 [금주 주목할 게임 IT 주식]",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUdEtQb19RbjA5di12bDFaV3d2MlJia2hTRkhlTGFWbHB1eVRNSlhwNjZPbFBNaUItU3hTTFNwZlktSFJXdTU5UHI2MzV2eVpqdkphV0R0WERpbmhYNWg3M2Jtc2JmRk5hOE0xYw?oc=5",
+      "source": "경향게임스",
+      "pub_time": "10:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "[조선 디지털화 해부] AI 로봇 조선소 판 커진다…미 실증·유럽 돈·중국 증시",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFByLWRRNTFldjZFTllBODNJTHh5ajJwYzBjMk9tN2prTE5Mb201VXVPclBjdGU1Z3czRk9PVG1lMkFXcTlfSC1mWGV5bTlfREtMaFU5eWI0dmVoX3ROYWhlZWZlQnhrVWhJM2d0Z2wtUmR6MjZPQXFOTUNRTXZYUTVn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "10:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "목포시, 통합특별법 공공의료 재정지원 근거 마련",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81cF84SmFMdEJZbGxvM05VZkFxVDB0Y3F4Rk9nUDVRdzRkNzk4Q0VVMlVsQ0Z4TFFjeUxNS1V2S0V4aEx1dk9VcDF0cU93cVItcHhQN21mMDBZYjlwLUJxZW44VXNoMWZRVFBUVDZB?oc=5",
+      "source": "전국매일신문",
+      "pub_time": "10:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[싱귤래리티헙] 인공지능이 실제로 인류를 전멸시키는 방법은 무엇일까? 가장 유력한 5가지 시나리오를 살펴보겠다. 상상 속의 가능성은 무궁무진하며, 대부분은 초지능 인공지능이라는 추측적인 개념과 관련이 있다.",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5OTDBoVmRJRWJQRFAtRDY3ZUlfb0J2UzhnQjZreHp2ckxzWFFzbV9lZ3cwcnkwOG51VzB5SEV0NEw?oc=5",
+      "source": "AI넷",
+      "pub_time": "10:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, ‘HBM4E’ 개발 완료·조기 양산 개시",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mVFpZeUQyZTlkdXJfQXpEaHZpOGhmTG13UzZuT3U4bWN4MURRX05fbnFOSlczb3BPUEtoUkdWTlNYanVsVmRjVTRxVnZ5dnR0aFR1NzdDU2RIenRNeUVyMmN1ZjU?oc=5",
+      "source": "매일일보",
+      "pub_time": "10:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"20% 뛰었다\" 산타 찾아온 이 업종...반도체주는 울었다[김근희의 증시랩업]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vWUxwQVFyRGpZakRuWU05Nk9hQXRYVVVNVm9ud19XY080alp3ZGJWWmJoVnk4c0VIZmgteVpVVVVHQTJNUnluUzJaaXhWSWZvb0ZVQURybjhVbGo5cEpjalU4SnpzRE1H0gFuQVVfeXFMTVI5dVY4a2FOcjRrRkdjcFNBWkV4bmctdC1tUkFtMUd2Q3FjdC1maWdxMmlaWV9QamdPTUhoSnFFTk1ieEJXSW5vRDJFSTlEUUQzOU4taXV4N1lvN3N1bUpTbFRxbFZ3RHI2UnpSRkE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "10:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 2027년 점진적 회복 전망…본격적인 강세장까지는 험난",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpeFdMUlBmQlExREhtMURFdmJYV1BweFM3cnV4V0phamVCZDh2bXNLM3JhT25YekZybjBVUmoxRVYyaWFUN1hnb2tR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "10:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "강원 고성군, 도내 첫 분산에너지 특구로 지정…총 110억원 투입 지역 에너지 자립 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Bam9UMnZmaFBVNHNzR1dnbjBaaHlIZ2t0bXBTX1hqY3dlUk1HQ0tWclVERVd2SFI0Y2pZNWNiVjVCMTB1RlUtaUxLYzJzdFNZYjhhekx2VHBvS0xxYTdVaFpqMUtwbXc?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "10:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pU1NJTEhwUkZMdHA5c0ZqTFJ6bWU4R0hrMXQ0UWFZMy1PUENrUzBGV2pfcTlQeGhETDI4MVg0VmxLQ0VuNml4UHVXVEZ1VHZONzJ6NDhsQjA5OUHSAWBBVV95cUxOcWxGNHd0dWZpVDViSWFpMFJvbThGd1hJbVUtdm9MUy1DblQ2UTlIMzdSYmNjbFZHTDIzYlNmNF83bC1TY2dMeWNJVE1IeGlmU2hRN2pHQkpiY2FpYkdDM2c?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "10:39",
+      "round_step": 1
+    }
+  ]
 }
