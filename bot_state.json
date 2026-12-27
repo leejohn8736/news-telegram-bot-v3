@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "해킹",
@@ -705,6 +705,174 @@
       "source": "워크투데이",
       "pub_time": "12:00",
       "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "NoWayWhere? - 반전 단서를 보고 세계지도에서 나라를 맞히는 웹 퀴즈 게임",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yTWlQNUJDMWNjV2JXWFd4MXI2dHVOb1k0bDdpOUVWVU9yUXdkOFRCLUJfTG15Z3h3bnpscElFUExBcy04MXEtal9CRQ?oc=5",
+      "source": "GeekNews",
+      "pub_time": "12:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 HBM 비중 50% 깨진다... 흔들리는 판도 속 삼성 '1위 탈환' 시동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LaVNlV2dpNU5CeWktUUNzWnQ0QmlZa21Yc05PbEpGN3E1b3UxQmJkei03ZEdVVHp0Z05CMEJuVFJ1STFKSjN4WDl6dUhvb2kwRmZvd3RsSmMwTkFabGczS1lxZGU5QjlGYjZBdWI2UzM?oc=5",
+      "source": "시장경제신문",
+      "pub_time": "12:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "머스크 “SpaceX, 추가 활성화된 아동 계좌에 주식 2주씩 지급”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWcXpLUFo5cWVfS25VSlBKQkl0RjZ5V2NtQXU5ZXp5RzNMN3VDeTZydnQyRHlKMzZuRkRtVXlYeFpLNGZTazVBSEFyTXpqYnlOU2FXdEJGdzNNMkZXd09aZXdQVU9NbGZlamVvSFpkWlE?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "12:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 상승 사이클 복귀냐 얼음처럼 녹느냐",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUWjNWU01VOWU3UUloYThpQTYzbU91R0tuM0FmS0E4QzUtVmdUVEVxM1VBd1hWVG9CZExnd0ItTXJ6bFFENHdmSU9mWEJ2T3o4aDIzaHdZdXE?oc=5",
+      "source": "블록미디어",
+      "pub_time": "12:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "12:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 HBM4E 양산 시작…삼성전자 계획 앞질러",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0UVdvdGNWalhVcWZsMk9VUTRVTHB5eVFXNTAtd0FzcmNnTlBCaFJKempKVUFqS2Z4bjlJUUVyam9OcnNnczR3V25wV0J1VV9fZzVCLUQxLS1ESXMtVEV5UnREU1Z0bFN1?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "12:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "진안군의회, 진안군의료원 도립화 촉구…동부산악권 의료공백 해소 요구",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6a0RBR0hfTjVGOW1OTlBiNFhEc1I2SGNfY3hQMWNvX3c1QlZTb0hma1JMZFRyVlFKMk5VaWZYbkFWQ0RteFpPcHJtd3h6bnRfaVBKaTdOX0o3dmVrWFFxQjFwSVh5TEd5T0ZzNkx2a28?oc=5",
+      "source": "신아일보",
+      "pub_time": "12:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "철강",
+      "title": "K-철강, 수출 비용 변수 예고..EU, 내년 2월 탄소배출 인증서 판매",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ySWxya3JYS0hTYklJYTdfemxMWUdwZ05FMmNxaFpwUmNnNTNVa0N5MGxCdGQzWEhOVXZGUjFTYXNoRnM0ZGJTRllDWkc4NlNMamc?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "12:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "“양심냉장고 드려야” 반응 터진 카카오맵 CCTV 사진 화제... ”씁쓸하다“ 의견도",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QZXFOLVRDV2RWRGVfaUJ3TjlPZ0dmYnlEQUFXVlN4UTZIV2lXb3p4cFY0X1F5NDhhWWZKSWhXR01leHN0a0xTX21mMHA3U0dOXzV3Zml3?oc=5",
+      "source": "위키트리",
+      "pub_time": "12:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "가계대출 2.3조원 남기고 새해 맞는 은행들…금리 인하 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53eDBtOTdiVFEwWXczRTJyNlJoS3MybXRIVkxra2pYZVY2NFNvTnZVNDQtY1FMamY1a2hzdE9QTTlJMk9nUUpsTDZTSVBaejNPT052TWhyNk9Da2EyRTVLbVZBOHNRN0tGdXfSAW5BVV95cUxQYzlfeWhLSXozSWxDT2gzLWVIQ0hYZVdhc2lzeXM3UGg2U0ZJeHg1OTA4M1NtbzFPOXd2SjJUcVRJOFgteTZQWVQzQldaMUw0eDZ2aHVna1luYVZyMHNLNGpyUFJyWi0xbmNYMFA5QQ?oc=5",
+      "source": "파이낸셜투데이",
+      "pub_time": "12:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "푸틴 전쟁 희생, 가난한 변방에 집중…1000명당 사망 벌목촌 24명, 모스크바 1명 미만",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1helpqX212dTF3em0wbUEzWlVZZVhzcDU3aUxhMlpYS21MLXZtUlRhcVlLVnVqSjJyRVJuWHNESDRselhJdWpRNlVyTW0tdnVINEw5RE1QNEdzMkZMeVJVLVhjWnlncmJ5Zlh4eHln?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "12:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "에어컨과 보일러를 하나로!..삼성전자, EHS 올인원 국내 출시",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DVGtJLUFrSE5NWllIcmxtZU5nWlJxYVZrdUM5RWx0RVZZR2p1aU1rWW5xTTU0Z0I4dXBoYXUtMDQ3U1J4TTRuUFhzc3duQjQyY1E?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "12:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "서울의 밤길, AI 자율주행택시가 달린다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUkxKaW5meTctdFpMcl9jMnJUQTZDQW9IeUJLS1FXVThCc3ZSYmNLNWR4ZHFHMTZBbFFuOUJRZVpCNU0wZEZYY2I0LXJsbF9yY3lVak9R?oc=5",
+      "source": "어반톡",
+      "pub_time": "12:29",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "'일상의 균열'부터 'AI 개미 병사'까지…광주 동구, 청년 작가 릴레이 전시",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GOVFHa3VzdDZHOHBlU05BWmdlWGFtemNBTnBndWk2dEEtVUl2RDZBTlJZeDhzSXViMmprREx6cjBrenZXZklBNWQ4MzMxekxNeEI2Y3RCNUxLdWs2ZmNmLWNaMGJDWGJnU3FDN0RBTQ?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "12:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "‘반도체만 맑음’… 내년 1분기 제조업 체감경기 ‘79’로 7p 뚝",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUZRRHJ3dWc5VlpOdXZCVjM5Tkw3a0hmNGxDZmJKMXhQMERFXzJmZ2M2dTFzZWo5VkV4TlhLQTMyMk9PaHBiVmN4ajZfdGNaN18xUkJoX3FkVV91d2hjdGxSd1Rzc1lESUZzOFI2UURBeHgtQXNUQ2o2akRSTm50Rjk4anY4bk1yWkhiSTU3dFBuVm1YdncyTw?oc=5",
+      "source": "국제신문",
+      "pub_time": "12:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, HBM4E 양산 앞당겼다… 차세대 AI 메모리 시장 선점",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoNHlrMS16aFhRaExSeUhWWG9ZYjctS25CbnBaVG9CYThjSnNNTndlODRFV1U3MjBfNW1VLUpwa3NVdkNhREpfYnNBTGR5bTBGSGtOeGRtNkJNd0NkdUJFQ1JyYkdQb0V0?oc=5",
+      "source": "테크월드",
+      "pub_time": "12:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "[한국을 빛낸 의사] 장기려, 담뱃값보다 싼 월 60원으로 시작한 의료보험 (2)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWGNjYmlNbzd5MjR6YURlNTFxcVdSMkNSNVR2bkpTTlRZRWptSzlQcF81ako4c3hHSW5TWnkyZEZVUTJFN3lZLW02VmoySGVtRWdodS1MenBWaHRLanhYMkx3akMyU3FQTm5jSA?oc=5",
+      "source": "센머니",
+      "pub_time": "12:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "한은 “상당 기간 고물가 지속…물가·성장 고려해 금리 결정”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44U015Y3NudlNTN1U5c19lSk9jYlB2eG5iZU0zUXRTMklnY0Nqd1ZvenVfLXZuUE9STkYwR1lYbW1OaGdWZldnRFk3VEhSTTVDLVhRRUh1SWcxdG8?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "12:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자·LG전자, 'HVAC·IoT' 현지화 승부",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nTkU0amJLVDhUZGhGbHZGX2FYUUs4N1M4YnAybEtVNTJVS2k1dUkzdldFejJCcHVGSHU3UW9UUm8yWnpVaXIzbkFYV1ZBejZrZnJnemVGZjZDUnMyaGJBNlZxZm0zd9IBakFVX3lxTE1zcFkxb0VrYUdjaWRMbW1jRy1TM1d5M3NZQ0pyVldDd3BOWXlKVkZQY09MUGNvTktqQWQ4UTFQbXE1bmNpaFIxckFqZTBMbDBLblF4UFk2aWk4S3JNX2FFYXdmaEs4YVRLeWc?oc=5",
+      "source": "테크M",
+      "pub_time": "12:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "강남 심야 자율주행택시 호출…셔클·티머니GO로 확대",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZ0V4YTl5Wm1DWTl2UzlhSDFnT2s0cUZqdHFJWXBZTzUxenJXVnJza3BHODNwT3JnVFhaa3c3NmVFZDdLaDhBTkNEWQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "12:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "가스안전공사, AI 전환 성과 가시화…현장 안전관리까지 확대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKMzZ5X2lUWjBjbWlieFQ0SWxWVm9JUktmLWhUT3BzYWhFcW9pVDlyNzdJX3MwOGN1am5wbDE4ZGc5RTlwaERxaGNkc0xyYlFfRFBNNTNnc2dyRXg1eVMtakFtNHNNM1BSWDJmSNIBcEFVX3lxTE1oWVFlTDRjSlhRVDhEUS1SSHBzYTNzZzJxT1ZGWkhYQ09SU1YxUUFHZHpRYlVySTB3WjlZZmZkUWFRQ3NqOFNsRmZpMTlwLVJzQWxvM2RDVjhnWWVoSjZqelFfZXFuTUtGMG55MzFFcWc?oc=5",
+      "source": "전기신문",
+      "pub_time": "12:02",
+      "round_step": 4
     }
   ]
 }
