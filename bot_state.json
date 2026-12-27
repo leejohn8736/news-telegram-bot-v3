@@ -1,5 +1,246 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "배터리",
+      "title": "中 배터리·태양광 공급과잉에 메스…韓 제조업 반격 기회 잡나 [차이나 워치]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Wm1wU0swSldEcF9EUms3azM1WnFPMHZRVmlxNFhQaDVuOXpoYVM1TzF3R2NXRkdDcGlpVFRyV0t6a3l1S19haEFwcTVEU2dfN3FfZm51LURiQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "16:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "스토리 사업 성장세 꺾이자…서로 다른 승부수 던진 네이버·카카오",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45Q01VZUJGcXVQQzNxdF80X214bDRmNDNLcG03Y1JVX2FybmRBVnRpNnRiNlpLeFhCeWpJeEsyQlFDeEtlanZVWmF2TFc3QQ?oc=5",
+      "source": "www.dt.co.kr",
+      "pub_time": "16:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI가 미공개 아이디어 무단 활용... 연구실에서 클로드 안 쓰겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYVhSTHBXS1I3bEVwVlBDR3dTY3gwMFRCR3VOdlExU3Z1RklWZnc3OHlIY09HUG5KWkkxWlZXZHVUTXRiV2dmMzJ0V0gzYllSSWtudFJWUVRfeFBQRWg3SnRIN3FhUW85QWU2MWNR0gFzQVVfeXFMTWwwby0xSktWZm1hemhkdDNwZmhMTjduNUpiZ3ZEeXh5TXFFRmoyVG1Ib3h4VTZRUmVxMTlvYXBrNGJyNGNDdk56R0FLdVY3RU5ral9EZ0hyLWRzMW8xb05md0lkek1XaWROSTY2SW4tZEFLVQ?oc=5",
+      "source": "한국일보",
+      "pub_time": "16:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "\"내년 K게임 흥행 우리가 이끈다\"",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pWHZIMWVFNl91aTNvN2c0N3FZbWRYX3UxR3JzUTlZZ1NON0JOS19nXzAtR2ZwWUJudnM3eHlBcWVMTXdHc21UZHdmMkFfZw?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "새정부 반대 시위대와 대치 중인 이스라엘 보안요원들",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13cTh5NklGZjEwaWt2MzlvTi1fMFdiSUo2a0g1NEo1WncxcHM4a09zeFQ2Z0F1X2tqLWdORWx5WHdYR3JHUmxnYUtMQTFJYU9RWk9uMzhJQVBqSjRlYTVPbl9XZWxJLXF5eWk5NzN3?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "16:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "[쇼츠] 일본 홋카이도 폭설에 신치토세공항 마비… 항공 150여 편 결항·열차 560편 차질",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BckV0YXlaTXFjR3FiOW5QWVpNNk5EQVZSb1RCcFdiSnVCbTZJZi1wcHNJeS10d1dfaVZHNWRyWVIxNUhhY1RaU0pWdGx4ZlFiQVg3QzBTWTU4ZGVIYXRpdVhBSVlIVG50U1E?oc=5",
+      "source": "천지일보",
+      "pub_time": "16:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "철강",
+      "title": "경북, 첨단산업 국비 ‘3763억 원’ 확보… 철강·전자 공장에 ‘AI 두뇌’ 심는다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96RlIxam1RSU5EdnRVTDFCN0RMTnZkXzNnR3BmaExZcDFjaXZWbE1PUXl0QXl4WF9WMmFIM19TQ3BDVFBjdlFsM3ZQYkZFZVNjYjRTSUdtM25tajhrWTlCd2g5YVRrQzcteHc?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "16:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "美 반도체, 中 로봇 수출 통제 ‘이중 봉쇄’의 파고, 韓 생존 위한 틈새 전략 찾아야",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OeG5YRW1fUGxUek5FRzZvcVpXa0VUUUJXeDM3dW9lcjFtWEs5eHhiamRpLWp0UlAxeGdMZWs5MUdJZE4wNDV2LXRrdDYtMUlUelZlS1R5OXhFUDdMWlpES0pLeTdXYTNxU0lDQnZCNHg?oc=5",
+      "source": "산경일보",
+      "pub_time": "16:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[이한우의 에너지 톺아보기] 붉은 양의 해에 보는 글로벌 에너지 동향",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3ljRk4xUXN2aktQNFNvVGpiaF9nOGxYZWdjRWQ0S3Q1MkY4QjJCN202cHJncWJXNUhZR2JueGJWNnlRWGdlY09TQ2VNZnA4ZTNmd3ZMc0x4OUFPSFlnWEMzNUNUVVo1OWpqSUdPbTRTdGFRUzFzMGhGVTZLX19KbnR1NnA?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "16:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "[인터뷰] 이윤환 인덕의료재단 이사장 \"돈 없어도 재활치료 받을 수 있는 병원 만들 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUdDhFRDA1am0wXzVERnVkLTBzeHA4UnhOYjdnb05nR3drdkhjbUtwSTVHV2NtejRzblhEdUR1UFFicjNTX19uVVFkRmI5YVl2WjViWFd2bXlfTTgtNEtHa3lB?oc=5",
+      "source": "매일신문",
+      "pub_time": "16:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "오송화장품뷰티엑스포, 첫 국제인증 획득 쾌거",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFLXR1X1lZYmlvQkxXb2dzVllVV2RwcDdkWU11UmJ2VEdiUEtHTVpoSG5Id3VjYUFwZ21aNGNXbDY4ME82RVZXNXV3aTBVMXR5ZjkxbmdMMDU3bE1kZDBhOFJxVUs3TXNmY2c?oc=5",
+      "source": "충청매일",
+      "pub_time": "16:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "충북교육청, 생성형 AI 활용 수업·업무 도움영상 배포",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZHVBWW1kRDVTZWtNYi14X19sMHB5c0VVYnhCbFFoVE5WbldxN3BJMmFHV0hkbXlBdnVFOEJlRlowRW1LWG94Y1hnVUY1RjNKSzlUTDRTVkNONE1iZFZDRkhqTzhUNElSRXBjZ3lJUEE?oc=5",
+      "source": "충청일보",
+      "pub_time": "16:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "의왕시청소년재단 의왕시진로지원센터, 백운고 학생 대상 인공지능 진로탐색 시범 사업 운영",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTWnNvRmxmX3c0NnlvQThGQWtWRDNqdzJXLXFVMGVlZ2x0MXNkNjdjZ09UQkRYT3NrUEhicUJBWjdhbTlEMUNxUGpCVU1DbG5FbU05anI5SnFCZmxSaHRSUkpIX0czOEtJ?oc=5",
+      "source": "경기시사투데이",
+      "pub_time": "16:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[만평]2027년 1월 삼성전자 75조 '돈 보따리' 풀리나..?!",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrSE9JUEVEVnV3eGdLci1NNzFDeEVOMl90cjZhZ1owV0tQbG5DXzJiVklkOG9GU2NqN0tBYW80enBrb0JRcXRJeHpsNUg1YVRCZXdDZW5MT3k2eXVwZGYwRDFPYw?oc=5",
+      "source": "매일산업뉴스",
+      "pub_time": "16:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "코인베이스, 해킹 공격에 회사 자금 일부 탈취",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uRkVNWFpOZFJhY0JxeU85cnItU1Qxc2lNRlhydlVYd1l3YWYwZ2kwdzQyUmdrVWRkNVYtSFdqcTdrUEVhU2ZPYTB2OTh5UDltSmZNRUNwbnNUSGhreGwwTW83d2p3c18zWFE?oc=5",
+      "source": "천지일보",
+      "pub_time": "16:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "한미 외교장관 첫 통화... 韓은 안보 협상 재개 美는 동맹 현대화 각각 방점",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JSl8xSVV3alZvekRsMlF4NlB1UHlISkJxNHAxOHFJQUM2djRyV3EzTUV6M3UzMU8teUdmUjNpamxNT0dkVFpaeE1PaXU5UmNlYWVKRkJlNDR0R095X2trRkYwRlpPZVhYTkFRYURR0gFzQVVfeXFMTTVuUE40d1BVTXl4TE1rTGY3V3V3N1ctbXQ0RjVrUkNpTTgtczg2QlVvWmNnckpTWFQ5SVVhaDVkQ1h6b3I2NGNrVVQ0SU9iVTJTQU04b3o0MWJwTWxmTU94Qk5JUUF1RDhhcGxNc21uSDFDWQ?oc=5",
+      "source": "한국일보",
+      "pub_time": "16:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "파산 직전 기아 품은 현대차, '글로벌 톱3' 씨앗 뿌려",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQVdMc0liVEY2SW5qUmJIamhCNWFNaTk1TFR0SXY4LXdYb2FRQUFObGNZUFJjbFRRQVZVd3VPcldIQ1pjOWZRbnd4RlQzZzBrcnVfUUVZSGRWZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "16:58",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 차세대 HBM4E 조기 양산…AI 메모리 주도권 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16MVpWTTBkU0d0NWlmd05RN1EyUHh4Wkp6azVpaVlQYS1NZVZwOEJaSnNJbVJQdnNpb1RrdlZXa2hyMVRhTEw4dGtmN050RUV5LV9rRjNNaU1vSVJVSmdMSTdGdm91TTh4VDlWSg?oc=5",
+      "source": "뉴시안",
+      "pub_time": "16:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 GPU 임대료 떨어져도…AI 기업 연산비 두 배 뛸 수 있다 [김주완의 글로벌머니 X파일]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BbHllRGlmSjVOeVZRc3h3VEVFRW9taE1pX1FCWm1hY1VVcXRRa3NmOG1KREdnLWhMeFE4bC04UGRLbDMzb3pKXzhOMWtCalh1RzdCNUZsbUwtdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "“미래 금융 인재 키운다” 키움증권, ‘대학생 앰버서더 1기’ 모집",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIWlBBRlV6TzExQWs1Mmh2OXhVZ19CQTlMXzBXX29xbGpfbUtraHJtMW1jTDlqM2ZCNkZrUF9UWXFBRDN1NEJTZ25PSDk0aXM2S3hEYV9zOUV1djRTeFVVZW9MeVlzOTQxQjM5b244YmptVUk?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "16:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "강남 자율주행택시, 호출 앱 3개로 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56bktmekpHRXQ4ZW92akg2N1pFYl9kTEk0OWx3ZXZ0OVd4S1VCaENMa20zcThyd3dUeHlHa0taWTRydGp3dkh4aFB3T1RIRm53ZlpPaDhNS0hySkNUS1BMSHFFQnM?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "스페이스X 주식 28억弗 증여에…'트럼프 계좌' 日 100만 개 신청",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTRTY2NTNaeTIzWmZuZld2Zm1mc1FWNGNwNGdOdk9xLVhxVjV1bVVnZ1gtSjBPWmdnSjh5MlZ2NEVGbzk0ZGV2Y1NDaUJJNDlIR3N1NVp6Q20?oc=5",
+      "source": "뉴스1",
+      "pub_time": "16:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "구미공단, 반도체·전자 넘어 AI·로봇으로 '대전환' 추진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16ZjZpQkhxdS1RR3E5MTdINFViTWNidVJCdVRpTzQza2U0d1hZeDdQWFQtOTVoRjh4bnBSQUdUWDd0Nno5c284cGtaMlFqVHBrUnhKcURQTXNNLUNBQXpjSlQzeXBlckFpUWc?oc=5",
+      "source": "경북구미신문",
+      "pub_time": "16:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "기술특례상장 8곳 공모가 미달…IPO 한파에 엑시트 '경고등'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMEtBMnB0TXh2azgzMHVJZEN3aEMxNVpIY0hSZkZjX3QxZTJXRjRFTUFYdkhkUkxydXhKMmxjaVNNc2x2TEJIOE5nRG51OVhha1AyRElITlFoVWowM2lWem9vWlV6RHRH0gFsQVVfeXFMTXRuN0hjdlROTW5DT3MybGlCbGk1dVpVckoybVdjSWJ6NVAxbk1mRGhTMENiZ0V2bGRyWE1rUEtNMUJEOFIxY0YzWXF0UDhnaVFybkMwWDRHYkNFbTVBdngwOXo4bm5MQTdsQ1ZW?oc=5",
+      "source": "블로터",
+      "pub_time": "17:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "한국항공우주",
+      "title": "스페이스X 기부가 불붙인 우주산업…한국항공우주도 매수 기회",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNemZ2R3J3emNjRW5NcEtVMkNyQmFQdVZmQ001OTNWdjgyRkdkU2I2b2R4enpPdmVYb25zcmxlT2hJbVZUaXAyWG9YejFxMkFkaEdnZmVBZWF5UkNQN0E0ZHhyZG1ZNEVNZXlwVXdxQ3k4Z2vSAXdBVV95cUxNQ0ZKaUtWa0FHTTJzUFBNTDhDLU90MG9QOEpCeWxUWnpidGFMa09Da3VuZGpjX1hFNW1sdnA5RUdpV2V5ejNmZHNfQ2pOcWxibWx6UjYyXzdpQk5TSTFHTVR6NXdkMl9JWXpsUmF4cV9MV1JUeVppNA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "16:52",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "도크 꽉찬 K조선 딜레마…中에 물량 뺏길 판",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHcHFDb2F2M3ROZjBkdmZVVzBhalJ2TmxHcnVYQkw1TlRvd3k2eU9NcHVLZmczNTlHRkRyM2RETkNCN0dYNHlLNHNFYTRET3NaSnhLV1Bn?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "\"원전 등 프로젝트 설계 강점 … 해외 엔지니어링 사업 확대\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2Tkh2eEpTSk1jOEhxdlptejAyU1h6czViX081OVEwLUxhNWZsclk4Y29zcWpLay10b3JwN1dDTzFOVC04dzQ2UHVEU21Id2dTWmEyTXh3?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[부동산 손자병법] 강남은 지금 '증여의 시간'… 집값 20억 빠졌다면 세금 10억 줄어",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XZ0tvVGk0SWRfZTQ0Z2xCbE4xNVFPVnJoMUlXMEhRR01JN3lwbHZXZ2NtUDRoWDNXeWpuaTFZWVZNYUI2dFoyZWxQa0FOSVByVnBMMW80SEg?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "이해민 靑 수석 \"AI는 안보자산…모두의 AI, 내년 더 나은 서비스 될 것\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YcjNlQVdwZDJ6NzItbVNDRFdfcEFNZmZEY0Y1cHVHVmR0ZlRhOUw4bmREZ1RwYkVRMXZ1d29nWWg5OEd2SnNYNFNPcHBmdjh0Qjh4Ul9FVFRFb1ZHcW13UUVUejRDTmwtY2FkcNIBckFVX3lxTE9kZ3Q2SHBMbDFieU44SVRaUXBmSHpVYlhRYnplWFRDLXZ3Z0F6SzdjSS1nVFdRRVJUYkxHX01rWlBQb1hmUnFJTmItYks4cnROVEJyZXhURWtSX1lKbjZ1MXNqUnpMeVQ1V1haOXYyMkZCdw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "16:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "중국 정부, 내년 태양광·리튬배터리 생산능력 조정 방침",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SOUIwaW5LSzhqZERRTGlmcXhfc19iOUpEZGpPOWg5SkFZS0hhNkNWNmFBaWZqREc3enZ3ODNFNGxOZ25aZk8zbHY4NTRBUXRkYUpVVjg1RXp4LU3SAWBBVV95cUxOY1hBd2taUUhIYjgwLWh3MExMTHJubFM4dlV6cWFuSmh6Wndpa1B3VHQ4ZmJTeTFHZGJvVkJ4d21UZkVJcnFPNkVxYmp6Z3VxWHBMOTdzZFRMeVpjV2QzLTE?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "16:44",
+      "round_step": 1
+    }
+  ]
 }
