@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -953,6 +953,230 @@
       "source": "경향신문",
       "pub_time": "18:19",
       "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "산업통상부는 에너지 안보 확보를 위해 석유 및 천연가스 인프라 계획을 재검토하고 있다.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSHRqSWFUM0NTMlVLTDFiSUhHQmlkeUtyVFZxbHJVYm41V2tDU1ZoeGF4TGVMVS1RM2VDVmNLd1V5RHJFYzlwYnd1THlocnpxU3VGU1dMU0U4MFRKaGdZUTdwejBoeFpIT1k3QjYxc3FMSmxpNkxEdGFwVURHVjBiSEwxZ1NzTGtTcEVHOUZCM0U2Nk56YWhKbl90YjY5bXdvWHhDdWxDN085SzRGb0xR?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "18:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "네이버클라우드 해킹에 공공기관 고객 200여곳 영향",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DV2JGM2tTekRJclRmSGFtbEFDaVZYUkJMUXp1V2ZaeFRWTXctdEZVaENWNmZFUURsMUNfN3dMSzRacnRRVnVwemFqdm5tWXlGRldINEoxbktRUjhWcm5TQW1hRk8?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "18:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "양구군, 해안초 연계 모바일 헬스케어 ‘건강ON’ 12주간 운영 종료",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hbTlGUjVRWXd6TFR3RnBjTWgzTjUweVVvdktTMUhvcEhiRGdON3ZDZTEwZ3BEbHVyRWw4TzQ5N0x0NVNTNjhoaHRLMHFlM0N0OUFlMk4tT3RPTlNhRGFIR2FNb3ZSVnJxVGpfREtXTG9ndw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "18:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "한은 “내년 물가 뛰고 성장세 견조”…금리 방향엔 원칙론만",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVVJZ3c5VmpaX3piOU5ia2xNb3Z2NklabHYwOTlFWllLbmNoLU9xYWg2Z0hRc2lmQl9iX0JZOEUyY3dmUkJ2UnhSdDV5Si03WFRIN3J4Q2ZKamRWdU9MbkI0MmJrSndqUW5ZczhLQzhEcGZNek1pZzhBN2piSnJ6eTExZzFOSms4M2h4LUYyLTFMY1U?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 14조 배당…연말 환율 1340원 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRSUg3U1kzdU15NmNvM3R3cHJJUlAxcXJ3dVE3NlhfUHRaMFVva0hNR0xQU0xESWwyajlZdEFQaUpHbjRTX1A5N0pfTTNNTTIzWHhGWGdDWmtVdGlJSHRGcndodHdFa2M1ZVE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "18:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "브로드컴, AI 반도체 성장 속 주주환원 확대…배당 정책에도 관심",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQzhZMHFsSmJjNS1yQXlLa2R4SjE0cjFWaFFad1FsVE5Zd2c1Nk5RYWdmLXZRUl9RNzZDZUpObmVSRTBDdmhCZEJRS3lKTDJidGhPSXY4cEhTWWZDSVg0MDVidkhrQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "18:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "[fn광장] 한국 안보정책의 4가지 기둥",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nX0cxRzRyN0lyel9BeFU4dkNMTWFpZVJidk5FRFcwbkhSY2hOSFpUTnlCQ3dxUkk2eG5HYUdVYkN1WE5VQ3dvX19MVHc1UGNOMk56ZHZiYVA1dw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "칸과 너구리 맞대결? 벌써부터 가슴이 웅장해진다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rV2wyMnRGZzJ6dXZDVWRZU2VHYlpWWGJ0dVkzblJPYUhrUjNKU19EaUE0ckY1d1o0Wk8zUGdZUUJ5S0VWTmFfbzVVVU9GYmNaZldRNEVheXVDd0owM2wzSnQxNDBjaXJVLXhTUQ?oc=5",
+      "source": "게임톡",
+      "pub_time": "18:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[해양수산칼럼] 두 마리 토끼 잡는 해양산업 AI 대전환",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmpFYmVsb1F0endOa0dMT3hZNkR6SXdRNHNFUmdEU29jYVZnRVlNb0w3ZlJ6STBSY04tYk9iOVNoenhhTmc5LWJpNkRGajFta0VNd1RlUlJTQ24wLUYxY2xwYnBaUjU3N25UV3hSbVBEemJwMzNTQzZXemlKa1phYjJpTVFRN0dXSUpySDJYYi1ZQk0?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "정선 사북석탄유물보존위원회, 대통령 표창 부상금 전액 장학금 기탁",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yMlQ2ckJoS2dtb3Fkc3g3UndGejh0TVltZUhrQnB5czkyUTg3Z21IaDB0YUo5Tkw1em4zeFYzT1plVHYwdGVMdjhJcDExS1lzc0tqWDU1ZVpHQmxJLUs4OXphNUNDUmQxNnBYS055SGhlUQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "18:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "스스로 알아서 일하는 가전·로봇…CES 2027 ‘피지컬AI’ 격전",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanI3UlJDT1pvM2V4WVdVOGx3UFhZZUtKUHQxTmRsdlNzUjVwMjNqQXJjdmdZUHF2TDRSUHhhTHJjTGxrZ0FaOGNoYWM3WlI2aENQQXdfNGltc1YtOWZHRlIxWE1JY2VybHJpS2lTXzRULUJndEJqbDNIOWwxSmZjeTJkZjJlRzJham5ILURLQWN4OWRfM05heA?oc=5",
+      "source": "국제신문",
+      "pub_time": "18:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "삼성·LG·SK·HD현대 뭉친 'K-휴머노이드 연합'…미·중 피지컬 AI 공세 뚫나",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2ZVloR2hkS0JEMUg3aUE0dElpVEdXT1BuUGRFMjNpNzExNVVWZDRpWVVpc05HWFhUbWxLS05NUExwd2F4Y0ozd3Ayc2VjRVktaHdfaHVHWWFINEJyMHZlZ2hGOEFZdUxaNElESlJZYklhQ3E3?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "18:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "이재명 대통령, 부동산 투기와 전면전.. \"강남불패 깨겠다\" > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZcG8tb1l5SWNtSmFkVUpyODgzRS1JeTN2a0VZUzZpaE8tU21tQXpBZUxMUmd3bXN1WTY0UXcySE9ZTjh2OExrbXJLOTFoUmZjal9tZE91TjJmZkFIT25KaGlETFBoZVNHRGxlcQ?oc=5",
+      "source": "지데일리",
+      "pub_time": "18:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "목포시 건의 통했다…통합지원금으로 서남권 의료 격차 해소 청신호",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HazhHQ2FieDg1TnpaNUF5QXpNSWNvMU9SWHQ5dWJCLUhiN3hrYzQ5YmtRdHdCLWxGVWk3d3g3eTFMUXExZjVRQ0FoYzlJcmhXRG5VVlNndlJxQWdOUW1RRU13RHU?oc=5",
+      "source": "매일일보",
+      "pub_time": "18:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "건당 900원과 5원: 네이버 '버드'와 카카오가 연 에이전트 커머스의 경제학",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vODdXaFdWb3hoZndkQVpaUHBzUmw0ODRCOGhFenBNRFJCR2NJbDcwMGJRODN0bllMT2Y2ZnlTN1lBV2hzRXlxbnV6Mmdnd1pEWFpBa0htVGNicUpyTFpnZA?oc=5",
+      "source": "K-EnterTech Hub",
+      "pub_time": "19:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[포럼] 트럼프 전쟁과 우리의 대비",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zcWRyMHdQTzJqV0xUNmFMY252Y2hHaTZDWTN6RUVlSllCdV85aHJUMGhTR01rdDZuSWoyOXVhX0tmVnAwTjlyV1hZdUxJSWxua0t1WFBUbHhXQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5",
+      "source": "보안뉴스",
+      "pub_time": "18:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "‘140년 전 조선 근대화의 새벽을 연 네 명의 젊은이들’",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SelFXZTJpY0oxU1pudWo5b0ttclYybmJIUS12TDltU0NidVVSNFBadkdjeldOeXkxQ3hwRUVmU3J2Z255NmZoTjZFOW9HeGtFbHBPeTFyWVFaTjZIUUhnNFhUM1RsN3ktdWc?oc=5",
+      "source": "www.kmctimes.com",
+      "pub_time": "18:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "“햇볕 든 시간과 받은 에너지”…날씨 기록이 둘인 까닭",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWVhnUm5ibnhRNkhsU2VXYVVfaWFlUHRIQ3JKR1p4UnhGTjVSTWFNRUVPcnIwUll2NzV5dDhUTnJiSzAwQUY4ZnlYTzJ6cWJnQS1qWG0tcE9TT3ROUzJ5V3M2c05GUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "18:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "[USA 위글리(WEEKLY)] 트럼프의 미국, 분점정부 시대로…반도체 패권 경쟁과 재정·외교정책의 시험대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BMjhOOXZ6SC1CYU44eF83Wmhrc2tVcFMyU2Jpc0xTTDRYSi1VVG9ITTRTeXBxR1BLUDNnU0ZlcndmTXRiOUdHLVFrMm92R3NWTDNKRnNiamw2ckF6ay02aTRKYWFPLVNXQjhRZg?oc=5",
+      "source": "www.climatepol.com",
+      "pub_time": "18:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "\"젠슨 황도 했다더라\" 주식 오를수록 상속세 아끼는 GRAT [글로벌 리포트]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GbVlqUElwOWprS0VjR2dGN0w5WklfbVJESzVYZmxKVzgza1VtMkg1LTIzcXhFRXFCazB6eVJiWFhfS01qeHJaT3UyUjIzR0NYNlhlZy1lYzd6Zw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "[주末머니]K배터리, 내년 美시장 기대감에 웃는 이유는",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJUUh2WFZPVml3VUotWEJreWxLUndaMGhMZlNWSmlVUE1TcWZkaktnYXl6a0wtNXJpcFhPeXNvQ3ZYU1JTRVRGbXBvUzB5OEJISXY1OE5RQnFjMW1WdjBXcg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 채굴 난이도, 사상 첫 연간 하락 전망",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDhqb3JXckNyTmI0ZUYyU2hRaDNtRDJ1dGlkaW42R2VmNnhENHFpcjVaTy1jRHNsTnJ3cG1QLW9YVHA1RHlfLV9XUENyNzRY?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[경남대 AI·SW 융합전문대학원] (하) 제조현장의 난제, AI로 해결",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WblZDN0gyNzB1YmRFUnVFa0hydFdOZnpsUmtaSkJDSXNiNG1QOXhZSkIyWWh3VndLandZZm1PNmZJcjRiZWFFanY4WDdETFkxRUVhQ1BtVUVXdw?oc=5",
+      "source": "경남신문",
+      "pub_time": "18:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "반도체·전자 넘어 AI·로봇으로…구미의 산업지도가 바뀐다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJTmE3aUlzM0RPTnM5U1JVSkg1bXdkRGNEbXZtQWlsV0I2ZFZoa2pNSUtVRUhBWmpQNnBRR3FaaHRyS3QxUklCMlhXUzZJOEplVFdj?oc=5",
+      "source": "유스연합",
+      "pub_time": "18:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "34억 집은 있어야 부동산 자산 '상위 1%'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FWDQ4YTBOTFFLX1pveVlBc05salYtdy1rN1hUMTBTa0haSFFQZndnSGFuVTVseEJZaU56R1pVSWxWNzdueFEtM21mUy1BaEJwLUd1aC1DWk4wZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "中에 안방 내준 K배터리 소재⋯ ‘태양광 악몽 재현될라’ 비상",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRYXBsOUJsZkNyYTVKRzltSUk0X0RtX1ExclBtVy1mRFg1d3JLbjJtX0ZkZERFMDNjNGJSX3c4Vmx2OTNJMVREdjFPU2daMS0yMUdUUDhlczM?oc=5",
+      "source": "국민일보",
+      "pub_time": "18:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"비트코인 약세장 425일간 지속…사상 최장\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM3VkX2VRNU5ZbldUNFNYeUlWODRGR3AtZlZrNF9yXzBlQXF2OVJCTEo1NGxPX1RvTXhNZEFsN3lxMHpPS3pINTJGTTFOUUJw?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:36",
+      "round_step": 5
     }
   ]
 }
