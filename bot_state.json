@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -121,6 +121,174 @@
       "source": "토큰포스트",
       "pub_time": "05:02",
       "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 7단 변속기, 美 집단소송 직면…'투싼만 리콜' 논란까지",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80c1pnOTF4eW05T2FuaGhCNWo0RkJpLWRVZVdtNjI4c0tSMzR1WDcxRzBLakUzNlpBc3MyZnA4MGZVMm9jeTdiVXhGcFd4THB4d3BNQVRHQUtMOGZtUXNERGVjWXFYd1czbW9N?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "정부 자율주행 실증 확대에 도내 시군 ‘동행’",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1neEoya2ZXdmdicnRQdVlQdjBMYmcwTkRnSE14alNVZzVYV3lYVVkza21GX3hBUGV3NlpjSXNoSWdtWWJqSEdNYnlYVU5HUk9LeWVpVkpJQVRsWk5FZjF6M2lKMGxaZlg4a1JGdGtJRQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94SC1yUTNGOVR4QlNZNjM1bTZGWG13cEx5ZGVqeG1EU0RPM1VlSHVtdXZmM1FfVEIwMTVySTV5MXNqYjdtQ0tmaEdQOUIzN0FmYXB5b284bnNjdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "코딩 잘하면 연 600만원 받았는데…삼성전자, 인증시험 폐지",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53R09nbVV2TjBhTjFmSkxocjJPdGRvSllhRGlSZDlXS0hjY3JoVzNyd2JZMlZFLVgzMV9fREVZSlRsQVZESHM2MWg0ZThrMlVPQWxEUmprTVRUZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "러시아 의료기기, ‘부품 국산화·중국 약진’ 새 판 짠다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YRTVvOU1mek5QQVY3NnVUS0ZRX240OTA2cElaSHYzV09iX25XYXhjN1NmZVhhRHlBa1hlY2NPb2RZcW55eU5FZlV0UEFPaGJaQUhMMXU4U2Y5VXl3Y2xuZ0d1NjlhYklJVFE?oc=5",
+      "source": "의학신문",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "FOMC",
+      "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "여권번호·여행 일정까지 털렸다…日 ANA 계열사 2만4800명 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Kdk9HcTlqUVpaeGFYdDNZX3d3bnBUclp3RE1aVElVZlpRSGxBLWVHNXpNUGRnMHlmYzlhZ2JxY1QxVTUzeExEY0lOSXBmV2Z0?oc=5",
+      "source": "문화일보",
+      "pub_time": "05:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[칼럼] 영화 ‘메리 크리스마스’ - “전쟁의 한복판에서 발견한 자유와 행복”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92ajhWS3lUZkZvR1dDNFRTNGZXRXBxV2RvRGxRT0Z5ZFJ1ZjktSDVKQ3VubHFZWklDWEthNnlUM2RlUGg1UjBVY01GLTVnc1F1ekgxVkVMUDNPc3lQTVEwMkJyOHZfMWRoUXZ2N01jbw?oc=5",
+      "source": "프리진뉴스",
+      "pub_time": "05:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "화장품신문 (Beautynury.com) :: [송년특집] 2026년 뷰티 업계 10대 뉴스 (上)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2dTVybVR4ZTBlQTQ5TzRMTWJ4OVBVcTBUZThPQ0xWampBUkxyamprV2tzRHdZSDFnQzI4b0VwT1F0TkIwWlNPbjN2cW02anFrWlh6Sk5QY0lfZDgyeW03RExKTFVVR1ct?oc=5",
+      "source": "뷰티누리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "CES 2027 개막 눈앞…AI·로봇 기술 경쟁 어디까지 왔나",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVp0RzhZQ2M4R1daRUtvWjYyQzdvY2huazhTU250elgxdVUzVU9YX19wMlZOd2kxRjhmbW0tNjlobFYwVjU0VHpUTFliODdoQThqSURzUUlkSm9iVkJ3WnV3eUtJTUNadXZRRkROWnFxYlhYc1l0bk5ZNzlOZzNuWkJqTjZLN1kyTHFjZ0d3Q2dtOWpPU3lUWlhsNHNkYTVMOUVXUnhPWTJ6ZGp6cm01MTJUS0tRVTFKMTFhekphOWhyc2M?oc=5",
+      "source": "데일리안",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품신문 (Beautynury.com) :: 유니레버 ‘바세린’ 새로운 시장 도전하겠습니다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MNE9LQUNrTC04NUQ5R182eE50QVBjSjJDUV9NeWxwb0xwM05CcnhzdU9PemtnT1MtRTJnTTZpRU1UUDBoVXZhaUJiR0VjNXlFUEoyV0djbDFZQmFEVThSVHdMMHBoaDBJ?oc=5",
+      "source": "뷰티누리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "오픈AI 사장 \"내년 상장 가장 유력\"…챗GPT 주간 이용자 12억명",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jUnFnbTAwWm8zQ2tLTzhCZXBkcG1QQWF6djl2NXJkT3JneVNHSmFlVEtuaEdfTkJXbmpvRk9TRnV5WVVmX2NTSjBNcEdNLXBzcWRHVnZaUnlvcG9NVTBZVg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "05:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "방글라데시 첫 원전, 1500만 가구에 불 밝힌다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XWDJyZDdYQXMxUFppVXdaUmFHQ2J3TUVSOXJneDFNUUZLeF9DUlk1VmR2c3FQVkFWdjRsd1IwSWUtYTVmMWRSSExwUDlPeWpERk1TemFYY3lKQno0Z21DUnpZeUU?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "05:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "[이혁중 CISO 칼럼-금융보안] 제1부. 과거의 유산: ‘철옹성’과 ‘규제’가 만든 금융보안의 기원(1)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4elRGalZ0WDVJaFZmOW1ObWMtYjJhNWlCVFZ0UDREeTEwZlA0cEtMaUkxS1VZZzdIc0pJMmNuVkM5UWNpWEtiU3BBR0VYUVFtdFl3SzV6SHVUc0lrUlE4U0E4R0ViWlRHcnd5Sg?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "벼랑 끝에 선 배터리 소재기업들[기자수첩]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb2ROVm9HbEVyT3ktYVE2WEI4aVVHczVzbG41ZnloWUdfS2lxM3JrZWRvTFE3SlhyeW9LRHRWMGNEc1E1MlVoUmRzcVMtR09naGNkM3E2X2hEcVhPbXZ0cVdfNTZrWEZmd3Zz0gFwQVVfeXFMUG1BeFJBbmMzOVFYdzdLMml0TDJvMUdoRy1RNTM0Z3ZNalEyckxob3hROFM2bTR5MnVldnVtaVRBSkNmNF9DUjdFeXVUaGI3bkFIX1JLNnM4RlZ6SDJrOU9vYjZqZHkzc2VzcUxUcVI1Yg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "[게임 리포트] ‘전투력 최대치’였던 박지수, 10승 고지에 오른 KB",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkdTFFYXM2V0RLUFpyUWVKZk9BOXpSRXlDcDBmZTZzT1dlQVRuZHA4WEh2MHVkN1JZYllKSllxZjVtc1N2aEJ0UUI5QkE4SEhMWWtua1Z1R0E0N1o5dVZiVkV0QmlXTTFpR1pDbkl5M1dmcHpUS01F?oc=5",
+      "source": "바스켓코리아",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "\"석유도 없다\"는 쿠바까지…트럼프가 노리는 진짜 목표는",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hRXp2MmlnNDQwWlFCR3lReTEtX2x3TW03Nm1JZllzUmtfWGtsbG9vWHh5Tkh6RFY2TThrMWZENlEwd1VfbUdCdWxVNUxIcUppT2NZck5qNzdSQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "내년 경제, 반도체 훈풍에도 양극화…민생회복 과제",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55R1ROTWE4dGZremJUXzhVMzdCZnlUMHgyRmd3N05hMHZmVkthYk8tb1VwSDllamExZDhDdHZkTjdjQWotX2tFVW9MaTRTUndWRU1GQXkwQ2tCMV9XMmtjTjEtbzZSS00?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "'AI 대부' 힌턴 \"내년에 '체르노빌' 같은 AI 대재앙 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43c2dNRm1OeEhtME40RVVGeVNDNlVvbDRpTHJNa2ZIOTE4OEJwMDhmQTFQWk5TNkJpZWd1cjdRT0lOa044cGV4UlBFa3pUX0puYmc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "05:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "화웨이 파트너 세레스, 로봇 3,000대 가동… 글로벌 진출엔 ‘보안 장벽’ 딜레마",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQenVKR25HSmRscEFJejZpQTg4OWZNRVRTTTdoLU0zNUFWSTd0SHZNUTQ5dmVxZ0h4X1BDa2tnQUtYZ3N3NHZ1LXZBN1NZSVZzWGpvOHNHRENuSm5rcEhCb184SXdaRmVCOU04NU45X2VYYVEyald5Z19QWXhmSWJKbFNR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품신문 (Beautynury.com) :: 애브비 주름개선제 FDA 허가관문 트라이 어게인",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jOWRDWk5Zd0p4WW9fQjJhaXBvVVlqT3o1ZFF4c1BvVkszS0sySkpwWGpYWS1XU3J3LWZPdzJISHFPQjgzekhGWXU0UENnVXJJWW9MSmRKMEtYbjZNQTAzYUQyUGxFOTRK?oc=5",
+      "source": "뷰티누리",
+      "pub_time": "06:00",
+      "round_step": 3
     }
   ]
 }
