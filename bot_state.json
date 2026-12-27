@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "배터리",
@@ -241,6 +241,238 @@
       "source": "연합뉴스",
       "pub_time": "16:44",
       "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra01ZREY5cXlaSENnS3lRbEhBSHRYeEVvcFJURzlTSGlyYkVzSzhxbWUyZUlPQ1FaOHpEYTAwVUF6MjZEaFAwRjhmUkZyUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "17:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UThDRl90Y1FpWVkwbEN3aUh3RHMxdUQ1YXdCSDJiSGcwU1RoQzZQbUwyc1BaNDQ1RTJxQzNYbEF4ajRXRHM0VTlhZU9UMHFhS0dpTzN6cXdMUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "오송화장품뷰티엑스포 첫 국제전시회 인증 획득",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZckpmcXdKeVh3bXpIZnRad3E5S2VTNTRBaHdMQVhEak1Tc1hmaWNqSWJlbzZ6NVBWNTlmbHhRN3h5THR6RlN5U2M0d1JFLVcwcEJLTUVRMnF1V0R4X0Rja20waWFGUUsz?oc=5",
+      "source": "충청타임즈",
+      "pub_time": "17:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "[엠디에스코리아 IPO] 코스닥 상장 첫날 공모가 웃돌아…장중 100% 이상 상승 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbks3NjZFYmpMYWl5NWJ1WUpydzNvcjZFcTluMDUtOWdHUkhBb2FzTUFqY2pmTHpGZEV0ejdfSm1DZ1d0V3pyY3ljaHRvR3luSmo4czBLelFILTNFa1ZGb1g1cFBVZ1pVMGhnbC1SUHZ3WTdiakx2a2c4T1E3WEFVajJrZGxoWjBLZXM2d3V6VQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "17:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼전·하이닉스 취업 보장에도 연고대 반도체 60% 등록 포기",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IZ3hwRFprX2MzdXp4Qy1IVmNERXpNX1VTWFFncnFISW1aNFgyTjNsSTMwR1NsU3ZNRWVzdk9OWXpZWVphZ1I1ZVVEaDAyNnJmbFU2VA?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "피델리티가 1억4080만달러 담았다…비트코인 ETF에 무슨 일?",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBbnNIcXdwVm9qd3YxVVBNZWJLUkg0V0wxZklTUDE2NkJxcG1sX1FNU0N0QzhpaE5vQlM0VGVvWmdHZWQ4M3VUT2tpaFUwVGplN0F3QzJBOEw4NXNsbmcxM1lLcnFnTEhaX3NuN25aNC1EQU3SAXdBVV95cUxOT1NKZFhmSWkyY1lER1lpN2NMUjB4V0p3YTdybXlSOE9jTnJXanBCRVhsLUtYWVJmMWhXdVB3UkRxXy1ISFNlOWt1bWlTY3ZSMzhuN1Z1SnBPNmo2WkY4b2l2NHJIc3I0TWZrclVHdFBPN2tJT0lYYw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "“외식산업 혁신” BBQ-광운대, AI·로봇 산학협력 MOU",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QYlIwV3hqWkxrTW9jbzk2aUNlZ2F2bUExb09wLTh0Q2ZfV1FROGFMMWJ5Tjc1ZWl1YXo4YU12cWljOVFWbnBtMnJaTDBuaU9DT1NRMFJoVXFJM2ZINko1OW5IYlNFaDhHUTZkanBFdkNKckk?oc=5",
+      "source": "스포츠동아",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 독주 흔들리자…삼성전자, HBM 왕좌 되찾나",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcmEwLVZNdnhab3dEcjRlWGUxTmNaLUYyNjZpWlpKOGxXYUVnd2tLTDNOTUduSnhwTG5idmZIcFV5Q3lSZmJNUXRVX3hGYTNPUW9WLQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "17:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 협력사 해킹에 개인정보 1625건 유출",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lQ0F2Q0E2NlFLNlZzMW43MGZmXzhXbGNtTWVLbmhrTjFMZnAwd2ppb0pTUkFtbkV0cmdvMkF2dmNHVTIwMWhGd0Nmd25wSDhOdjBTU25zS1MxQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "17:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "정상외교 성과 구체화 집중… 이재명 정부 ‘실용외교 2라운드’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uNzZDT21jenUtcmg0MDhVcFNYVXFpczJ0TFM3cEt1dVQ0NnRiYzRBMzhBVkFuUXJMOGRWRVB3THRuV2MtUGtmUjN4VHZnNm5Yb3NEUXhrZE14N1FERDRQVmx3S213SFNPOGpEZ3ln?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "17:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "서울 심야 자율주행택시 호출 앱 3개로 확대…셔클·카카오T·티머니GO",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VWEU4UHptRTZEVXo5UGJvOW53MFByeHdhb0IwNWMxcWJNSjVTanpJenQyZS11YkdZcmhlMnhNbEFfMjZIdUI0S3Q4bEd4TndNRXhUd0d6S1ctYWR3Z3ZFUG9PSXRNWE1mdE84YkpR?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "17:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "가정용 히트펌프·콜드체인설비, 고효율에너지 인증…공공기관 우선 구매",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDM1lmYmlKVzJ6VXF2by1aQ2p5LVpLbnJVOElYRWZaMlk0X0RRMy1VQlV5XzNCNklGTVBRNFR3SFJ0V3pTNkJKbGxBT3l5bGs4VDFaTFJieHNIMkR2UmdXV3RuU2xSRTY5TVkyX21COFdQWUhN?oc=5",
+      "source": "부산일보",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3T09BaURzeFNQSHN0LTJvbVVaWFFmNWVEQ1RxZzRWc3Fad20tZ0txYkFpRFhYbFdqUHg2U1NURnVHQ1NKSVQ0SDQ5YWlkaUkwMFd2clJWZGQzaGdXRldvRDlZTkgybTMxS3c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "17:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI와 함께 걸은 1년, 2027년에는 모두가 첫걸음을",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMNkhNczQyS3B2TS1MMlBvd1BkV3MzUEY3OXBJSXV1aWJJSHZISlQ0VlVUNkN3akFDcmcxcTBxVWE3SXd6ekJObUxTZm5kU0o3UlBDd29YdHhDQQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "17:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "한은 “물가 목표 웃도는 오름세 상당기간”…내년 금리 신중 운용",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZFREN3VwOWRIUHNqLUM3UUF1dEozRk1KOXh4ODlHUFFpSUlrSVZUNlRvN2E4T04xV1hHLUJiY3JtMU5RU3dkR3ppZ201MFJWdndaSWNUdkRsZUIyZDl0eEhBOE85N0liUmtTMQ?oc=5",
+      "source": "뉴시안",
+      "pub_time": "17:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "중국, 2027년 태양광·리튬배터리 생산능력 조절",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaUFg5SzVxTlRRdlgtODRfU3VuZ0pnQWVmcFN5OEtTWUZNT1lvb3dGd1JZeXNyc2ZJdDZZWFl4MHNpdE8taEZUT2s1ZmF3cnJGaWtMZjlkQ0I1Z09jRU8tMXJHZ3I0X1lOdG5COHp3?oc=5",
+      "source": "팸타임스 FAM Times",
+      "pub_time": "17:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "코인베이스, 성탄절 해킹당해…외부선 가상자산 1158억원 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92c0k2Z2FEZUpIT0lCdTNLTlJVUE4wTURnV3VabVIzQ084TXEwVTdnc0llNVh0bnJTVFQtbkpQdXFCYmRMWUVnVjRtekxkdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "오준성·장우진, 종합선수권 단식 4강 진출…한국거래소·대한항공 단체전 우승 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZNVRnZlAwTS1ldm9Ya3Y3NUdSaGxtTkdXd0tmRzdsYXpwMFAwYUJwS2trTXBsc1hNcjdqdzJpTzNSOG55R3NCQmluTUUyWTRRV0RQdXJ6YUVUU21iNnZHMUZWcXloRVpTNUNtVkJKeFpPZw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "17:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 '버드' 초반 흥행…피클·뮤즈에 도전장",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qOXB1azZWSHJvbVdNOTh6YWhZZF9naHd6SWJFWktMZnhwQi16WC1UbnpwVEZPM0lGbXdJR0d3TUZpZFZSWHczRGpCd3R0SkxzYlFDRE4tNWtXQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[강순례 복지연재칼럼] 거울 앞의 존엄, 웨딩홀의 설렘… ‘뷰티·결혼’에서 한국 복지의 새 길을 찾다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xX2VyeExJMzJndmpCRFpaU3l4cUNIOHFpS3VXS3pHd2hfQTU2SmtZYTd5SjFuZXhqZmlZNUJjWjJuUlYzaWVhM21R?oc=5",
+      "source": "뉴스N연합",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "토스 임직원 4507명 정보 유출…보안솔루션 해킹에 2차 피해",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54M3h5YXhNVE80QVJpYWVhRmlhQkdlY3FNOEM1SnA1YjhpbHpKUm9QMHBwZEk0SUpHaEphdVBWT2h0MGcxMFU5VGk5bVJxMy0tT181dWoyTkVIRkc4N2dqZWhLdXVPYXFBNmM00gFwQVVfeXFMUGR0dnNleTA2c1FNMElOOUpfZ0p4QmhxNW9Ia01OeEdZLW9EcjE0SlJhWkxJUlk3Qko4blVLSER5bDBtVDJDbGJneHZsNGJuNzNpZEE0cjdDTGV3QmlTaUZYX3E3U1VYMWdzYXV5dHZFcA?oc=5",
+      "source": "머니투데이",
+      "pub_time": "17:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 울산공장 ‘40년 미준공’ 해소 후속절차 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVeWZOcDlFOGF5QjNaSXZGZXVaeGIteVBweV9fRUdHbkZMSk9nYmxVc1N3OGF5LVBRR1ZFMlhTRXJxYVhKNllWRE94SFJRd2RWOExqU2pzcER4N21vV09RRWFYSEhqRmFaeWfSAW5BVV95cUxOOHROWHJWOXBBY0pWVE1BSXZjY2JRMzZHTHZwdGNJcUllU1RldnE4YWtCV2pZX3p5UkRJMGljUEpnYlZ0cVBpdjBFbE84bXZXVjdFYTdNeW40dFJBX24zcjltTGd1aVBGc1pjVC1Gdw?oc=5",
+      "source": "울산매일 - 울산최초, 최고의 조간신문",
+      "pub_time": "17:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "기관들이 비트코인을 버렸다…연말 5만달러 방어선 무너지나",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUENDRGNzTXZtZ1hXQjdZcEg0RDFVanQyYlpyZEZLTXFqWlVjRU45Tmx4bHJXLXZzcEtxQVp1UHhfcHR5SXdWX3JCOS1fTWF3T1RoNFBvSEs2OGZWdkY5a3VrSGpXQ1BDVmNnQzhZVkt0Q1XSAXdBVV95cUxQbVIwNTdyZFhBUzN4d0V0andUSnVNMkVMcWxNdFBtVzZyMmpnREFVZy1BZWRNMHlXS3VkS0lQSDFZQVhpeVFTcGxRN0JoWm1hLXpQSGc3VVBWTzdQN2RWeFBxNDRyMEd3dHdJUFlaNThwNm1SeDE2Yw?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "17:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "S&P500 실적 '아직까지는'…엔비디아·마이크론에 달렸다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14akFOaVhJYV84SG13Zk1qMTJmU0RDY2NXRDJtZzJIazk4TXF2dUVUNEpVS290cEZMX3hhNlNCUkVmeFkwSGlVcVVXZnRLN1lScE00SlhERTdVZEdTMXVGTWt6cklIaHoxcFBVMDFsa3BZaVk?oc=5",
+      "source": "마켓인",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "연봉 600만원 더 받을 기회 사라진다…'삼성전자'가 폐지하는 제도",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbHR2MERadDBMYkoxQTRGeGpkRkU2bFV6VE5BcEt4bHBZSFRNRGtoLVBEY3F4WDdYR3FFS0VNSmFjTHNrZmFyQlJ4T3cza0llUHk0ZTl3?oc=5",
+      "source": "위키트리",
+      "pub_time": "17:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 데이터 기업 마이크로원, 코딩 에이전트 ‘오픈핸즈’ 인수 합의",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80cEQwMmFacTQ3V3RuM3ZTTU1QSW5SakZGV2p0N2daZE0yQTZlV0JLYVlaYlk4eWRZaDlJX3BOUGw0UmU4VU1xRFh1Y1A3Y2M?oc=5",
+      "source": "와우테일",
+      "pub_time": "17:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[JAPAN 위클리(WEEKLY)]151조 엔의 실험…금리 상승기에 돈을 푸는 다카이치 일본",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BSWFiTjlyaHRRcTEwNE1hVjNBcWhXWjR6THk5QXdOUmJOZWdsUlF0cEp4RDdFTnFMcDdGUnloSmdHSHBLazY5eEFoeHRZQTM5MDh3ekQ0RHNPV3A3c2JBTmR4a0tDMnpJLVptRQ?oc=5",
+      "source": "https://www.climatepol.com/",
+      "pub_time": "17:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "토스, 美보안업체 해킹에 ‘불똥’… 임직원 4500여명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUENmOUtkNUpNbk9nb2JJbWdKOVlkQkdtNWxKTFpRX2RDMk9aeWFkMDg1dXdaZUVOZnl5VWVvRjRJSWhkQ05ydjFwSXprTXJCZzFEOXpvTFE1blhYVi1NT3lLeS1lZ3g3X3c?oc=5",
+      "source": "천지일보",
+      "pub_time": "17:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "[mhn포토] 네이버 × 현대카드 THE SIX, 선수들과",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSlZHMG9RRXdLaFNJTXR4aGU0ZFQtbWJRc1FqUlhrZWxMT0MyMlM1dkxkcWI2ZzRpVHhmcnhBR3R4WHVSSURKOUJIRXVmc2R5YU9vSUZsenFoVGFBSDZjT1YwYw?oc=5",
+      "source": "mhnse.com",
+      "pub_time": "17:16",
+      "round_step": 2
     }
   ]
 }
