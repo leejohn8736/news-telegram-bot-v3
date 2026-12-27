@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "비트코인",
@@ -153,6 +153,70 @@
       "source": "경남매일",
       "pub_time": "22:50",
       "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시립도서관, 독서와 체험이 함께하는 「겨울방학 독서교실」운영 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UWTNjUkhvdGg3YTRwdUJhY3QxS2M3WUI4M3FrNWpPcHVVeFhsbHdlNjFrWHFDUGJ3OUNxbjB4Y3p2Tm9YY2hVZ1hVMA?oc=5",
+      "source": "더코리아",
+      "pub_time": "23:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "아르헨 취약·빈곤 청년들, 러-우크라 전쟁터로…인신매매 논란",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2aUgtTDJZbmxxZ1FYUHZFb09zTFBhRUpBaTZkUFZWaHE1TGs1dC1PVmVZVDNwTFZQWVM4NThtRUg3WE8zVkNiaTBQdkJrNlQyTG1ocUxUNkdwelXSAWBBVV95cUxNVW5FNDhjaDZ5a0QxNy1aSTNBa1dpSGJ4ZExaWFhGaV9XdzRvaDc3QWdUR2RNSFdpVUZIUVpsRGI4clQtYlNYRGcyTlphaF9QZ05rQXpYd1VsdkZncjM5TXk?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "23:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[광화문에서/위은지]AI로 쉬운 일 사라진 일터… 흔들리는 ‘숙련 사다리’",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DS2Njb1JjNnlpQ3pfbm1KQVB2UEF1ZnlTS05CdWt6UG9TTklZNERjd2VOY1R3RGUzWGVLN2tyX2g0TlVjX2FGeEpTbWRXanQxWU1hU082RExhTlYtRkp3OVh3Q2U1YlVTY1ZCTU5LV1BGenV6MmfSAWZBVV95cUxOZTBrRC05ZElKNDVwdXI3U0pCdzB2YTRIa1pzXzNERm1ITmxsQmd2TTRXaG1ldW05cmVMMDBsdXZSZGZfalBmT2hKZ2ZNR1drX1pnWW1DNFhLSVQtT3hlR2kxMllyWWc?oc=5",
+      "source": "동아일보",
+      "pub_time": "23:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "오산시의회, 삼성전자 하수처리수 재이용 관련 간담회 개최",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTGJUcWVrNHYzMkI2NnZ0Vk1rSnRQcUUyRjlnQWFmWWdEYVIzM0l5Uk5oRTdCcE5RMU5SYTNDalRxbkJJOWc5NTBWXzc2eXJ2ZlRrem1XcEFmZ3ZZV2o5dGRCRGxVX21ONFhySmlVU1RmWm8?oc=5",
+      "source": "동방일보",
+      "pub_time": "23:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "토스 계열사·제휴업체 임직원 4507명 정보 유출…지키려던 보안업체가 뚫렸다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ubGtLWWJVaWl1T0lTZUg4dXVmRzdZMTI4ZkJSMkdjdGc5X3R0OEIzOC0wZE1Pa3R4XzRMREkxcnRKeEpzZ2pWTEhva01lSzJiaDJ1SjJR?oc=5",
+      "source": "위키트리",
+      "pub_time": "23:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "바다가 내어주는 시간표, 2027년 ‘바다갈라짐’ 치유여행을 떠나자",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xRkU3dHV2M3Vlanl0Q1dOQm1ZU2diRkpsTms0NnptYTkzMTQ4eTlJcDEyaGVNald5cU00MXcxNEh4ZWxyTnF5bWxvZmNRZ2RDSTFN?oc=5",
+      "source": "유스연합",
+      "pub_time": "23:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "사용후 전기차 배터리 용량별로 묶는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4UnBrakZINWNnMmpncy1fVFRSMWtmQlNXYkVGdVJXZG5hVWVPTFZvTDBVeHhJcFFqdTU4VG1zSEFvSzhTWm9lRGRQbDZTUUtLUHZ0MnBqZ3hxd00ySVA2TFRWXy1BQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "23:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "(사)경기도지체장애인협회 구리시지회, 장애인 전용 주차 구역 계도 캠페인 실시 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDVGFFWTJIeXM2bFBtNG1hTDNTRVQyX3d0VDl2bm00MmhNVFExeU94bEs4YkFhQlh2T3RRZ2VSdG5SM0hzUmRaNDQ2OA?oc=5",
+      "source": "더코리아",
+      "pub_time": "23:07",
+      "round_step": 2
     }
   ]
 }
