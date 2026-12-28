@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "증권",
@@ -433,6 +433,198 @@
       "source": "연합인포맥스",
       "pub_time": "19:37",
       "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후·에너지 트렌드 변화, ‘32년까지 고용 1100만 명 창출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dHFBMVljTHIwNUJzMEVOQkFiamF6RW9vc0lNX0JsLUhEbHF1NHJONTEtV3hNMHlCeEV4V1ZoVUN5a01YbnpfRGxUWTRuWVJubjRGampENHNPalRtOENXUFBGQnFLQ1ZCWThRcA?oc=5",
+      "source": "ESG경제",
+      "pub_time": "20:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "미·중 ’반도체 수출’ 전운에… 코스피 2% 급락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KZWJXRW4wR2Z0LXVUaW1EV3FwUjlmMmZHQWp1ME1Na0JweFB5NHpEMldSNVlSMmEtb1NKajVVVnNhYmZKd1RYRTMtcFlqTHllSTBoNU9CNk1yeDFfY2hlTWVWa2dIREE?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "20:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "K-방산 기술 어디까지 왔나…함정·화포 '세계적 수준', 항공엔진은 여전히 과제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZTG5wS3d5a0g2R1ZCRW1pMkxrRUxDby1SWnhmSjNGc2FHSGZxa0EtSzZtdmk5amY4X1dsb1h2U2FmZFdCN0R2dnhWSXQtRW5RZnc1dUJMcEpXWFZUcjVzSXdDbzJudV9sY216WkpueTcwZw?oc=5",
+      "source": "굿모닝충청",
+      "pub_time": "20:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, 한양대학교구리병원·인창자율방범대서 이웃돕기 성금 450만 원 기탁받아",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iWXdwS3JUTV9qNndvR29vaHJwUTN5ZUxQVlg4RWdQaVJjUEJENVJEaTZJeFVVSnVvM2hGVUI5UmZyRUhhVjFNN2wyMFNQZy1YMk9VQm9pNG5tdFZrbFJsN2trY1VmcWV3Qnhv?oc=5",
+      "source": "일간투데이",
+      "pub_time": "20:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "반도체 초호황·해킹·커닝·롤러코스피…AI에 울고 웃었다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HSTRsS3NZZm5ZTXpyZEF6aUdhVUhnX1lMUTBLRzVQZ1JzeWt1c0VsTWN4WlJqTEdxTGVKZ3NJTGFQaHpGX2dvSUVyeE5OTnFPLU1pT0l2T1RRZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오클라우드도 뚫렸다…개인정보·인증정보 유출 정황",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56VW9NbTgtdXlqSnYwWHZCNVZPWjFDbXpSWGVyTUpvdkZ5Y3JFcVhWU25TRHJEakdSTE1VSkphbHNOVnpGTkRqTVNZYXg4SVVrNmFjeXU5T3pCb2p5NkVkb0tXOV9zX1l5YlV6OUJYdHVQYTg?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "20:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "불소 뺀 배터리 접착제 개발…경북대·숙명여대, 500회 충·방전 성능 확인",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeEVvam1UaDhOc285aUR1SDh4NFVpbElWVTk4STg5ZUtrZkJjYWxDSjJXbjU2SU51cDFiU0NLZU0zTGdtVWFMTWxfdlExQVRGc05Pa2ZJSERrTGk0Ymctc2VXMXV4am1MOElBYnJDNVFOZm5BNGVPaWZMdHI2ZnhrXw?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:26",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "경기도교육청, 특성화고 자율주행 교육 성과",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kN1o5MkY3TDByLTh2Mlg3U21oYTBnc0FFWEhPRTQ4WV9Qc2hoc253dmdNRXRNaExOUTMwQ1JRTzZyMjNUcVVmZDZXd2VpemlCbGVKdkZ6VHZUSGpKRWZFUmk0TTU?oc=5",
+      "source": "경기인저널",
+      "pub_time": "20:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 60분만 하면 한정 굿즈가… 오버워치가 준비한 새로운 이벤트?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EeWNJVmthUWJ0N3ViaU5KUmpIZW5aaWxFXzloS3dRTHhrUGVaV19YSXNON2VhR1JCQWt2YWtvTXJtMjA1Q3lldWlpVUdRT0k1SktnSW1ObC1LM3NlV0c5a1NFamRhRWJiU0E?oc=5",
+      "source": "금강일보",
+      "pub_time": "20:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "트럼프 \"中·러시아보다 위험한 적은 연준\"…금리 인하 또 압박",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpendrU2ZzcHpRWXlQaTJZNDA3dGRFWmV0UXlkM2NXMkRrZ2hDdnlib1RyWUh1Y2JkZUY0R3l4S3QxMGRiTlZKMTc1Vm9NY3YwTzg1RFJNMW5IcG5W?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "통신",
+      "title": "김포시, 정보통신공사 사용전검사 처리 기간 14일에서 7일로 단축 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXkwTF9ybUZUdUxVWWdWczdwQ1hqZ1dFVGpVYzU5MG16WWhzczFKQWN2T0RqQ1oxdW8yNlpOdmdYNHNSRlNEMVE5aUN1aUhYUElTdmF1QnI5Yl9BUzNVdlIzNEhPdXFpV0dkTHh3MV93VEZRNFR0M3otRlZSOUJRS3pjTl9TZ1NRajFkOVItUGVGdw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 약세장 누적 실현손실 2920억달러…역대 최대 규모",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MV09wRmRhNzNQYXUwZGpkX0tMZS1ZTmdBZkFLcDZoLXl1YkZQc2poRHZqTWl5S3JRb3VTeDFEODlhZjNzZm5WWEVicFZzZWNj?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "삼성바이오로직스 노사, 1년 만에 임단협 잠정 합의",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Uckw2d1M2dVVlejM1Sks4SjZmSkJCZlphb0x5eW5FclQ0YVFmVFBxeEVzYjNHWlNEdm81UFZXc0ZOZWo2ZUhwY0IxZko0cEdxSEgzYjhDOE94cFN6TDZkR3p5R0dGdG53NkQ4OU8tZ0PSAXRBVV95cUxOdkFORzVpT3JNZ3BUclRzbFJlTklSQ0JSenVUSzEzeUdzNjBteUVQVFNVRE1LSXFMUDQ1NlBxXzR1Q2w4ZTJYMVY0VWYxemJwVDBhUkM1ZzZoQk5VSFliSTZyNnJsUmZ5bkxlNl85OTJ3ZkxPNw?oc=5",
+      "source": "산경투데이",
+      "pub_time": "20:26",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "정부, 미국 쿠바 공습 “여행경보 ‘출국 권고’로 상향…교민 20명 현재 피해 없어”",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDFsSVdNYUo2cXkxc0s4NTZkOGpKVHE3RUlMLU1yWWxya0JmNTluS1YxdUh5UklxUHlTUWFieUVmWUYzaWhqZGZHWUlvVFl0UGRtemRoSVR0QmRXb3BPakUyNEpBYm9WZ2tObjV3ZlU2aDNYZ014RENJTXNNNWZFVnY4R3NUclVXYUcyakxJWmpjX3RWRERUQ0kwRFctLVBUa0tvbDBvc2U5UdIBX0FVX3lxTE5MaGRiU1pZbW94Ync4eThTNmtXOUdIYlpDSDJsX0xidEEzemYwbl92YkwyTW84VkpZdGpIanZha1JMVlloX19DLVBUcE5MbHoxYno0UjE4YkR3U2taREc0?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "‘원전 차액계약 효과’ 한수원, 독자신용등급 8년 만에 상향",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqNVVoWDFaUEFlWElGVi12RUE2NkgwaGRGdHVKM3dsR19ybUkyOGg3cTQ3b0g5Tm5DaWhMYzBXNkwtUEYwV3NtVFU4d252bTZiT0VvbkdaLUtFX1pjR2xnay1oaFdLUTBYblB1YVh2RHA?oc=5",
+      "source": "에너지신문",
+      "pub_time": "20:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "브로드컴, AI 반도체 성장+밸류 매력에 투자의견 '상향' -에르스테",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DSFFHUFlxZUFtWFNOQko5ck5lNi1qRzA5TmF1eHFFWkROVk4wekF6OTdxX1hzSmR3VEVBVWlhVW9Rbm9WUGdxZ0VjQURTNWw5UGp0T1hvX1pMM1gxWTlDZ0xNc0hCTEk1Vjl2WUU0UzNPSHM?oc=5",
+      "source": "마켓인",
+      "pub_time": "20:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "러시아 \"우크라이나와 영구 휴전 없다\"…새해에도 전쟁 지속 시사",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DN1laSXFHRVQwNjVWNy1pM0hpTktQS0tkelBnakFVNnEtTEhGMU1HdWZlaDNIRXJQYkl2Q1NMSTVGSXNGM3FqTEhCM3hiUllIY0t2MUZOQ2R1Zw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "20:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "에너지기술평가원, 첫 노사문화대상 장관상…직무급·일가정 양립 협력",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YMTA0empicEdOVlVfOFZMQUUxTnBzQ2R0dGd5ZVo5a1ZnYkVWM1o3b29scDktdUdpR1oyLTV6S2xucFFNSmlpc0tDeExpNFVjZjF3QXZmamVKY2I0cm9DQlRVV19kRmlxdHlya1NwMElnZw?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "20:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, ‘2027년 적십자 특별회비’ 전달식 개최",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uUm12N2hSMGZucGF6SGREeTVyVUExRHRhSVVRaFBpRTc5M1NJNWw4M3V3NGwxS0VWNC1CZFJveElsY1VSVWdSQ1F0NGZJVk55bFJRYVJWQ3dvMXFCcDZ6M3phQlFMcWw4dExz?oc=5",
+      "source": "일간투데이",
+      "pub_time": "20:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "'정식등재' 앞둔 의료AI…산업계 \"유연한 보상체계 필요\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95RnZfLTM5a2h5OHA2YUhUeWdlNENkc092amliV2Yyby1VYXJ1VVNZQVNKRzdJTmlzbVgyTTRkRGlaTUd4MnROaXBReHRCTW9rLUZWSjZIR2VxQlNrMDVYY0Qwd25wam9kZDBjc0YzejVCUQ?oc=5",
+      "source": "의협신문",
+      "pub_time": "20:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "[소비자 리포트] 주머니 속 작은 배터리가 대형 화재로?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51UjRIaG51VVBET1hkRm9hVk8xZFRReEU0NWUzaDVFV19FWGJlSTVlU01USDdSMlFnYnF4V25Rc3dkcGZmUC1mNGxsOURmTjFnZU11cC02TzRpN3FidlRESTMydjQzVFVZSHZHdjdSem1Pdw?oc=5",
+      "source": "굿모닝충청",
+      "pub_time": "20:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, 5만달러 회복 못한 채 연말 마감하나…美 쿠바 공습·연준 의사록 변수",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jc1FPLWVNUkhKMmFKbEowVW1qbVFKTmNjd3JyWmgyTG9WOEQ4ejlpXzdlU3ZKYmlVTm1qZldWTVJ6OVN2ZXZyWmdOMkNVVGRn?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "20:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "외교부 “쿠바 교민 피해 없어…여행경보 3단계로 조정”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45X3lVRF9SOHVFd2xENW1rcFBzY1ZoX0VNaWpQS1BfbmdRS3RlUVRzbG5YajVIYnJVenEyX2t3cTBLQWVBQlIya3lXSDB3ZGxjZEhncWt2c0RNZjQ?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "20:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "\"전쟁은 부담\" 'MAGA' 반대에도…공습 감행한 이유?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWjNxMFZmeDN3V1ZWbUFPcXE0dklrM0NadlZ3YkFnZGRDaDlGVE5weGNZQ0dQTGpkZ0dIbWJBYlQ2VmZIQ1g2NUZmcDR2anl3Rlp2akJtNElBWGFORlFsZGVTbVpOSmJZcnfSAWZBVV95cUxQYVduRzZhWjNLbUpDZDlUZXdMSXVfal9NdE1RYVNKbno3V28zV2t3TWVVVGxGbXo3UE83X3M1MmFscUthMktoUkY3d2pkYmdLMURRMFRCS3B4OXlCWHRkV1pmSTE3Z3c?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "20:07",
+      "round_step": 3
     }
   ]
 }
