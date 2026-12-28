@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "엔비디아",
@@ -657,6 +657,246 @@
       "source": "약업신문",
       "pub_time": "06:01",
       "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "선관위 특검, ’보안관리 부실 은폐’ 선관위 직원 2명 구속영장 청구",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oemlMa1ZWdG5uekNUYl9UQXcyUDVTYVM2dzlCUVJLakpnSGRYTEhkcDJndEQ5Y0IyckV3SV95dlZUVE1EbTVIRjk0Qjc2WGtMZk1SZVRsS2lzQVRIamNjOXE5QU5zVUE?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "06:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "아쿠유 이어 시놉까지 노리는 러시아…K원전 승부수는",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeUZveGY1d1ZkQVJhQlo1bmJRekVSbEVGLXR6U0pxUTB2eXFsQnhCLVdhVkd4RGc0WXd4UU1UY0piWC1mUTBZcE9TMW00dXROSENUMUJLbWUxQ0NJUHBGOUluVTQ?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "06:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생산 추진",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXdraURoTXBuT2R0YmJrb19WbElqeHY5X0dYRURndE5vMWJKZlBCV3g3a0lGT2NvM1dKUFhoRmVicHZ1dFA5TllXdDNFN0NsZzVxMDZYWFRXYmRxbnhTNWNoMGUyOTdiaW1KYjlxNTJ5RG5rNEpsRnhVT1pEN181dw?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "댓글 : 삼성증권, 스팩으로 열고 제논으로 닫고…첫 IPO 1위",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nRkxwTHFycnpuSzNNMWVET0FNb3gtT1hJcW9qTFVGUkR6UkdSd3dzLWljUW1EaU5EeVVGSEdlM0taYXQ5M3JjZV9pdFU3NHFiVGhDbzhMZk0wdHpVS0gyeUluc3NZVkU2T1J4bFUtelFlOHlIcGJOWjFULXNfZGM?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "큐렉소, 이라크에 수술로봇 첫 수출…이달 말 아르메니아로",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhcWg1VHF3TV9JdUp6OEQ5d2ZDbjFpdVRHQ1BmZFJ2VmdoTWNDalB6VVk2OExiNkROd1dTUUlNQ3lMS1l2cVkxVjctdXM3QXhMTkRrYy1R?oc=5",
+      "source": "데일리팜",
+      "pub_time": "06:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "뉴욕증시, 쿠바 공습·대중 AI 반도체 규제에 하락…WTI 80달러 밑으로",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JTTZUTzhOUjRVbjRPY0duMlFDZjQ5OEdzRVozaTRqZmlWSmxhRnhuQ0VETXhsd2xzM1dHLW5VRUU5b25BbnBvSS1tOUd5bWhsRFJSYl96d2RYU1BxSXdqMUJMX3drMTZpTHlDbw?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "에스지헬스케어, 카자흐에 8개월 만에 영상진단센터 3곳 개원",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSUVDSlFmdWQ4S3QxOGVfU0RDelBJdXBFRWZHcnRqdGU2dHFSTDRYSjB2ZXlXUVo1UTJtbWpqS1hvMFdydEN4SlVyYzNQRm1wSUwxNHFn?oc=5",
+      "source": "데일리팜",
+      "pub_time": "06:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "뉴욕증시, 美 반도체 수출통제 강화·쿠바 공격 여파에 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjZlSktYYmM3WUNJSDQwdG5sUGRBTEpjczZhbGFWZWFFUFZMVV9OTlVSRXVNR1BnVFlWT1ZNTTRiVzdjdE1qTTRoZi1XNkFRQ196RHAwN2R6N0EyNUI1QlhVaE1nVVN6Q1VPZERlSmVlS28xWTdXb3duYzFLamJkdmtlcjlibHl6aGhlWnVXYkhyTjR0QzhmZ3ozcnVVd9IBsgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x3?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "06:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "NECA, AI 혁신의료기술 22건 평가 사례 분석 보고서 발간",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HUmxsenZudldfS1hRcjk3X2hBRkI5cWxxdHlSMjIzejg1YTVjZEhtdXVMX3FMWXhKQ0VEcXR3blVCbHl3WUdHTHVJcjhOTTNRV0hqMXFqXzE0QUVMVFh2QWZsRms?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "06:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "전기차 넘어 ESS 시대 열린다…2027년 세계 에너지저장 시장 638GWh 전망",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSy1YVnQ4R1NQRzJHVy1mUjB6T2wyUnd6QXpuaTZiQjZZQS1GSDVqLVJpZ1JlTzhuai1JR24xRTBKQno5dm1OZTRndnczN2NEVTlfUlRfdDluaHBXLU51V2tBcXRFRTBMYmIzbw?oc=5",
+      "source": "https://www.climatepol.com/",
+      "pub_time": "06:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "LG화학 통풍신약 3상 들여다보니…200㎎ 요산 목표 달성률 55.4%",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0OWx5NGs2U0ZqSm9LUmZYUFNWWjQ0XzVESkFkVUtFbGpaczBlVnpQWE0zTkY3NVNDRzJzazRMSWFvXzZPMUNoTl9pVDI1VnJDaEhIM2tWdS1wN1BIckI5SzktVE1HVFVjdGJDYWE2RjVXZw?oc=5",
+      "source": "메디코파마",
+      "pub_time": "06:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "수출 날개 단 K뷰티···양극화 속 새 판 짜는 패션",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56ZVRDZVdRREJUdEVlczZqM1c0WHlWclhmcDVzWUF5VWJlOGgyTE5DdjVDSWdfZmI3dURjR0VOQ0RkQ2hnN25EcDJaRHc4RGdsdHVDYUQ4UDMyWmxzZkFVNkRkTzYxQzBY?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "06:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, CES 2027 앞두고 ‘에이전틱 AI TV’ 비전 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GYVhQVkF2U2ozTVR5eFB2NFl2NWdDeDcwSnotYk0xT0Fic2pDVHRFcDl0SXJQejdCNFhsUGUxYnpYRE00WlBIM0NIdGZZSTNLTk84VTFJWUdfcG9qc2xJa3hYbVk?oc=5",
+      "source": "위런치",
+      "pub_time": "06:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독]젠슨 황, “한국 AI칩 추적 불필요”…삼성SDS·네이버의 AI칩 소유권은 엔비디아?[김주완의 AX 인사이드]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NTlSckZBeVN2ZmlTeEJqdHBqZXVlOUhXOXJ2cDh2a1M0eVJYTkwycGZhTU1kX2tlbE93ZnVEVFdWVlFKMTVFR01tRVdNZUhkNk1SSGFiUlVmUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "美국방부, 중국 CXMT '군사기업' 명단에서 제외...삼성전자 SK하이닉스에 영향 줄 듯",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TVDlpcUhiOEZlcUxTTTdNQ0FyQWNkUU5YS3FodzV3R2NGMEFIZkJyejBnalkzbENKRXNPZF9HOVhmNWtUXy1KYjRES21CdWFIbmp4b3dLSTJndXlZbk9ieGdNMVRTMUNFaFE2RmotNnc0WmtLQTQ5Y1JLXzM?oc=5",
+      "source": "비욘드포스트",
+      "pub_time": "06:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위'",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+      "source": "데일리팜",
+      "pub_time": "06:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "한림항공우주고, 기계과 신영우 학생 한전KPS 신입사원 고졸채용 최종 합격",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oalNDOEdNU0wyd2ZkWHF2NHdxdjBudExsZGc3MjAyQnFTSzh1SkcyWW1NX1RLUFJnNURxbTFaNkt6cF9BdERsNDI5TGswNjBfVllXLXdJajZ6UDNFczczaDAybFpEd0hpNHVDLUN1RQ?oc=5",
+      "source": "채널제주",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "HD현대·씨엘디엔, 로로선 배터리 시스템 공동 개발 MOU",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90T01kSDFRVWo4bUc3RUZoNXlFQmxlbjQ5aXlBbG8wM0I2c2Q4dVVqX1lhaWZBNlBjeExSb2FZd0hGWWk5YXhUZDFsZGgxQ2tWNE1UTE9VTGk?oc=5",
+      "source": "더트래커",
+      "pub_time": "06:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "[국제유가] 쿠바 공습에도 초반 급등 딛고 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vNURKeVRaQnF6VXp6eE5zWDREcmI5WXNNQ2tTNzZ6T1IwQl95SnlEdkZyT3hHSHZ2Znp4cFhueXl6RTdCRVRDX2ZCcTRoZUFySDI3Rk1icEhtZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "美, 쿠바 아바나 전격 공습…쿠바 \"외교관계 단절\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yckVNU19LbnFfM2J0emlla3pPYVFXVGwxYW5SUnFqcVJtSkw3eHhnUDAtRERYb0lBa1J3NE9zcWNGOS1wMDVpS1k0RXdteGlFRGFKRmE0RS1zdFV6MG4wbTNldTdLdFlmaTVN?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "싱가포르, ‘엔비디아 칩 스캔들’ 중심 기업 기소",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CS2F2VkJldlRYODNDcTRRbzhFeXVHSC1MNDV1T3NFOWR1LTZwZ1JtcmNxcVM1Zm0ya1dPMkZMMVNlUTVCSTNuc2RibWtwa3YyTVMyaktvS3gtMEpxMWE5VlZGTTFhT2VKVmc?oc=5",
+      "source": "www.cn-insight.kr",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "[뉴욕 금·채권·달러] 美 쿠바 공습에 달러 강세…금 3600달러 하회",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aU0lLLVlrcGUwdkZrcEhSNDROR2FaMVV0UUZSdy1CVjVfME5HMnd0eVJXMGl1QVJUY3ZRa3R3SW9abkdnRlZWSnRzNE9iMXh6ZFozcDZOTWo?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "미 SEC, 증권계좌서 비트코인·토큰화 주식 거래 확대 추진",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RaGNQbTlrZERjM284Y0xCdlV5VzRicmJzcTREVUpCd01EbXRVdVZ2VlA4WGJkTEdURS1GeXIzNk9nMGRCNWp2ZDV6MnNHWU1jdzFJeGdZQzA?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "KB국민은행, 네이버 AI 인프라에 4조원 공급…GPU 금융 선점",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MkRoZzRRSm5kcmUtNXpjX3pVSWEyMXhfNXprWDlra3NsYlpHV2lWTmpJYjU4M2FvdW1iRTNtUUVzd3VJQmdYYTc2aENKN2RZRXBtUXIwSkpIcWpLaVB6c1FleElydw?oc=5",
+      "source": "PRESS9",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "프루프포인트, 데이터 보안 바로니스 63억 달러 인수 완료",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpbWx0b2FBOFE0VHg4NEJDek1qS0JoQ3QxLW1JZGFTTXlhX2xGejZrb0FNeFVDemhqZ09pYjc5THYwRlZKZlhMUkpyQWhtSWs?oc=5",
+      "source": "와우테일",
+      "pub_time": "06:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "IPO",
+      "title": "삼성증권, 스팩으로 열고 제논으로 닫고…첫 IPO 1위",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSm9LYUI2VFFvVnZrbU43c0lzTW9xaE0tTmwzdjM0ek9GR2RCUGNMNlg5WEZFRGM3Y0xuQzB3VjJvaGQ2Qk54RHI3VnVQOTJvZURkUGNRSWVRS0xGcGhqenhTN1c1enJFR2Vka1hGNkZ5LWp0c00xb2FhcDY5Yjd0RA?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "뉴욕증시 반도체 수출통제·쿠바 공습에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1E4M1hFdkl3azVUVTFrVEk3QWhROXlfRWR3SmhRYUR4V3UyV1ZzSmhUcmhVcUM2TF9JZG0waG1oRkJERmNEeVA5MFNrV1lXbFVHbm1sZkZITXFMNFQ5RDRMS0c5NzBPaWtHel80cTA2YVZDV3dlaEJkc3VOVUhHN2Rn?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "MEDI:GATE NEWS : 의료 AI, 행위별 수가제 바꿀 마중물 될까…처음부터 가치기반 보상을",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tNGh2NjN1ZFZKUmlkc2lZbkdCMlpPNWROVGNJX3B6d1RWV202UEdtc0ROQldqQS1pWENYalA5SzNZYXBoZHZiQ3RWN2Z4NDB2cm5Ca3c3OA?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "06:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[도산아카데미] 송인혁 유니크굿컴퍼니 대표, 내달 8일 AI 시대 조직 혁신 전략 강연",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaGRhU29qZXhudWpSRHNiYW9aN1FiU1Y4YlByR3hTQTNUenBRUlVGMk94TGM4VmpjcXltblIzMWJ5RXNiVmNlNm5jMC1mQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "코스피에 뉴욕증시도 휘청.. 삼성전자·SK하이닉스 겹악재 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1WHBUSHM4WUJOWGluWHEyVmtzay1lTW9DSGlicmM0Mlh4U0tGVWhNbVFQaUU0bTVxQ0V4eWljOV9oNTNMRzZzUjZoc2FfOEdNZUxOVEZlSU5aVlpRRENWRjNUUFZDNGlrb3hSZw?oc=5",
+      "source": "지데일리",
+      "pub_time": "06:48",
+      "round_step": 5
     }
   ]
 }
