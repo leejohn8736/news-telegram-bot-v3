@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "엔비디아",
@@ -161,6 +161,70 @@
       "source": "핀포인트뉴스",
       "pub_time": "04:32",
       "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "홍콩 IPO, 연말까지 반도체 기업 상장 행렬…5개사 4650억원 조달 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzV0FhY24tV01CZ3dpbFZrcHlKbXVOeWFZWGdmdk1xUnJTempzbDNLT2pseXZFcEtwcWFRX19YSXBkdkVtNXdOSGNNS25PYzg5RFRPYkVYV3RWWkFJOGxjRHJmVFI?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "05:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "“AI로 숙제? 사탕뇌 된다”…뇌과학자, 초1 아들에 시킨 게임",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9laG1TYTFFd1ZHX2s3aFp5NlZyM3BmWVBCSlVFamVObmhnVW1STnVYLWktY3hmXzVfOXdpRndMRmJSR3dTcG1rTjlhU3ZXRUlHenU1ZFhR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "60년 만에 다시 만난 원전 동기…페트로베트남, 한국과 닌투안 2 해법 찾다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXI4YkRwSmJIaVlpVHItamNSMElXc3pQM2lOaGRkcTZld2lrc0tFcGxQUXdOZ3RTTWpJQ29iSTRqM1kzMzZpN0ZVM3ZuNGxLMFJuX0hUM0RvLU1zMjVmQWtJMEJmVlRKOGJ0WXVWVWxJSnEtbVJyS1hVNy1NYmJtZXZn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가 1% 안팎 하락…美 쿠바 공습에도 원유 공급 영향 제한적",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hQlN5enpIZFh2ZEZYMWdKRTNPdGVGM1gwNHdCUHAwdEtVNmFlUmlSQ1BuMUc2RTY5RFJycjNqNnI5aUkyOUNZaFFrb3FkblFoZGstb0RYdWg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "중국 정부, 비트코인 채굴기까지 규제하나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZW5obnVCVm1jQ3VkeFVBTWVNU3JPdjY3VDlldVZwY1ZVclg2eFJidXB6N2did1ZvaG1vU3RFOE83aWlYYU9xeU8wd3NZWnhTM2tYYXhfckF6Y21pXzBwRUJuMjBrQ3lKbTAxQw?oc=5",
+      "source": "경향게임스",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "對中 기술규제에 재편되는 투심…새해 증시 반도체 독주 어떻게 되나 [글로벌 레이더]",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Yd0t4cTJ4NENoM0JYWE1ERmdjXzMwdk5qLUhyMzJMZGtjeGYzTGMtZWZVdGVEZ0VKTWtYM1Y0X2JIbXJacEFSMXNESHBrWjBNVmNfbzJVa01DaXN6YlpTeVZQYw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "05:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "서산시, 인공지능 중심 행정 혁신에 직원 아이디어 활용",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FOHJwRkY5dXVxXy1SVUhhMjNLOU9mZzJYUXRxMUpvM3pFY1JuRVVNektHZTBvc1paYXJicWY2TVVYb0xtUGd0MnpMQWw1VnpabkhmUHMwd0U4d1hqQ3dDSUFSU3BJaDdfZUE?oc=5",
+      "source": "도민연합뉴스",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5janJnM2x5UU1aTnZfbGgwLWw5N2E1b0VNbk03dTFnd1dfOTBpX2NscWNVcVgtQU1FYkxVaFpEbHBpcDhVSkJqNWlnVll4U25FbnQtUUgwR3VjUmtkU1YyeEZrY2padWNJY3BhdmNMRm40a3M?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "05:17",
+      "round_step": 2
     }
   ]
 }
