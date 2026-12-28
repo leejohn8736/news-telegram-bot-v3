@@ -1,5 +1,246 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "IPO",
+      "title": "[리포트 브리핑]파라택시스이더리움, '주관사 IPO Update: 신제품 출시에 따른 업그레이드 수요 기대' Not Rated - IBK투자증권",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBObGEyZC16NWRJWThFbzY5NTNHeDA1bGJGbGpIRXpEaUd4M3VPQm1jVVBLVWEtUFpmdEYxc1lDVURpUmFkQW1rZ2ktMzF5SHhUcU94SjNjM1NiS2JQ?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "08:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "中, 배터리 공급과잉에 제동...K배터리 반등 계기 될까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BWE1VY3RESHdnUTRWUUduS2xSNjBtYUpyM2pXMnV6Sk9udmV2dW5pYnQ3R3pWcjRLZDBhek56VjE0bHk1bjhiRFVB?oc=5",
+      "source": "얼리어답터뉴스",
+      "pub_time": "09:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "4분기 퍼플루오로 등 신규화학물질 65종 유해성·위험성 공표",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrNzVmSTZ3T2FRdDRQaGFLS0pzMG5SdWtsVmwtTVJ6VERHQTM2Tk9yVlVQeG1PZ1ZuNHlxRmMtb2t3RTVpNFlFbFRPc3pyM0VlVWtxdTJaVW9rMlg4T0V2TkV6UUUwUXN3UWVtX2tSWjdIT2wt?oc=5",
+      "source": "아시아경제",
+      "pub_time": "09:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "티오리, 병원정보보안협회와 의료 분야 정보보호 강화 협력",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GU0pxUUo1eWJmaVdvWWxNMlMzeWlfdUMtVENjdHFHdXNqZmVxSTIyOXc1MFRoc081blZ0VnRtRHotU2c0dG5aUHBPT1pneUs3NHZCUjE3ajJ0M3l6UVpGSE14bnRXUnE2WU9jeERqNjF3LU0?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "08:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "삼성바이오로직스, 11년 연속 JP모건 헬스케어 콘퍼런스 참가...'그랜드 볼룸'서 발표",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqcWZ0d1ctNlpfMDVZam9Ib0tHc1pMVTN6QmF2aFpZMVdNOG1KeGgxaGE5Z2lsRVcxZWlSeUFjNnlKZ2V2cFpXWGd4b3dyRDh2bHh4cXhURVBIOTA0QlNnMTVaZjdOVzg?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "09:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "\"부산 4,201만 명 몰렸다\"…LG유플러스 통신 데이터로 본 '2026 부산 핫플레이스' 1위는?",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9welRKMTdROW84NS00dWp2ejZtVXl0aHlPb0IwVk9KVktpYmJjN1ZkMWZQdlpmRDRDc1dULVZTNms3SEFiWnRjbGlldWIwSjZyeDhESW9fX25ubmlTTHoxb2hESXQ2LThTZkNleTU4MTg?oc=5",
+      "source": "리드경제",
+      "pub_time": "08:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "iM證 \"삼성전자, 2028년 이익 전망·목표 멀티플 하향에 목표가 29만원\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43bnY3MkFMSlJNZnljOGQzVEotLXJvVldZcTVwUDlfQ3hQaE0wOTFpc25odU9tQjRTczF1NmNfbkE0UGU4MlFYeGxiTEhBXzU5WUNOUGRVYVE3dw?oc=5",
+      "source": "아주경제",
+      "pub_time": "08:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "한양증권, 비대면 고객 신용융자·담보대출 금리 연 4.79%로 우대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15eS1fMDQ4Q0NsN0JPZlJPLXA4cWdjQTVmRXMwSkFyOUJGUEJ6NFhkbFE3U21scXRxYlVmdVVjSEN5YXg2THFfRjNLcjE1NC0yMzZMT0lGOUJOMEdzNlVjN182dEc?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:56",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "합격 '0' 논란, 그리고 다시 시작된 '2027년 네이버 제휴심사'",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10X2h5SXMxVFBsVDgtMk1VUDZPMTBvWW9RQVJsUlN2U01OTHJkOC1hRTREU2JHWTRFNXoyVmtvZ0xIa0tpNWFlRTVldFhQR3JwZWU1MEkzcnN0OUZDbWF4TE1B?oc=5",
+      "source": "한국기자협회",
+      "pub_time": "08:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "하나證 \"SK하이닉스 4분기 영업익 98.7조 전망\"...목표가 280만원 유지",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01NVA0TGxsMXRvcnZSRk53MTFOUlJoZzJxOWktNS1LVHNOTnlwTW9TVmlkdUNRc0tsemZvTHBLendpbVlqZEdFSkloSnZ6dHRYWGVMbUMxRzBiY3RWajlvRkdhbTdnWnNXRHhtVQ?oc=5",
+      "source": "뉴시안",
+      "pub_time": "08:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "26년 12월 4주차 서울 부동산 실거래 동향",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PMUh4TmlFVmhKcy05bmtfZlpRY2JYeUEwYVFSbmNLR0tYRHBhUWl2UTJrZ1RSNWdGWmJFNjMta1RvTTZDMnlmNnJMUzVBUjJGVEFCTnJKSW5sajh0Y2ZTT3VXSm8zb3BHcnRCYVlRQ0hXX19lSHlJc0I3aWk?oc=5",
+      "source": "비즈한국",
+      "pub_time": "08:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "자율주행",
+      "title": "세종시 자율주행 특구 지정 7년…상용화 문턱서 시비 부족으로 버스 1대만 레벨4로 개조",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zLUNKbjRhWVd2NU13QlhrMFhSbWRzeGFPX2oxa2VrZ3ZWZ2N3Zlc4SExiWV9XVTRzQlExNHA2RlU5UGtmRW4xM01abW0?oc=5",
+      "source": "대전인터넷신문",
+      "pub_time": "08:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "서울시, '김포공항 고도제한' 항공안전·지역발전 조화 방안 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fTWdfem9vUzJDc0F4RVJmYmg0TGtMczlwTnc3NWlPc3N3WlNMLWhqQU1UVkpnNFczMXppeTQyRXBGNWVkeHdjLVBXM0lEVzZsOXlSME5jU3A5ZWotVmRKMERmUFB6VW5YUmVKODdfNFlaUQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "08:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "AI 기업 부채 경고음 커진다…오라클·스페이스X·엔비디아 CDS 비용 사상 최고",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jU1RGV0pJcWJ4N1hwcWYtdFdOQVNnUGhxa3dCWEoyWVJCQnFGOTNfZlhBQlh0ZTg0UzBpdFptX2lCT1VGUThYN2F6UHNKc2hkem9GVk40bWQ4ejFpRGRYYVRXRVVKdkk3?oc=5",
+      "source": "키즈맘",
+      "pub_time": "08:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "무릎 고치는 K로봇, 이번엔 중동∙코카서스 진출",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1V1RPWW93LTlkMXl2SWxoZF9TTFBoekFLakE0cXpYczJaVlI2Z0lybTZ3OHlLdzdnbkpOOHYtaFMtdFhJZjhKb2lvcTE1bVVkSEhwMi1MRkdXUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품신문 (Beautynury.com) :: 유씨엘, 제주 당유자 미백 화장품 식약처 심사 통과",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sdHVqR2VNb202R1lOcUpyeXVrSlFzWm0tQ29ndFNhMEVycTVzWGhIbzNaaHJiYW5JaU5JWU1vOW5zVF8wTS1jQ3AtckVmOGlkMnV5aGRFUmNWM1lRaldV?oc=5",
+      "source": "뷰티누리",
+      "pub_time": "08:54",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "전기위, SK 재생에너지 5곳 주식 취득 인가…KKR 합작 출범 '청신호'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyRmFxT0hQWHAwS1otMlFWR0hOU3BXVTVsT3pJMlhRbFRvUkFsSUJ4RnljWTNWTmZxdEl3RUhVd1p5MDBsVHJZbU5mVDl2ZDUzOVJrVzVyWjg5LVRNMGpyMDM1MkV3b1VWekdr?oc=5",
+      "source": "넘버스",
+      "pub_time": "08:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "거창군, 드론·로봇 실증 거점으로 미래산업 승부수…항공우주·방산 전문가 16명 합류",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81YlFlYjR4Y1VyUE1TLUtVTmdNSWVvd201TlQxRklVUUkyVVBFLVFqRmZiN2dWd09sMU5pdUtwa2FQQTZqN3MzLVlQMXdLNmRFZW80Si1ycWxYZEN2bEs3d2dlcTBHaTNyRnIxOWhsdGRrX1U?oc=5",
+      "source": "대한경제",
+      "pub_time": "08:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "한전KPS, 원전 정비 매출 회복 기대…목표가 4만9000원",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPaTVaWHEyUkV3OTNRS3dxcTM4a21ubDNuY21oX19lWmxiWkl0UDdZZnVwTDlMZzNBWUhWRV9TRkd4aGg0dW9GbWpmMHYyM0JaZjM5b1dxQXdEUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:53",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "의정부성모병원, '지역 중증·응급의료 자립' 기대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MWFRPcFpNcnFZbktIdVp1aHo1bGZuaGhHekVBcmZRVkM3a1RzVGhnTndtNjBjVkNMY0FHcEpzR0RDWjhSMzNZYVZGaWE1Y1Q4NFJYSWJpSFBpR2RFbHA4VEpqTDJ2Wmx3YWc?oc=5",
+      "source": "의학신문",
+      "pub_time": "08:57",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "[국제·안보] 핀란드 전투기, 영공 침범 ‘미확인 비행체’ 격추… 2차 대전 이후 첫 공중 교전, ‘그림자 전쟁’ 우려 고조. 핀란드 공군 전투기가 자국 영공 깊숙이 침입한 정체불명의 비행체를 격추하는 초유의 사태가 발생했다.",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA4QVBQWlhBc01MdGc1b2lVS2FrWTJLX2p5RTJ1TGpWdmxvdzZuQWszejRhN2RDTlRSb05ITWRnN1Q?oc=5",
+      "source": "AI넷",
+      "pub_time": "08:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "수혜",
+      "title": "AI 추론 수요 폭증 전망… SK하이닉스·원익IPS 수혜 '모락모락'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80Vm5QMkhXQW9WQmV3ZXFyLW9lRGRJUU42cnVjQTZIRlBhRFlPVGxKajVlOG84Sk9ybGJCX2ZEYl9VeEpNaHRCUU1qMWZxSE9LWnQtZi1BSi1GYzc4UHFxbDQ5YmF3SlBWcERPeEhObVV6ZDTSAXdBVV95cUxOazU1UmlHLTlsSkxPaWROUnlGMG9EanJxckxxNS1IV2QwbDE1NjhVNDZ6N09mVzFqekdWMmNLaDdyV0NYUHJGTnJ1bEM0MDh5d2ZTX2RxNnRuLUU3cEpIdmpWX1JvVk9PbWJSWHFGb1VFaGkyTUdMOA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "08:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "'미국 좋다'는 일본인 1년만에 71%→54% 급감…\"이란전쟁 영향\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LW1IQnJDdXNOREgyLVRoRTBCMkt1Rmd3X0RuS2FMcE9BVnVib3MtNkEtY3VJdEdGTWhhWlAxY19xYUJ2d1FoZXhmemstOVRhY25Wdko4dVI4UzF6Tnc?oc=5",
+      "source": "뉴스1",
+      "pub_time": "08:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "와이즈넛, ‘뷰티 리테일 AI 에이전트’ 실증 ··· 리테일 AX 확대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcV9xMENNbXZOTU51X2dBUkxxcDdINDBuai1LcDY2UTROSkdPa2N6cHJvOTRtcS01ZDNzZzVhZVROYWdieXltT3M0bjNkMXRydjFhVXVXNUxXUlpSTlZXX2pMM0NRbHR0ME9vYQ?oc=5",
+      "source": "데이터넷",
+      "pub_time": "08:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "생성형 AI 시대 영화 라이브러리 자산별 가치 변화 유형",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xR1FYM2VGV2c1NUx5QjNXVFpuNXphWnFzdkRDSkx2Z3BDc1ZkYm9DVkc3eFBiV1dMNHNqWTUzZXlTZmR1UUpmaUpmb0tmdlU1ZDB1eWtyVUZ2XzJJRlhV?oc=5",
+      "source": "The Economy Korea",
+      "pub_time": "08:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "주간 경제 뉴스: AI 반도체 공급난, 트럼프 계좌에 스페이스X 주식 증여 외",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcFpvaUxjZlZiWlVLdnVrOTFpU3NPY20ySzh5MnFEZXRBT1lIbFloTE5rYUtDSzF6YkQySDhiaDVpNXFuQlhzRnpwUEl6RUdzSkUya2xtMjEwcURMLW9MOWdXODFtazRXU3c4YUY3cS1VWG4wOHFQa3JRNldNMmVMT3Z3bU1aRGtjOXZmTm5PLVQ1NTlLYXJlendDMWdUOHBaTzNCUDFfVGZScmxpNTltem9rOWFULU9vS1hzMWZJZDdPc25uR09jcUJYdV9GR1dQb0w3OWxmeDA5Q3Nqai1ZOWEzaTE0UVczMzltcGJXV1diX2FYT2s4MGh1WGItak42YUNXOUtLSmxOZ2FhUTZheWtFU0pEbF84XzluMWFpX0J2dmZjWkhfUmVMZG9iMllGdWpnUTVla3JJSkRFX0pxYTNiX2RaTG5CRjg3UDRyektvZw?oc=5",
+      "source": "Benzinga",
+      "pub_time": "08:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "몬스터헌터·바이오하자드…아이파크몰, 日게임사 캡콤 팝업스토어 연다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2OXVQZlpON2lzbk1tSW1BcHdtWXExS01Da2NWNWZ2elhGeVk1ZGtWakR5aFlQZE4xQU1NUnlNSW9ydUFTMTBLSEJpSy1uRlU4NVRMb29pV2hMMkRqaTE3cQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "08:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "해킹 협박 메일 8건…가상자산 사업자 4곳 수신",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRUVtWG1Sdi14dkxQVlFaZDFEU1pUcUNwYk5RZ3hfRDQwNUgwdlRnTkVmYTliSk02Z0lUckpwbG9KNkFnREk5VVg5c0xObW45dnZKcno3X3p1MExtN211OEFYR1U?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wNW5vYnB0cG5zVGp5ZWVEMHBiQld0aXoyVVdRQzFPc054eTZkdnlFcGNoNkpOUWpnTEYzaGo2aU95ZWt0U1d1Q2tqd2ZGb3pVZ0h3MXR5TlRhUi16QkxBVkNoQjd1UG5VakhaQkU0WQ?oc=5",
+      "source": "비즈워치",
+      "pub_time": "09:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "오픈AI 사장 \"내년 상장 가장 유력\"…챗GPT 주간 이용자 12억명",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jUnFnbTAwWm8zQ2tLTzhCZXBkcG1QQWF6djl2NXJkT3JneVNHSmFlVEtuaEdfTkJXbmpvRk9TRnV5WVVmX2NTSjBNcEdNLXBzcWRHVnZaUnlvcG9NVTBZVg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "08:49",
+      "round_step": 1
+    }
+  ]
 }
