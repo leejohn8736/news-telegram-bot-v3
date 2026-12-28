@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "증권",
@@ -865,6 +865,166 @@
       "source": "SBS 뉴스",
       "pub_time": "21:05",
       "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "논 재배 참깨 수량 11% 늘었다… 바이오차로 토양환경 개선",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGQy12eGk3OUVIbGEwR2drWENDaWVtUklrd2tEN1dQZk5iejluWmlkdTl0YllsSi16akI3ZWZEeU53dmV1SDQyV0pKdlZWaHM2WUZCZUxITnBkSEJJZWNRUGRCUGt6RWZrVlQ4X3ln?oc=5",
+      "source": "한국영농신문",
+      "pub_time": "21:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "김병내 \"호남 반도체 시대, 미래 성장판 키운다\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xSHU5T1JoRDVCVnpyT3hRUmhCOFM1bU5LU1ZieEhmUHVZUjk1UVdUNUZYT3VxZUNVeVhxaTdOVUo1TkdqbVExaC1hY01CaVptSGZ3dFhiSmtINTAtMDQwUlg2SGNxS0dXYl9YbmJCVdIBc0FVX3lxTE9XRU94VmhETGN5TXpYNkZEWGNIekFIdXkzUWxFUDNPTUxGcEpwNU5JcWc1SHZQMWFOZjRnRTZMbHNXVGFwVFlsOU1zZzA1YmhHblplMGJCamlyWUQ0M3ZRN18tQUFDZURvc0VFUm4yc1RyeXc?oc=5",
+      "source": "뉴스웍스",
+      "pub_time": "21:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "MEDI:GATE NEWS : 의료 AI도 제품별 수가 차등화…의료취약지엔 더 많은 보상 필요",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QZ3JpeGd3VXVOeFN6WmNPZHFhQ19DUEVid3ZFZGpvQ0JjUnBTUG1xN1o5LU9qT3BTa2tWajFZZFl2Y0dkeTZ0NE1mQTRpYThsYlV4cy1jUQ?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "21:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "[사이버 보안] 대한의사협회 해킹에 의료인 개인정보 유출…면허번호·자택주소까지 털렸다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLUnNtS2k0ZFE1VnNrMGxvZjNvRVE2SU9NR1VlNGRtZWdIQnFlRFZGUWtoOUVPUGRRLTZ3aVBmRGpKU00xQU9mQjJtZURucUIyNWhsajRuQzdWQ0pYSDJtUktFQUJvU2pzNkhWQzR1Vjc?oc=5",
+      "source": "전국뉴스",
+      "pub_time": "21:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "쿠바 공습…트럼프 ‘3번째 전쟁’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56LTlFSWswQUFBVExkVGNMWW5RUHE2U3hUWGU3R1JrdnBBNmlqQzlKd2owcDlFQXI3VkliQVBxSnB6NjdEVmpkckJ2QzJTRjdKaTdSQXZpUWdJQdIBX0FVX3lxTFBvc0pVOVhRdFFURWh1eUhLeXpsOWZmdHdnN0ZXYVBqNmlyMDF3YkNmY21lSV81cmFZX1h1M2ZkLXo1S0sxeGJCa1lRa201M3RJOElOWG11alhKdWh6ejlR?oc=5",
+      "source": "경향신문",
+      "pub_time": "21:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 3년 연속 美 IIHS 톱 세이프티 어워즈 최다 수상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IcmprTnRHckdVQm1MNUw3eV9RMkdTUzN3RWJRcWR0djg2UGU4d2FKVzkydHBxd0JGeU5KcUNfQ195VTh3a3oxaTNhYVIwSEVya0Q2Y1BSZi1YYURRbDMyaThTVnM?oc=5",
+      "source": "탑라이더",
+      "pub_time": "21:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[개장전특징주]엔비디아, 브로드컴, 코인베이스 外",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEhjNnMxTU03MUNZS1dHRGlUdUwxOXlNc3paMEhlemYtaW5uS25HZVJhS2xRaW9VMGtKVVhJbU93bzFlRDRxQ2UyalNqb0tIcTNmaGdnZTN5NE9xT0IyWW1RTkNfdXR1WTBoSlFNVUNRU1I2ZHlzcTJiTWpWMjV4Qw?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美 쿠바 공습에 달러 강세…비트코인 3% 넘게 하락",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fWU9GeFQxbnNRQjR4amZjZm9Xd0M1VkxHendDSTV0Ny1sVmVPcVE0d25OMUFxUG0wM0pGeWV1VFhHVS1fS2ZnNjRIbFdJbDZjc3ZLZ2JOSDlJeGpnSGFKbFAySVJKenBUQzJvQ3JjOA?oc=5",
+      "source": "조세일보",
+      "pub_time": "21:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "전남광주통합특별시, 여행업계와 관광 활성화 방안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40LXcxRXMyU3R6WmUtZEFMcXNxQ0h3RnROSFJFVE9wQ2l6VXNMYnMyby1peW1zaGs0ZTJOTkhkX2lHTk1tY0JOUjQ1R3JKQmhMZ1VTV08taWVMbVpz?oc=5",
+      "source": "전남인터넷신문",
+      "pub_time": "21:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "비나켐(Vinachem)이 사명을 베트남 국영 화학 공사(Vietnam National Chemical Corporation)로 변경한다고 발표했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzFKWUNJbTY3b1VWYW15d2NSeVlzVGpJN1VhQUJIU0d3eWxFSlA0MGljRWs3RXB5U0hKQ2sxSXpMSkJhRUI0ajNkbFRPN0xQZk9JVW5jWGtaZjlYSGFubnBNS2dnSHZZYzlvTXB5eHUyZ2JPZ2lvWDhyMTBjdWFXV1FVMlNvSTNGaUhRdFN5SGw3Z3NuM1Iw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "21:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "美 쿠바 공습·대중국 AI 반도체 규제에 신흥국 증시 하락…코스피 2%↓｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1COFdUMUNWVEpzLTVWa1NjbmpVd1BlQXRpblNKUHRyUGZBNVFQNmtfazZFc2ZSb21UUlgtSmZaTTZaVTR5Sjlydm4zOUhiaFEwamNDdjhmeTZZY0E?oc=5",
+      "source": "중앙일보",
+      "pub_time": "21:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 계약 축소 나선 알리바바와 텐센트…낸드 라인 조정 관측",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KY1psWm1pSmc2ODNZTE82bWh3MlNVNi1FZ19MbkdlcVBDYl92eC0xNngyZW1TVVhwa2ZMdlZweHJQRnZ2cFpqbmV3ZXZWeG8?oc=5",
+      "source": "센머니",
+      "pub_time": "21:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품 용기, 설계 단계부터 환경영향 따진다… ‘환경부하지수’ 국가표준 제정",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lNDlEZ0o2WVNrNzdNcU0wU0kzcFgyYXZlUmhDNGJlbmwzbnhhMERIa3l6X21yVzl6UUNHZkdOXzMtWmtrYkliaGIwQjgybzRoNUh1V3NhbG5lQ3ZNUUoyRWlR?oc=5",
+      "source": "www.cncnews.co.kr",
+      "pub_time": "21:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "자율주행",
+      "title": "경기도교육청, 미래모빌리티 이끌 자율주행 실무 인재 양성 결실",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wTEduOEZja3BHdjA3R2dKaU4zMzlBanZMeEkybHVNMklISUp3SDdvV2dxY2VITkVXVGp3ZDJqTzgxZDVKSUQxcmYzdzUzcExXRVRUY1MyOV9ITHZyQmdCUmlBbU5OVzli?oc=5",
+      "source": "광교신문",
+      "pub_time": "21:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "딱 걸린 커닝, 들통난 정체… AI 부정행위 '관세사 수석' 남편이었다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TamloZ3pVdE56bGZqQnFoQ3h6dDVuWkw4VFJVRzZaa3hTd0p4UFl6Wmxfd0hxbHQ4RGxDUHVHUEdBaUUtQ3haQkx4TDRPOC02d3VvVF9oV0lXRkRER3FlZjgwakhZUFBiTi05ekZB0gFzQVVfeXFMUGRPREpKMlNLUzlqbzRkU21GcXZucnphb3BKclFqLWwyTFdORVFFRHpfY1FzTDRkNF8wXzVDcWRIdXN4NkxlOGJnaE83Tm0wbi16SkZ6MkpGQVBKaUgxMzk3S0FMUjdCcUFrTFhGUTdCajlGNA?oc=5",
+      "source": "한국일보",
+      "pub_time": "21:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "이화의료아카데미·데이터사업단, ‘이화 메디컬 랄프톤’ 개최",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54aEp6bGhzek1SMzJqSzJkT1hBWU15b1YtZUZFbVc3TGdDckxZeFEtWEZzNEZUVHpqTXlMb1psSnZFTnUtanBCMlNYbmhQTm9yaWs2aDVBYmRTNVBneUpjU1lYX295bTA?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "21:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "[CEO혜윰] 현대차 3세 신우진, 해비치 TOM실 실장…'경영수업' 무대는 그룹 급식이었다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tMm5kTEZUSXUzdDdWWVFPbF93T183WWVnd3dtQUdSS0pNRTJ5T1BEYWYtU014dFMybFh3ajVxTnJUZ2pkcEtnMERvTVBTc25zczJJSURhM1B1VWpXNXRZTA?oc=5",
+      "source": "뉴스스페이스",
+      "pub_time": "21:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "'쿠바 공습 충격' 비트코인, 또 5만달러 붕괴…美 선물도 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55RXNVNVBRZUpxUWdubTZVcGJaUGZIaDlOcElpN3JsMlNXWmxTcTRLRTBGWE04eGxSUDdfS3hlWnBEZk54cnZoYXFuV0lFN2ZmenQyUnk3Y2NVOTZKN2dySGV2QXJ6cjlH0gFuQVVfeXFMUHlXZVRkSzNIU2xEcGJBalhQWlQxSUhia0xXbWU2eUtNMEt4LS1FSV9JT3lTeU5KT3VWUjFSUkRsNEd0aVJWRTY2RlRFTGo2azAwZzNrMWtkcFdrR1N3bWZjbDN0eXlra3lqbTdvWFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "정부, 쿠바 전역 여행경보 3단계 상향…“우리 국민 피해 없다”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3b3VRUzgyQkNJX0loeFFvdGE5b3UzY3VFazJLVWlDTjl1V1pISGNPTTNzNHpWdnBzYXF4NzBtSV9oYjN4d2xRbnd0ZDZFNkRrdExnNjNn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "21:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "백지연도 AI 가짜 광고 '딥페이크' 피해자였다..\"내 얼굴 무단 도용\"",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeTd6WXg3VzJNWVcwOXNrZ0E0clhYNjhINXNXT0F6TUJINm53Y0hQeVFEaFN3djluWjVZSVJ1TTBaRjlxV2g3cXJMbXBjRjJ2cUNvTWYwODJNa3pfNlJ0b1h2Y0NmSWRQSWZFQ3hxRXVNdUthaWEzNzF2Tk94WXVocFZtRWJQaTZlMm9jbEdNQ3I0U2PSAacBQVVfeXFMUDZpMjc0eUl2REJnMjVod2c5MGM3bjM3LV9TalRic2o2SkZlRW9JZGJrRi11SjdKd1B6eFdDMVNfaE1mNi10SVdqeF9pOHhlYVNIbDRSd29HamxQYk5SVlNpNlR1MXgxbno2YXlBRGV3MEh5dGNvdURCdHVrLWw3V2xkdnNFMzhHNGVDYjBCTGFJUFhPcUpxbDNldUVHaFlHTHJGeEY3U28?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "21:40",
+      "round_step": 5
     }
   ]
 }
