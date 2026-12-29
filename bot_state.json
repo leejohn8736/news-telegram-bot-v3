@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "항공",
@@ -721,6 +721,230 @@
       "source": "이데일리",
       "pub_time": "18:57",
       "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "론스타 DSG, 삼성전자 제소…갤럭시 사진 특허 4건 침해 주장",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzenI3R0hFZUd4bXNDZ2ZRcUFnQ0F6TkxzczNHdl9veHZIZkR2ZVp6elhhZm51V3pWYlA0NWFKaUJQaDNPVVdVU3JTX1IxSVE?oc=5",
+      "source": "센머니",
+      "pub_time": "19:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "[사설] 경기북부 의료 인프라 확충을 환영한다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSSHh2TTVaWmV2X28wTXNDRm9nUWV0T1QzUjFrTmplRWNidE9yWG83ZXdMT3pqRm80em81Nk8yVGdsU1c4bXJMSmFGWTNGR2xycFp6WTFLZ1N2Unh0LWhnWFlDbFRKMkJCODBHeDRJdw?oc=5",
+      "source": "기호일보",
+      "pub_time": "19:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "인천 서구도서관, 생성형 AI 기반 업무 혁신…24시간 안내 챗봇 ‘누리봇’ 개발",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFc3pCY3VzZnptV2dhTklndmFqemlETVlSTFpueFNsaVBCS0E0aGhMMzkwMzRBakMtRWVsdzFjcGFMNklrVHZiNWFfdjk1UERreHh6cm5nQkk4Z3NkTTFLck9UdXQ1ZjJlYzZj?oc=5",
+      "source": "연합시민의소리",
+      "pub_time": "19:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "김포시, 한국산업기술시험원과 손잡고 인공지능（AI） 산업육성 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5OXpzN0hBaU51Y2RGXzFnMGkzZGxXb1hoQ203R21aY3Q4bWJXa00wNFF2WXJXMjYycGFUSDJENFhHMWJobENwbU1YQmdUMGVzeXJNME9MM1Z1Q1Uy?oc=5",
+      "source": "누리일보",
+      "pub_time": "19:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "NHN·네이버 이어 카카오클라우드도 해킹… 국내 클라우드 보안 빨간불",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTzEwdEZhMkJ0VnlfWk1BY1MxaTdyckJGSnEzMW1uUDY4djFPU2NpSjItbFpZdXBUeC1kY3Uxc1h2RFRJVVIydXFNWUJ5NEVYMjVRX0J6WERPMGlNOUtqSzBVNGxGQ19ldkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "19:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "이천시, 반도체 연구단지 조성에 대학·연구기관과 힘 모은다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Cdjc3X3hQN3l1a3Fwd2pnMEdVOVMwa0ZmTWd4TDltWVNEempod2JhQzBMYUVXUHJDenJnMWUwWEp2S0dIVjZEdHhzUlNRXzdDUVJ3TGcyVkxXMFFKdGFJQ1ZmeHBwV2ZBN3FuWHJn?oc=5",
+      "source": "영남신문",
+      "pub_time": "19:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "유럽 국채 금리, 일제 상승 출발…英 10년 5.67bp·獨 4.35bp↑",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xd2R3QUJrRWJNV2hHcnRpckQ1Xy1UYkZuek9QOEV6MG1MSGR5ODZkNXF6NFdGZUhBUnpJRGFjQ0RtNHFVZGpMa0NLOXI4d0djWGNEUklhTnhlRWZYQ1N4ZTRJdlpaTGhndGx0RF9VdDfSAXRBVV95cUxQek9QVy02X08wdzUzTFo1eVJiajFpZU5CV0kwZ3pUbGNfaE9PdkhkRVhYdG9nWjE4bkNabkgxUFJjOFFXd3R2X2NVVnVkaWtoQTQ4eTNBVldFdnZvZWJJUmgwRWR6TW1lc1ZKcDJNUDhhWjJ5dQ?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "19:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "“북극권 협력 입지 넓히려면 ‘韓 과학 외교’ 필수”",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnJxb2ZYQkotbmx4dzIwVFhHX2FQVC1CS2hXdFFLTmVRRVkzRDV2SllZR2JobVFKcnIyOTB4TnN4VkctS2Q5SGhGbkw3ZzVkbFZrOWFwTXMxOXpxS1JpM0ZxRGVaRFItdjFEazlxcDRBSWN1Y3llcDBVUEZvVXJtbElOT2Q4Q29VR2Fv?oc=5",
+      "source": "국제신문",
+      "pub_time": "19:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "[ETF 매치업] 신생 마이다스운용…바이오 액티브 명가 삼성 제쳤다 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnZma1A1YXJwZFJKMlZmVDNvUUp4azYyX1ZfTjVVSlNLYkg1ZVJIb05MUUxVQ1pjNWZsaTRpc1NEaHlRQ2lfa0h3OFpPcDVCOXh6M1BERFlkSmMxZW8xQXNNMlE1UHRIQ05FMTBTdlVRc1pMbS0yQ0JUYXd0ckowNFNLYWxaNUNyWHVGQ1lXZw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "19:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "한국항공우주",
+      "title": "한국항공우주연구원, 천리안위성 2A·2B호 상호 촬영 성공",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zdUFsekdDUnlEV0YwY09QTV9kV3dFdkExUGJlNE9oWUpHRDk2T1Jmd3RoVlU1MXFITEl3cjFZTkRpSk1ibUdKeWVueDgyT2RhakxKS0dybGN6TWxaOU8zYng0STV0bWtWMXZsUE15R3gyMm5Iell2TlpB?oc=5",
+      "source": "로이슈",
+      "pub_time": "19:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "[인사] KB증권",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2a0RQN2ZmZTFlVEFoZ25LczJKSkR6R2QweFU3T0w1cG5KVGR3LUZDOUJ1MGlQUVBIMU85RndGZW1jZ0toMVdxN1lwQndnQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "19:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "미국의 쿠바 공습에 한국 정부 여행경보 3단계 발령…현지 한국인 20여 명 안전 확인",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQ2hXdmtPdXdiYkdMOUY1U3RSblJLNnNVNm9xaU12UVduTy1sa2tISWRmSFBVeXlzeGktXzU2N3RZVXVOSk0xM3VFQ1FVTFM4VzF4VnU4UVVPRThPNlVZVHNoUi15QnhPNHZjZWpR?oc=5",
+      "source": "뉴스코리아",
+      "pub_time": "19:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "금투협 비상근 부회장에 김승호 현대인베스트먼트운용 대표",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jcENsT2QwLS12bDV6Ylp4V1o5T0lPWmk2Um9uWVNVUnZ6ZzZjcTlVVWJsSW90bXZicVNkNUg3TmZNQ1FJeXlhSGItbERZX2luZFZEdEdjNV9yQ0FMbW01cGc1SHZndEU4T1BsOA?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "19:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "정부, 잇단 클라우드 해킹에 긴급회의… “보안 철저 당부”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16TUNicS1RSzlsZTFhMno5NkhiSTRaQ3pNSmlfdEpzaEVBYkx1ZTFMbDc4eFFLOUFnU0NWUGZSQ1duRlpSMWxJWVhfTVM3TS1UVXI3VFYzVzRYS1R6V0JJWkYzdnVtNGJCTkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "19:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "[단독] LG CNS 해킹 조사 중에 추가 침해…“연계성 확인 중”",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "19:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "남북",
+      "title": "포천~철원 고속도로 예타 통과…포천 남북 균형발전 새 전기",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VcWoxMndWdXdTMWZjdHVCNmw1dVR6NUFMd1hpSTBaLUhIY2J3S3ZEaUxkeDloYXhhNzNhYzhrb2JUN0xoOHRMZF9TN2lZTDFmd2tnWWcxVEo2Qmc?oc=5",
+      "source": "경기일보",
+      "pub_time": "19:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "PF 부실에 다시 고금리…부동산신탁·저축은행 회복 요원",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pYVAtWWE0YW5QVDUyaUZWTW5pRExYRE9uWHZMY0d3UlF0bW5URUJMVFZVVFNnNUNONm9xMFRicDJib3h2Qjd6WmVNNUFacnlGNTZJaXlnVXBZTThUajRxVTlodnlCU0NFdmNTWnVaSGQydw?oc=5",
+      "source": "마켓인",
+      "pub_time": "19:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "\"내년 동남권 경제 2.7% 성장 전망… 조선·기계 중심 회복\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nMDB3LTkxWWhjVjF5cUwyS3BSZDlhLUFLelZoclR1MVJQRktyalB3QWc2SlFzcWVZby1YMVFTcTY0aXVCQ2lySkFvc0lWUzY2TjgtX3F5dGFnQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "19:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "부산해상풍력, 초등학생 440여명에 재생에너지 특강",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TThzc0RwXzJCNmRLM2NYVVNnYVdWdDRfYlAxZkxjdERtUUIwMG5YdndTQWdBZmNlLWRqSGxBTXROVVpkeGtaUTlfZnh3MTRZSERkV2s3VTJHUXlWVi1ZdkxMUFBBQWtTY1FKYmh4bFA?oc=5",
+      "source": "에너지신문",
+      "pub_time": "19:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "전택노련, 자율주행 실증 전 ‘노사정 협의체’ 요구",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RelFwRFVoY3FqMFVHZVhjbmZkMnJNQksybGpvY0lucElTY2xHLWxQUjZlaExleHVCOWZZYjM2TTd4YkxfcHNMaFRXV255QzQ0ZGZNNVNvUFg3Wk55Z052OF9yajFDS21fZkJxNXp3?oc=5",
+      "source": "참여와혁신",
+      "pub_time": "19:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "오산 청소년 조종사의 꿈 적극 지원..항공교육 장학생 선발",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HWWR3VzdPcy1vS2JvVHB5Rkp2SVFfZDZfY2N2WUhFOXFxTkIycWtFQU4tV25pdHVOa2VlRGo1ZlBOUXJ3OUpkWE82enFxay1QcEFRS1NNWjFlNEFKS05sendwcm1WQ1VN?oc=5",
+      "source": "일간경기",
+      "pub_time": "19:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "학교 생성형 AI 활용, 교사 전문적 판단에 맡긴다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKOEstX2JvTkZUazE3bzFTZHVOVGNxYXhQMDkzZVFBM1htY3lmcDV6dlJtekZjTk1pMDlSQkJ1eWRvYUo2ZFV6UlRrTUpYNS1IOG11amRMY21BNFRiODlR?oc=5",
+      "source": "한국교육신문",
+      "pub_time": "19:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 전문가 등 민간경력자 206명 합격",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ybVB2VDBINTBwOVRYQmRLTGdVXzVicVBhTTdFOHFPalFPM2pYRXZWR0VIRHVwOUtVTWZEWk9idjhUaUxXSnpnaG9XZFN1YmVuSU9zSHUtZ2RyaXJmZ1BnQV9n?oc=5",
+      "source": "서울Pn",
+      "pub_time": "19:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오, AI 비서 ‘하츠’ 첫선…내년 상반기 정식 출시",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TY2xrZGNKaWU2c044NDY0UGwzcEVyUTBHc3FTY19XTEVBWXI0UHJPVFpCdmswTFgxbzY1cmwzMVZDRjdYMmVNdWJVV0ozMTBZOG9KaVpoSHBjUFdQQXQ0Ym5jMVo?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "19:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체삼국지｜삼전·하닉, 내년 매출 1561조 전망…예상 PER은 2배대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52RlE4dW5NWmpyeHI0STNVZkg5X0NiMkdFZm1rTWcyQ0V6UEVFUllCRk5TcF9pNUJ2eEJTRFIxSFZPbnJjdzZnSHJkeHJLdmpWb0dSUFIybWxJYXZmLUxYb0N5dUFwWC1TYXc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "19:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "BNK금융, 조직개편 단행…산업금융 컨트롤타워 구축 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSnBnd1c5OFlEcE1Nd2tIa0RTRDg2NHhPekpaYlJacXp5WkZCVk5ZTDRhUGhHU1VYUzFrS3ZVME1mOWZ1NmxpSGZhakFCWUhRTS1TY2NGSy0tTFhoYVRjSlU4S3lXNFVNaVdZVjA0MjZQdkJFdE05aTZOUWF4TEZYLTBOcUtqY0ZvTXFyblpTVQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "19:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zUTJGd09CX0RQb3B2QU5JN204TWU3UGp5eG9PNVZFM1Z2TkxoVzZKbUpZcm5BMUNzV2FPNUZkWklRaUVnXzFwNElSc053eVJodXFGUWoxV1VkUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "19:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "상장 앞둔 '조선미녀' 구다이글로벌, 토리든 대상 '전략적 투자' 나섰다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EVGo0Vmdsa1dlbHFvREljY0RCbWNuT0p2X1hXN1ljOG16UmlVdnQ2R1YzQjZOZV9Ucl94NHQ0S1gyNi1waHN5UlpMd2ZmT3o4ZUJxZ3lTMDEzM3BRMm5aUVNTM3E4RnkteHfSAW9BVV95cUxOVkpOLXpsVlc4NFlwSW1hMHBUeXFyRHZGamQ5eDVzRjBZM0RzWjZVaHVvOXczTTRwRWdjSnVIMC03N2FyQi0tWUhQUzBfeGdDR2RiaFJ2T0pRaFkyQ2dUazNrZ1Z0Tkd0ODB0LWo0MWc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "19:10",
+      "round_step": 4
     }
   ]
 }
