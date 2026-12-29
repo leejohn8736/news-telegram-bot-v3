@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -633,6 +633,246 @@
       "source": "위키리크스한국",
       "pub_time": "06:03",
       "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "“바다 위 10m 높이에서 즐기는 30분의 낭만”… 부산 해운대의 특별한 해안 여행",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN01vbEZaVWxIT3lIUXVJY3JHenFNQmdLZWZSQUZtOHBUeDRZZGJhLWIweU5CTGYycDdMaFVtWjZyRTdMM0NsOHNLWFdmM0lSdnVhOE90Nm91ZWQ1empIak5aaE5DMUpTTEdzWVdYTkFrN0JhNGhGVnQ3N1JuUEtqbFRlRzFRbUwteEJkNGVTc1owMTNIMFE?oc=5",
+      "source": "여행레저신문",
+      "pub_time": "07:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "메이킷올, ‘찾아가는 우주항공 교육’ 성공적으로 마무리",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5ZlJ0bUhFMGt3N1JrYlZLZnJqQTRXdEFQQzA2aUd6SjVPS1BMb2c0Snk1d3lIYUtfckw2bHh6SGU3VGV0Q0xNWDBpaEVCMXlmb0dmTTlnZm5nVVZ2VkVlQ2Nzdy1qMWpLMUFVR2s0aw?oc=5",
+      "source": "톱뉴스",
+      "pub_time": "07:22",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "오송고, AI‧SW 융합과학탐구프로젝트 성과 전시회 개최 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHotSVRhNUlkU0dCcndoMnZDZ1p2bGpJMkQxVUpWS0I1VjlpNmlxOEo4UVN1YzIxYVpNX0lMYm5YOGdZRXdGdEpFY2FiMnFuRUQ5NHlYMldFbTdxZlpWYnp1NXR2S0hVMF9rVzRDalNORkN2d3c0UnNIa2FzbDk2TVRHMEM0RnlPUkZzbFJ0OA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인시 반도체 국가산단 내 기업이전단지 49만㎡ 확정…국토부 승인",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TcGZDS2hjZEd5UDVvc2ZEcldDRFM0U3pZcGFqUmd6OTlEc1FpelpMV2dkLWpYOS14Y1FtMzNIZnBkYnB0aFptajJubE1PLWhCVXo4N0JsSk8yMUtlTGEzYk5CYzdmR3A0WGfSAW9BVV95cUxQN2FCZzNmVUF1TUhIbmY5SlZhYV9MZTNJTHFxUGdieGRnVVktMTFKSFBFM1lsb25rQ0pGc0xRai0wQTlxUTZ6aW1uRE1vYVZvUVM1OV9uRWtYZF9rcDhDZjBvbEQ0VEdoVGw2c1liUTg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "07:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "미국 증시 돈의 흐름 바뀌나… AI 반도체 넘어 전력·광통신까지",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42TU43RzJFS2xuWWFQM2dIemJ6TGl3cGF4QVdRLUxiN0pxR0xwdVRoN0YxS2dWUG5mWHdvMHJYdjlpbndLa0k2TE5uWWczc0hreVp5SkM1WDVJNmRiVUJnUVN3c3QyQ244Y1RldGhTWENpZzA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "07:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 키운 전력난…AI로 전력망 고장 막는다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQk5MR1VaVTZuNjRwbkN0Ylk5RDYxSFZPMnpEZ1BjTUlzdl9Oek5mNVVHZ29HWW1iSnFwUmpWVF9NUEtIdkdZV3I3M2hIbFZGVnE3MTZKUmxEckpMTXZOckxua0E?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "07:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "아주대, AI·에너지 등 첨단학과 개편…정시 86명 선발",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vb1FwUENPVHEwQzhmRDJNODN4dXRwS3FVcHd3aHRCajV4dVQ2a2x2Z25QX0JhUUJKY1dqV0RXSzZBSm0zbG9CSlRBRlFsVmFBTmJVaEVjQ1NhQkE3dGFDaXh3?oc=5",
+      "source": "경기신문",
+      "pub_time": "07:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "스트레티지, 비트코인 2500개 추가 매입에도 주당 보유량 5% 감소",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4UGl2bXBtQ0J0a1k5VHl4TG42RUtrT0s4QmFhWldQT0VPSDduRy01TjZhbGpIRjdYcEVLbENpVGxQYnZFZ3llVVFrRUZSLVpx?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "07:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "송석준 외교통일위원장, 파투 가이 은곰 주한세네갈대사 접견",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBITjdfcFFwLVdQN2JybUJKWG1VYzA4NFdTUVlRY2c5dm1vYzF6MEJTVGxveGxHMENNTEhVajBrVXJ0VDM4OFREQ0J3X3RIVm5HRTBwb0k4WHBFdw?oc=5",
+      "source": "서남투데이",
+      "pub_time": "07:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "해준금 족쇄 풀린 보험사, 배당 기대 '쑥'…\"투자는 선별적으로\"",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPLTVHNU1qbzJFWjFDbXRUeXJtQ19VYnBKc0NQYklpb003QWY4U1VTVXdzUzB5YVR3S1Ywbkw2WmtVUTltblhPeWk0aXE2TFlvMkdPaG1KTXVKNThETGk5Zkg4d3lBckdCNUdaWkp0VExzY05YUGNrb1FrNG5Kc1Vnay1Ca0xwSUVhR2cya2JrTFVTdFI5R0pxSnAxUVNaWUlwSlNyNDlPcXNlcnBJSU9tRms1M2w4UzRFVldpR0pRRFFwNlZVaVZJUXpqUm81WU40SFo3Nk93S09OUzhXTnhBMGp1aUdZRUcwaGc4RlJHUTRSNGVnNTNuNGRMT0ZldlpnVEMyMWVJb3k2ZHA4?oc=5",
+      "source": "데일리안",
+      "pub_time": "07:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "미국석유협회, 증류유 재고 증가폭 110만배럴로 축소",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mRnNCRXFLZXdhWUFONVZNNkZmd0QxbnpPSGN6am55cEhyaVBUb0Jqa3hBSkVyYXBNNFNoZVZZYWVaa2R4SUp3YkVGT05wUkw0WWtqM0ZtY9IBXEFVX3lxTFBuRnAydmJwWE9TZFkyMzVPa3JNbG9KcEZWZEhOSU9UN1VYNjZDczQtWVBLUEo3T2lWOVAxX180TjkybGY3SXZ5eHhHTGlNTnd6Zi1COGszc0VjVkh4?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "07:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "한국 공장서 일자리 찾는 中 로봇…대학 연구실도 장악",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNjJsM25lX2w0c290UFRlck1CT080WjYxMVI2NUd4bHhBRzk3a1A0QnE4R1lMNGtzRnBXMEphSklRdFJ3dk9VdmMzR29xTEthS3hHcUVUTVhKamRoa2JMWEhQVGpWQlFOci1xWlNHNHUxN0ZRdUI2ZGE1ai05T0lPOA?oc=5",
+      "source": "이데일리",
+      "pub_time": "07:28",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "경영권 매각, AI 투자···게임업계, 성장판 다시 짰다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKWENpRzBGa2VwY1JiQTd2OTVWLW1FdDJCNG1USzB6aUg3bjFvQW5qSlNCWG9uV2hwRC1VUGVLd05pX3hLNU1EZ2FhQllDS1ptRmpzaHNTZldBQ3c2eUZxMkQ5eGVTZURXMkE?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "07:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "[Tech Insight] 은행들, 구체적 활용 사례 없이 토큰화 예금판 뛰어들고 있다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TLUVPWlNfZE55clhpMVo2ZWtxNFZ4VWFVNEczNHowYWNfazBNYzJwZ2REQ0p5cVVWY0tndk1zV0IzOFg3MXVuOVFsQkNqY2RHR2tJLWtLVENJY2JiNUNReHJCLXRoaWFfSWc5RXNrWVNZQ0k?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "07:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "구글, 성탄절 해킹에 '최신 AI' 코드 털렸다...FBI 수사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MelJBM2tKZVFfeTBYMm1uNzVTMXlENmhyWm1RNEFXb003Q3JJWkJRc1NPNVJ4aXNISkkycDN6VmpPbElFRk43blNxeEo1WllMeEdtQXU5ZEQtZUs3ek9ndmQwX1ozU0t00gFuQVVfeXFMTTJpdUJTUWZxQlJ6WEFENUltS3puNm8tVzI1Z1NSN1pUR2Q2NGtFNnFjcHhFRU5iaEQzeU9WaFprWUJjSVFocHR0V1hrUnJZY0FvUWtwWlNDUDVjVjJpZ1FvWlA4TkRqeFFBc19KNmc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "07:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "성과급 6억 SK하이닉스 제쳤다고?…킹산직 만족도 1위는 ‘이 회사’",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBeUFmX3gtOFZZT2hoZVBubzFsekJsOXRSQW8yUXNuMFlDS0xydDJ1Ykx6cGZSRzNURUJGTmU4MkViSE9adXluVHJSU2hiV3NHVnhvd2V3?oc=5",
+      "source": "매일경제",
+      "pub_time": "07:27",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 중동 유조선 인근 폭발에도 한산한 거래…WTI 1.2%↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xWVgzTjM0djVtcnFpc2NmOHlnVTNMSldyZ05OTU5DQ3BwbVNsWGJhU0RRcUFiX1BzaTVNcFBLM3BNLXUySjJHTXM3aDZLVEZnaW1yQzNxNGVBSUFpdEduSXpfM2IyQWxwTjZLQ004WG8?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "07:13",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "오픈AI 1조달러 상장 계획에 투자자들 '멈칫'...매출 정체가 발목",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80dWxDZVlDVkpJVzhuTXg0R2JCeVRJNnRleGFKRnpBM1RraHdvX3BYZ3hGOFlFN19UQ2lVUWFRck9pWktRSzF2WjFhM1Zkc0ttay1HOVpfT19GZ1JLQjAxWUlQM0JFU04tbDN3Y25CVEE5YWM?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "07:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "5G SA 전환부터 정책 변화까지···통신 3사 '탈바꿈'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZUpGaWsteWFKeVp4YmlnN0xaVU9FMVhhTkU0aExIZUlmZkhPenc5dnRCZ1gxMnhwRHU4ckVQQW9sTWdDTjdqVFBMbktNRlk2SFhxd0pobmd2ZGhzZ0hSZ3NVbzhvR2hkcmc?oc=5",
+      "source": "뉴스웨이",
+      "pub_time": "07:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "수혜",
+      "title": "AI가 바꾸는 교육시장…멀티캠퍼스·웅진씽크빅 수혜 기대",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZm1yWGNLdGJxSEJ5bDdCOExoZW10U3JrZ3NReWUxS0hLcDBkZzN5ZDBpcGJVeHB6YVpFd1VfcjlqdTFnUURxaGZTaktVT29FeTB4ZXFZQjc3YmZaWERzRkVZQXQ0c0xDbkppbS1wN1YwSmc?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "07:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "[신년인터뷰] 공한수 부산 서구청장 \"의료·관광산업 육성해 일자리 창출\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PS1BTWUFaVVVyUzBvNzY0VDVTUG5nUUpXNzNhR0YtdTctUWs0N1VPTGtUd1E0cGZ0bUsxWEhNSzBoY2FyWDMxNkZnVDlRS0kzVVdnX1A2NFJpVWPSAWBBVV95cUxOaFFZeEZnU01SbmFPeUF1NUJWSmRoejhLVFpDbVhLY1JhRkdicnBjS0NCZUZYMFFaWlJSSl9WZk1CNXFQQzBwNGZGblNVTmFXUWV6emNaSFdKbGZ0cFcxWjg?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "07:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "'2시간 만에 2.2억' 벌었다던 유명 주식 강사...알고보니 8년간 주가 조작해 94억 '꿀꺽'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyX2JGd1pLWWtqSVF5alNmMDByaG9tNTdCMlluSFdROGtlSFVFRkVCb3o5dWhKbUhFVzFVMjNsM05kWjItUlRuMWZnN3QzdzNFZmpVMm5FM3c3QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "07:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "광진구, 서울시 통합돌봄 성과공유회 우수상…생성형 AI 영상으로 현장 사례 구현",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QdkJCR3hoRDJ4SkhBUmR5VDc3eGZLSXhLaGFiRGRsLUhfUTh2MmpmR0htclNncmhyVl9zTEN1eUhKZFdGVzBjOHVzSFRLdl82VWpma0wyeXQ0ZzB5MUFkclRKV1pVMnpfVktXam9Raw?oc=5",
+      "source": "톱뉴스",
+      "pub_time": "07:26",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "[분석] 자원안보 핵심기관 78곳으로 확대…수입 넘어 국내 공급망 위험까지 관리",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1U0dwUjN4ZlRRRVpBN3VkYlhrMm44ZU9WVUZhSXZXbDI0dTVzMG9ud0ctdElwS1BWR3JleWRrX2RsdWdRQzBoYWVuVlBIY2VqRUx5RTdURU1UbmRBRG9hTDRiME1CaWZXR2p5SHBlOWRrQQ?oc=5",
+      "source": "에너지데일리",
+      "pub_time": "07:21",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "문화여유부, 2027년 원단·춘절 연휴 여행 안내 발표… 안전과 문명 관광 강조",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUUGFUTk9WM3ZWNk43OHU5LUthR1o2MFNpNmFabU1WQ2RWdi1yMVBQZ1hpeTNMNzdOTk1xZDg4cU0wbFNoa0l2UHI2dkxBY2lzV2lvZkdtb1FZODA2T3QtcFJpZDRPWDRWOFE?oc=5",
+      "source": "www.cn-insight.kr",
+      "pub_time": "07:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "[신년인터뷰] 박동식 사천시장 \"우주항공복합도시 조성 본격 실천할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vSkZpOThlMXM3eUx0YlVRMldjbTNOcTlvZWxNNHlncjdIUDdtUENhRlNzdW12S0FIemk0UWZpWE9RVl9ac3FULWctMXVreWc0LTY2NEdYRmxyLXPSAWBBVV95cUxPUVJ2MGRYX2gzRXlMMThmTVpUZnE2QVVqTEpCZ3IyVTFYOTJIb3JuT2tYU0p6Q1VNTkVUeGh6UGhVVmxFM1J4M1dGTlJkZjQ5MVplaXdpUWNhOXRGYld5a3U?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "07:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "중원교육문화원, 신나는 겨울방학 특강 수강생 모집 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFhmbVQ1bDFTMWd5R3dDZUdQVFU4SUc5LVNjMkdUTFJzR211WDFmS0QyRzVnb3hiNVpYalBYTkx0SUxwNlNtd2J1aGdtbHEzb1A0bjBnek1KLWlweURpdkFlcjdIMWJNcUVNV0FfSUdwcFRkNWVMeGhiX2U1YV9WQnh0VGZONzBGb2lPcUF1Zw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpczlTSHNXZ0t4OTdXblBSMDdnVmNMSERJWWVsaFpMY1lmYVpTZ2hSanJBcU13czJET0lpbFI0RmpCOXB3WjVnbWV5TFlPd2M1MG4zRTE4VWJuZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 미래 지형도 ④] AI가 마음을 읽는 시대, 생각의 주인은 누구인가",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96d3F3U2JIRGN1ZFI1Vy1jTjhnTDJrdGFBQnM1dE1DTXI5X1hUcUxTYkJjcjFMUHp0TEJMNXJLV25BOWRKSHE0RFF4anNzUQ?oc=5",
+      "source": "디지털포용뉴스",
+      "pub_time": "07:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "카자흐스탄, 채굴 비트코인 국가 준비금 유입 시작…'전략 채굴' 첫 가동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zYnU0allXX3dCaXl1Vi1KckZMMzNlREdMYXhBdXVrcU9oRjhWalNjdlRWZHdyYUVoMUFtM3hlSkhzd0pxQldSMUVidzU2N2tJWWJOMUhnamoxa0lHSFVWMXY0QmFoMFh0NDFpOTdFcXg?oc=5",
+      "source": "블록체인투데이",
+      "pub_time": "07:20",
+      "round_step": 5
     }
   ]
 }
