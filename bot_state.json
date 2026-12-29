@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "전쟁",
@@ -561,6 +561,150 @@
       "source": "시장경제신문",
       "pub_time": "21:35",
       "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "미 전쟁부 ‘2026년 사이버 전략’ 공개…본토 방어·중국 억제에 화력 집중",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wYnJ1ODl6YUV6cnluSDZ3RnJyeVFFaW1jRDg0d2Q3VGQwcmMxMlI2LVFLbkJEV2JteVlvazJOcWxkU18xMlRlSnpqUEJOZkcxc1F1R041T0VyNG5JUzdBUWlhSkZSbUNuaWc?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "pub_time": "22:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "성수석 1호 공약 '반도체 연구단지' 속도… 경기대·차세대융합기술연구원 참여",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11WWhpX3o0TEFQZGNTOFVnOWhQM3h0ZFFPMFpHcGlqWlpNdmNKSzh6emRkTWF5VFByaEFtZjNaSUJya2Q1UHRLMUVYX0RJVHJYWGRRaURCQ3VCSEVfUExCMWtpVlh3LWdjQWNMUg?oc=5",
+      "source": "서희신문",
+      "pub_time": "22:18",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "[시세] 베니스 토큰(VVV) 19% 치솟았다…34.50달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GYkdqM0l5NHhOektCUXNRNnNYaFZ6XzBBaHBJM3AyeUQ2M1BadUt2TFh5cmI2ZmV2Y0R6ZmpGVEhwZExPbkYyem1B?oc=5",
+      "source": "코인리더스",
+      "pub_time": "22:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "가계대출 금리 5.11%…3년 9개월 만에 최고, 주담대는 7개월 만에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xV3BWMFltcWNFcjljYW50WXhKZG9CeFZkYTRnOXN1QjZxMGZBZUJnXzg1clJoUFNDVTE3QXA5NlVmT21pMEoyZzBRdE5GdnBmWUpZYkM1X3N2Yk9ISk8wUkE4VGpaRVNo?oc=5",
+      "source": "공감신문",
+      "pub_time": "22:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "센스톤, OT 보안 국제표준 인증 획득...\"국내 보안솔루션 최초\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FQWtFQm03aWpERE0tZ1ZaRjk5UHpLbzh1UzhzNVd4X0xCOUZqV05HNG1CcjFUanZUbVBKZG5vRHlDOGV2dU4wWDFLOE9fanlMeFpHeURR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[뷰티 트렌드] 국가대표 화장품 브랜드 순위는?...K-브랜드지수 헤라·메디힐·닥터자르트 ‘3강 구도’ 外",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQVhFUExHU0NhRmJiaWJWbklvaWtaTzZJZkxab0htZGxza1lORFFDakpKRTFxeDVQNkcxME9Hcmo2R2dYdlBtQmpzSkJ3emY4Ry1ibk5FTFppOG80X0hkMjJWeG1rN0Q1Z0tXTA?oc=5",
+      "source": "베이비뉴스",
+      "pub_time": "22:27",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "[송년특집-②] 데이터로 읽는 여행시장의 변화",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZaDdORUQyb0l0U1k1Z2FQZVZmSEw4QUQxMjktZ0ZvM3NHaEdENXdjWThyOWF6WFBZV1IyZnJ3Y0tpcW15X2txM08ybXRCc3JBbU9TbVNwSVZwdWo5ZUc0UEtaSkVfNmxpNkFILUxnOU0?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "22:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "오뚜기 콜센터 서버 해킹…이용자 개인정보 1621건 유출",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tLUQ3a1VXb3VRMy05Q3Y2MkR5OU16aFR1NU93dWN2TF9odUZrdjJOc05aUnVZZlZCT09uVE80TEEwZzA1MUY2SkdxWVVnNHlk?oc=5",
+      "source": "문화일보",
+      "pub_time": "22:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 잘 다루는 것도 능력…직원에 연 820만원 더 주는 회사",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdHlBVFVXMlB5LWtBRERJbzdCbXRLUVVqVFV6R2pUN19YVmg2Z3NjVWVSM0xNc0s0S21EbHBtNU4xQVN2YVdJX3AxYzl6R0ZaNEpUaW9zcndUakgyNHVZQWxnS3lwVnV5U29jVlphRlNwY28?oc=5",
+      "source": "마켓인",
+      "pub_time": "22:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "초등학생부터 교사까지…정부, 학교용 '생성형 AI 활용 안내서' 3종 발표",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTXhTY1FISk93b3BhZ1RNY3N3TXFhSTdMZ0c5TDNsQjJNZEtITWo2OHZEUWpBcDRxbFNiNGlGa0xSN2pUcmI1b0lOa0ZfaGlmMHB1N1pLWkRLaEVXNDBRUUd0Q2k2QmUwNDMyRQ?oc=5",
+      "source": "베이비뉴스",
+      "pub_time": "22:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "마이크 맥글론 \"비트코인·은·WTI 추가 조정 가능성…내년 위험자산 하방 압력 지속\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GTEQ0dDNHY1lZOENVbDhla096NEFGUUF2TGp6WFZxaUp0b0pZZ2pHVlRlZkwzcjBYLTRDTkU2eFdIdUtOVEltcGhKZDZTZHF0?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "전남바이오진흥원, 2026년 국책사업·수출 성과 두각… “2027년 초광역 바이오 허브 도약”",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE40bGpZNUtfTExTcTRwandVaUVGeENkckpjYTlqQ1p1SjIwaG11RHJTUUh3MzY5WDFIczFhSzFCbnNnUQ?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "22:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "사우디 킹덤홀딩, 메타·우버 등 해외 주식 처분…투자 포트폴리오 재편",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zTzN6M0Frbm9Jbmd4dGJoaUkwVTFaYnpTNnI5OWdUR244d3FNdU4ybDJ5cUp3Wlg4eC1jNzl3Y09GYi01T2FiXzNFQ0x1X2ptMGZ2QU5ULVRXanJhMmJma3FpbzUwdjQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "경성대 화장품학과, 부산 해조류로 두피 케어 제품 개발",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ba2VvNV92TFV6elEyS2tfNTU3QzI2bldDODhHdFY5dmZrcEpGYVdMdjRxUnE2X2hZTGJOek5VXzJ5UXZzZjV2T2JMUQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "22:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "[패트롤] 구리시-남양주시-양평군-포천시-하남시",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhT2pJNjYwb21RR1JYS2ZId1dIVUVJeEdPSExqVkU2bmpHblZNMHV3TjljVFJIcWoxckVnSl9ueUFMYjdweXloUWh3Y2tnaldYWDVncUt1X0FJZk0?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "22:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "한국인이 AI로 만든 건담 게임…\"건물 파괴 실감나게\"",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FR1luVE9vTWtrMFdXQ2JEOXpqYmliZFRza3RxWGZfT0JSanBZaDRTU0UtaVJ5cGhRSkZ2ZFdjQTVWTUZqa2JOcWRUWFhMZw?oc=5",
+      "source": "전자신문",
+      "pub_time": "22:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행단신] 서울관광재단·노랑풍선·킨녹·트리니티",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VTHlpbE5yS1g2M2Y4YkxsaE5lT3ZTOE56WlBkcVVzdjRtcmlRd3hscDFDLS1HQzU2aVdFOVhwWC1CNWRuZDg0NU51VU16WldVSzA0cEVWTFBOeXFrQWtmTVQ1Ni03SnZlMG9nNEd3UXI?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "22:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "양자컴퓨터의 암호 해독 능력 급진전…비트코인은 2027년 위기 넘길 수 있을까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DSzVtc082bDFubkEweG1hRHl1UWpXSDh0RF9rUTl4Z2xoc0VaNmk4UzFEUEtxZXRhSEN3S05yV0FWVW5ud3JSRUt3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "22:04",
+      "round_step": 4
     }
   ]
 }
