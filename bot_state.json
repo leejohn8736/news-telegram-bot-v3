@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -105,6 +105,134 @@
       "source": "중앙일보",
       "pub_time": "04:38",
       "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 중동 유조선 인근 폭발에도 한산한 거래…WTI 1.2%↓",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HbThjVEtlempleWgtU1BRa0F3bmxGaXhVbXRQYlpMQmpSVXBZSl9scEZOMVFUbDQtZUt3NTRVdF9Nb0FlTXJ1VlRybXJaQmFOQWZmalhkeVlfRE4xRy1NMGwtWFNyV1liVjB3b0NBVEMzQQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kaWxEdWxZR1NuSC0wVFRfcG9mQ3pyenc2bWJQOVVPT0VzSm8yZlplX0hZZ1FSMDNnSDZINVhxTGRVVi05NlJsTUdDVGxiZjVzUHc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5La1hobUhwd3dBbHZtT1gtMndHZU4zdEEyb1dDdnZBT0NObzJwUmhaMm1LMldiNW5DUjJNbE1OZHRmQk1XSS1PX3pDSndrb1lPUmR6YUVGLS0?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "법원, Kalshi·Coinbase·Bitnomial의 개별 주식 연동 무기한 계약 거래 제동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jbU12TlFlQW1iLU4xbE5sWm5XR0FQUUlOWWR3X3ZGU1duYkhTdzdhMzdYRHJ4b2E4R3ZpOU54TS1ESzE5aHlfd011bi1QT0RoNnpMSjVEM0UxY2huVXZ0T3RuaDV2M0VFMXplUzFqdkg?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오, AI 에이전트 ‘하츠’ 비공개 베타 돌입…내년 상반기 출시",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaHJqWmpoV0h3SmtZbFpKb3NiRDJIMGUxOUhVdjVHclhibHNBeDJ4dzd5RjdVZ1o4eFpzWWMtV09CUzN1WWk1bVM4dzRrT0FjTl8wek9SalVkdEh3X2U2ak90OGw?oc=5",
+      "source": "위런치",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "AI 확산 속 보안 취약점 급증…2027년 보안 인력 수요 확대 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtMjhUT1ZKSXVSTmpVMmxJT0RDWUV5dFVTVEN0aHF3WXpuQmRmcXh5allHNUdQOEF6b2d2UlNlY1ZyRkdfWThzU01BQVpxNjVCX05jQ1lQemEzYWgwUGEzcGxyVUQ?oc=5",
+      "source": "위런치",
+      "pub_time": "05:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "\"설교·기도문 작성에 AI 사용 제한\"…성공회, 인공지능 지침 발표",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JV3hTQmxqclFMR1RTWUt2c2EwN2NnSGtWRVE5SlBXWEljYmVFVTBNY29ITTk5WF9GeThGaVVNT1lyeHlNaWpSUk5WQ1hJRGs?oc=5",
+      "source": "애틀랜타 중앙일보",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "[단독]현대차·기아, 美 엔진 결함 분쟁 1064억 원에 합의",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55LXBMcnlfUnAwaWRjbjhBQ21WWkQ4Z1ljTjJva2ZrXzNvRmpuemR3Qjg2VFVtTFlzdXpBaDF6MUNWU0FnOGJXclRSMU10UWFkejY2NTdUSdIBU0FVX3lxTE9VUVpHbHhvMUZPUExaTlV3QUxTOXY0U0ZpOVJwdG5pWFZKekxqamRwWVVHbkZhMmlzQWtpakc3eEhSZ3Znd3NCLTB3LVpwTEljckJz?oc=5",
+      "source": "KPI뉴스",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "트럼프 \"러·우크라, 새해맞이 휴전…전쟁 이후 최대 규모 포로 교환\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16U05QUjlySm1wWVlwbC1nR3RmeUtFX2VFdFFSVlhYSjQyNUp6MDlMVWk1Ny0ybVhtVmVVUUdFcnpqVl85SGUyUjlIQlpKWGRPY3J4cm92SEpCcGE2YkIyYg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "[월가 레이더] 美 국채금리 5.056%…나스닥 0.7% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZd0xwbUZxNVVSZ3R4WFpudXhIRV9BRE00YW9KaWVyU01teW9LbkFHeEo0aHMxSUQ0Y2tVbWVVNUI1cUh4ZW9BTEhQcDZqQzIxSU1pQWNjMThITnRXbzZV?oc=5",
+      "source": "포커스온경제",
+      "pub_time": "05:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "‘CES’서 C랩 전시관 마련하는 삼성전자..스타트업 글로벌 진출 지원",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sd2QySDFNRVVwd05oZWVUYjF5R3NJeFByQThZUTUtVkhDMVNHRjNSSHhxVzB6Y0Z1Rk10eHI5UmdhWFhBVS1IdFNlSkI2Q09QWlM2SENLV1ZFZGgzS1JMQnZnMWJ6eXhBV0RGMGh3TXNtLVV3WGc?oc=5",
+      "source": "데일리카",
+      "pub_time": "05:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "중국 자오펑기전, 로봇 3년 회수 공식 꺼냈다…경기도 화성에 2800만 달러 공장",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFk3SHExalgtcU1fMEpBU1RRMTZxWGVsSHo0UlpsbHFaajM2SW0zUmNUZzNNbVhYam5zZDhyMnBkU1hpcThPTW1iaW9Pb0Fsc0Q4Y2owdHl3V2xLcnFNVnFrX19RaHg5SzFmUGxXSXVwZHkwYW9TTTlNTlU0R0tPWQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "글래스노드 \"비트코인, 과거보다 빠른 회복세…3개월 내 저점 재시험 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "산업통상부, AI 반도체 패키징 등 중견기업 10대 초격차 기술 확정",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KRlVxdWZWVzZrSlVLczRSMWRBZnJwZ01YcnA0RXZDQ213cXJwcTdlMXV1MWtvTENDSVgxSE83X2ZrU1pOaHRqZ0hwTDdITGR1UW9SLXBkdFY1TXNlUGx6NE5idUU?oc=5",
+      "source": "위런치",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "충남도, ‘인공지능 수도·충청권 미래발전 선도’ 본격 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USUlGQUhGOFpCbVVWSFJ4RWpkRi1sTnc0NnVrSGlzWklqU0RwNzZSWUV0WXVQNGdmeHJVSFNLb2dyVjRybzFMLW56ZF82alAwUm16Y1pnZTY2YklzdHVRZ3RrMlQ?oc=5",
+      "source": "매일일보",
+      "pub_time": "05:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "마운트곡스 비트코인 3만4,358개 이동에 매도 압력‘주목’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vcm5uenV2ZFY5Z0xJTDJqT1JDaWpwZHZKdzZSbVVCZ2J4ampoSVBjSmZGTjctcXYwdkM4Z0o2dnlQZllHbTRhZEE4WjdKU2hxSU5sVGFxbDhyWkY3MHZfUEgwUTlRMHUyM2FaaA?oc=5",
+      "source": "경향게임스",
+      "pub_time": "05:00",
+      "round_step": 2
     }
   ]
 }
