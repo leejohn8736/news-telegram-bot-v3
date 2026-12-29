@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "IPO",
@@ -233,6 +233,166 @@
       "source": "경향게임스",
       "pub_time": "05:00",
       "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[2026 中 AI] 막힌 길 위에 세운 국산 생태계…반도체 자립의 '절반의 성공'",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVXh0cjN5T0hsZzhldUc1MzVOSnloMGREeWhFelR1ZnNJMXRXcVFPdEI3a2hTaFp3T3VxSEQzSVZhLVB2TUhabmdkdG5pQmhKTXpOWG9sblc5RHdnWnVocVBTeUVtMEFUN3J1OVJiSEdxME04aE95RmlLaXBPNThtc05n?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "[김대호 진단] 구글 제미나이가 뚫렸다...AI 해킹 일파만파",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRTN4eHhwRWJPMlQteHA4N3licndtVHBwYWJTc19UbWRKdGMtWUYyV2diTzNoNnpHMUN3U2hJbDRDUFNvYzdZWlNtVFBzLXFLSEFXcXVxT1RHNWRkRjVfU0sxckdtUGRfSGpaeWtFMF9Xb0Z4c3Q4MGhzaVNxWXJmZHdMQUU?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZNFBTOTExeFhLWmVrSnh6T2prakVTWHVhYV9KdVV5SEY4NjRZa3VzSzl2SVkySzZ5eEwxMWFiSF94TWIxUF9PNU5qRDVaNFhSSDBoRmFpNHJnWXpqeHlNazdlNmNTRFk?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[2027년 유가] 배럴당 ‘40달러 vs 180달러’ … 亞 수요·중동 평화가 향방 가른다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1ZWMGlSOGF6NGdzWkVjVlRvWnRicUtJSWh5WDBXaDRod2NPWDhnWVRJVmR0SU5DcjZOZ1V6dkFKUkt6bjhYa0RUMUFkQlc1c2p1VVBXN0wtQW5qUVhaeldhRWNWRFNoenVtM2o3dkNGZk9Nckk2SmJCVFlzN2txLUNB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "변전소 113곳 늘려도 재생에너지 출력제어는 숙제",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ybjAxR0dFWHNtZ0ZqMXc0X3RKWWdXNWtnck9qV3N6SlVTeXZMc0JZdWdOaVZDVWFHbTcwUldxYXUzWkJyZFNsT0wxZlVZaUVzZHRJd3lwSGZzSUZ6dUVIdkE5dlI?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "민주당 의회 첫 과제는 '쿠바'…트럼프 전쟁권한 제동 나선다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qQURVVnBmOHpzMlJQRWw5NVVuT2pYNXZ2WlU2SWYwRTBBU2Y2MFVESEZQVHg5NmNkSmVKQzZpT0RmS1ZLVFYxQ1RGRE1iNE5vZExILTdwc2pod1F0V0ZBMHFJOFRVbjJJMnlCUGFjX1NBRXM?oc=5",
+      "source": "마켓인",
+      "pub_time": "05:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·토요타·혼다, 미국 신차 판매량서 GM 등 빅3 첫 추월 전망",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHlEMFNUTXIzcWxZZm5IZDZpa3M1bE9JMldNUmJ1eDdadjVnV1p3clZGNXRfTDNXdkh1VWNqZWxZMkVJWEEwM3NZRE1kdFZMVldqN0pQbm11azhPOXVITFBJQTNMa1JSci01QW83UzU1REdWazlZZmN1OXJJOHFKSUx3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "FOMC",
+      "title": "[1230주요일정] 美 FOMC 의사록 공개 예정 등",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGakdXSi1UdDNmbUJjWlJ5T19PajJ5WW5LemFrdW5DQ3lIbWViMm1JR1U2cVpEUnV2aWp0X2JYdnZaZ0xCLWl4YXlkMER1d0pYZFhUSXpwMUs2NVVveF96cHRGOXRWQzJFa1l0Z3pHOEFVNm9Z?oc=5",
+      "source": "인포스탁데일리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2026 부동산 키워드]④ 2027년 집값 좌우할 변수는…정책·세제·금리",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rWjlOd3BMVERnMzJUa3JmYjQ5YXp1R3dINzdZUUpsSWlrRjdGcEJqbC1FMWtTRXN2Y0F4Y3oxVFRqRFV4UlZzOGx1RkxTbVJlSlZsNlN5VnVZdW9h?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "해외 전시 자생력 한계 봉착? 의료기기협회, 메쎄이상과 베트남 활로 찾나",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1idHljZ3k2eXlLWkdWMWNsRTRPNGdCRHJEckZjNm0yVnlIeGRwdDVsLVc3MTBwcENQWEZUQWtHbXlKRnB0R0lVVW1YWkFZcnVPbGtRaXVkNE9fNEQ0V0dUM1puV25va0J4MFE?oc=5",
+      "source": "의학신문",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "통신",
+      "title": "美 스페이스X, 달-지구 위성통신밍 '루나링크' 구축 추진…FCC에 사업면허 신청",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Famc2RXdjbUtVdHJaSkR3TDl3dFNYc05GaS1VNFpFVUxpaWNIYWJOYzIwSzhDcXdCM09ndzV3Sm9wMl82SzRHMmNzVmRjcC1ZLVpUZXAwSlhGQS1nMWZIdzR5V2Y5NnhucHpmRQ?oc=5",
+      "source": "생생비즈플러스",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "심평원, 소멸 예정 공적 항공마일리지로 지역에 나눔 실천",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zc0hoMFVPX1huUnVlRUhEUWlBMWd5TUFyQ2ZQLTFjLTIxemVRZjAzTE1uVDhVX0RZbFBjb2tOOFlVSU5PT1ozTUFBOHc0VXdSZW5BS3pYaXgweDJydlNQZ1ljSXRKUlliTXg0TnVR?oc=5",
+      "source": "간호사신문",
+      "pub_time": "05:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "100만 '바이오 빅데이터' 새 사령탑 찾는다…2대 사업단장 공모",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTko3QnoxbGNWY2QxLUg4Ymx4Y1Y0OXBlMDJJZ0FBZGJubWhRX1A2MGpydVhCM0RkQzBRc1k2UmtURXQwZVdwTEFVNGV2cXJrQXc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55SW5FTldOWlZVWHU2TDR3SHNJeUM2RXZqUnhlZDhvTHZybmRkZkpNWkJnRFJZQ05XblpScWZYeTZYZWZyT3kzcDMzZlZKdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "[2026 에너지·친환경 기술대상] 배터리 없는 친환경 공유자전거",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNZXVfTXBPSGZMeTB3TG44eFFjYTQ0em9OMDA1Qktla3RCRzdaN2xQbVJ0T1dheWV3ODg3NXl6VU9vMWtHT0JHV19EM2x1RFMxcWNhSlRn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "무기만 잘 만드는 시대 끝⋯ K-방산, 무인전력 지휘할 ‘AI 두뇌’ 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mZDhtQTdkUktZVmo1ODFOV3AtV2Jqem9FMW5CVHZSYjlwZmVrdW9EZVhtTm9wUXpmaWstaExlM19FTUJGSFVOelROdjJHM0daWWYyZzlpUVM?oc=5",
+      "source": "국민일보",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcDBKWFJaRURrdzNJOXRkWkpYeHhrU01kQXptd2szd292SEF2SjNXbklsUVpZZmxQSnY4NjFiaHBwejZ1S3BvcndhSzRVQ3dyS3AwSG1Selp3Q2PSAWBBVV95cUxNNng0ZFdYc184Y2s5RHoyS2FKb2NJU3pWdEktUjRNT2dJTElvdDNVSnJ0Z1V4MVo4c0h0NXN2OE5FWUZVVE84OFRyZnpvVl92azg0eXRrSkw0cWE5YWJjeWc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "[2026 에너지·친환경 기술대상] AI 푸드테크로 식품폐기 예방 나서",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13dzhJR2RwUDFYM2lURWdGd2txZWh0VW9nTTkwTmRCajg1LTFjUWhiR1cwRlMtMGlGT1FlLVROeC0xbEhpMmZwYkN6SnZpRVZfZGFkbXpR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Hanp2dG1ZN0hPdUh3MWlEbXZPaW5sUlRmSV9SR1N2WHRFYnFvMlFDbk1aN3VMcjNDemJWTHpSamxmZWdWMVlITFJOVjJPZHdTeHJZcDVGbFJLUFlzbWhVM01YdXZ4bTA?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "“이 글, 사람이 쓴 거 맞나요?”…AI가 쓰고 AI가 읽는 시대 [트랜D]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UGU1MzM0ZnBDVkZkRUNTa3d1enVkMUp0VkFQOWQ3RTM4am9ac1Uyb1J1TU13VGQ2TGVvNV9od2hjbFhKc21GemJlbl9ETTE0T1VxNHB3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "06:00",
+      "round_step": 3
     }
   ]
 }
