@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "철강",
@@ -481,6 +481,246 @@
       "source": "한국공공정책신문",
       "pub_time": "18:28",
       "round_step": 2
+    },
+    {
+      "keyword": "2차전지",
+      "title": "[12/30]투자종목 모니터링(반도체 장비, 2차전지)",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzFwZ01VekF2aWdSSFBwNFVWTlVub1huVDdXRWQ0VUJESU5YRnczelVueDI1VjJ3M21KSllrOWVzT3poR2NIb1BKYy1rdThIQzNmMEhjZkVZZFRqTktITnlJRWcwRDhxdWp1OHhoYnVINHNkalZacVVmcjNNRFZBZ3B6Ri1LQ2gzMnAxU1NTS1h1Zw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "18:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WemtjLVRrUU93NWhJdEdIYmNtUzI1b2xzbVFjS1NCTHFtNXhaYUotZVBacHJnOGFualdYdmVUZlFRMmkxc21NR19FVGFFLTBwWENSYWpjdUtwZlhFWE1NNC01VkZDMFFzX0E?oc=5",
+      "source": "AI타임스",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "연구개발비 가로채고 주식 선행매매…광주공소청, 5명 기소",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00di1aTWMwakVWZGxrcGRpUUNEWUFEdm40NDhCa2FXaE5pTWVGd3RqaVYwdjZzWlBaSzFwdUd4SXhYX2lrdnBwZWFIblpzdXppdFQxX1Q5enVFckVDbmk0VtIBeEFVX3lxTFBuTE50N0RNS296TjdKbUZFTW5hTjVqZDFZT3lfT0t0QXAzTnFjUnItYVQyZjlpWEhieDZMcnNxaWRyOGc4ejk4UGh0X2hOOHdEWWczanh3U2tFblhKNkdLdDBwRDlDYy15Nm90MmZNaGdLVnhBRzJRMg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "18:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "정읍 고부천 화합 한마당…역사와 식량안보를 잇다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxa2RCOU9ENkFSNXNTaEtxaDRoOVd4VjZpaHRpdWU1SkNwc2V4aUNvZlN5c2xQZWdtVXYwUmtBOG1YTGlVYlJyOGFoOHM1aTRJLUs0?oc=5",
+      "source": "유스연합",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "성과급 6억 SK하이닉스 제친 '킹산직' 만족도 1위 기업은?",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjZCbnctM2RpWlE4TFNQS1lpVXRRQmxBMlp5ZmxuUGFETjVzQVRmekUyN2UtNkFIRUlNYTBhZ1YtbDhCai1za0dMb2pmVmJKNm1CcXMyWUpHM1pwOTZzS0I5S1ZkRG1GMlN1Qldsa1pyelJsXzZZXzNkNkJiTUV3VQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "18:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "AI 해킹 시대, 보안 솔루션 도입 우선 순위는?…",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nNWxQbkhWV0YxdnRRRmY3aTFncWE1SHVlSFlNNkpjakp3Rjg1MHJ0YnVrQWVZaWxGd3d1QXd4aXY3RjM1ZHhvTmU3Q256bXJhbE92T2tRVXA0WEhWWlV3YTdnR0tzVzB6QnJlcA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "18:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "충남 예산 화학물질 제조공장 폭발·화재, 협력업체 노동자 1명 사망",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QRVRmaWxkQU5hSWFKaWpldExISU5wU3p2S1FZYWVuRUM0dnpSWldvcUVYU2RfQmdoeXhlamtGN2M3LVV2VlZmZmsteldGOE9kM1c1NUNYWUlmOGJXaHVVcElSdGF0aW_SAWtBVV95cUxOMi00bkduR3IzT1RYa2VJUUljLXRHXy1mWGxIbW5oWEI2MUVsM3J5cFVFTzh4Uld0ZnRQSzlObFVTRU5WS0xkWUpVQWhJQUY0RUVXT094Y1pFaXlQbDV6bHNEN2xnRkxoaFRDOA?oc=5",
+      "source": "CEO저널",
+      "pub_time": "18:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "제주항공, 109억원 투입 김포공항 격납고 확보… 자체 정비 역량 강화",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16VGg3bTJWb2NuaWNZVlo1Q1ZKVTlTQTZlZnQ5SmwxMXcwVmNJUF9rT01HT0lmYWJINTh6SF9ua1NsTjh3TmdteEh5cW1qcjJRcWtRNlV3Q211Zw?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "18:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "철강",
+      "title": "철강슬래그위원회, 철강슬래그 재활용 제품 품질기준 발간",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YLVlXZnBvci1fRHhhSGN6NWxuVmVFc3U2NmFVSmVkcEpDYUlWeFBJd2w1cHduNGJtWkNsLVNlaEZHTkdFcEQwYkFDZE9EZHJhY214VDhINmNubWtteEh3Ujh1N0llSnJHTHdJ?oc=5",
+      "source": "한국건설신문",
+      "pub_time": "18:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "석탄발전 이후의 태안 “청정에너지 산업 거점으로 재편”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RbnI4NzRUMTBtTlRFNGx1Z2FYeUdHamFxUV9FYS1OZWpmRXdTYW9uTEVfMnJvVDhiZnNOSjRMVEVkSVZFbGs5akthckRhX0cwTFo2WkZEb3N6T2lZOG96cTA2dW0wZw?oc=5",
+      "source": "인사이트N파워",
+      "pub_time": "18:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "반도체부터 로봇·항공방산까지…20개 특성화대학원 뭉쳐 첨단산업 인재 키운다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80UnJpNDg5NF9jVFBDZzQ0UnZsQVBQeXNVRHRBVXBrZUNNcjlzNGkwamxUY3hBSjhTVU15eUpEYm9CeUFobENiQjNydFlzeTNteGFpU1NiVWlxMWFMVWVfaXZvZzZ1bERGWGFV?oc=5",
+      "source": "산학뉴스",
+      "pub_time": "18:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "[2026년 증시 결산] 美·日 증시 제친 코스피…AI 반도체 타고 2년 연속 질주",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tX25uaWFMTERfcDR2UW82VHNjYkZkWlNrdmlnM3JOVk9pTjZ2MEpKcmR4UWs3QXI4RXNRVGNtcXRMMEpScHpmWXVxWl96NkRuUUEydkxaZUp2dw?oc=5",
+      "source": "아주경제",
+      "pub_time": "18:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "FOMC",
+      "title": "비트코인, FOMC 앞두고 5만달러(약 6700만원) 하회",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xTk8ydzM0RFVTTGFVRDJ5cFpaMDZsX2FYMzluNGI4RUV0TDRfeVEzRXc3Y01WNlEzM0FmNlVuN2pldGpncm1qRVY1ZjR6UGNGaVlza0NxNzDSAV5BVV95cUxNX1FyMTE4Z1VPNTNrQkVzQ0ppN3hycktqLUFhNlJnUnhZMlBmQnBuaUpucXc0aHpfSjJYODFmZVpBWTlBZ3lIQXdZbmo3SW1YVXJRT0VlWldBZlZzRWNB?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "18:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "포로 교환하고 더 싸운다… 전쟁으로 여는 푸틴의 새해",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45dmpXWXFYOWtCYm1aQmpkZmJILXZudlZQTzVhTHFtZEJXUVVPQ2xuOUFCY0RzM1VocklkaVNZZjI0bWEzZURQY1BLM1JiSVplSXVhX2xHdmlxOHBDdVZFUzA4RGVTcGF3TE9LTVlGYzJFTzZUcDNF?oc=5",
+      "source": "서울신문",
+      "pub_time": "18:54",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "도난 24년 만에 포항 보경사로 돌아온 조선 불화 9폭, 보물 지정 예고",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAydzJWRW9EcEUtMjQ5VXdsWDFIOVBEWXczdmRnWVN4eExra0I3aW9iLW9xbU83a0l1TW5kTDNnaUFpd0tCUVV1aFFwdVp4Y211b0ZLaVN3cm9ySlZfRTQyZ2w4Y2JfS0FuS3l0R25PYw?oc=5",
+      "source": "경북일보",
+      "pub_time": "18:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "한국 게임 인지도 71.9%로 상승···해외 이용자의 선택 기준은",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZFBWdWxwaDNYSDJ0XzlMajc3NjNWQWYtNUZJemtGY2taN0NnRFl5dXJVTnBxcURrY3RZVW0tQ0NEYXRfX3dseDQ4NDQ3SW5uRzhZQm9QbEZZQ09KOUs1MXo3V3c5ZU5kdkgtSUhB?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "pub_time": "18:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "IRS 금리 하락…한산한 연말 속 단기 구간 오퍼 우위",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ25mUGJSaGVXc3ZEVE1FZl9zTVFkR0Uzd0ZONnpqczk1a3J0LUktdTZqM1RlWnIwd25iYThVa2k5S1FRYmYyN282SlRmX1NQUGRGRlk0cWFSTXNCOXUtRlZOVElhOXZoMElRc21HY0fSAXRBVV95cUxQQ0pnV3NwTmMxb3RQUDRtTnhmcnMzc1hNeG9lVHJmWEdNRDVzV1NqUHo1bmZ0OWlxWXhvNzlMSHZtTm05UlBrazBPZk52cXhTalgtVUVFd1lub3FJOHh2U1VPZjlJVmxxR0VHRlRUS3ViNDItSA?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "18:39",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "[과기원NOW] KAIST, 몸 움직임 따라 늘어나는 금 전극 개발 外",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ILVFvS3l1NmpuRDMyLTRXWm1pdDRqZTJVOXphY3ZsZmFtTWx4dWJXWXlVUFBSakxtTU1vR196V2NZcFp6N3pMRmF3Y1NicXFfVjhlYQ?oc=5",
+      "source": "DongA Science",
+      "pub_time": "18:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버·두나무 '따로'…원화 코인판, 금융권 셈법 꼬였다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MFdBd2xOX1JtSVBUZ0lvUElYWXBDZ0V2UTduZTZRbHlkUTFnZEZJNDN2NDJCLVVjLWh5bVRnMDRfX3FQdS1IQWE4UGFiSFo2cVhBanhvNzd0X0V6a2Y1YmN5MlZyWVdoa3ZZ?oc=5",
+      "source": "비즈워치",
+      "pub_time": "18:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "새해맞이 겨울 여행, 바다가 보이는 5성급 웰니스 호텔 5",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOc0NaclU2X2hSU0RRMUtzU2FZVkw2YXcwSzNacTVDZ1NWMVNINzV4LU9JMnZtMnhrTElWQ1ZkdHpsaEdyVHI3WGRCNXdLb1FDdDZUOVB3WVJaLS1YZnZHM1RFT2JuWGljOFh3Mk5ya01KMUZDOGVyZktmTTNpNDQ3Qkd5Wm1DRVd2ckk4ODFmNkJVSEJORldFa2Zfa2lBQ3BGa0VoYmR6bHhZdmZmSmxoZGpTVm1EWkRaU2pKaUxvMkhjR3pGQlcteWlhYk1zMjYtWGpGUzVRVUNlaXFIekNKMDFHcDNQakgtUFNfRGZEVjNfVzFKVURBV2xQQmNDOEU1NDRoVUlOanItSVJKQ3hUQ1MxS1RTbXZZdFlZT0tFTzVEOGFTRVZ5Z3VhQW5aLW1ha2FFQnNDb0JNN3JjZ2RPNDlUMzZPdE1uNGhqQUtRVXdBRWhqblhjNw?oc=5",
+      "source": "지큐 코리아 (GQ Korea)",
+      "pub_time": "18:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[단독] 인도네시아 “엔비디아 칩 재수출 없다”…통제 마련",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZRlhnVHozTDN4T2tMazRDWkZELWlpbldjMlczUzdiVmFBc3FFVXNYeFRVRkF6TXNaY3lJLXZfMnVNWXYxUkRHNk4yNzQyZDBkb19ldEVuZk01dVVLZkw1WG45dzliRzBQWVlz?oc=5",
+      "source": "한스경제",
+      "pub_time": "18:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "전북자치도, 제17대 남원의료원장에 강영석 원장 임명",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yUDZYT3dQU3prTjVwN3gyOEx5ZjBVYnV5UEJaVVp0WHdIOURmcXNobnctTVRhLWlYR1VraVZFR1RhMGJjdGtQVjZTclpVZDNNOEtyTzdFNnhkWktLRU5OUFIzMnhwQQ?oc=5",
+      "source": "전북투데이",
+      "pub_time": "18:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "[의학바이오게시판] 서울아산병원, 국내 최초 비뇨암 로봇수술 연간 2000례 外",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aQnhJcG1lRzd1S3ZJY3R5R0VrcVllT3A2YktFRmpOamZERWU5aTRlcUJyeDFNelpiV0k2REJsQU42LVpQUENnTEdQTE9JVUZicGlBTg?oc=5",
+      "source": "DongA Science",
+      "pub_time": "18:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "양주시, 인공지능 행정혁신 본궤도…스마트행정 플랫폼·법규 정비 시스템 구축 완료",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zYkVHdmFvajlGRHVick9MR2ozQkJNVmxyVU12QktRamxzNXJKbS1rRUNLTC1NS2l3Vlp4Q3BSMHE4RllTZFBNeXBHVzc4N1E5YVFURjUyczBMS3RxMFhXa2Z2a2VSS2M?oc=5",
+      "source": "이로운넷",
+      "pub_time": "18:43",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "더존비즈온ㆍ포스코DX, 제조·ERP·AI 결합 공동사업 추진",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWjNMMTZrc01qcFZzc0EyTzljZkpsQUJoVE5STmtZWHowN1RVWDczOEU3ejJXemtyZ1RKMmFFSFhocVBYa3BwcXRYQk1iMzRpTFo1VUlWdy15RHJqMWVJQVBMZ1ZWbFotT0Mxc1BaTUVQSVE?oc=5",
+      "source": "대한경제",
+      "pub_time": "18:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, 생활정보 담은 '구리생활지도' 누리집 개편해 정식 서비스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tN3lsRXNlU01ES3NZYjdmV2daWmZuZldXSURxWnd0aENNNGVtTm5KQkRnZmZlZXdVbHAwT0gxVnN0OEFfSmM5WWFWQk9mODdranViQmM2WDBTbldLeHhuclF0YmY?oc=5",
+      "source": "매일일보",
+      "pub_time": "18:57",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순, 이집트 외교장관과 첫 통화…중동 정세 논의",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbEI1dkNOLXNhWGJKbFdJY0JPZEZSZ3A0S0hBNlJyUnhOUTRjaVk2cmJ5anh3UkkteklGU3g0RGhSS1JZdGJaYnVwcVhTZFliWWU5TTd6X3NhZVHSAWBBVV95cUxQUzVMZVp5aWRRZ2h6M3FVQXpaV2c4NThIaFNRbWppT1VWcDRheXU4OXF0Z2F2bjRyQkZTRGM1cDdGYVpSRWRtOUhXVklSeUI4WDhiUlFsOGtnTThBQlozV0g?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "18:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "자동 주차·음식 문 앞에 배달…로봇 품은 ‘명품 아파트’ 뜬다",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05SHpnQV9rZm1OMkJONC1qYTJNMHZfc0VVOFRDYlV6ZE15VndDaS1CbVpUS0R3MUUwX08tNmU1RElnOUxNUTlUWGlWbGl2ZHc2SWtfczB3Wmg0SXZHOTRPcXE2Q1FRMTdvMTRQb01nV1JxSE1hLTljd2pjdw?oc=5",
+      "source": "서울신문",
+      "pub_time": "18:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "GM 이어 스텔란티스까지⋯삼성SDI, 美 배터리 '독자생존' 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iLVNiY0pEUTBUMUtGU2NaM282RU9KY2FfblpraGpJdy1lWUYtSnd0RzRLejhXQTRjSnVDWXo0b1lNSk4teGlYVGV2VQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "18:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 노광장비에 21조…AI 메모리 증설 가속",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kRGs0NVR0eHk2Y2pfWDFUTEthNkVrZm9mTkE2Wm9LZGxVeGlrMVR6WThLRTZaRUJrbUxGM2xXR0REaUwwbWVwR3lUaVlHRVZRdDd3WHF1YXhjalVheDlVendYQXI?oc=5",
+      "source": "포쓰저널",
+      "pub_time": "18:44",
+      "round_step": 3
     }
   ]
 }
