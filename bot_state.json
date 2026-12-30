@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "외교",
@@ -113,6 +113,150 @@
       "source": "비즈월드",
       "pub_time": "04:36",
       "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "정부, 금융·통신·공공 핵심 시스템 3천여 개 보안점검…2027년 1월 보안 특화 AI 투입",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfN2M1NEN2Qzk0UHFnOG5wUU96SHU1U1A0M2xkTzBPZDlmcWV2UEk3TGpwRTRwQ25Sd0VRbDlkZTV4U0xkdG4weldJLXRJcW91ZWg0X3ZibGN3VkdQMkFVZTVtQUNUYmstZHk3Ug?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "서울대 시험서 또 AI 부정행위…1개월 정학 처분",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0aXQwMDg5VWhtYm9Kcnc3UVFyenJ3TTVteG1jM3ZVQkxadnF3WjNBZkZuME0zNmVsek1DczROTTZRZlZDLUV6Q0xZREY1NEJpU1dGQTdBZVdTREpzTzBYTXc3Z3cyR2s?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "[2027 세계 경제안보 질서 대전환③] 실질 국방비 84% 늘린 동유럽 9국…한국 무기 들여와 자국 공장 키운다",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDU1Y2dCUklkc3Q3eTFsczMzbmVrQWhSZnJFb0xYdVBvSFRNR0l6NDdpUERDSTh3dGRhcmZfMjVWTWZrbENDbUZSU09fX2p2a2tMMGF4a1k3X21iSTZZZ0lhZHpzdTZNVGgzMWdNeTF1ejZCak5WWkcxNk9TV3R0Q3FxVlI3Zw?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…셀트리온·삼성바이오도 선택",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WdjFEM3FQOG00NmFoVDF4bFgtY0loYXkxV3NjaU81dmxTQ1BKcG02VDVKTEhGMjd0dEgyU1BhN29fWjM2dHc1bjBjUnlHWTU1d1V1ZExtb3pZTDBQdGNCa3RCa2RXY0VwUW5hT0hMZWlDeDA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "05:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "“여행 왔다가 날벼락”…공습 뒤 쿠바 고립된 미국인 약 만2천명",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54SkdvY3pVUGdjeUlvdW5sc0lSb3RERzJULWRKdHNHcTc3NEpSRmZzYTNHWUtMRHNRb2djT25KajJoUnZyMmxMOWdlSW5vMHozYjM0SlRJd2N3S0k?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "05:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "이재명 정부 2년차 결산…경제는 회복, 외교는 확장, 민생·정국은 '숙제'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmT1lhaXlqVE04NURHSmRGQlVBWHo5bUlmS3VPOTZvbVg1VzR0QXg0QnRHR3Vzdlg5WHBQMHJQaWRSMGJheWZmbHl5NUl3MUJQZVlPaDJHSzl6VVE?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴욕유가] 美 원유 재고 예상 밖 증가에 급락…WTI 3.26%↓",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVT29BNURPdjdSTHV0bnVjb0xLX2dFaTQxMlpoZDc0U1l0RHB2bHdCc3U5a2kwenpyNGpfZEZNblQzRHNjRF9HVUJzVXpsU2FDVW42UjUtR0dZTC1WdjRBT1dwODBTM2VrWmE1aERjTHpwZw?oc=5",
+      "source": "KB Think",
+      "pub_time": "05:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "우크라 ‘킬 존’서 드론이 혈액 보내고 로봇이 부상병 옮긴다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PLVIzYldQajBuRUg1N0RjM3pmUWZraXZXSy1PNDl3bXJWc1laRUdtM0VjbEU3NzhuV1RHM3hqT2EzNGR1WDhVQ3NQaV9mYUIxczJ4UTBaeW5EbXFCalVwc3JwalJoNFBUNDNmck1R?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "2차전지",
+      "title": "[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠린 눈'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91MzNvR3hCYzBvTGltaUZhY2cydkZvQnVaUmF2WHF3bnBpa1Q4ZjJET2JSLUVwdWtDQ2FVcTI5czM5WlJBUS01MjNjLUlxWmd0dEpRUmpvRHFqTlJPMVlMaEh4NjNyRVluWDBPb1JFQ2RUdVk?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "05:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "1000억 주식 기부하면 세금 245억?…한국선 왜 '버핏' 나오기 힘들까",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaMHZoaS1iWnNMOU5BR19qSlhlTUJBR3pIS2toQ1h3ZlZ1UDh6amNKd2lqWS1Cdi1oUmFOQTA2WW9ORjNzRUd1NTZVNGFUTDlzbUxQc29Oa3lBaWZjMlBfRGhFMGpXY0xa0gFuQVVfeXFMT016ZFF0OHVfR3gzcXo5dFdmbG5KQjR0R09qY0djQU5vTW1tT2pxc0ZuZ1FyYWxmNnJNaEhHT0JPOG1vNVVvRjJ4cV9US09BUXlteWFnQU1VQ2NXOXgzcWxJZ2ltd1VHM24zODV2N3c?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:29",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "“닷컴버블 키운 그 핑계” 금리 두 번 올린 워시, 의심받는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DRkVsRWxjT0E5S1UxTUtNNVFpV0VPWTNuTkNQQ0g5T01XZ0FJM2NUTWNuZHRqdVNoUTRKbVNUNDZ5VUM3YUtndkhrYVJoQW9TanZRUUJR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[Vision 2027] AI 전력 인프라 ‘통합 에너지 솔루션’ 선봬",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSHVqMlprcDlKVldpUUNHcUtDNVdxYXRkSjl3c056Z2RUemhSVXBVejFCalcwMUU3NEhka3g3N1FCb1k5NGl6MFdTeEFBQTlCUk5CX0VB?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "구글 최첨단 AI 모델, 성탄절 연휴에 '해킹'당해",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tc203ZVA4VUJJdXk1UVNqSHdIdGM1bE55cHhFTTdvRFd5NjJ1Wlg2ZE5EX0laLU03QnVFZWRzMy1SZHdYeXZ5ZTJWZmYtemV0bWNDYzVqTy11QWw5cGFXa9IBY0FVX3lxTE9WbVRqeXlNWkplcVZnQ2JCZ0R0N2NPRFpsVEVkLUVCMGxpWkJMRUpjUkM4WjRGdHAwRUtZcndxN3F6TEZqTnotOU80aW5adTBoYWpVdm9fTnFaQU4xcXhlN0xRdw?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "pub_time": "05:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "[Vision 2027] 데이터·실증·안전으로 피지컬 AI 강화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tVUFMTGEyeXVXRUhkUHlISk90eW9wOGhOZGcwNFgyWS1uVFl6blZhZUZoQkQxT0JUR2JLY1NOWlhlWU1xWGNBclBDVm5XMkJKXzd4QmZn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "FOMC",
+      "title": "뉴욕증시 장 초반 보합권…FOMC 의사록 대기",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xOFN0cVZwYzJsYU1vREdxQ3VLWmRkd0RPSmMtQmJJRGZiZDVMcF9oZGFXQ2w5Wk1vZXhkaHNKWmcwOUZabkZMbURweDk0VmxzTlNvS2l1d1U2Zw?oc=5",
+      "source": "경북매일",
+      "pub_time": "05:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독] 모두의 AI ‘에이닷올’ 답변 출처 논란… 검색 순위 높은 문서 활용하도록 설계",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzZ3S3NVZ3pCOGZwaFZBOW4wUmRJcmhmTy11ZWdFQ1ZXNVlSUV9VYngtcUtvbENFdlAtZnBkRlZONlJzenoxdUtwMW95YjZHRlRsblJGc2ZDNk5vNXVjNHdRWUZ4c3FHRzZZcGg5LS1kaDA5UTZPdWhySzRmVFhBSGtBaw?oc=5",
+      "source": "조선일보",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWVo0bTc1WVBjWG0yeWJxSFVRbjNJVDA3ZTlhZTk1a1B4WXQ5VXpmbmJNREVOZm8xVUpiWmRLUmFMR05RUV9UaXZOMFZ3SUtVa1U0cGdGTzY1c0NINkJWbNIBeEFVX3lxTFBHdkZDcE5CeGFQWTZtck51RS04SmcwZVFNZ09fa1A0SW9wTElGSWpQQkdydGFvd2duZVlvbmQ4Sy1LcGNtWk9nVGJCZ3dpYW5hcmowTy1wTlFYcVdVUVVtSjBqV3cxTm1CWWl1VERxR1hacmVBWWliTw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "05:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "대학 연쇄 해킹에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교직원 모두 적용",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWVpyTTVkQ2NGS2tabEVVS0ZoSXVubkRaNlVQMTl6LWwwa0ozRW93Ql9CeEhKaHYzSjJWdkh1V3ZBeUpBdGxkd0VCNm9vNWlvMVQ5czUyakg0ZnliclljUjEzcFExb1FTeExUSA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "05:06",
+      "round_step": 2
     }
   ]
 }
