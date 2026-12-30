@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "외교",
@@ -257,6 +257,246 @@
       "source": "데일리시큐",
       "pub_time": "05:06",
       "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[데스크 칼럼] 전쟁의 시대, 전작권·종전선언의 함정…안보, ‘선의’ 아닌 ‘안전장치’",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaMkpHMjFfTk9WQ3Q1WTNxd0lJbC11QWt4Qno1ZWx1ZnpFenNRV3otRWZwM3RrUG1FRks4WUZDVmUtNl96N0dTSDRDc1pjUmgyY0VjaVFoTTFQRlJzX0lrWjhBNjFNMkdVSzlCZUNn?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "05:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "[Vision 2027] 방산·항공·조선 경쟁력 높이는 상생 강화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ySmtTYjFzOXRSZ0NuQ09jWFFLTU10MVAzMEVaVXMzZ2NaUUlZTjExaDQ5V3Rndl8zX2I0YVM0QjFEeFVvMno1eWlrUE5TdXNiRERQU0d3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "일본 주요 기업 31% \"AI 도입으로 직원 감축할 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bFpEYkM5N1FpXzNaajNGeFphWXBDSGJsUjJ4aG1XNjBTSFhVX2xCYjRRS3RWQjRPVWw4c2xwbW5reExQaTZFeTQ3VHU1NDhobjFFUjFmSmRvcnQyd2VCUXg4czhlb1U?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:55",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "100개 넘는 반도체 ETF…2026년 수익률 1등은?[ETFvsETF]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pMGJsUnA4QVF6QXcydEI2QVVoN1hoVVoyWUhodjVyVXppYkNMY2UzalFrTGxhTGRWWU5VUURhbUFMLUdEVDhrTzNJOF9MVkZPZVJZX0xsbS1Fd1R0N2M2dUlhbE1UTUg20gFuQVVfeXFMTWU2WDgxSnZWbGt3Q01hbW1sYlEwUUR2ZW13SzZhV05CSTUzRzB0TzZlbTBUSmlta0w0ZV9aazNHX2xTeWluX3ZXcmNYenlXem1rV1R2TDlJZlJiS19rM3VPN0Nmb3AzR2xNUWs1b0E?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "철강",
+      "title": "[Vision 2027] 철강 넘어 자원·에너지로 성장동력 재편",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lcTdGWmRldjNRbGtXLTBMV0ZPUWFCWDA3VFVKMTVoa09nd0ctMVlSZTI1MDVoMG5idk1LMTFtV1VYOE9Gd1dNU0NHbkVyeTJGRUNNOHJ3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가 3% 급락…美 원유재고 급증에 중동·쿠바 긴장에도 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XcWVfbEpIUWgzTWJRXzY2NVZ5cURrLUs0NTFJX0FYWnF6b0c2RmtHSFR1cjM0Wno5elpBUHUwWnhUTE9LSDNUOUNxTHVfQmtyd3B3YWhrZUY?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "HD현대베트남조선, 기본급 7.5% 인상…170만 원 보너스",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2NOSV9mQzdoRW9Ubkp1LWR2eG9URzhpRlYzZER2dTNaSmdJVi15SExpVlc4YWg2RHJvb21UWVN0dXptNnJwSnN0OUQ4d1BnYzEyV1UxcmJIOE8xNFVwUGw4TmtiU3NzVm5GMzJmcjE0NXRGMFVNNlplcFBkY1JNQmRB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:58",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "\"업종 달라도 독과점\"…네이버·두나무 불허에 플랫폼 M&A 비상",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96MGdzTmpwd3cxTVAzdWVLUTdEQUQ4UGtoUnEzcUZ3NzZYMGtRaVBJcUduSEt6YmxYRXVYRGlFMHVnTWdNczc4LWQyTVlNNDhxSmJwTVBpc3I0ZUZLQk1SSG9qNkxDTzdP?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "[경력채용] 씨티씨바이오, 유니메드제약, 오상헬스케어, 아미코젠",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wOE9vVm5zaHpjNl84dHBIUEx4aVVLZ0tQb0thX2tpT2VqUkRqSjdmX3locGZyRlBDUmdXUWpMVkp3a1lZR1lSWGdrY19sV1YzczFzODFxem5JZDAtUWQ5TzRZNjdqUTZPQm9v?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "회사채 시장 찬바람 맞은 DCM…KB증권 1위 수성, 키움증권 커버리지 강화 [2026 IB 결산 - DCM]",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UTVBYbUUxU3UzTTFEb2FoRjlaZFFRZ0pVZ1FDSVRGbkRRUWJreUg5M2VMTERnNmJ4WXlrM3lmc3dGOEs5WVVETXpuQ25mSzVWN1N4TkloV01qSVNKeUtDNWdXd3ZwNm9RSFVNMDNmTzMzNkotZVA5VmQteTU?oc=5",
+      "source": "한국금융신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "중동·아세안 정조준, 2027년 K-의료기기 세계로 뻗을 무대는?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tMVNObDNjSFdoMDZGeGpKdlJVOHhvN2FkR0IxbTQ4RTRPYTZ6ZXJBOUpIUTU4X21KRExhanJpMnNVMFUyX1U2YnRXWVJJQ3ZMSjdsLXZqX1ZxaEZnWjlOQTlXSmZkeEhYbFE?oc=5",
+      "source": "의학신문",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[뉴욕 코인시황/마감] 연준 추가 긴축 신호에도 비트코인 반등…지캐시 12%↑",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5RGphRVZzUG1qZ2NOTlVodGItcTRodUFRQ0ZFdWptZ1Eza2Q3SkZMMmRILTh5MkFkWk9ORTVHX1FNOHh5Wm12a0tQQUVLRU5BbVVPV19hZVk?oc=5",
+      "source": "블록미디어",
+      "pub_time": "05:46",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "[美 쿠바 공습]트럼프, 작전 하루뒤 의회에 통보…\"국가안보 지킨 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uR0w3YjYwOVk1dURvTjJQWXZ4ejlfbmoxWUtia3dKUFJIbzl0bGUwcTFzQThyUXBSUjh5SmV6ZGxwbWh5d1pzQlY1YTlvSVJRWG9QcWo4X19CMFhjN0NYMNIBeEFVX3lxTFBWd2ZocUxwOUZwQkZwdEtPWUlsQm9kNDEwX3EzU0N5ZUZneV9IQjEyRFZiY3VISzROQVVlb2hoQ1BZanpSLXJzb01LT3VlWlVvaEJwOTh5QWN1a1BjaWkxLWJocU1TbWlMdC11ekhwYmZfd08ta2Q0Mw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "05:48",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "EU 배터리 여권 시행 임박…韓 수출기업 준비됐나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tck5IRUxWbFdwVkN1Qm8yMzFFaS1uUW5Ca3RSNno4UzhkSVRManNUeFN2clNhVUpSbDV1RVJoUTdEek9EVDUzUVZ0c192S2NkdHRzRHI5blRYcWJXRC1BYkZxeVk?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "05:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 연준, 12월 금리 인상 전원 찬성…“추가 인상 필요”",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1hEdWV4MzVua1FDUk5fNDBfLWVZSUF3LVZnVTBoN1RIY1I5bmxtRzduMTJaRnNYZ2hlTlBnY3RMdnNjVktNM2Nna09RVEp2X2ZIb2h1VmwyUmtrR1BoZWpGOTRZLWtGdkg2cnhPdzZLcFJPOVgtNUVMQkdDTGJPeQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2026 부동산 리포트]⑤ 세제·토허제에 재초환…\"중복규제 풀어야 시장 안정\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KeHF2RDRqdGlwTWU4VUhCajlRVHJGaXh6VUdyd2xLbDVLQVhQTE8ydWhWdWhESUFMTUJuYUxtUUtkWlNONk02eEdDMU96WFFlVjJxeTNfY3MwSG5k?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "이탈리아 금융권 IT 위탁사 해킹…금융사 약 30곳 영향 추정, 전 고객 신분증 정보도 노출 우려",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rREp0TWNRdnFwdEZTRG13cWxsTHdfWXF5TGdibXd4RWc5R25aSmVNMTVlUTRiUFVWWXg3VjVMSnRCanpCMWJ2TEViSVNxdlBiSXF3cTgzVG1ONjVpSUpLTUdNV0s1dkpBXzJKZA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "05:47",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "LG화학, 내년 영업익 3배 전망에도 목표가 40만원으로 하향-KB證",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UMXdldUtJMml1VW5xRGNiY05GZ0ZFc2F1cU5UTlFrS29rcXNGN0VtZGFuSTFDVWlvTjRtQnFLN2c1Ym1qUHVEcTdibi1jTFE3LTJLQlQyRTZ6UQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:59",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "굵직한 성과와 커진 불확실성⋯'다사다난' 제약·바이오 [2026 결산]",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQNUtpZzhqYTZuNzNyUFNNWDU3Y2tqSU9qSWZYemlkZzhhdTA2bmVVS1M4WG9XWlJOOHdNSTJFVkdHVm9VVE9KRmgtVQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "\"여행 왔다가 날벼락\"…쿠바 고립된 미국인 약 1만2천명",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfTldWbGpMbFFfM3hOVXhwZDc4bW5IbkhDODBtRnhzbXdMNk12MXNFOXd4MWF1SWk2R1l4ZTlsczFjYjZNSGtKWFZOX3Y2bmFIM2JDR3FCRmJJV1NZWEx4YlotYVNFUEU?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:52",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "정부, 이란 반발에 ’전쟁 불관여’ 원칙 재강조",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OaXpPSFBZcVZ6QkFkLWNNeVBvWkIxekt0X1VuamNFM3daT3NRV0RqMzE1UGVJaVdkQnlzdjNlRk9UdTlZZE5PYUtJVm1oM3R0Si1rVjd2MDBnRlJrZ2laaWNmcVJVMEk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "05:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[샷!] 우리 곁의 '착한 AI'를 찾아서",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qWkpROG8zWThDdFpCaWpJekpuLWRLZE9jZWpWVHZESkNzMFZoTEFtSXc5TlpaNEFCM0tXWWNYZEJ3bkVjelhGbEJJTUg5Vm50VEE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "기술수출 ‘훈풍’·약가인하 ‘한파’…기로에 선 제약바이오산업 [2026 헬스케어 결산③]",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GQlozTjhWaWIxSnZDVGZMazl1cGtuMjFXa1JOWjBaQ3UxOGpiN19wR0ljOHRxTk1kVjhBVE9oNGUzN19CcEdxb2dYdUkwVGJVQ2szNXRud2ZQN01kaVc2NTV4QQ?oc=5",
+      "source": "쿠키메디",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "대형 딜이 가른 ECM 성적표…IPO '삼성증권' 유상증자 '한투증권' 1위 [2026 IB 결산 - ECM]",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGOGdWaEZsTVJZMDR1a1pnNHF4enF0TC1HdkV3MG9mSDFsejB0VEtjdzN2dVZlY05LdDhQOThTSmxWdXViUzZ3bUVMcF8tWEdDQ05RdE5PYy1fa3pnNlBfNEN2RkxfRXB2MTlnUlUwNDUySEg2VHJhTUtYZG4?oc=5",
+      "source": "한국금융신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "고 조석래 효성 명예회장 연명의료 중단, 효성家 조현문도 동의해야 했을까",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1NfWVMyQ2MzQkR0UENwS0drYjVlcmlmT1F2ei1MWmhuQ0wyVnJ3RW1zM1lCRkVKRnhNcTdXT2NOSWU3VHp6ZTlrUXNVVndiaG5kVERtdlNZZkFwZlZBVUNYTjVsLWMxVnlTMkZDa0lweEw1NzN0QWxQblVrYVdpZQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "지캐시, 올해 84% 급등하며 1000달러 눈앞…비트코인 약세 속 나홀로 강세",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XQkhKazVpMWkxSGdXNnZsTmxJRmdlWDZFWnA0QmlEcUg2QXRKbi1rcGJuWGJYYkNaSU1PdlhZOHRnMC1KTVZ6cVNhNXdOWTBw?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "[Vision 2027] AI·바이오·배터리 신사업 성과 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ta2RqXzZlV09Pck1TSlNTN3RjUW9zbTQ1a0JLdkd2ZWZDYmZwTXhVbkFvMmJKdVhvdUxGdlpZZzg5eWJMQVVwZkhzdzFESF8tcXNZNGFB?oc=5",
+      "source": "중앙일보",
+      "pub_time": "05:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbWRTaTBiM1ctUHhUNmJkclhNVng0ekdyV1NObHdxbnQxY3ZGeUE3eVBtV285bUtITmFXUWlXUWVkV2xrc1UtMWoxVUZzcHVMeFRpdnFfQVBDWmV2OTZPQ081RjRNNFU?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2026 부동산 돌아보기] 거래 막히고 대출은 조이고…서울 주택시장 '이중고'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5SkRBU3lRb1pWQU45SkI1OUYwTnlpN3pfTUludXBqNWJ4anVyYVFfS095QWlvOTY0RDdwTWtZTFUxRGF2TnNTQUxyc0hGQWphbm9YM1NYRGd0ZFky?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:00",
+      "round_step": 3
     }
   ]
 }
