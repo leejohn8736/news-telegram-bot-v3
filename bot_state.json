@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "에너지",
@@ -553,6 +553,190 @@
       "source": "불교닷컴",
       "pub_time": "22:08",
       "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "6cm 절개창 하나로…서울대병원, 세계 최초 '단일공 로봇 폐이식' 성공",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fVjd3dkVqazlDblo5WGRsZVBFakVhbkRDNXk2dWs0X1VWYldQbDVQbWRxS0Q4d0RlOW02YUdSRW5sQmFRdjRYVjhGNUZ4eko0UmlTYWVKVjQ4Vk9DZjdlZXdRODlHc0FIMEdJ?oc=5",
+      "source": "헬스경향",
+      "pub_time": "22:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "합참, 민간 전문가와 미래 안보위협 대응방안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yVVFYX0xjTUl4UExhOTNZOTFpdXhwM1pTS1NtTXVoV1Q4QWZjNlllNHBvTnlBMjFKOGtWTC0xdEE5dXFFU1RQSFF5MmVhUzB3SWJPcVU2ZkIyZjU2bnc?oc=5",
+      "source": "불탑뉴스",
+      "pub_time": "22:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "철강",
+      "title": "파주시 법원읍, 법원철강으로부터 이웃돕기 성금 100만 원 전달받아 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BSlg4LUdESFM2aWE4RFFRTTFnQlEyWVY5ZUJYN1BEek1wYlQ5ZlBJR3l3U0RMZ2F2aktKUGRWWlNPajJkRUx3SDlmMA?oc=5",
+      "source": "더코리아",
+      "pub_time": "22:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "[자동차] 현대차그룹, 美 IIHS 충돌 안전 평가 3년 연속 최다 수상…KGM, ‘렉스턴 PHEV’ 팝업스토어 운영",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tRHIxd0NvQW1XejBrZkFKVU1mTzZKUW5WdGZORndiNlVkUU5Iems5bFN2MTIwNGtlTklrMEtLeE5VTUFvRDc4eE5qN1RDcFl4aTg1aVJiYmxDV2ZnTmNmS3RtX3BxT2tlN0tBNU1UaXVZdw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "22:43",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbER0ZHExbjhZYkc2bkhkSFFmM0tFV29UUUdyUGRacmYyTVBqaWI5VU1WTEdScjFramtFOTVBSV85Zm82NmpsWjRFMVRUbVFkRmhCN0dn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "[페이턴트] 지식재산처, ‘구리 산화물 반도체’ 특허 분석...한국 출원 증가율 세계 1위",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYnVUalcxTVh4VXZJb1pQcFkyeGpaTjhlRlZMalpxMVZSSDVOMDlqS0tEdUxPN1RDbEhHUXdXWm50TGgtZTF0XzA2U293VkZ3WVJCNzJwejlvVGxyM3ZSOVpDdkJuV3pHVkE?oc=5",
+      "source": "비즈월드",
+      "pub_time": "22:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "서남병원, 의료사각지대 좁히고 지역사회 건강안전망 강화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxdDVLTjVHLWFkdTU5dHJ4Nm1vYm5UNjJyWlJGS2VSWjhpeHpyQmJ6bDZXVVlKUE5TUVVBeGpCT2JKV1Y4aldFcXNGeW1EOG1aMlFXanFrN3RZWjFsUy0wcjNrMXF2V2l6bWdZ?oc=5",
+      "source": "헬스경향",
+      "pub_time": "22:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "올해 디지털자산 해킹 90억달러…북한 70억달러 탈취",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BYTh4ZzZseWJwandLcExnNEt2UnZCNGNZMnBtZGFQaXhoelEyLVUtTjJtbVh0Q0xjM1R5RktrdlpkUnJOZFhXcjgyQklGNTN2NFB5emZkTTQ?oc=5",
+      "source": "블록미디어",
+      "pub_time": "22:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "방위사업청, 광운대와 방산 전문인재 육성 협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3SHNaZ1k2MFBLcWUxWmNTYVNuTUtDYmdMYTlRNU1idlMyZXluajczdUkxZlpVeWR6S05aTGRvdU5DN1N1M3J1YlA3OWpoOFh4S1RtdS1LUzVkcFk3OVE?oc=5",
+      "source": "불탑뉴스",
+      "pub_time": "22:59",
+      "round_step": 4
+    },
+    {
+      "keyword": "FOMC",
+      "title": "미 달러화 강세…FOMC 의사록 대기하며 DXY 107선 일시 돌파",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fcXBqdXBRTUk0aWZwRzVRY1BrRF80NGstSHN5S1BLUGZNc0Q3eUhjX0t6bGpjcjd5QzU4Yy1Md1dCOXNYelhYbXotd0diZjdta1djYmJBazdELXd0Y2NROVF5SmFSZFhjbkh2UDNQYjFWZw?oc=5",
+      "source": "KB Think",
+      "pub_time": "22:35",
+      "round_step": 4
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "자동차 해킹·백도어 차단 나선다…조인철 의원, 자동차 사이버보안 강화법 발의",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ga1phV2RXcXFZbTNBSUJGQ1ZRdWMyLXFFM1htM3huWW1xdTVEaGtxY1FqbTN6NzFFeXM4VmVXUENRSk1RZGZZMzJzb29QbXY4MGhwLXJsMVY1WFk?oc=5",
+      "source": "위메이크뉴스",
+      "pub_time": "22:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美 비트코인 ETF, 올 들어 70억弗 이탈…첫 연간 순유출 유력",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4VVR5NmNLdjV1VUs2OGRhMXFpMWItMFlfMEdBU2dlc3JXdC1zNVB2c3g3aExpbkg4RG9keFFhTWFXek1sRWhQYlB0YmNtUnF4?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[미리보는 CES 2027] 삼성전자, 최대 720Hz·트리플 모드 무장한 ‘오디세이 게이밍 모니터’ 6종 공개",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yNUo1ME0yU09zcmJHSnl6ZkFKSm1NdHFUUzZDTzVvVW1oRnpCak1TSjNTUkRvLWNsSFJsaWJjRVJSQ216X3NqdGViRWJXdVVPRDA1QWMwcERDTHA0blNqbDRjOE96MVo0YTlYajdB?oc=5",
+      "source": "코리아포스트 한글판",
+      "pub_time": "22:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "파주시, 자율주행버스 ‘파주로’ 운행 시작",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZVE1ZS3JFMm41SWhobm9EU2dia2FaYWRIV1BfcEY2ckRNanRFamcxQ0toUEpEa09yd0tHeHd3NDBOX0tBYTZZR3R5OF9jcHduYmNBaU43SGtNMkJLcmJ2Q2M0NEhNWlEtb1pCRnpzaVVHZ1E?oc=5",
+      "source": "동방일보",
+      "pub_time": "22:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순 외교, UAE·이집트 외교장관과 통화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbEtmcV9LSjZxVU53NVdKRzk4SkF5RmZnQnF4N1hsUE5yXzk3cFFwZ1N4eVNtUEV2Y21LaGVnN3pZUS1ic1N0RWdNNDJENEhxY2t5cC1GdHVQSXg0UmNvaFlfRE54VEN4V29B?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "22:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "인천시, 화학사고 대비체계 유공 기관표창…올해 화학안전 3관왕",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYbnROeHRMQlMyY1NlcEYtT3hfNGdJNm04QW9ORmtGeVVUSDA3MTZqeDZicG1IN0tSSVlHQzBHWURqUDZtVGdTZTJLT0NVZHAwbERqTzMtNGJKdVdsRWEwUmQ4VVhiNUcwemZn?oc=5",
+      "source": "폴리스TV",
+      "pub_time": "22:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 9.3조 규모 ASML DUV 장비 확보…메모리 생산확대",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GcFM5c093Unh6bGJFS0pzMnY5RjhqdERKcFlCWkhrYU82bUFZRjllMkNkSWUyTklEZm96dXR0WjJXbWg3UUVVVlc3VkhrMmpBaE5LbDhsVlp3V1pObl9iLXBieF9GZjdn?oc=5",
+      "source": "www.fetv.co.kr",
+      "pub_time": "22:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "조원태 한진그룹 회장 “안전에 타협 없다”… 통합 대한항공 경영 원칙 강조",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OX1I2MjZDZllnMXc2NU9Xc1Z5cE9jY19sRU90amZQbEppdzJacUFyUkVxZHdGRVJpWUwyYk03WE4tQXJ2eFRyVHZMdGppYUlrLXY4RXRhRV9zVnZhNTFIaURoMVlISzVBbnc?oc=5",
+      "source": "천지일보",
+      "pub_time": "23:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "소도시부터 테마파크...2027년 일본여행 키워드 ‘A.G.A.I.N’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TU3IwazFjUnBZTVZsdUFvX2VEUldFMXZYbzM2bFRWcVRScjlGU2pQaTQ2T1dZV1Fxd2ZfT3FVV21lQkY0Rmd1dGVuT0pCOTV6ZkZlRk5yTGpuRHVFOEFnTjZxcVBnZw?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "22:43",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "옷안에 무릎 로봇 '계단도 척척'…삼성전자, 스타트업과 CES 출격",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zbFl3c0s2dl9ER2dJRTZVNEpNSUtSYWpveW9JMDMweUljdjE4NUZEMTNNeUk5cklYcWc2a1NYd0hla3lwQ0VjTG8wc3JBYllFa0JDdlNjQmxhc1pBTDBoVFJRZlBRY21ONkphX9IBckFVX3lxTE1JeUs5c21QU1BfZFJRZEUtdUZIVkl5WjVRZUttYW40dEpMdjZ0NXdicnRpV3k3VVNzMk9qeHJROW9Zb1BrbVhLVHI4cTgxMlRibWk5VjR6SjYxajNEdTJrT0R4Z0YySkJEYi1XUEdMUGhEUQ?oc=5",
+      "source": "머니투데이",
+      "pub_time": "22:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "경상국립대병원·진주선학로타리클럽, 해외 의료봉사 업무협약 갱신",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aRk1zWkJvRWRYZllnVEtkVDBQYWg5NjNoQ2JnTDd5VFJOV3ZKeEJuWUJ2TUpMOTNxOGs1elBDNHNyUzVHSEQwRnFaMWNGaE5jMDMyeEJBSkhRZVRrcHhJSzVTazZYTDU4SWRoRw?oc=5",
+      "source": "메드월드뉴스",
+      "pub_time": "22:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "작년 꼴찌 원유가 올해 1위, 비트코인은 45% 추락…코스피는 美 증시 제쳤다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01M1R4bHRUbllleDRqaVdpa0xSWVVWZDRZVXNuckt6Ymg4MFJEMFZuYUp2UmhUM21kSHJZSkQwVGhBN3hyWHd0OHVST3lWVFo5aEhVcV8yU0J6bkFpdGlqeFdDejFYZld0cmliTVF3?oc=5",
+      "source": "데일리25",
+      "pub_time": "22:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "화순군, 반도체 소부장 유치 전략 착수…용인 SK하이닉스 현장 시찰",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91NzJrLWNubEZYLXZhVHZ6cy1lMHczNHR4UVB6MEltdGQ0ZDNCMS1lR2lxMlQyZ0JVY25YRGx3Y2FrcGduSzJCT1UtY1JDY0xnUFY2UXU4RXN5U3FGekpkRg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "22:38",
+      "round_step": 4
     }
   ]
 }
