@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "외교",
@@ -737,6 +737,246 @@
       "source": "뉴스1",
       "pub_time": "06:01",
       "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[1020 AI 생존법 ③] 인공지능은 ‘스파링 파트너’…‘점프업 AX·내공 3원칙’으로 승부",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEY3Y5Z1A4UVNVNlZMOWZsbG9TZUtJWDVWRmtsTnVWMjlBRG1xU1BaNHVsb0N5cXRZejNnTmVmdzdCVGxKOTI3c3k3Vm5vU3NseXA3NUZ4VHZqNVItb3dLdzl5Q2JMUzAxRVEtQQ?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "[2026 K-산업 결산 조선·방산⑧] 잘 벌고도 고민 깊었던 K-조선·방산…내년엔 다시 뛴다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHXy0tZG9qa1E2LUd5V2lBVTQ5bzR6c1hWaEJPVzIyWFYwbmNjRk9CNHhTSndJZUJXMnFpTldJMGFoWkZtN3A5bkFDd0s2bTR4dG9NOGdqY2RyeDBQUEREMl92cnhYQmg0eUhPXw?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "시큐리타이즈, 토큰화 자산 50억달러 다시 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUWnhHaEVoVFA4UWFhdzd2Ti11RFZLQWtZNEFuZE5kMkRkLVNPdS1Sam9SX3pvRHNicEJJSVNLMDVrYVlfRU0xajdjMjVGMWRkcnlMMWRZOG5UTHFEbmhYUdIBZkFVX3lxTE1vWDc1MVhUakExY3JtMTROY0tRX3hsWXJ5RlpYQk5GdnhsVkZ6eVc1M2Y3ZFBPcWZFb1RIODVsSHlVTkFwVTUzSFdhY3FFUkwxM3hwSHlxd1VLVUlMSEVPd0lySDRjUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "06:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 수출 늘리는데…정책융자 500억 왜 줄이나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1velZ3SW9RMWtidGpZekJNQmpFUTMyZ0xLOWZZdmRiVEJlZW52dUl1SUZYNFFrS2lobmVuSmhmVW5YN0VwY3R5WjNtbkF5R3dyNmFfNWdKNGxsUUdfNmotbUk5bko?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "06:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2027 부동산 전망]⑤전문가·업계가 꼽은 유망 분야…주택 이어 데이터센터·호텔",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LdVQwd3Qxc0RQNlk2NUFfUXY2emJHbzd0aHM3VjFqSmh4aEhGUXVaQ1dBZWJseTJWVjdBeURtMkJyVERDaHlkYkZETzZlc09sWXd1VC0yM2g0eWJiSVE5Vg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 44%·리플 59% 하락…2026년 가상자산 시장 2년 연속 약세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTUxwenZQamhDT09IYjZWc1ozRkR6N0dOSVB3cDJQX3VRTWd1S3VhODlhRGJNUWZTcWhTRHdQUTZvYl82dHI1b0VhM2JMaTBpNlNHNWVWVUxqUmpqUWlpQlIzQnI4WnNj?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "06:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "[뉴욕 금·채권·달러] 연준 추가 인상 시사…달러 22개월 최고·금 5주 최저",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tYV9kYkRJdXpiX19FM24takk4T0hrTFEyN1ozZ0c2QTM2dVBKLW9kX1VZZ0RvZ3hVZnNHSmRYVmF2bUg4Q2hXZmlJZWNBOHVuMS0zeWtyVXk?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "“흥! 난 너희들과 달라”…청년층, 주식·펀드 보유 상하 51배 격차",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4cm9jY2duWmhCVWZBUDlOaHc0TXlndmdYSmJyUW85REt3dEF3WHZiT3hTOHZzeE8weDNZS010MG82YU5LYnpkUzJWTFlsNnlH?oc=5",
+      "source": "문화일보",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "한국계 앤디 김, 美상원 외교위원회 합류…한미동맹 목소리 내나",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwOEZIOG9ma2oydWMtLWQ3QW9hU2gzZmsxUjNNN0dSV1VJdUhDWlBnS0VRZ18wbmpKMTRJbDlTVS1sdHFVcE85MW9GdE1rTEdiREJLT0trZE9KaEFnYVUwbUFoNA?oc=5",
+      "source": "조세금융신문",
+      "pub_time": "06:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[2026 세계종교 이슈결산③] 전쟁종식·평화의 길 모색한 종교",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5cnM1QUt6S0ROaFNfbV9Td3ZDTnFvX09UZzNha2Z1QlVIODJkOC05MjlsRVBYV3NjVVg1akt6Y3RSSFlBcVdOU0hzVDk3YTlXX2tkN0ZHRkNUY3diVHVpSFIyMWIwdlZObEE?oc=5",
+      "source": "천지일보",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 베뉴, 미국서 리콜…2023~2024년형 3만3409대",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tblNaMGloS3pnLTd3LXh4Vjl5bmhieTdIeTczajZkTkhQNEhrZUt3Nnk4VlJTNW1xaUg4b1EtZmRieUtsZ0tMOUtEaE1IZHZNbXpvSm5wY9IBU0FVX3lxTFBaR2ZJelYtSmFNQkJ0LVBnb0ZiZ1NpLXNzNDQtUTFBam1Penhfb3FsSHh3YWtsRjR2YjBVZm1QZDd2dHBnSC1NVUdGd2tIeWRFRWJR?oc=5",
+      "source": "KPI뉴스",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "FOMC",
+      "title": "12월 FOMC의사록 “금리 추가인상 거의 전원 지지…‘0.5%p↑’ 언급도”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcE1wVDdoRGxwXzd2ZXRqbEotcnpMMU1Kczc3c3ZILUxTWEpUMTRHMnJqckdXOGJoQ0QwV1RLR1h3OUFnX1BlUERxMDRmTHBVd0tIM2JR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "06:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "전쟁·Fed 변화·AI 사이클…세계 증시 3대 변수 분석〔골드만삭스〕",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qRktGNXVIdUFIdWlhck5EdGUtOW54aTExVC1oRmU0Y245OTlsMjNxek5RLS1DeXFNV2Q3ZTJ2akVDS2I5eWZ1LWhVME12MThMVmtIR2J6dVVMQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "프레스티지바이오파마 HD204, 美 가격 경쟁에 로열티도 변수…매출 아닌 이익에 연동",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RV1RWdjZPX3B4MTFMb1hXaFRZQXRzWGFXNTBobjVRazVjLWhZSXE0WlA0ZXdQMk1raWhVekVnTXFxaFpJTFpSakpmb3JlZjAwUHNQQjRhM0ZYTzVGeHpnQTZzUjdOSzBaZGFuOVpuU1c5UQ?oc=5",
+      "source": "메디코파마",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "뉴욕증시 새해 앞두고 하락.. 엔비디아·SK하이닉스 동반 약세 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3Y0ZCQXlRZjFvSHpZVzdBYWVubkFJelUzOWdJdXVzd205QXBWSTV1NzhqYWRBb0NkQmFVTWxNZUg3LVpzSk5UOG9Mc1dUY19OY0VBVjIyNUEyT291WG5pMjJlbzB4V21tYzVfOQ?oc=5",
+      "source": "지데일리",
+      "pub_time": "06:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "LG, ‘휴머노이드 로봇’에 승부 걸었다 … 전자 ‘관절’· 이노텍은 ‘눈·손’",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iX0lGZXdIMkhJUThoUWRnd1k0TDZZVjA0OW1IUUZXRnAwM2dpdk9OMjE5VGpVNTEyNWNoMlh4dlphMnpXaGROdnYydXRBU2x0VlhxVEhaQmw0TGFpeFhhdV9Qem1PMnB4?oc=5",
+      "source": "CEO스코어데일리",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "[빅데이터로본다] 전자결제 상장기업 2026년 12월 브랜드평판... 1위 카카오페이, 2위 카페24, 3위 NHN",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02bVN3TUU0ZDhjWklZVFFIOW1aaG9wendPNjNjbHBjVXpYQzAteHVSQnpYLWVaM0QxOGs5QmcxRHUxaE9NZ2h4cENIYmtaWmhEdmtsbzh3NFBCblpwT2xXSl9UNWwzQU9adjI0?oc=5",
+      "source": "일간투데이",
+      "pub_time": "06:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "[비즈 인사이트] 네이버·두나무 불허…은행·핀테크 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02cDN6cHNyQXgwRDJqaHJDTGRsQ20yOWpuM19RbWZxY00wcGpzX0o2a191eWR1MHhpTGNBQlFqTXNXV0Q2S2tCQUhiRnFZYzhaT2ZqVUdERkdEOTI0dmc5WUFONU9STTI1?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[2027 해외 유망주] 화펑시험관제기술① AI 반도체 자립 물결에 '테스트 장비' 날개",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yclNYNFhIWnRaQUFzUUg3VE41WFFOQlYwUzhGR1cyemNrTG9vV3hZUEVudl93SXphVzdxdkxRWFhXU2pjRWhweXhxRmVCbEZuLWdSeTAxQXN6MmRW?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 등급분류, 이제는 ‘협동 모드’다 [BKL 게임&비즈리포트]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDVUg1VzhrWVUtZ1RJdzF0djh4ZjJZN3VvN0E3aGRRN2xJdDBObmdIOWxYRldfNmtvenZtS1hoWjQ1aE1BVXZzcVVjUzBPUE1IUFFzNA?oc=5",
+      "source": "매일경제",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "전자결제 빅데이터 36% 증가…카카오페이 브랜드지수 두 배 넘게 뛰었다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUNVp3U21mcHAxT3ZCcFJtNXJpUFhGcTFBS1NjTmF4MTUxT2lUT09zNjJPelVMYUFKak1pMEFCYkNTdmN0elJLdUZ1b1hkRHdOVWZJOEM4WVBabjhBOGJOQjNUd0NHTEFWbEUyeXNPR1M0Zlk?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "구글 이어 앤트로픽에도 해킹 시도…침입은 실패",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55LXJaQzVyUV8ySU9qcHgtcXRDaDJmVFFZRGRTaGViOXJKWjdKTllpZFh3Y1lnc3l6MEpyOGdxVTgtQ0NxRzBtV2FQbF9RY1BLUGFUcFNzNWNEVDAwUTFzRWxzSWZ5cWwtbzRJWWRMS0w1S3Ey?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "06:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "[2026 송년사] 박동식 사천시장, 내년 우주항공복합도시 조성 박차",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kSklBNGVLQ2lqT056eEQtQS1iWWNRcjdQd1A3TF85TGJjYmhXTnBSWl8tM1hKbi1fbXZPWHFJNjVYdEVNc1hBZHNnbWsxSnoxQWhPaDY4R3AtR0ZTZjR0bjYxcHptUlFTcHc?oc=5",
+      "source": "천지일보",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "[제약사 성장점검⑨] DK센텔리안, 화장품 성장에 매출 1조 눈앞...미용 신제품 육성",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMXl3Z0t4S01QdDN2VUlNZnNsTlM5SDdaNlZSRFQxSjJRU0VraVZkY2ZMUk5UdVdaNVVlal9iNWotVUd6bl9tbUhpQnc3Q3V2ZUFQcFJFbFEySVpsYlE?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "06:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "[미리 보는 2027]ESS로 버티고 전고체로 승부…K배터리 새판 짜기",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TOGprbnFSRmpQME5Nd19QVGZCV2tWeWdwR3FuaDYxMlhuOWhrU2duRUVmaGVCbGxsNnlBbU5EZ2E3dFVtUWxHeUZ3bUpKZGVKZjBhUllWQ1hNdUxpRlY5NF9JQUN0MjV0QTFtMw?oc=5",
+      "source": "비즈워치",
+      "pub_time": "06:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "전력망 투자에 구리까지 부족…HD현대일렉트릭·효성중공업 관심",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zY2Q5eGVTLVQ4bWFVaV9tLTN4NFlfcmItd0ZqemlSczVGaFpuUzhXZ1lBaHNaX1FtdWtXQ011ZVhEMEhRLVV1bm1vTk9rY05HVnpuNmhPZEgycUNFODFMcnFIUVJURTNkdGV2bGNjZGxzOGM?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "수혜",
+      "title": "AI 기술 탈취 공포 확산…파수·모니터랩 수혜 '모락모락'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EZXkxbzZxd0lZbHFKU1ZsODJZZzZuZWc5M0VHX2FET0s3S1ZCRzh5UmF1VV9GWF91eGhvQ0xXRDkweUNmMm5NbzV2aWJTX2RuV2hFTGRCdFBIbzYwLVN3cnRabUNnY0xEX2F4OFQ2Mk55WTQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "06:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가, 美 원유 재고 예상 밖 증에 급락…브렌트유 2.62%↓",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0RnA0dnp1a0NNQ3E3bTFnejkzZFppcDk4cTRxcXM4MVVEQy0zcm43V1JTLTk2RnRhRDg2VFFfZmdyc3RDZ1pldGlyMVFYSlpzSXk3Q190LVpGNXZTTVRLbdIBeEFVX3lxTE1YbTJPdUxJWE4tbmk3TDJ4WUd5SnFOWWJHUjNWQVZUVDRvdXhLOXVxZlFpbkhlbW5nVXRpbU9iZjdoMDhOTkNJcE1qTGd4TTFQdkRsZFJkUThVcGFGd2g2bUJNUzFNTWRkbVBUN1Q5WjlGOTh0WGQxeA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "06:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "[2026 송년사] 명현관 해남군수 “에너지 넘치는 농어촌수도 해남 위해 최선”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43RG9Ic2pMUXRBeEpDUmV2c0ZyRThVUlYzdzhYQ25qbkJYNUJaV1RKZklySEVVZ0p5Ujhya1FtRVRqU2E0c1lLVjhmMzJqbDROSm9qNG50VGlLNDc2ZlRFdmlKRVRHUjBEN0E?oc=5",
+      "source": "천지일보",
+      "pub_time": "07:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "연준 추가 금리 인상 우려에 뉴욕증시 사흘 연속 하락…다우 5만선 붕괴",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3MkZKdmtJbW5rVnNsdmFuT1NGOF9lYTBBVy1jMUtpWGxnTnVKVjhja3BlNGFiRDF5VmFRRmo2ZHkzV2tsamFzNjJCUnJnVEt5b0YxMHVCM1FzbkVtaTZIOQ?oc=5",
+      "source": "www.theconnectmoney.com",
+      "pub_time": "06:55",
+      "round_step": 5
     }
   ]
 }
