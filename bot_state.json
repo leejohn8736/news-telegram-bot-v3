@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "에너지",
@@ -385,6 +385,174 @@
       "source": "메드월드뉴스",
       "pub_time": "21:10",
       "round_step": 2
+    },
+    {
+      "keyword": "FOMC",
+      "title": "미국증시, 나스닥 선물 반등…FOMC 의사록·국채금리 5%가 변수",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MZkpVYXJXTEtsM3dvdG5ramhiUUxrbWJCcEtjVUdHNjhpeUFZdmQ3Z241OE0xRnduTFU3Sl9pTlBNYVU2RVNkUDJRYnpsemlLeDdTSTBVZndPeDZGU25IQTZVSjIyZjcwYmxVWDc5LTUxUQ?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "22:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 9.3조원 규모 DUV장비 구매",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NZUlYTF9LdVdKV1VZV3EyZFVmRUFucTh3U1VuaVhkYnVMVEx1bHVTYThhbG9OQWR4RE9ubFNjeXczV3VKZk44R3BtMFRmNEdUMnBWMWV5dUladTVSRjRIZGVKa2FPenR2TDQxQQ?oc=5",
+      "source": "중소기업신문",
+      "pub_time": "22:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "美 법원, 예측시장 주식 무기한선물 거래에 제동…CFTC 항소 예고",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CaDZ6bTdJWExkaVdjWTViaXhWUzhJTlEwN2lhc1JpS3dQbVVPQk1WSnNEd2Jqc2NKSnVGbWd5cFQ1cy1DMjIxSUEwa09IbkRV?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "[에너지이슈] AIDC 전력공급 확대 바람 타고 원전 수혜자로 부상한 원자력산업협회",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VbHlDZnhra0lTX1NLcnZSREttVC1faF9raXFITkRoVUstR3ZUc1RkNVRBdEltYzV1RlBjbi1fYnMzWjNfci1lZk1WUld0WldrLVdidG5WaFlZR0xPQXlINk5rcTBSeXM?oc=5",
+      "source": "산경e뉴스",
+      "pub_time": "22:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "'AI 휴가'부터 '스포츠 커뮤니티 여행'...2027년 9대 여행 트렌드",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNYlV3N0IwMUdFcUxGR09COVp4R1FEbnVpZHdpT25HcmRhWHRfMFNqc3ZVWUxkX2pEci1uNUxsdms2d3I3dW9oSUFzWGhUdVVOX0Jydi1jWEV1dEVRd3pzZzFXREZzUQ?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "22:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "구리도시공사, 연말연시 대중교통 이용 장려 및 에너지 절약 ESG 캠페인 개최",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GUnl6RldqNFNUb2U2QzFQZzJBMVQtOGVBc0hqdXlOMDJjTEVLcjBzUU1PZDNkSVUybkpQQkVwSWNGbFZ5Y3hUUEZ4aUpPVE91MHo3eWpkbEV2RVJRVkszSEYyOEJJSzVZay1j?oc=5",
+      "source": "일간투데이",
+      "pub_time": "22:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "순천시, 성가롤로병원 권역응급의료센터 한시적 중단 안내 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBaE52QTBXVTZoOFp3NlZVYi1maGsybkxfQUZuSG43cFJ3M0lqVlY2MnNXX3VBRkZ5RngtOC1SaUdJQjJMVHhXR2Ntdw?oc=5",
+      "source": "더코리아",
+      "pub_time": "22:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "순천시, 중국 AI·로봇 선도기업과 손 맞잡아… 첨단산업 협력확대 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjaTlQV1FsVDd6V3V6M3dzYVJLVklhenZvWTlCejRhTEEtQTBJMzMtUGdQQ0JwZllfVnI0di0tQzFSTFBIV3A1WGRpRQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "22:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "AI기반의 자율주행",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZZmRxRnExRnVROEJJNkRUREI5REFDRUZQT1Z6M0tfeVlpeG5CZWVVUk1Db2Rpa3hHeldaRXpQbkNYSEczV2Vv?oc=5",
+      "source": "브런치",
+      "pub_time": "22:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "해외 방산전시회 여행사 분야 협력업체 모집",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pdGtaeFp5czhRZkZicmJNRmZ2U0xNb2wtNHItUzVSLVItbVdiYjEyd3FKQ2dWX2tUa3dpQzRNTWRMSzNCWUNBQ05jX3Y0ZENITkdxMzFpQkZ1UEFJZlQzSWg2U0FXNmdnclBCLWQ2VTE?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "22:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "용인시의사회, 비대면 진료 중개 플랫폼 보안 점검·대책 건의",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IRkFzQVBkTk5YaktiRDJ6aElmOHoteGFSd0JpX21mMFlkMVhlTDFZMXdDanBCeTlLT1pwYnlkeXl2bUcxWi0wLTlEQWN2a25LWkFkWWNrYw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "22:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "클라우드플레어, 52주 신고가 돌파…구글 AI 해킹 사이버보안주 강세",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QN2ZXTkVLY2hLdW1PUm04cWU5R2dNY0htUE94ckU5YzV6OXdpaEQzX3VlaXA0b1BwZnZOUkhtVlh3cUQzNzV2TzdaeEV0S1lVcXhhcEV4aGZOUlF1YVQ5d1NNa0NtaHNJRi1TVm9Pcm3SAXRBVV95cUxOVU9mS0F4QS1SSWhrakNMTHBENWdfMmJvQlc3OUtYM2hsRlNPdFB0MjJxSGExeTZhQmJ5TG1zaVZQWTgwNlZSdGZFamtHc3JIWUlRN0tOUEhIMjdnS0VTRDRiaGM0SUlwOEdHSGtqSG1kX2ZUZg?oc=5",
+      "source": "더페어",
+      "pub_time": "22:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, ‘구리생활지도’ 홈페이지 개편…시민 생활정보 이용 편의 높여",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nUEd1aXV5Nm1hWGR2V25ubEI3UmFWM1FpdTdLSmwza29QS1REUDNHQkFsYVU0aTZFMkVyZ3JqYUJSaXlzeEZNV2dXMmw3clZfMjdUVHZveEJxLXdveXlRRGwwLUpDVV9CYXBn?oc=5",
+      "source": "일간투데이",
+      "pub_time": "22:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "반려동물 근감소증 치료제 시제품 개발…동물용 그린바이오 지원 104건",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LaHVDV1JySWJZTWo4dHV5TTVvcnZtb0RsNV9uNUVQVFgzMHJfc1JSZVdlS29RdmphTHJpbmEwLW02Z1V2Mzhoa200eFhTYkdEWi14YVRqbnRGbEZYM2duX0xXZy04dUt0a1Ntc2t3?oc=5",
+      "source": "한국영농신문",
+      "pub_time": "22:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "창녕 박진전쟁기념관, 육군 장병 대상 호국안보 교육 마무리",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPaUlVZWc1U3NRUVh0cXRmVGZGYzdkZFV5TVBXQXBHMnZlbldISE1kbVN5YV85c2dWa0VOYnRmV3FMOGFvd1FYT2ZDbDVISUVabW1WVHY5Y2F0ZDFPb3BYdTdsdy1SanNKcXJTQ0VR?oc=5",
+      "source": "https://www.newfilenews.com/",
+      "pub_time": "22:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순 외교장관, 이집트·UAE 외교장관과 첫 통화…중동 정세 논의",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMUpLNXBrUFQ2VmZvT3UyUW5TS29oTTNsZmJ0cm5tejhnV3B3MmRMY1hDdVMzSnFIQTVlQ0t4UFVmeHNDd1hvLTdDVjRaaDFJbzZyR0Uyek1BSzVwNFEzV01ELTdiQVU?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "22:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, ASML과 9.3조원 규모 노광장비 구매 계약",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hSG42U3pYVzlQaGlwOEhVQTBySkp2Z1hsaTlSYWlKOEVSYkM4MWZ4UGFsNm84cFllY3hNaktsYVRpdmE0NVc1QlhjVjk3T21qLWpSM1VYUk9wektRb3dGVkRRYkQ?oc=5",
+      "source": "매일일보",
+      "pub_time": "22:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "한미반도체, ‘3년 약속’ 지킨다…임직원에 733억 주식보상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04bzZKZEplU2dwQURDUF8yUnJTcWRLWllPQ0Y5SDFDMVBBMVJ5UGEwYzZmX0ctSXF2Vmw0aDdya2dhRGFsSmpZRE5mVGs2U1N1aXVfOUUzb01MUGk5WHdJWTNsRktwa0k?oc=5",
+      "source": "데일리톱텐",
+      "pub_time": "22:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "클룩, 2027년 일본 여행 키워드 ‘A.G.A.I.N’ 발표",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xV3A4M2syem8zeWlYVGlmN1czQkJjbTF4eGRlcGlaQTVQOUQ5QTZtcUJlT1lLczNUTTRCM3ZwR1JsVk44V0pESmNZRVc1RkNTX3NTUU1mZ2w5bndhcmRubnJtVDRsMHpWb3JncHdRYVQ?oc=5",
+      "source": "트래블데일리",
+      "pub_time": "22:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "부산백병원, 웨어러블 보행 로봇 ‘엔젤렉스 M20’ 도입",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lcVdxVHJBSmhaMy1abVAycEM1LVBRa2NrWEhtXzlFcmpkT1JWSVZfZy0tU19FdXZDQVJ4T1FjYkdMWE9WWjU3RU1fN2Z3aW1Yc0dzdVpaSQ?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "22:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "조계종, 연말연시 사이버 위협 대응 긴급 보안조치 시행",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92RkZwV09qOW5kQWh3MVQybHJyYy04aWppWkdTMmMwM2hyZTEzU3lBWE50SmlNQUZJeDl3dHlGOTJRc2w4MkZlNDVQYTZXSmdOcXZOckxGNngtTHdKSk1STWRWRkNhclBIaHc?oc=5",
+      "source": "불교닷컴",
+      "pub_time": "22:08",
+      "round_step": 3
     }
   ]
 }
