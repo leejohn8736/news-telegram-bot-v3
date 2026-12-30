@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "철강",
@@ -241,6 +241,246 @@
       "source": "홈두부",
       "pub_time": "17:59",
       "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "증시 한파에 묻힌 방산·우주항공株... 올 상장 8곳 중 6곳 공모가 밑돌아",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DZFh0WkhKRUhud2FReERiRTlYNHl6M3Ftc1FpQUk3NU1RTXFfX1o3bkxZMmRaQlBHNDRqaGpYTDFONjdrS3dfRjh4UXFobEpwV3o2ZkZPZVpidw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시 ‘제5차 국가철도망’에 핵심 노선 3개 대거 포함... 지역교통체계 대개편 예고",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jRlozc0Z3NndJMUVJaUFKMC1xN21jVjROTVFHZEhXQXZ2bHJGeUxVM0tJMEN4cnVmLTdseFY0VUt4QkVqTW9RWndjcmRybWFpbW1wRXBVV2luVzg?oc=5",
+      "source": "경기일보",
+      "pub_time": "18:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "SGC에너지, SGC그린파워 지분 일부 매각 종결…AI 사업 박차",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RZE01Z2FLQjV6SElsaG1BUERtak14eUFZUlk3dGlUOVZlU0I0aklMaFdMLU9PNTVLaHBuZFZJcnRESDQwWW9UaURRTTlzSjd3UDdjQW1EeS1ROHMyY2c?oc=5",
+      "source": "기후에너지데이터뱅크",
+      "pub_time": "18:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "심중표 교수, 이차전지 인재양성 공로 표창…국립군산대학교 화학공학과 교수",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRUJXcnNYVkdmQXFFZEFxanBMMmNsdGJBQldPcENEeG5CV2xSaDg3Zy1OaGZoQkJDc213NWNvY2FweExXSUlSRng3NEpLUVUwUVVCTzZUMVllTUg4N0dFLQ?oc=5",
+      "source": "타파인",
+      "pub_time": "18:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버·두나무 ‘20조 빅딜’ 막혔다 [네이버·두나무 결합 불허]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lR2J5UFlWZVRuUjR4TTBJblFCZlZxUXNMQmFkb2c4NHZHa1pTME5SR2lkUE9yeWRnelp3ZS04bGx3eEd4MmNwNy1sSldqWHR3MV9jc0E0V20xdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "산은, AI·반도체 등에 4조원 특별자금…지역 성장도 지원",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10TWNwV04xN2NTM1dYWVU1OXJXS0UzQVFTc0RMLTNaX01Wa3FvVnpSc3VUcjdGNVZHb0hZWmtWdjB3RWVxTE1aMkpXbkhQUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "18:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "자동차 사이버보안 사고 2년새 67% 증가⋯與 ‘자동차 사이버보안 강화법’ 추진",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DYlFHQWYxLWloUGhKMXFlcDItZ0lCSlN5UUJQNlhvWDNpcVoxLS1qc1VvTU9BSERSSVh5ZmptYnZvY3l5QWJBaTVHdXc5NkZzX01CREt1c1BEMGhDVlpXTkpkV0lWTExfODlFWQ?oc=5",
+      "source": "굿모닝경제",
+      "pub_time": "18:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI 반도체",
+      "title": "BNK금융, 은행권 첫 국산 AI 반도체 도입…업무 혁신",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ydHY2ajBZbEpKeC1idUNiWGRqRXNhZDBsRXRQSEJOYzN1YW90UmZGaHZvdVhmVVQ0Mk04V09vb3VuX2lEcTNtSzg5MGpBZVhOYmhNWDJuRmJFZzFXV0g4eEVUbjlQamlGYUpPWA?oc=5",
+      "source": "뉴스락",
+      "pub_time": "18:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "한양증권, 'OK증권' 사명 변경 \"검토한 바 없어\"",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3UnNveHBUb3Ewd0RSWE5Ha1BzWUtaNGU0MVU0Q3k1c21FLXIyODNxNmh0V2t2WHJHQjVOSmtCOFFlZWdwZjJoNUM5OA?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "18:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "테크트랜스, 코모텍 기술 기반 항공·방산 실리콘폼 KAI 납품 완료",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQ2dHQmhVczVLRWJoRnU5cGdoa1l5UHNieTVoU29pNkk1dmtzWmFlaDYwMnNuUHlvSXduUmVyQ3puclFvZjhuOGQzQnFXUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "18:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "토큰",
+      "title": "[토큰 말말말] 금융권 블록체인 시험과 미신고 업체 단속",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CelhsYS12aDNoNjdMczZSX0lzWlpEV3BrUFlJaFQ3YmQyTWhXYXROVTIwZDBoaHlnWGpZcm9Dd2d5NW84OUoydnpuMDRubGVfLS1rQkJ0TWlXdm91N3FCZtIBZkFVX3lxTE1WaXB5NGFLWjY5cGhneEk5RTIzc1k5RWgwaGZ0anV5anJBSVdoeHVRd3BMV3BELThDRjgwQ3gwSW1ORm1BcE9PbHp3ZVQ3ZHlIVWNNLTc2ODZmMGM1OXJCQUpFZjRQZw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "18:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "트리니티항공, 올해 여행객 日 오사카·후쿠오카 많이 찾아... 파라타항공, 삿포로 탑승률 97.16% 외 [시경Today-항공·조선]",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xQndKZGI1MHkzQkg4aEJDNHFEYVpGckYyWTROeEZqUGpNVlZyaDNlTXlmWU1EUjdENnl4UG1fWVRYM2FqUzMyYWt3X1ptZHJNc29oM05mU3FsQzVQV1J6eTcwMlhOV3REdGQ2Rzc0ZEQ?oc=5",
+      "source": "시장경제신문",
+      "pub_time": "18:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "공정위, 네이버·카카오·구글 등 7개 플랫폼 불공정약관 자율 시정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VUlRISDk3a1pSZmUzU09iVnJ6M1Nidl9Rb2ZHRnhSQjFpOGlJdzFzR3Z4ZHFtRVdpNFdBU3Q3YTdBQkZmUmFTY1ZWTFFmN1Y1QkJwX2hKX0pORDBWTjRwM0xDbjdwTHZKVmtPTg?oc=5",
+      "source": "메디컬투데이",
+      "pub_time": "18:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "조선 전기 불교조각 간직한 나주 영천사 불상, 보물 됐다",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Sa1dCWl93eGZWd2FaSHJjeUJyUG44NDVmWl85cVAzc1hjS00wOFhMNEcyWTVSMXQxR1NvZGVxbE9ETHhDN3BFaW43Nm15YkdnUW1VMHhCQWdpOXp3?oc=5",
+      "source": "전남인터넷신문",
+      "pub_time": "18:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "한 달 새 8조 뛴 삼성SDS…AI·보안 기대감에 '실적 괴리' 경고등",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IaUhROGJaR21BQ0Jya2l4dEM4a01GMUlOeVNrd3ZNdmVRRjdhcW9JbVpvZF9uYngyZzdUR0hqLTE4QTRLT0poZzUyQ2NLWTVzSHFodklCQ1hqdnNQN1NkcGVwaXNqOUlt0gFsQVVfeXFMTkJiZUVEdlZaMllodVByUml5TWthM0JDNHFqel9CRTdvZ3N3OHRwOFJCdHFCNU9hTzNFQXB6YXVCT09fVF84WUIzUjJpaDBJeUlUdkhsaURyOC1QOWM2Y2Q1ZFB1c0RjZk1YMDhw?oc=5",
+      "source": "블로터",
+      "pub_time": "18:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 미국 '엔진결함' 1,065억원 합의",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mXy1hbk96NXBVSDhQNFBTRjhVeDd5RFRXOVI1VmN3VEtWNnhFdWctX3FQaEVuYW1BQzEzbExDekJ5aXlXekRjckhocm1jTlE4WkFJZmx3Zm5hYzlqbnZJNnVZV2hGNXRwcVVScmhn0gFzQVVfeXFMUFNnTkZ0RjAtQjJyNlJ6b0wxZ0VEcUdfaUc2U1BpdGEyRGE2WVNPQjg1ZGZSb2RtNjRHckZPbHRLeW9NdHhUYkFTemF0STFkTXRSdHVjM2hUSWpaVklkNkF3Nkx1YWwtWGtxSnU3Z0tvLUNfQQ?oc=5",
+      "source": "한국일보",
+      "pub_time": "18:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "삼성바이오·셀트리온 거점에 바이오과기원 추진…이훈기 의원 법안 발의",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85UV9ZbHdIT1RUVEpIS05vSUlmOVhsS1BMM2ZqUlRIWTJSak8xUDZMN2pTZk9jV3FMd0FSTW9OajZjVUg0cUJpU2oyRk82T3c3bzlRSl8xSjlocC1LNGxOUDh3?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "18:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "KCC건설 정몽열 회장, 보유주식 83% 자녀에 무상증여…장남 개인 최대주주 등극",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41OFJJR2N0VDZBY0ZPMTl4dmxuOTJxeTVFZ2VpbmpBT2MwYXdXM2pTeTNrQ1pFTmxUZm1FamgyeUxTb2hHUmRaTnY2ZGNfVFFKR2U1dURncXZlZGxreVBaTGZIRlh2MzlXWDN5OQ?oc=5",
+      "source": "메디컬투데이",
+      "pub_time": "18:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "노무라 \"소비 2분기 연속 위축 가능성…한은 금리인상 3.25%서 종료\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVjExc1VZUmZzcmhVeFNBNnJ5LWhBZTVWMTk0ZjNETHBKbVZjV0hCaTF1Q3dQSHBMajVraDFnUWFhSzU1eXRyQlRTVjc5d3c0eVZXcXE1WHlwVGVDZ25rbVZEaEVCZlNyZHdZcXNYVWg?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "18:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[반도체포커스] SK하이닉스, ASML서 9.3조원 규모 DUV 장비 도입…올해 노광장비 발주만 21조원",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnYWdydU9nRDhjU3E1THRZa0tsQWhfTmFnenozb01NU2F1VVM2Ny1JYktrWDRRVWFhUGh2WnFfX2JjSzJIQnRzaWFVbHBfN1RTenFYV2oxSEZpSkdtRzNPbTZsYUJUUUtoSjNVdTNwZjRjbWpPN2Zj?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "18:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 DX노조, 美 CES서도 투쟁 예고… 성과급 갈등에 강경 대응",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KS1dTNHFkdVdtdjlkaktCVjhONk9mZlZQSTRrQW5NSVJVWGxFWTlQcjAyNFdNRjJaWWFyS0tCakEwbnRjemdNQWVDQi1kQ2p5clE5SXlWb3NzOUgzV2dxLW1KeHlPRVI0dmc?oc=5",
+      "source": "천지일보",
+      "pub_time": "18:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "신안군, 생성형 AI로 자체 개발한 결재대기 시스템 '결재이음' 본격 운영",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wWXN2MmlWLTl2eWp6NC1RN0ZmYzgzYmpZV0JkUjUxelNncnl4YTBCX1NabExnZmJTREZsZzBldS10dVNfWUNyNWp4eGI3NTA5M2tPd2E2Z1ZhenlObTN6SHpVUjJvSHdFUjV2aXNBaWZka3M?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "18:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Z2pSbjRBYWZ4VlJJdF9PTWVhRFg5ZHpkdXRoVzRLRGVxLXhTcVd0SjlGZXRVTFhuSFNwWnA3RUhOTlpLTVFFUi1GaEw5dmRHOUp2Z2NRUy1QYnM?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "18:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "SK 하이닉스, ASML서 DUV 장비 9.3조 구매…“메모리 반도체 생산 대응”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fYjBxdGNLbTNGZFFVVGR6VlN0M0pQX1YxZUR4LUZ1X1BzT254MDZhTzdhb2NxcmVMMVBLZkFNNmVfSklYaEdzUGVxbnUzM1NBZEJXVThqRVVhM2M?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "18:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[서울고법 판례] 이 사건 부동산이 피상속인의 적극적 상속재산인지, 피고에게 유증 내지 사인증여된 특별수익인지 여부에 대해",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqNnQzVlYwVVc5VWNLemxuWWVNT3ZwaWM5Tjl4OUN1RjVFUlExc0ZkbTg4Z0xEM3BXTFZtbzhrR0YwN1lRZGtwb0U0dWJFYXNuRTltVEFZYWtoT1hZWnNDOUVabnFoZGkwZDNJSjJqdm5vWjAxdnBSSkxn?oc=5",
+      "source": "로이슈",
+      "pub_time": "18:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "[게임뉴스] 넷마블 및 라이온하트 스튜디오 소식 외",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04RWkzTzBhOGpfYWZfSy1MQzB1SEVBOVdGNmRicG9NUTBsYUNmaURXcDlsSGQ0NVJXdi1Dc0VwSW8taDVNVFAxbXVXY1ZoeDZ5Z1dPcGRrcU5SNG9kNVdadE1JVk9xdjZ1Wmc?oc=5",
+      "source": "게임뷰",
+      "pub_time": "18:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "충북의 인문정신 찾아 떠나는 연말연시 여행",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qVURzTjRRNDE0MVpkTUtSSVJiT3Zpei15Wmd0TG1namV1d0ZmLS13UkhZb2VVRjZoVmNHYWxRX3ViSkxDQUZDTllLQ3V2bVZFZWlCblRxTHBDODliSm9tZGRMTTJjS0JqT1E?oc=5",
+      "source": "충청매일",
+      "pub_time": "18:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "“경제성 빠진 권고안 한계… 2040년 원전비중 50%로 상향을”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OU2V2OWNqd20yUVdIel92WmcySjh0WDNFeU5VUUV2b2I1WXZUZWlKUVlFNTIxcGlNdHk2c2I2bUVleEJMbXZzQXNNMl9vMEhRVEN1MVl1WjF1SmlNUTNTS3piUWF4eXNGWWpidWNn?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "18:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "삼성SDI, 美 배터리 합작사 지분 100% 확보...북미 생산 거점 2곳 운영",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OZTl4TGRIRUNEM1BOYm0yWDBnVzdJd1NMcEZTVXNnMjcwVkhlSnFiam5zdUJKQ3VsaGdVQnZKWlE5bmltX3QxR0RHbEQ0V3ZiMjhhdzB1V09OOUE3Y3NNdnJTUmRfdHlPMnVXYWlEWVpTTG8?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "18:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "2026년 고효능 스킨케어를 넘어… 2027년 프리시전 뷰티에 주목",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NV09nY25ibl9kaERvT19hVHlaRHVVNy1ZSTVDV3RqakFZUVlER1VJa3h1d01ZNUhYcWhUaE5sT0IwNG8?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "18:28",
+      "round_step": 2
     }
   ]
 }
