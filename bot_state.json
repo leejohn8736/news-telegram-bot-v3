@@ -1,5 +1,126 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "금",
+      "title": "강풍·한파 예보에 나주 ‘금성산 해맞이 행사’ 취소",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WE53QlNiam5HUFh5bEpBUG5GQ1NZYnRwU2lTOGVLQzdKNVhCZ1kxbW1aYTNUZXFERmRlS0g1dkdBRW1PV2JMSjV2akJDMXkybkk1M3hfMU9WOFB0SnV1YTFoZ1IwZ1lndnc?oc=5",
+      "source": "천지일보",
+      "pub_time": "19:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81V3dWakZBREQ4Z05nd1RMZXk2NEp1SF9kQ3ctWkNvVnFGUVBsdHpjNjVzdjF6MVRPNFNhZjNfZDY3aUJVMUY5eEhHYWVGYzNYNXZ4U0NR?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "19:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "웹젠 '게이트 오브 게이츠', CBT 참가자 의견 반영... 게임성 보안 계획 공개",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MeEVmeUQzeTlmVHhCSld6Q3FVYWZvbWEtcGVWekRQZk41bTRfM0FnVDNGSHNCX2ZuV3FoX19zNDFreFlQOXZPdGk0ZnB5cF9nVmd5OFdna1JXSUMzX2NFT243cHBXemdJ?oc=5",
+      "source": "시사캐스트",
+      "pub_time": "19:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[인도증시] 국제유가·매파 연준 악재 딛고 반등 마감...연간 기준으론 11년 만에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hVzZaVHdzVDEzVXFvbWdXUW9UcHU2VDU4WnVHaGljUXhZckxXYmVwR3ByZGIzWnV6d25oYVJkaVE2dkFkQVJlR2Z5TkIyV2dLNEo2R2NyR09CRTFl?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "19:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "Carlyle·FM, GPI 상장폐지 위해 4억3500만 유로에 인수 제안",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uTi1QbzVZdE02MWhnM0hhQnhCLTFKenQtWTFVVXBHRTNVcFJ6QnJzMTBxOXQ4dDBQWVkxNkxqQWdkUG00WExKVzdCcXhhSnQyczlDb3gwSllpaEo1YzY5RDZBUGk1d2FhVW8zSll2Y0NYRnNFQ3Fz?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "19:41",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "[베트남 주간 이슈] 교역 1조 달러 첫 돌파에도 70억 달러 적자…VAT 10% 복귀 속 한국 기업은 조선·발전 투자 확대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPU0Q0d0VkRUdVTTk2a0MyQVhHMDcxM2pIMTQ3dlpwc3J3eTB3cTlBZHAyMjlraVk4VlZoYXZUUWc4UV80SW1iVE0xUnZDeG8yamdkdk9ld05pdjBwREtVRFh6ZW1OTUpETDlRUg?oc=5",
+      "source": "인사이드비나",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남공고, 반도체 마이스터고 전환 추진…2029년 개교 목표",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBtdGVxODhnNTkzQzJ0OTF0YXg1X0xjbHFEaTZjenV0cmZSRllNRFROMTczaWU2MzkxczlGWWdMVllmVzdv?oc=5",
+      "source": "일등방송",
+      "pub_time": "19:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI 비서, 시켜보니 편하긴 한데…아직은 '사람 손' 필요\" [AI비서 실력고사⑥]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEZVQxUlNuZXpLNmt4UTRNMkxROUlCRVZ2M0hOMWlfNkFGenctbFllbkdhbGJRN2tFR2IzT2l4VFFSQTVtSF82Rl95YkVDQ01YNjhyMjRldGlnZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "새해 어촌 여행은 '진도 죽림·거제 대금' 어촌체험휴양마을로",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yd2ltaE9ncVkyV01pMFpDZ3NBV2ozNXdjOTUwREVGbWlqSFhGNDlVbWhidEZzZG5GNkFQcEt3cWxqSFEycWpmaEhlQThsNGRmaG02VWx6V196X0JRYzRhNjRFTzhSdnJrU0hOUQ?oc=5",
+      "source": "도농라이프타임즈",
+      "pub_time": "19:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "바이낸스, JP모건 등 주식 토큰 배당 재투자",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxUXVSVXMya1g4TEIzVGF5ektPTHJYTFhqNGJtclZoUmJtX00yd3pta28zVWhNcG5ZZ29QdEtzeDJ4N2tMYmZvWWV5VU5RWDN5YjJsUUtySWtmU0ttN0VWYdIBZkFVX3lxTE5mRHdtYVhsYXlUTTFFQ1BJR1Z6R2pCVWdfX1NGSXBXVUZPTjBlS2lNYUlERlp2d255V19wd3VxSGo4TVg0OGNhWGhEUU11VWdiZnh4d3VaYlozUU9JTjI2dmoyVm1PUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "19:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[주가로 읽는 K-뷰티·2026 결산] ODM주 두 배 상승…성장주 외국인 보유율 급증",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vVEdCZFROZDctaF9yb1VXbTI1ejBhRkkySXJ5MEZIVGNVVWRQbHpZb0FUaVZfejZOOGs4emZFUG1LdG5qMTl5NjJKVkJpT1dLa0lQUmwwRVkzdnRnTDYxSmtDRlByVW9GYlE?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "19:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "금 현물, 3562달러·472만원…무기한 계약과 구분",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ydXlQN2ktM3pqZFVmMmpEdFlwNEJoWmFDOVREZHlqSlhDUndMazBTUEVJRzl3OHJuaXI3bE12dWF4Zk90ZGtxb0dsU2RlUVNqd1JndnJkNNIBXEFVX3lxTE1LbDZ3Qmk4eEFkRHRZQXZmcGlNNW5zNVB1aHRRWWVCQnJhM3NKa2R2SHdXblJmSHNqX3VKdW9lOXY2OHM0a2NBTjVyT2ZvTGhHcG9ybEtqY19BQTNG?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "19:31",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[기획] 2027년 중동정세 · 국제유가 전망",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoRFkwRXNFYkl0LTF3SklkM1pVM1NrMVo3bDAwM2wydVZhQ1VjbmdpNWxXT2xsM0c0Y1RoVElVU2pFSEpxeGNhaXVzcTBnRXRaZ3hQRzVWNnZZWkVfMzVKTXlFb2RKUDdheXM0VA?oc=5",
+      "source": "투데이에너지",
+      "pub_time": "19:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "국립진주박물관 '화력조선' 시즌 7 나온다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaGxpX1RLQ1hYQWhFUWtXRlNENWlSZWpSdUV6c0NSR3lFOTNNUnpBTDh0aVJtWUtySU8xVnBLdVdKLWVYRGtmRl83TXpYQmVrVnBtZUlzbXVuNXFXaDgtNzExbjkzWEVkU1lV?oc=5",
+      "source": "Korearetro",
+      "pub_time": "19:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[박지민의 차이나 AI 전략실] 바이두는 AI 쇼호스트에게 어디까지 상품 설명을 맡길까?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fWjlCbVRZT1ZlaWo3eTctMTRuZC0xYld4dU02LU9qamNUODRKX1VsQUhaMXJWTXV2N2ZSRDdjZVQ2N2ZBUW40a1JqQUM1UDY0eW9lSExqTzEzTUpwUVpfMElSekM0SG85ckJGZThQQdIBZkFVX3lxTE1SUGpPNXlDSGFvVDNKV3lqNzRRV0tLR0RfZEJXSzhzeDJNS1ZDdTFoNDFMTzFjd1hRMHJ4dll5QWlpWW85SGFneFR2blNJZEczR3ljSnBualhoWFpoemUtc21QZnh6dw?oc=5",
+      "source": "동아일보",
+      "pub_time": "19:53",
+      "round_step": 1
+    }
+  ]
 }
