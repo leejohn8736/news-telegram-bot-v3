@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "한국항공우주",
@@ -961,6 +961,246 @@
       "source": "비욘드포스트",
       "pub_time": "12:17",
       "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, ASML 노광장비에 21조원 투자…AI 메모리 생산 기반 확대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10dzM4WUthdHVwS1FWQmpmamY3bHpqTkVFSzdqeXBCTHFVXzk3ZmcxWFZ6aW9FaWFBN3hSM1plVVBDbzZhM2NuMUpFcENFU2tVYkw0dERjTTg2US1kT1Y5ZllFWTVMM0RseGg2dW1wS3A?oc=5",
+      "source": "Korea IT Times",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "'2027년 비트코인의 미래는?'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZ1RjWHEzXzVoWkJkQzYwVWdLZk05VERPa3BfbHNoV3gyR0lSTHJrQUxTR1dNUkRldGVILVgyeHB5cjhHOHV4WExuOUtmR0NvUDB2a2FCSk1uZTVoOTdxVg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "AI·반도체에 돈 몰렸다…2026년 ETF 순자산 400조 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpTmN3R1NKTm9KYVRRYW5HeGgxekV1bVFtT0h0ald1MDhVYlRKZTZQNHVZQ1VkVTBLMlRlU2x2VzkyS1hHLWY4TVh3TlhTeTBWR3JFd3F1SmlzaTBUSTdCNWNJbmZtbFppSHc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오게임즈, 임직원과 함께 청각장애인 학생 위한 뮤지컬 ‘레베카’ 관람 후원 진행",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ET1pUUUt4RUYyLWxaWHY0STNBS3o1bkNqTDdjNDdqR0w2b2ZxUVJxSy1GM1VZU0VVVkVDTnBBZElZQkdKQ291VFc3cHVQbWUyb0dRQ3JoTTFWd192NndHa05RdDJPcTZvQkJTSFZKRFRoVEk?oc=5",
+      "source": "오늘경제",
+      "pub_time": "12:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "정보보호 공시 의무 2800여곳으로 확대…재계, 보안 책임 커진다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01eTdkVlN5QlEwaVRIRHZhcUlNSS0zZWMyRlNyZUNhYmhyZFhVcDItWC1TcnNtNmh3Yk84Q1RqWGtnN0NTRTNiVXRydzlPanFCYU9OZk1oYkxOamVFMnRmMXByeW0?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "[2026 은행 결산②] 은행 앱에서 주식·금까지…인뱅의 새 먹거리 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBldHl2QmV1QTV4YXNGM0I4aVJfMFlaVUF3dC1RX2JMVFVSQ3duUmdvdnpqNG1JMWMxdnJRb0djUnZzeGVDWXVhRl9EY2ptS2ZVc1NHOHdMYmlZVmFZV3pqRQ?oc=5",
+      "source": "프라임경제",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MYU80cWlzai1IcVdlVGNhUG8teWVldjNJcDI0Q1JuMUc4YUMwaHRMRVExME1IYVZJOGxEb0NOS0pHS2RETWpVRzdTZHNfUE0wMGZGaFpn?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "K-뷰티 수출 150억 달러 돌파 전망…서경배 회장의 2027 메시지도 달라졌다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81a1AwTHcyaXQwMkpobVR3bmdaZHZFaXpWN0EweWlQekY3aHNYNnRLQkkwTkhKQ1NQMjdRMEc0Z0Jhemw4aWxzM0dPV3hJTGFiamxxcmFNUlM5STlLUXVHU0h4UU5rdWxXSEE?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "12:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "[상생·성장 투게더코리아] AI·로봇이 바꾸는 건설현장…공사비·인력·안전 풀 수 있나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sLXNCcFdMTGNpQWFyd0NOWDJPbEZuWm9qbVZ4d2ZFaWM3UFdydHg1QUVhc3JRUjM0dV9UNThwb0xUcWZWMTdqdEFlNWRnZldfU2sxaUhrNTBsQU9NMnFMcU5lSl8?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "에이콘출판, 『게임 데이터 분석』 펴내… 모바일 게임의 리텐션과 수익화 지표 예측·개선법 담아",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TajB1d0tIbkxia2ltU0N6NzJTVDFuU1ltNlNoNkY5RURYbTZ3Vkh5VWFwb3ZtOWJhSTZpSk5PSlR0Mjh0OVhWcVg0R2hMd2M?oc=5",
+      "source": "데브타임즈",
+      "pub_time": "12:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "[로빈후드 온체인] 유나이티드 스테이츠 오일 펀드 토큰 13만달러어치가 줄어...화이트파이버 정규장보다 10.7% 높게",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GUjI2Tmp6Z2w2eTZCYkNzTXdFTFVfMVJtWTVGM1hzbUJBRXRvUjZYNHJBaXJEQlVRallrYV9xcW5TYmZPR3NUdEw3QzVKa1dVUXByRWp2N1otalXSAWBBVV95cUxQejM3RnNKRklxa2hQVmZnd1R0aHNicm9RT3V2WlpDOFQ2OWFPY3hMM3JPU3hGWlZVX0F5WUR5N0tERWE2ZkRTMGFkcFVwWTVmM25LUGhHUE1yZ3hFX2RES0o?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "12:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버, AI 에이전트 ‘버드’에 스마트플레이스 연동",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tenpCdkFJSTZxX2s0S3hkWks1REhheDJMOHAxSEdpMXdOaXlOR0duRjFNN2ZhOEVjdFZxRnc3S2liNk5OZEppa3VHSjBMMTk2OHN1aFhyR1p6ZWZ3aTRwUnJlanFwWWs1b1ZNNFhpUkpHaXdl?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "pub_time": "12:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "ESS가 가른 K-배터리…올해 성장 격차 더 벌어진다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EWThfc2U3LXNmT19oUkdJVEVaYnM5ay1KY1M2MkVNZEZnVlVYMGVMWlBKTk9xSVdCV2lKaURySFhOWHU5aVlQZGREOXlIb0pGRzlCU2dMLWFyWElKQm9JWDQtYWs?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "[상생성장 투게더코리아] K-제약바이오, '나홀로 개발' 넘어 '상생 생태계'로 확장",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjRlRYUlVuMGZJRjRwVlBvOWstdXpJM01YaDR0WEpMTmlYM3JIUEtWbmFGRmVFT2ZQa2M2TS1LUlJaWVFYdVhYRW52ZWVmUkZfV29kbkxVOEQwenBzQ01WdHlvQ18?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "[증권UP+] 금융투자업계, 새해 자본시장 혁신·ESG·거래 서비스 확대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00cVE2cC1YY2tGckpSbkVvQ3BFd2NnaFpGdEh3UV93Wnhac19NOHprSS1NTXN5OVFEdG9kcVBBWXNoenVVYVU5WDVlV2Raek5KdVZqSW1FN0VzVUdKY1gxVGFycXI2UEFvZzV2dQ?oc=5",
+      "source": "스마트비즈",
+      "pub_time": "12:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "트립닷컴, 2027년 한국 여행 트렌드 ‘K.O.R.E.A.’ 발표",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kUGVZQlZZZVFwbkhFN09kYVIzZ3ZDS0FyR01acVpTS0lLX3ZMUHZyTXVFQ2loOUlFRUh0YUFpSEhDLVlhQnRDdkF1N1hSS083MHliTURB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "12:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "베트남 소비자들, ‘생성형 AI’ 지출 급증세…올해 3,620만 달러 전년比 2배↑",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BaFItQ2pJb2NrLVRpbmRkbUUxRDBrRmt6RFpsYldOa0V3WE01LV9GdWtjSlMtQVhTUDFyYlN1LXpnUXZLSFd5MXNlUDRrbHgxVVZHQVJnVC1YRURXbWVtdHdWQVdqdUlSTHc1TQ?oc=5",
+      "source": "인사이드비나",
+      "pub_time": "12:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "美, 예측시장 베팅 규제 첫 법률 제정…전쟁·테러 계약 금지",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XekplU0l0WWNCNU1CVjRqZy1icHRRN0tEWDU1UE5zUjZGT01sSFVqV1N0RVdqTkFiWHRtZlktSjVjck54RkgwbW9pLUV0UkZNaXZEVGhVMGpNZ05RandqcmJ2UEpRLW1NTzFXc2gyQUc?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "12:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "중국차에 15년간 빗장 거는 미국…현대차·기아에 호재",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Ukl6RlZ4aFZfelpBamZLMnpkYkI2bG43UV9jQlJYQlFjSmc5Wm9uUjU4V1l4M3ZrVlowMjNBT1pTb0EtOU1WVU1PRWZjUmJ5WnFSdVB1WHVBYk4yMWt0UExCcGlPbm1X?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "12:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "철강",
+      "title": "곡성 금성이앤씨, 전남광주 유일 철강구조물 건축 1급 인증",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SMHlHYVIxLVB3MGNDcVZZeWRVaTBoVXVsekVsNm80bU9SSWJOUllqMnRMVFlHZk42UVBmZDktR0ttVkZfNVlmU3BWYXd1VnNnNnNyTkZlVnRIbXlkTzRkR1RpU3M2TjlNUTRjYg?oc=5",
+      "source": "남도방송",
+      "pub_time": "12:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "시지메드텍, ‘리젠 허브’ 의료기기 제조소 허가",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DWVJVQ0VuaGJHQy0tTzl6UWJGc2g2bzNWNXRiTEFaQnNmRW13S0ViYnYzbF9KdENEcWc4T3BnM1RsaEprdER3MlJWd0pDSXlLRFZMbGxSQkJFNGlQUUFVWTBMTnJyX0FnZUJVdjN3cTNHQnp5?oc=5",
+      "source": "데일리메디",
+      "pub_time": "12:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "中, 반간첩법 적용 범위 확대… 해외 중국 기업 권익 침해도 ‘안보 위협’",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVNpYUFTUHYtd3NOdjlfTHVkempOU2tzZzBwT0owRE9IcTVucVZPOVYtSjVta0Rmdjg2TUNUY2YtMWRfWlNfTFNWTkdMWWxrSDAxTU1jdnVsMTR5ZTV2Q3FJbEFQSnllaFBFdm5aQ3VIQzRfaXlnV2E0NG5td2VHRXJFc3ZLcjk0LTFnMy1CYTQ4SkpqX2l0S0JUT0JVUQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "12:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzNWVDV0xRcHJzenpmbWxjbkpRejZodWxETEVwcnV5aDdNTTFlb3lVc0o5WUdBRldUZENySS10NVc5R0Rlai01ZEVR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "강력한 대출규제에 기준금리 인상까지…내 집 마련 공식 달라졌다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56MFF2dVJqYWRZdlpQRFRpSjVWTTNDWEVrR1l1cV9RWlBRaG42QnlxeHEwTUhQZUZqWW1OLUZ2RzhQT2NmdnUtdTVHcWlpUUxVNG1sbWN1Ymo5SFN3X1diblB4aFo?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "미국채 10년 물 금리와 주식시장 이해.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2ZZT3pEcDQ2OWxJSnFoUmdJWjBDbDZCV0VfbGt0bzRWdWRMYTNIcDl0SlJMeThJaTRWcWR3Tng2aVVKWW8tOFlJandVaVdmRV9lZzBPN3hnMTRScHVsc2F1cnJlQzg5bHRtQXB5RHBPR2owRDRzZnNDY2JFRjBrWHF2dw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "12:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "이스타항공, 736만명 태우고 매출 1조원 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZmo0bUZjTEdrTGhmcmdCZkFKRXY1cHlnZkRFSFlxYUNWVm50RXNzR2syQmdmRTE5cnJUWkxEeUxrOXhvNnJlSUd4bkhTVkZobTN1UDhGQndJMWpweERUMXQ0RnhoVTFrcUlfNA?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "12:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "상장폐지 기로 플래스크 최대주주 지분 416만주 370원에 처분",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10TE8xWkNmNnVnRWlMWWFydklPbldSczM5Y1hhNDlaZFFpbEVkQjhJcHdBWUlub0d0QnhZYUNsTV9kMmlIa29pYUE4czVkdzl1RGhNTXNzdDU2QlJBMHVBZWQzbGNHTG1WM0Jz?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "12:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "[2026 에너지·친환경 기술大賞] 케이세라셀, ‘고체산화물 연료전지 소재’ 양산",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Gby1Mai13RG1vNTF6OTJDVEthMHZrTkFBdmcxM2pMRGVaM2VVSjJlZW9qWWZqcmRFY245dVNreS1jeENjVDhSRWVLbTJ1SE5Gc3ZDYWZn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "13:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "2026년 비트코인 마지막 거래일",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMmFoN3kybjl6YmJaclVZa2VTWmREVDY0VGY4ZVJBUk5IcWdVTmZzbW1IaWhvdmV1Qkl3ck0xUnhwLV9DUU5aTnVGV3Vtd2hxT1RaYjluUnp1aHdLVEtzbw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오게임즈, 청각장애인 학생 위해 뮤지컬 ‘레베카’ 관람 지원",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50RlJjV2RNWXlvdEtPSHUwbTBPUGhfYUcta0hrNGxUTUw2bkx4Ql9OMkZYTjA2Rl90RXZKR1pvSVNfWlBxbXIwT1VJenNNNno3TjRXd2lRc3FFeU9iWmNpT3ZR?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "12:38",
+      "round_step": 5
     }
   ]
 }
