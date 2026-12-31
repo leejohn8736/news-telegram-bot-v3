@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -545,6 +545,182 @@
       "source": "톱스타뉴스",
       "pub_time": "20:52",
       "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "아시안게임 금 2개 땄는데 월급은 밀렸다…문체부, 이스포츠 임금 체불 전수조사 예고",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OYWlJZnlGWU9YRTJ4aVN0a1BJZzM3LWFiNVd3c1V5c0FBenJMclI5aWItM1hIa29CUG1QS1BFTE5CcmluWWFic2RFenFFdXNnZDRaZVlhdUdZYVhYWGNPdDJLVG56MkU3eFg3OEpnTQ?oc=5",
+      "source": "케이트렌디뉴스",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "토큰화 주식 시총 8조원, 670만 홀더는 중복 합산",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xYzRuZ3l2WC1hSTJiNVNhRjNiU3JrRER6MUJyZ2x2cHRTVzJwOGxsNk1Lc3QtYW9TU2xrLUVHRllPSllkaG0xMHVkQnJGNlhUVFNrbUtrUnN3UVNjdm1hMNIBZkFVX3lxTFBrSEY3ZV9TbHAxdEUxVFpzLVVPZU9HdjBVaWdsamlwbTFHaWhfZmlCb3JqLTRoVDd4WENJTlkxYjdtOTNkWTNkcXZPRG1oZy1Zc0JRdHM3Z2pURjBYZkZOYWdXcTI5dw?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "21:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "트럼프, 이란 대규모 재공습 검토…국제유가 6% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RTEFQRHZGcnM5bzdMNjNfejFhOC10SzRkYks2aGM3emxYY1o3TlJMa3pjWEVZQWE4eU1tZGVQV2xuTlNtczJjeGRKbS0tUmpWS0tLZWZxYXd5YnhK?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "21:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "광양시, 제9기 지역보건의료계획 심의…향후 4년간 보건의료 정책 방향 제시 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9TVVEtaDFtdlZDaXB0QmhQOWZ3TXJPdnN0cmtGZEtMV1RMejFTMmdzSjVneVVWUEFPUFZDSUZOUllNVXpx?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "[美특징주]앤트로픽 CEO “2027년 보안 최우선…AI 모델 개발 늦어져도 투자 확대”",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVIzcWxSeVY3bGVSTzdkQTJmeGhVRzhtS21ETDVqd2IzSXNUbzFheXoyT0JaSTRTS2o3X2s3d3BSRzFWSWtTNGlNcE1aNDRYRkRWaW1mQ0RvSXBnS0E5ak9ELUtGcWQtdWdzWm5qOTItQVJGQzlLMXdIX2N5MWJpaw?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "[마켓톡스]구리 재고 방출 기대 꺾은 트럼프 관세…BMO \"내년 공급 반등도 불투명\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmNvM0xmbjdhOGh6N0x6SXpOQUs4aUw0VERjU0dacHJPYU1pOVhIVS1HeWFweVRpZDJibDZfN3pYbklSZG44Y19LZG5fS1ZZb29ocjZkNDdCLWhoZTFYdWZGb1BwQnJNNHVoMUh4Wjh4TDVabFJfcW5pZS1LUXQ5Tw?oc=5",
+      "source": "이데일리",
+      "pub_time": "21:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "‘석유 최고가격제’… 새해 첫날 휘발유부터 푼다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wcUYzclJxOGlDV1E5M2tXdFp3Z0pEcXppRjk0c01fX3ROSXpTVS1tYk1nd1BhTTlvTzlLOGF6eWZzQm5ZSUNXU2dHZ2V1RzZLOWtkNHk0NnNJNk1saktrTjg2Z09wUTRoSU9hTg?oc=5",
+      "source": "이세종경제",
+      "pub_time": "21:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "‘해킹 쓰나미’에 휘말린 가상자산 업계, 해킹 피해 역대 최대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJZUltOWIwTGl6X3VkRGstanotbkltOHR2dWF5aUFzTDNXdHZWN1NwRm9pZDFyTjBhREo3WGstNUpKck16XzY3blFpcHR4NndzUW9Sb0x4VGxzMUhwdk9zVFRJMHdiYzJLNmc?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "지속가능항공유 시대 열린다…항공·정유산업 친환경 연료 전환 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5pR0hWaHZTNTJ2ZURnMVBhbVNYZ1B4OXo1VGl4YVZjdUdHMzBNNTJpMlpJb0JQazAxdGhZeW9yMV9oelU?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "21:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "국립금오공과대학교 화학소재공학부 배근열 교수 연구팀, ‘AI 기반 전해질 설계’로 차세대 인공지능 반도체 난제 해결",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXNV8xRlVtSGd0RTVobmlXRklaSm5ZTGptNGJ3c1BZVWpkMmVPTXl1Rk4wbW9rd2txdC1mWm9FSjEwNklhWXRYcnBoV1FvaHB1WUtJTlJFLVg4dlpIU1E?oc=5",
+      "source": "구미일보",
+      "pub_time": "21:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "[영웅시대] 트럼프 부동산 야욕이 쿠바 공습 동기?…30년 전 연설에 담긴 '아바나에 타지마할' 30년 꿈",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVTlZcEFKOFFOM3JJUEpxU3RVelRyMlRUb3NxRjEwLVBwcmRLUUV0UFpOSG5WcXhzbVR6ZE5tU2xKcS1iMDVWU0JXLTlydFBrZHZLY3F0dFp2dW9jV0FORg?oc=5",
+      "source": "뉴스스페이스",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "해외 한국 게임 이용자, 모바일 이용률 80.2%",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1MVUlxczFYMWhjVWxQcE40WUpEek1yS3YzSGFMWEQxWWt2MkdTNWRZV2xyLUlEaTVtS2hiNXJnWWxrSDQ?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "21:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "데이터 센터",
+      "title": "인도네시아, 8% 성장 목표 달성 위해 데이터 센터 투자 가속",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQQmxGc1gtN3hCa0lFTzIwYm0zUU9KR0VGb25sdENhVkZFWGhzQzhVVzR6OGg4aTBlT1VMTmN5LXJZSDdSaC0tbFNYT2JPaVlySms4b2xiUWIwMWlVZ2d5SkdrejlvVDQxNnZtMEhnV1hJUEJ6c09sU0MwNlc1dXBoWE80UXBEalZpTUFBZ04tSXVQVEw3OTAtYVNfUDlmSmZJbzZzU2lmUnBQR1MwTk1PZFZjX1hPc1JXVFJJOGV4M1JQcXhaczN1dTg2VHBRUC05cllIblZ0eWRiOHNDb2FGMnFuOFFpZ2tkRENlZlJYLVpZTDJnNnpScEVzb3pHdnREcmlTcnExd3k2Ukw5alNKRlhOQlFsTC1SamxPVXNHRTNleDJvd3FGbXllT0J3Y1VOdmctSDRrRDFxeDhmYVJteWJCWXBmYzlObmd1NjBTdUliN1Z0ZThNYTdoLVFLcGdpRVdOQ1ZZMEFUckZY?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "21:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[2026년 M7 결산] ‘황’ 당한 엔비디아 몸값, 브로드컴만큼만 쳐준다면?｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
+      "source": "중앙일보",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1seFcycEt2eE5JeWt2eFpTeDZwQ0FGZl8tcGNBeklYUl9fN1ZtcFlfUEtocG9uNGY3NjA3WTJrV2tIOW9xcDdfQS1XQXZ4YmhRekpyc2d6YVEwbW5SR1MyaUl3?oc=5",
+      "source": "경기신문",
+      "pub_time": "21:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "'경기도 인공지능원' 설립 촉구… 전석훈 의원, 행감 우수의원 선정 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DYVZiWEhQRVhhTnd3QnRmbWtESFpQSThQb0V6bXRKOElOTzJvcTVhcjNRUW9lTmg0WnJtTzRxY2c3bkFjaVZKemlrdw?oc=5",
+      "source": "더코리아",
+      "pub_time": "21:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "거래소 2026년 연간 상장 보고서: 대폭 축소, 한국 거래소의 역주기와 유동성 가격결정권의 집중",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUF9yOGd6S3JocGQ0cFl6aUtBcnNYTzVzdUVmMU9ENFh0cnVFc3JFcXROT1lzOE5xNXVGaEVwN0NDYlNVUFo5WU9DX0ZyX3JSUjFncEdBd2ktWE0xWG5VeGM1T05TMUtiTmxkdXlpOGZzTHp0eGk3NkktTWJ1dWs?oc=5",
+      "source": "PANews",
+      "pub_time": "21:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "광주서 해남까지 40분대…‘머물고 즐기는 여행’ 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IQXdHQW1zRFFDdUJNQk5sQ0ZKUU1EZU4wVWxWZEYzY3FuelFCTFp1M2pUSEhzU2RpTld3dXVrSEwwSFdNdmVQUzcxanZvbUZmRFFxVGRWOW9xbHFvazZ5X1M1NzJhV0E?oc=5",
+      "source": "지이코노미",
+      "pub_time": "21:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "국내 보건의료 기술, 최고국 대비 질환 분야 82% 수준",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EM3dRb2Zlb255Y3RINk96d0wtNkRQbUZKcDI0c1dobDVIMFJBZFRtQ2p5R3ZaLV9UR255cFNHZ25FeUptWUFvWmZweFYwdngxcUxSOTRpWTd0blVzbTNWTzNaQkk?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "21:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "구리도시공사 역무원, 심폐소생술로 승객 생명 구해",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sU2xSOUREZC1WSmdUcGUyaGYwb0RtVlRMMlk0NVhGdkllQ2ctbjB5bEMtdUJ2RzNKVzlGUEVmTTNtS2VaVmRXOGMyLWxSZkM0OWJXNjU2UV9ENUl5akpQbTBSdnA?oc=5",
+      "source": "경기인저널",
+      "pub_time": "21:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "\"은행에 돈있어도 못쓸라\"…AI 해킹 공포에 다시 찾는 현금",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tOF9wZmxHTmJjRlo2QzQxcmlEejRhN1Rzb1NsTDlRVHVzWktVRFJ1TGF2aFk3NmJBZkstLVRvUDMwUjE4TzBlYTkxb29SRnp1cU5GT0xjMzNDdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "21:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "[심층] 국민성장펀드, 우주항공·양자까지 넓혔다…‘대출 중심’ 구조, 설비투자 기업이 수혜",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TT2xkWlJRZ3RyR0llRGQwRjdMTkZfSW81XzFTQ01tSVBwSmFvQUFfR3drRE9oNFl1bVFBOVBtQzJjVmw2eVRNbVEwemN3WXUzZndRRzcwRFM0eEZPR2FYRW8waTcxU3FiWEpsczRB?oc=5",
+      "source": "알파경제",
+      "pub_time": "21:01",
+      "round_step": 4
     }
   ]
 }
