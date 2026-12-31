@@ -1,262 +1,78 @@
 {
-  "date": "2026-12-31",
-  "cycle_step": 2,
+  "date": "2027-01-01",
+  "cycle_step": 1,
   "cycle_articles": [
     {
-      "keyword": "뷰티",
-      "title": "[ET포토] 이세희, '화이트 뷰티'",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YVE9xNVZVZ3NIY2NoSlk3aGt0RExVWXNJSUk5bDBTbVBrUXpVMDh1TXppbWtQTUIxN0FHTzVTRkFlSWhwVGxmQXFUcy1Fdw?oc=5",
-      "source": "전자신문",
-      "pub_time": "22:38",
-      "round_step": 1
-    },
-    {
-      "keyword": "비트코인",
-      "title": "세일러의 2140년 비트코인 전망: 사토시 비축분 유지, 마지막 코인 채굴, 네트워크 강화",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzJZRHZsMXo0aHhWaFBtN1ZLcmh6M1A1MU9RNmZxdThsV2FkdXhaYkhQczE2cEhOSVd0R0lIS0lOREJWajEyYWp2Z29IaUZ5RzJiLUM0TWdnUWJFc0pObVlrQlJ0TV9WN2paRnMxNjd0UXJ4S08tX2J5cUx4WjhuT1AxWS1ITmlhZXRqVFNZUjFUY3dLbmFaU3ZPMmZZZDdlV0habEtFZTVCVlpKYS16WThHem0xMHVsdllCR2pjNjR3YlUzZHcxbklsTHZYS2w1WEh2VWZB?oc=5",
-      "source": "Bitcoin News",
-      "pub_time": "22:55",
-      "round_step": 1
-    },
-    {
-      "keyword": "반도체",
-      "title": "반도체 호황에 세수 급증…정부 지원금 안 받는 지자체 7곳",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZDM0N2RJc19uNzUyZmpaRlpWNFFfWGNMQU9zR0F5cnRyclh5ejRFSEJHb3pLZzlubUQ3UW1rOWcwS1FWTDZoTnVyaG1FNEkyQ0lyQlE0QkdDejg0NXg0MA?oc=5",
-      "source": "KBC광주방송",
-      "pub_time": "22:47",
-      "round_step": 1
-    },
-    {
-      "keyword": "여행",
-      "title": "대만여행 중 여친 숨지게 한 한국인, 1심 무죄→2심 징역 7년6개월",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15WTR6akN1LTNUTzRmV3p4RzFqOXBub3llQzVwamszXzZaOGs1NmlhN2lSWF8wOWxQR29FdWZDRW81NkdBSzlYTFpERTJzVGNKU0R6TW5PZFJCcTTSAWBBVV95cUxQZjU2U1RuZjUyRURUdGVneVhTR3czOVZTMzN5M1gwMWxialZoVDJLaHJpOFdQNnZvMjdTRC1ZMVp0TTlfM0hqaVh1RWRNa3hHcTBpVHRyNGN1T2hKcnFKQnk?oc=5",
-      "source": "연합뉴스",
-      "pub_time": "22:39",
-      "round_step": 1
-    },
-    {
       "keyword": "구리",
-      "title": "[속보] 트럼프 구리 15% 기습 관세…시세·광산주 폭등",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNC1zSlY2U1VjamxTWWhFMW1mVHFvZjRwcmdSTUtmT1hVUnpwQ0tIaDc4cGN5cFFPMkg2MXp6SnJUdGdPVkYwX2RjQUVFbU5mZGJGOURiSml3dGliM0E1WlBUOWp1cnpySkE?oc=5",
-      "source": "OBC 뉴스",
-      "pub_time": "22:52",
+      "title": "[2027 정미년 신년사] 신동화 구리시장",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DMkJJa05QVU9oQU42OFFIU1o4d1lxSHJwN3hNS21vTGxweVpVVlJ5YUsxeEJDa2Zfc1ZiMHlNNWc4aG9nT24wNG9KVWFuLUhwb2ItdllUZ3A1ek0?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "04:36",
       "round_step": 1
     },
     {
-      "keyword": "보안",
-      "title": "또 구속 실패…보안 관리 부실 은폐 선관위 직원 2명, 영장 기각",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rRG9wQ0tyVVJPa2NpaXpBRmJqZDdzOFIxeXg1YnVNVXUtUFVzWVQ2SXJEZ25uMFlOVHZvVFYtODE3dmxhNDh6dnpDMkNSTDU1?oc=5",
-      "source": "문화일보",
-      "pub_time": "22:58",
-      "round_step": 1
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZeDMxQUZKa0R5ZWR2MHB1YVVMOHNlMTR1Ri1FTjRwVlVZRHFZQXdEYnV5a1d2NDN2SXFLb01JdnVJamdkLUp0TjJCck9CZWtFNGcySkhYamFrMkhzall0c0U1NDIxd0daOHc?oc=5",
-      "source": "금강일보",
-      "pub_time": "22:35",
-      "round_step": 1
-    },
-    {
-      "keyword": "전쟁",
-      "title": "“누가 죽을까, 전쟁 일어날까” 예측해 5억 벌었다…트럼프, 베팅 금지법 서명",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmS3pNSHdWYnprQks4R2lMNWI0NXFfRnRFeVZ5RzNZYTlMLWVNeFk2T25WeF9yRnlLRkJjS0VkM3p4RmR4UTkxNVBqQUxKMkhnd3c?oc=5",
-      "source": "매일경제",
-      "pub_time": "22:32",
-      "round_step": 1
-    },
-    {
-      "keyword": "SK하이닉스",
-      "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jRVNJdTBvUUszSmxFUXdNQWJJT1ZwdE9GN1VIWE1rV2VpdWJVdFZ6NzBTSnRBTmdUTF9yM0ZQbE0wUmNvN0V0T3JMOV9RY3ZuT3Y2XzNCWTB2cklMYWliUDdQSlBydw?oc=5",
-      "source": "제민일보",
-      "pub_time": "22:37",
-      "round_step": 1
-    },
-    {
-      "keyword": "비트코인",
-      "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04aEtxcVNoT3c2VW5mWTZTU1NheHVUNWtBWEh4bmpUZFFiLURsQTVwdXVWSVd0TXhWX1JLZFVCUWF6N1VfRFlxbjBBbkVodnFaUUZIQUptX0k?oc=5",
+      "keyword": "IPO",
+      "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MVkwVFV1ODRiem1XQU9FRmZUOWFMSHNKenA5enJ1dkM4a3liQU1wa3VMSmE3c3ZvUkNyVE5OYzFQWUpHdTVubDgxeXplMkZLSFBHYnp1Zmo?oc=5",
       "source": "블록미디어",
-      "pub_time": "22:41",
+      "pub_time": "04:38",
       "round_step": 1
     },
     {
-      "keyword": "반도체",
-      "title": "전망 2027｜반도체가 바꾼 체급…내년 GDP 5만달러 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VSXdNMjBJVTkzQm4ycE5FdGwyRlBlczJrdU1TVnEtdGlPQ1Npa1BkY1Yzam9YR1BDa3dQOXB6Q2xnS1I5SVVXVWFrVlAxNXVBLXNobUpDNG5nLUFSY05GVEZSQl9FYzlSV1E?oc=5",
-      "source": "OBC 뉴스",
-      "pub_time": "22:47",
-      "round_step": 1
-    },
-    {
-      "keyword": "보안",
-      "title": "[속보]‘선거시스템 보안 부실 은폐’ 선관위 직원 2명 구속 기각",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oRVNPUTlweWszN1pOVE1oYnlpTEhUSnRDUmkyQm9zc1llYm5VQml4Qk1EcnV0QUNfaG5ZTHp3ME43NkU5M2ppN0V1Wm1rWjFZTDVEdQ?oc=5",
-      "source": "JTBC",
-      "pub_time": "22:53",
-      "round_step": 1
-    },
-    {
-      "keyword": "삼성전자",
-      "title": "애플, 모바일 D램 가격 상승에 원가 부담…삼성전자 공급 협상 주목",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lbnpJdTM4eTVqYjQwX09nc0FQbm1KLWVWT3N4cUloeG9ydHh3RTlvVHdnOVp6Nmw1Q3U5Z0dnUDZ6Y3NXNHFGekJUT1FVNTNVLUI3Ym5TTU9mVFo0M3FyWlF1MWRLdTg?oc=5",
-      "source": "제민일보",
-      "pub_time": "22:34",
+      "keyword": "금",
+      "title": "금·은, 사상 최고가 찍고 연간 17%·39% 폭락…달러 기준 역대 최대 낙폭",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FMG9GWHRwai1mN2xrS3VZeU4xbGFlSENQSHh5NXJyNEt1ZXlCSWYwYVZuNnF3Rmd6R3JZNGsxcUsxaDlPTDdxbi1zUzR6aHlf?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "04:39",
       "round_step": 1
     },
     {
       "keyword": "금리",
-      "title": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dFR1Q0pmZzhpNkVkckdGOFdicE91Q1ZKaXBlMUlvZDRSZDMyVTBzRkxieVV6RzJoV05BZHVVdjFIbTlUVjJRNUI4YUNuZmFBWEJKeTBSUC1NTjBuV0p5SXZaTkVEa1U?oc=5",
-      "source": "Investing.com 한국어",
-      "pub_time": "23:07",
-      "round_step": 2
+      "title": "연말 고정금리 먼저 낮아져…올해 하반기엔 변동금리도 하락 전망",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSHlRVmVsd0p6NEwzdnA2QmhqUDVZWmJPcHZfdzVYbl9MY012dUZySlFQVW5qeVg1N3kzckpIcDFVQi1LeXQ3bzJZRGNwOTN4bGV4Q3FuWDhtei0yOXpENXZ2ZFZibElCNFBBbFM2YUJJODlKLU83Z1kxcDNDVTdXUWdSanA?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:00",
+      "round_step": 1
     },
     {
-      "keyword": "보안",
-      "title": "‘보안관리 부실 은폐’ 혐의 선관위 직원 2명 구속영장 기각",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0Y0cjdoT2EzdUpzSTdrLU1qYUphT2gxMGIwbnNhd2NVSFBqMDlteFJ2WXVwRXRYQXRzd09DclQ2aWR0WU5DQ0FrUnQwYXVpQWVxNVJlYWlPNTJSZUtWcmYzMkRCSGVteUpQX3JuaFVnZWdidUR2YjhmYTUxdUtUbE9SWGFydWM?oc=5",
-      "source": "조선일보",
-      "pub_time": "23:07",
-      "round_step": 2
-    },
-    {
-      "keyword": "비트코인",
-      "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vOFdyRmwyVDg3b1JBZ0ZjV0xZQXhMZnFWdkxpNjB4UHExRTd2MV9vandwcmRZSl9qd0pTY3ZibE1kRUdrOXVacm5vRXVRbkxuSTdYbEZWMkQ?oc=5",
-      "source": "블록미디어",
-      "pub_time": "23:09",
-      "round_step": 2
-    },
-    {
-      "keyword": "전쟁",
-      "title": "이란 외무 \"美 공격 시 지역 전체에 대한 위협…전쟁 철저히 대비 중\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80RFN2aHExUEtIVFFLN2habVp5NGVJZ2pURDZKVmIyWVowUk1oQWFZX21LSlR4NHdmQzVsVWVZa3RPemZDekc3UXFvSnFYRjZTYmlfZ0V2MGpnZkgwRElxaVFDSVVMZEhBUGxCZDZlcDU?oc=5",
-      "source": "연합인포맥스",
-      "pub_time": "23:18",
-      "round_step": 2
-    },
-    {
-      "keyword": "여행",
-      "title": "지금이라도 일본 여행 취소해야 하나? 시속 126㎞ 폭설 예고된 `이곳`",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WQ2tFa1B0QUpJT0pob2dha3ZvdDZOdmdrRmhpd2VZMXJJeUtGNWkyLWVCYnBJYnZiOGtwSzVjUThoVjV4SEhmYWhmdkpuNGtOcXRya2ptVXM0ZEREczhiUFVn?oc=5",
-      "source": "매일신문",
-      "pub_time": "23:20",
-      "round_step": 2
-    },
-    {
-      "keyword": "유가",
-      "title": "트럼프 이란 재공격 검토…국제유가 5% 급등",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qazJnb1Z6RGxXaXZidDR3Q3p3RmN5dzhfTC1PNkc1T0FnSGpKLWlSaS1WNndJT3NsU2pFY2MxMW5XRGEwSUVqNXA1UVdPYzhvWG9vY3A3aG95dw?oc=5",
-      "source": "파이낸셜뉴스",
-      "pub_time": "23:08",
-      "round_step": 2
-    },
-    {
-      "keyword": "토큰",
-      "title": "앤트로픽, AI 토큰 이용량 비중 52.6%…오픈AI와 격차 축소",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02aUxHZ0F4UWZySXQtSVV5cmN0bmlLSlpzYTNIRGtkWkRnWmJmblQxUEh6clJwcVFQWWdzM2ttWWw0ZDg2dWFqVVY2LVhWNV9f0gFWQVVfeXFMT2N1am1mNkY4NlgwQXN5aWd3VjZEbmpBaG5oaGo2eThiVno3YVhhMmsyNHVpcWxrdmQtcVhjZnRnV2JtaHE2a1NMZXhZcHhzQm02b1NZUmc?oc=5",
-      "source": "토큰포스트",
-      "pub_time": "23:23",
-      "round_step": 2
-    },
-    {
-      "keyword": "항공",
-      "title": "국방항공고 바이오제약과 2학년 5명, 바이오화학제품제조산업기사 합격",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CMl9hNGw3MzhSYnpkWTNtMkdRTGZfVWZSQ0NxTkRlbGRGamJESXd0dEZtd1lWb2tlZ2RLbkhscjZiNU5CdFlkUGtDczdDTS0wMjNFMUxVcUgxeHcybWhvVV9rNzVDNXpfWlZYQjdKbXZYcDg?oc=5",
-      "source": "충남일보",
-      "pub_time": "23:14",
-      "round_step": 2
+      "keyword": "외교",
+      "title": "美·이란 긴장 고조…카타르·오만 외교장관 대응 방안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nbUlpT2t3T1dtOUg5RHJ3S05UenhRVEU0ZmlCMDByQ2tjVE5qaDBVc1dKYm4xVnZ2WXBrWjg1bF95YURFOFMzUHNxN0JGT09OeWRBMVlZNDl6OE44STBYddIBeEFVX3lxTE5Wb3Vpc0dCVi05bnlxRjRTYS1sSXZGVjV3U2NkR1FHWFNVTzFPbV9pSU5UX1EzZXJvOWk4cTVmRWJpbEpEazVnV3hpRkl4eVo0NDJzWXlETnJyY3JoRThFMXplcnJid1JZQm1Lb2VIYlJleElrR003Zg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "04:40",
+      "round_step": 1
     },
     {
       "keyword": "부동산",
-      "title": "부동산공학",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdURSLTk0ZERmWE5RRmh1NzZ2UGI2SWpRVDdrR1hESENxblBJdVdhX0hYV01Td1VlUmZxUGVpUjd5dzJKM091RXAwQzYybUtpWmIxQVNTNDJNNkRQaWc3dWY0R0FGNVhqTWc?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "pub_time": "23:14",
-      "round_step": 2
-    },
-    {
-      "keyword": "안보",
-      "title": "국제 안보 포럼 ‘2026 IFPSP’ 4위 한국 육사",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRSGJiMjlXLWxtYzRyY3JZY2RtaWlrT0QwRHJrOTBuNnUzTExwOHFhMnpOZXBNR3RUZ1NaOWdYWlI5RjAwT0tKYnNIRDNWMGdHSTVOZklrX3M0cmFjQmpmSU1FX3hmaDBtTlVYWg?oc=5",
-      "source": "월간조선",
-      "pub_time": "23:09",
-      "round_step": 2
-    },
-    {
-      "keyword": "구리",
-      "title": "뉴욕증시 개장 전 특징주...트럼프 구리 관세에 프리포트맥모란 11% 급등·유가 폭등에 항공·크루즈株↓",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3Q1NQLUxMUTgtVXhINjJCU1BfR2Q4RnFMOGZmeC1VYWVXT20zc0UyN3B2T3lLNEsxOVl3TEN6R1lOazI0d2dsa1NpTjVmY0JsYjV5QnBFbU9xMVpi?oc=5",
-      "source": "뉴스핌",
-      "pub_time": "23:26",
-      "round_step": 2
-    },
-    {
-      "keyword": "반도체",
-      "title": "전남공고 반도체 마이스터고 전환 추진… 2029년 개교 목표",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQ0lVdjNFdmhTMFJBMFcyRF95Z1U2VkJJYjlOaExfUkNGVk55TnBtZzluWWNCelJkc1ZMUUpnaDE1c21RbVF6WFhuRG1JNmQ4My1ObXVwLXdzenl0a1cxb29HMUZab3ViS0E?oc=5",
-      "source": "천지일보",
-      "pub_time": "23:12",
-      "round_step": 2
+      "title": "스타일난다 김소희, 성수동 빌딩 470억 현찰 매입…부동산만 1500억대",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbW1VUnozanUtcTk3STNfWWM2eW1IUkoxSmY2bHpIZFZOTUhUbW5Rd0ZTdHhkUVFBeG45bnpUZExmcHJvSzdyeGFDV216QkFNbzA0UEJpblFOUFk?oc=5",
+      "source": "뉴스1",
+      "pub_time": "05:00",
+      "round_step": 1
     },
     {
       "keyword": "로봇",
-      "title": "[정책 짚어보기]서울 강서구, 규제특례로 이동로봇 광고 실증…옥외광고 제도 개선 추진",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMFB1d0RyYmVaNjE5Q2w5M0MwYWhZc3dHZm5xdC1ZR0tvXy1HdlljU01EV0thYll0QXNjeU1nWjY0MFNtMlJHdWYza0JMcVViWC1lTWU2NHBzeWFtYVREYg?oc=5",
-      "source": "NSP통신",
-      "pub_time": "23:04",
-      "round_step": 2
+      "title": "중국 기업 '로봇 뇌'에 1.2조 뭉칫돈 몰렸다…투자자들 왜 줄섰나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdllUUl8wNUVNbEpZM2Y5a3pLNi1tZ2lZY2x4YWpZRWV5M0VhdEl6UW10SWItUDNNUjMwQkgxQVBZYWdWQTZDbWxPeTk2cUhvR196aDd4NlFhN0NseUxFTEZJbWdiSFpKZTd5aQ?oc=5",
+      "source": "유니콘팩토리",
+      "pub_time": "05:00",
+      "round_step": 1
     },
     {
-      "keyword": "방산",
-      "title": "논산시, 방산혁신클러스터에서 세계딸기엑스포까지… 2027년 ‘논산의 때’ 잡는다",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jSE9YcHB6MFhYeGZyc1JfZ1RsRVU1ZnJuZXdoQmpCUklKVmdhOV9QMFJvVlk0QjZuMG9ZRnVxU3VWdVZhUUJ4LWNBMVNZaXpjLVB1c2hlX3JKMmpabkNkMWpnZUk0b3gyTDItNFFtRE1IdjQ?oc=5",
-      "source": "충남일보",
-      "pub_time": "23:17",
-      "round_step": 2
+      "keyword": "AI",
+      "title": "AI가 바꾸는 세상, 미래를 여는 진실 - 박경환 대장장",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UWnFoTWZXcTQ0UF9rWm1vdk04SXJza1ppdFZvdlUtQkdGRlVTM2R1MnRSd1VkZjFDVDhCRHNEX1BwMkFkY05fN3hlYy11SHVyUElqYm5PVThYTlBjSll0WHlBdmxkY2V5SlNZRG1td25JckRBWkRB?oc=5",
+      "source": "YTN",
+      "pub_time": "04:56",
+      "round_step": 1
     },
     {
-      "keyword": "상장",
-      "title": "XTX, 홍콩 상장 첫날 급등…반도체주 두 종목 2배 이상 올라",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakpQdGVROEJ1a1M4MHU4alZ2RUY0dWMyTDQ5a1M1N0hUNE1aYW0zQmZjUHB4Z0R5ZjNzQnpFYTRKVkRjYzYwUmJwei04NnRRcjFNOGUyOHJTTldSUTdGLWNZa1Q5cHJ6TWV1V2xWUGRMRXlyQzM0WjB4YnBwd05qOHdFTEk?oc=5",
-      "source": "remio",
-      "pub_time": "23:01",
-      "round_step": 2
-    },
-    {
-      "keyword": "비트코인",
-      "title": "美 자산운용사 회장 \"비트코인, 양자대응 합의시 신고가 경신\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dnBuTGtNNzl6c0wyUDdrMVVrdndHMEUyQ2hIcDlRMWdfS0NPVk1FVWdBQmhEQXhJLVdBUjZWZEdBSjBpWVVjdElkSThwclBh?oc=5",
-      "source": "블루밍비트",
-      "pub_time": "23:08",
-      "round_step": 2
-    },
-    {
-      "keyword": "바이오",
-      "title": "복지부, 바이오 정책펀드 3886억원 신규 가동",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQTUNwZmhqX2pzd3RteHMxTE1obzFLbjRoZ3psWVpZVGxuZVBBck1fX3BGN3ZIVTlYQ19qZXpvT1JNQTRVX0JmMjNSQ2pDMDhFMmIzSkE2T29KRnlVZ3lYUVpRUXQ?oc=5",
-      "source": "메디포뉴스",
-      "pub_time": "23:01",
-      "round_step": 2
-    },
-    {
-      "keyword": "구리",
-      "title": "뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 일제 하락…엔비디아·마이크론↓ vs 구리株 급등",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nZHFDM0dGZ1JXMEZxUDVDTHVOR3hVaGd6MWM3YXhxeS1MUElwUEhhcHQ5ZDVORUZHYmdjU3QtLWFMaHZseHkwNDRmbmQxeld1SjV1YUZQY21PZnhG?oc=5",
+      "keyword": "금리",
+      "title": "금값, 13년 만에 최악의 한 해…인플레·금리 인상에 발목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhODJRcEQ3eFBPSEVQSl9ORHZMZ1BkeDh5TGhvZjhwbGxhWVVSbEpoUjVFd1dfWWttYlRpNkE2dDREMHRDYi1pZnFpVThZZkFSdHNiWHUxQjBCMzVB?oc=5",
       "source": "뉴스핌",
-      "pub_time": "23:10",
-      "round_step": 2
-    },
-    {
-      "keyword": "반도체",
-      "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 434억원에 인수",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0b0ZoeDBzRVFtNUV5R2RjaDBlbTExYVZsb1BBNEx2c1kzb082SmtxaUtpMmRmeW1HSHhpZXlZMzJZXzc3dW5tdzdLQVJ4SmpKc3FIb3Etdms2N3hLVWQxT1hZUEF0MW5HZi04dA?oc=5",
-      "source": "워크투데이",
-      "pub_time": "23:06",
-      "round_step": 2
+      "pub_time": "04:49",
+      "round_step": 1
     }
   ]
 }
