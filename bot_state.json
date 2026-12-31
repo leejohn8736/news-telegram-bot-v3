@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -721,6 +721,110 @@
       "source": "알파경제",
       "pub_time": "21:01",
       "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "21:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "코스피 더 오른다더니.. 삼성전자·SK하이닉스 '희망고문' > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55ckYwZHgtTmh6UlNfOEJMQko3ZkQyY0lNckhPNTFmOUVlTEgtUHJ6dmhPXzJmbW9GVDVYUkVHdGtzSFNUeG5KRWU0Nl9VdTU0dlBwc2dCdTE2bGF5VkRIRktvajBVbUZDeWxxMA?oc=5",
+      "source": "지데일리",
+      "pub_time": "21:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "경산시, K-AI 동반성장 협약으로 제조기업 혁신 지원",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xdlh4ejFON3pLSHFIZEREakRyeUJRZkxFaXg0UVJCa2YtQ19DRWszZ3hnc004US1mREJWV0pGUEp1ejV0ZWItRFpHWEJTZ0dueE5oU1A4cWV1d3pF?oc=5",
+      "source": "한국방송뉴스",
+      "pub_time": "21:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "비트겟, 내달 알트코인 4종 상장폐지…RT1 상장 10주만 퇴출",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsdTJ2Y3R1WmU1azd2ODhiRk1WVHVycjI3Z2psbEhZdVhabmIyQng0MzlTaFNVSlNpMm15XzlYU2g5d0ZFNERwcnhOeDAzYXdQ?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VXJ4OEl5OHpxZ0VSdk43TndyVTlXQWUwcnhSRzlXNHVXU2loMWVTeFJGMDhwVE83OFhxVTJldVNiMXJOZHlGd3VpQlN1RVdYWmdwQ0J2UkVpX29t?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "21:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "80대 어르신 990만원 연속 기부 ‘뭉클’…금 4돈·헌혈증 74장까지",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZLUhnRlJEN19UQ1I1aWNzUThWOHA3dTR1b1hpaUFuYWtFbGM0U0lvNXd6bVBkNlc5RWhMdWlNTFp1RUJRLWtnX29ZaGRvb2Mta0tFVTQwLXB1a1E?oc=5",
+      "source": "경기일보",
+      "pub_time": "21:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "성수석 이천시장 \"반도체 호황에 안주 안 한다\"… 3조5000억 투입해 도시 대전환",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMllUZENZSEIzeHpQUENFcGtQS1Jtam9vd1JHdmVCTWZVb1ZSR2pDd196RHdTLW5fZHZCcFpmUG4xVUotemRtQ2hTSmx2VlhnTjV5VDM3enN6RFh5cTZiNS1BWHBTZk9UNEJPYQ?oc=5",
+      "source": "서희신문",
+      "pub_time": "21:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "[신년사] 신동화 구리시장 \"구리시에서 살아온 것이 자랑이 되는 도시를 만들겠습니다.\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZDh5aG9tNmR4bmZvcmJFWTZtYV91QVZkeHVwdk9sa2dyX3F4T0JzV05kWDhGaWlpems4Y0ZxcG8zMkhyOXdNQ1Jfc2x0bEFKVUk1dTBzTGd0SWJBRDVTTVlZT0VYWmN4cXJN?oc=5",
+      "source": "CNB뉴스",
+      "pub_time": "21:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "트럼프 재공습 카드에 이란 \"중동 전체 위험\" 경고…국제유가 6%↑",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wZkQ2T0pmREFhV0xOb2dfZzVaUXRLNnhCOHFqZE5zR1JKSDU1Z3NRN24yN1lNZjg1M1ZyUURvalE2TVVUak5YVVRUamFWM1g1RXRWTWZWejN2ZW9CQy1YbzNKcUYzSDd2OENNd1UzS25VVkNJ?oc=5",
+      "source": "조세일보",
+      "pub_time": "21:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "‘석유 최고가격제’ 0시 해제…일단 휘발유 먼저 푼다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaU81QnBqLUpqZXZIM2hMcjEtMll5d19MXzlJMlhURjUwRUY3WEQwbFBuNXFsbC1VQ3M3VGt4WndIQmNkSGdoTkpJQ1M3VFBOVkxHWQ?oc=5",
+      "source": "JTBC",
+      "pub_time": "21:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI에 흔들린 공정의 신화",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vU0tJcFRGTm02eDMyZUYtbldTTmFJVThDZWVKUVNHWVBmdGlxaGU1dXN3NDkxZ3VIVWpUODNxRS10UlNkVXVabWZneGhCbzV5UHBiSnJkTDE3N2FpbHhaVENiMnlEbF9iZ0c1MHkwdWVQVnE2S040cC1B0gF6QVVfeXFMT0JEZ0kwLVNCWGIzNWtVa1NZNkNQV0VpMlhPMjBrUmdmR29uUFpBb0lOUEZfZ1dnbWtQRUwwYldSYUlGUWMtNVU3OXdUNUF5RVVEY3lScDEzT21Yd09STFhUVm9DV0Vqd3ZhdjZGczd1M1RFYnpnTkdBdXc?oc=5",
+      "source": "MBC 뉴스",
+      "pub_time": "21:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[단독] \"반도체 수출 호조로 원화 강세… 2028년말 환율 1200원대\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KSlAyVk9DYTVrakJ4Ymg0RWxXSDFNU0RXemhIQjA5V2thb1VfbEx1ak1fZEp4YkJwN1FzV0VEOEJfc094aHNkQ3RUejhYcDJvU3R2anFZaDVfUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "21:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "중국 구리 선물, 오전장 마감 8% 가까이 상승",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuVUs1Y29sZnozSzlhM2tNMU1yZjNNN3VVT2l6SWpCanNDcC1RQkE0SXhCVlI1ZDhybW5qOVdFR0w1VHpub1hiR3h5SmY3X3Z2NjFsNWp1Y9IBXEFVX3lxTE1nRVRLTDduQlRiWnd2RFNyM2VYN3hhc3FHU29VcmhDb3p4WVBMTWNOZ2ZuVWp4UlM0SXFGVEZvMnp6ZkxLX0lJM2J6cklaRFdGM29pUjMxQ3c5NWdi?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "21:42",
+      "round_step": 5
     }
   ]
 }
