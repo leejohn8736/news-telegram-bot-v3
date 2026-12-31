@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "구리",
@@ -369,6 +369,222 @@
       "source": "더구루",
       "pub_time": "06:00",
       "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "[2027 신년특집] 인공지능(AI)이 바꾸는 뷰티산업의 생존과 미래",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5eXIwWTE0TXhWM1pyYlMtdWE0a2tZT3ZhX09SbzkyZVZLNTN6a2tqWnhYYjZXaTBDLXc2Vy00TG1zSkhnRllsVHdjZV9ITjhNOHZMRXV5VEFXMjVuUmxlTE94TQ?oc=5",
+      "source": "코스모닝",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "국세청 등 해킹으로 피해 입었다면...",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQSkE2cTU4eXRBTWdVaXZld3B3OGRzV2p2eDd6dW9oX3Fwc0ZNSjdYZTRGaEF4UjdDalhRSXd2c0U1a2VzVmZJa3lNR1NfYUV1ZlJF?oc=5",
+      "source": "캐나다 한국일보",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZ1NlWkZkaFYxcW9iZ1NHWXF2ZzZJblQwUGpuM2hfR1E5SUU5NGVGU2FkdXRCWFZXdlNCUGhwVTVnckd0MldIYXU5Q0lTMG9mUFdjX2lIYzBVZTA?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TGc0emdtZm5jLVVjeU05bWJDUnhtXzJ3Z1VucTNLNlVoUmlYQ1BmQlNQTVNreWhlVXpXcVZZaVQ4TFoxSU5FRnIxalBHWWRfYkJld2EzRzA?oc=5",
+      "source": "블록미디어",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "한국 AI 투자, 미국의 161분의 1…벌어지는 AI 격차",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14bVRDWnFBOUxaZktYTGdyZnhrd2lEcUVsUmpwakJsMGNId1QtT3lOQWRITjZpM0hvaHUtQ0twdEl3T3BJaEZwOGs5M1RVVU5GUTdsVmpYTFdFTEs0?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인특례시, ‘용인반도체클러스터’ 1단계 공업용수 공급 시작",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CellTbmNGbHRmanplc2kwR3NxY21Rb2V0SHg1R1hVY0ZHY3pkRnhfeWFJUTNaeThiQkVoU2NKc09FcWpMMUFVVVZkb2JuLWZCbklhaFJaM2FpTlF1eGxQQXZIQzVaNnhpTUtDMVVB?oc=5",
+      "source": "서프라이즈뉴스",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6dDhHb2Q2cFB3R3paUl9hMVVxeFNleWFhbkRieGZMekVuY2lVUTVIaXJ3ZFVIdGtIam43cU9tNVlFZ3VTdE1obEU5TDVqODJaYVE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "한국항공우주",
+      "title": "한화에어로스페이스·한국항공우주 내림…방산주서 엠앤씨솔루션만 10%대 강세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55eVZMLXZ0cWlKWGZfS2otNU80b29fVEJxNGU1cE0zSWdoaTk5Z0d6LW1UQVpFVzZwc0dsUHg4ZnI5Sll3djJMNWFleWNIc2U2anJOUm5iSE1pOXpLME9HbzNabjgzTGpp?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "새해 전문가들이 추천하는 ETF는…\"로봇·보안·고배당\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudUdiYXRUc01DcDc0WWNKMXNTMXJoYTIzLW5URUkzTkI4TnVMRV9KNFhIalZCN0EyTG91YzFlSHIwM2dNbVZ3WHR5R2xWaU5va2s4aE5URXYwck3SAWBBVV95cUxOWm4tdXE4LTRXY1IyUjM1X1V2RWl4ZzdqWlVSRnc4NzYwclZHeUVYakU5ZXZOS00tRGlYRU9qdk0tRmxhcFVTS3ZzaTFVUEtoS1ZDaUtkRTBZdmhaYWpIT3M?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "기후장관 \"지구 우리 기다려주지 않아…에너지 대전환 가속\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vRTd3aFFHajFxWEtoS0E4RUJWSmdKaGhlb3BwU3U1MU9mcWE0Mlkzb0tDeHpuMlhKX2FhY0d3TFJqVWdsaVZtLTIxS2pyTnJYZWh4eEoyOHItNzVrcmZDd1RjQnM5R1E?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "이집트선 해가 사라지고 한국선 849㎞ 숲길 열린다…2027년 여행 버킷리스트",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55MzlITFotU0VVbUdQNHZpdWtjdTNKd1Q1T2pKUC05cEEzX3phUTdydlAydW13Q2pkQi1lZ2hGMDBLRVJXZ0RqSjNzenZtZDNMWDBJRWk5TTRUTnN2T2lCMg?oc=5",
+      "source": "뉴스1",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "[밤사이 외신] 15% 구리 관세 새해 발효…금리·유가 뛰자 코인 긴장",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mSGpWR015d1E2OG9EZGJNRW9pS2tHMUJVUV9Xb3RyUmNuRmctYzFWbGNsRzdsWEV4VHpzeFpUV0JMX0RzTERPTmF3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "새해도 유럽·중동 포화...끝이 안 보이는 두 전쟁",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94SnJ2M3BaQlh3WGxGdFFDS3ZXR09iRnUyWmstY3NiVjNxSTdLY1BaLUl3NHV5aWh3N2paUTJEaHQyeTVrXzl2RUZ2SnBiRnJCZTczSkFkNzU4UGJQS3c?oc=5",
+      "source": "YTN",
+      "pub_time": "06:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UUJHMG01cVVkSEpVc0tlM0hWMXBydmNVMlExVTZseVRSdTB5aVFKSDc3ell0bUdEd0pGTHJsNGE1RHRoSjZveC1XOFJqSW90SlE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "[신년사] “현장의 목소리로 세우는 의료기기산업의 정당한 가치”",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBseWFCZllRYXBIMGd1TmJnQ2V2b04yZTZERUJZU1UxSnpldWcxZWlvNjFuOW5HUUk3LURLWkYxakN4TTQ1VXl4WjlwX215Wlo0RDNOVW05V0tlcXJsYTBRSExKaXVaakpxeE5nMVg0Nm9JNDEzcG9F?oc=5",
+      "source": "약업신문",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "기아차",
+      "title": "기아차 계기판 결함 9만3000대 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WN1pqWjROd3NRUjBDWkJ5NE53dnFoUWxadlI1V25qcjhwMmVNUlloeEt6OXA3ZFcyY1QxaENKc2FCOGc2d0lVdVliUWxweHM?oc=5",
+      "source": "애틀랜타 중앙일보",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "인도 원전 100GW 승부수…한국형 원전 수출길 열리나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40UHhSWENmR1dpaU9YYkFpbVpqa1RrdUpkal84R3NQVjVVb2M1dHdjYjJLSjYzM2dyaXZ5UTRudW9JTmFzVGRVX3lLNzFWZklndnIyWWRrOGJpSVltUERHeWU1RDE?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "06:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "[2027 신년사] 제약바이오는 혁신, 의약계는 직능 수호",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2R2NYRVE3dkU2elJYOHh4Vk5fdW5uWFBTUjZEWVdqb0tZdHhqbG5oUlpoNHV6d0Z1Qk11ZWNxSzdfaW04SjZ5dmxoVTJoRm1fTXRoelA1QmR4cU1xNEZRakFVSllUc3AzNTZj?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96d3I5VDByWnBFdnltMzZiM0MyTHBnS1B1dFBhclRSTUhyU3JGdkN0VTRjQ3JWTmtxU1p0QjhQQWY5dWtBZXdJUXV3cFcwcmk0VXlSaTdRVHZIMnPSAWBBVV95cUxNQjIzRXV4WExXd2Zvc0Y5MWMtMlZrUXBWc3ZSV1pVSjJlak1vQTlTakN2aGV1ZnM2OFpadWM4Z0pTT0JIWDVfRTljbEtCY1lsM3h3RGxSSVdXZnlpRFVIZ2Y?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "06:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 프리즘] \"2027년 AI 시장은 끝이 아닌 전환기”...4가지 관전 포인트",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtbU9lWHlpUHB4eHJqVzRjUnhPbGxBMUlFcGt0UDhKSDBSaUJsYy1SWDlnR2xSWnYwZGp0SFNhZFVIVS1SMGlOZ2h3VzEtLVFHdUUydG9KUFJzV0xXcnRxSk1xTmxZbFJlZFZMMkdiT1o?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[속보]이란 재공습설에 유가·국채금리↑…美증시 0.9%↓",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUVhjcFJySkxGeEJQanlna2ltWTI4dlhJOVd2WVN1X2tNTzJrTzhqOU1xTm1mZjYwczRNR0VGVXQ0UFNKVlJZSm1CNE9BY0JER0NtOWxOcGtISkdoOXNPQWM1TDhEUEJsaXhmN0RLZDhNcElkT29vNEU3UHMxN0M4WQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "06:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "코스피 39% 빠질 때 46% 뛰었다…사이버보안 ETF '군계일학'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qZXM3Q1o5SjMxZTB1aVZ5NHZUTHFOR01QMmF3Ni1ieVNGazdtSDNBc1ZrMXhFSWJha1dZWVRvNnpVYllPaDdjbmhBQVpCNGJWQ05OYXBZdFQ2emJtMFNpdGhuNzQzakdf?oc=5",
+      "source": "www.ebn.co.kr",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전쟁·AI가 바꾼 돈 흐름…‘킹달러’속 존재감 키우는 ‘킹위안’",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNajZwd1VxOGg5S1h0a1Bma2x4bGl6WjlxZHNWMU5OcnpTLXozVVlZUE1PV1d4M0lzMlREYmtCVXlzR1RVMm9RRXVBZ19UUjJzYURtSmU3UTJqUWNZZ1BhT3lSM01pZmd0S3liZ2puMGFXVjUwVXZHMTgtQ3RFdEc3SA?oc=5",
+      "source": "이데일리",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "[신년사] 양충모 남원시장 \"공공의료·미래산업 육성으로 정주하고 싶은 남원 만들 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wV3o4ZVlGeWZFd3BHQUhmOXQ5aHcwWVN4WkFqLWxqRTBwbHBLcE9hcE9GcWRhd2RGN1Z1N0hnMXZmZUczdDF1VmJFbFFwZWN1Y3JZalhtTWRISjhy?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "동구바이오 이경옥 명예회장, 50억 지분 매각 추진 왜?",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TeHhJYy1VMllEWDVQMGU4N3hfYWRFcnY3MXFlemkteDY1Tjl5TEVJRzY2TVBBYlp2TUkyYWlYYjhVdUM5eEplZzBhdWwtMmpaZnlDYXZKRWpfZVhVZVl2VFd1MEswcVZnQ2hB?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:04",
+      "round_step": 4
     }
   ]
 }
