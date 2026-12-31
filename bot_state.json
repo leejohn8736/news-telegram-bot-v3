@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -721,6 +721,190 @@
       "source": "뉴스1",
       "pub_time": "17:38",
       "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "순차적 토큰 생성의 한계 넘는다…앤트그룹, 3.27배 빠른 오픈 웨이트 디퓨전 AI 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwWi14Vm5lZzVMdzY1TFNqQl9lNFZhM1V6dElqSnJXVDBueUsydzZKbmRzWTRPVGhfWkV1Y0VTMGZiOXdGaC0tUEE0b0pvOEJSTlJKQmNwd2lZNDdGbk5QX3hsTXVKRVU?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "18:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "충주시·충주문화관광재단, 반값여행으로 신규 관광객 유입·상권 활성화 두 마리 토끼 잡아",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jWTFXOFRaYktoaUFfdUxGZUFaYjVMb1lmbEJ5OUkybXVaSGlweGp3bUlvX3JFSEtuUFRZSW9lUEs5QQ?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "18:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "트럼프, '전쟁·사망 베팅 금지법' 서명…예측시장 규제 강화",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qY3pxN1RBcVFSS21CUE5ScUtRbzU3cm81Zng1cDZXX1A2YnNBSHhaSFpVNkllVmRGcVg3RVZTSnlydm5XamlES0R3bUE4M08wUFBDSkVITHdIWkNVXzh2ZQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "\"나주 금성산 해맞이 행사 안해요\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeENlU0lKT3BmSEZKenVZRHRWVFZxWjR5bUdFUlBqTzVtTHlYbWFVUkNwWmRnWi11NFlkazBRazBsajdQSjliZ180dkV2NXZ4Z1p2bENoWUkyN2JraWE2MA?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "치솟던 금리 꺾였다…판 바뀐 회사채 연초효과",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTZmZidGxxejh1ZG9hYnlrSFAyeUJjaE5mVTdFcjB5aDdrQlBnVnVKdDJoa0NsZEplMFpzVm82WVM1Q1JOYW1tdHNzdmNmVDRXLVEtUy03VEp3ZFFFcWVXRmN4UVJiS2dTekNZbzR6U3R1QQ?oc=5",
+      "source": "마켓인",
+      "pub_time": "18:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격, 휘발유 1월1일부터 해제…수출제한도",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1abFVkVzJBcHp6Vms0dUt1WHQ3YkFzeHpsRWZwaE45VjFSdGNYaFpTQnRNRVVWUWN1c2MxWk1qTGdlYWUxRnZVRUpyVTQ1RlBRYnZ4Ym5TZnBUM1VnMjZzWFhlaVFTdTRvUE8tTVRDNWY?oc=5",
+      "source": "에너지신문",
+      "pub_time": "18:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 브리핑 12월 31일] 연준 추가 인상 시사에도 비트코인 3.83% 반등",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNQmhSMUdLRmIwNG5Fc0FrR1RNM2dEVWhtcmRBdVpZVFY4Wko5OHZ3ekFscGJOeWFVam1iMEdsa2huc2lrR0pKaHh0Q0t3b3VwTnlJRG1iMGJOdGpudWloSDVOdTg2aXA0Qkpv?oc=5",
+      "source": "https://www.standingout.kr/",
+      "pub_time": "18:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "경남도, 자율운항선박 운항해역 지정... 미래 조선·해양산업 도약 기반 마련",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2eW0zQ2JjcjZrblRVTFB3czRlRnpWSHZXMlY4dFJmc0tHVjdSeGpqZHFfOHl6bVdmdExsYjhQZVJ0R1RKa1dFOTNkb3ZyWHhPUXc1S0Q4cG5Ydmw4aFA5SklKNEhJaE44SlcwbHZfNGZmdw?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "18:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "구리시, ‘구리생활지도’ 누리집 개편…30일 정식 서비스",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPSWlVSXJCNWJmUWoxekxRaTBtb2JxamlJM091UktLWERxeG5BVXJORzhKdHNZRXVsNllaMFN5ajVnMmFNa3dEUkgtSWdaZXZmUXdWbW9QdU0wSDVjeFd6UTFR?oc=5",
+      "source": "경기신문",
+      "pub_time": "18:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오모빌리티, 세그웨이와 전기자전거 300억원 공급 계약",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TbU9zMllHbl9fZUpIMWpaN05VNEFsQ183TEdvbmVPUFBjVDZXbklrRGp4bm1rM2UwWGlVa2xZRmVvOFFrU25lbVoyRGNvUEQ5MXZleVVLZG03VS0yQXlTYWVmRmlvcnAtQnc?oc=5",
+      "source": "천지일보",
+      "pub_time": "18:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "LH, 영종하늘도시 MRO·바이오 육성…대한항공과 541억 계약",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKRkRha0tiaXg1WWZ1a0IxY05oNkNwWmVLUGU4MkNCZmtCTzBoaGF2MEg3bzV1UGJGUlRJc0g3VV9sU0M0RnZBNHhFMFJuSDhfRXdFbGQ5SlRIS3BOTGZYU9IBeEFVX3lxTFBsc0xwdUYwTklhUHJLWTdhelV0M0staUFDV1lxN1JETmxySlE0QWx2c2JZemkySmVyUnAta1hCVVNaXzN2TDBYMWlFeTRUTVJjaTZPcjg2cVZNQzlVV2pDOFNsNTdJX1dybDBhUmVVUkFDVnBjTzlVOQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "18:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "태어나 처음 아빠와 캠핑 간 아이...통신 기술이 전한 온기",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TSTYxbWFCRzNZbjVOaDJNREFtQjJEdEcxLS1jVUUwY2Yzb0M2bTdPd0lieHpQZHlRaE92SWRQd1dxTDJfbnhicTZNYnlZQVVYYVhuTHZR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "18:07",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "건보공단 보건의료인력 인권지원센터, 올해 실적 역대 최대 기록",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3VEljOWEyVmtrd0pKSmFKMFo3REpZaG9FZHJoTUNqZjg3V204THJFeDhzaUJJdmdFUTY5MTNWMm1UbzRlMHp3OERtVVVQekVORHl5bHE4bkRUeW5XNllfSU5VbDRCcW8?oc=5",
+      "source": "의약뉴스",
+      "pub_time": "18:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[속보] 휘발유 최고가격제 1월 1일부로 해제…\"유가 안정\"",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vYXpicGJ4bWdUdlN6Z2RpX205R3pjOE1PTEJkNW9GTTF2YV8tVkt3c3RQY09aU2FGOVhEa3k1dlcyd2dveXpIdTI2Wm4?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "18:23",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "서울에너지공사, 버리던 폐열·AI로 돌파구… 연 140억 원가 절감 노린다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6S280XzZoZWhXcFFDTE5lNVFnMy1BR09Qejh5V3RiR1VUMk9HeERlYlNoLUFiSGxEbXFSVlVJUm5SbWR5azFBdU9YNUJHYWQybDNQZm9UUXVDS01YY0E5bnVGa05MaVR4MV9Wd29GWjV3VG5v?oc=5",
+      "source": "대한경제",
+      "pub_time": "18:29",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 소부장 안성캠퍼스 산단계획 최종 승인…7568억원 투입 2032년 준공",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40U2dUbDhxdFF3VkpiZzhVOGZkRW9fYi1hVnNsV3RQWGdzWktXVVpKUF95TEFhelBMRHk3dkNjdE4zNXQ2VGNwOFZfa3h4VlBGaTZqeTRTb3dCc0hVbTBpdlNhUXlqMGs?oc=5",
+      "source": "이로운넷",
+      "pub_time": "18:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "세이랩스, AI 기업 토큰과 신원 잇는 표준 제안",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PMTJya1BUc1lYc08yS1d5RDRCaFp2b19tNkhodGVLZm9KWnVUampRWENNME5hSVBmRFUydXItaHB1RldXYmxNZnpfNVFKUkRnT0tncXJ2VElnSWvSAWBBVV95cUxPWWZ2UFdsTGhCakgxT3RlcGJ4NkFKR0RvMVhCQS1UQTdCWFE1SHI3Ym5zWGVqak9wTjhiZTk3UUdPVTdPQUpPLXZWQ0Z4TV9WTk0ydnJhWmJxMk1oVW1ockU?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "18:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "그랜드 하얏트 서울, 칫솔 판매금 1,000만 원 전액 지역사회 환원",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByRGx2bE0wcnlBN2FRRV8zNWlYb3ljUDVUc3JuV2RCcFh2eHNlaWZ5Zy1BaVJGWUtWbnpsMlN6ZnRCSmgwZG93RDJhLXRYYnZTV19PeEV5OUFQLU95XzVjVlhDaC1Zd3ZPREUxeQ?oc=5",
+      "source": "뉴스탭",
+      "pub_time": "18:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "18:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "한양대구리병원, 중환자실·마취 적정성 평가 모두 1등급 달성",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VTmZ2NzBpa2tnNzR1V3NoWm9aVDdfSE4yZ2VZQ3pSUHphd2dKY3pIZVhBUE5iZWhDVzkwTWpEemx6bzdyWUk2S0dsOTdzUjF1RWdTT29RVjFsM25I?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "18:10",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "한길복지재단·꿈사랑의료복지사협, 의료·복지 연계 강화 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14OXpoWTFNbi1NMjRiak1yQnB1VFM1OW1ON09PTkN0S2J6X2xUbUlIeGlxSWMxYldabG9DSFQ5bmxucHlVbW02Y3F4UHNyd1ZsZzdyNWNvelRvQlY1VDFqM1lTd2huUjA?oc=5",
+      "source": "이로운넷",
+      "pub_time": "18:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "[신년사] 김관용 나주시의회 의장 “에너지 중심도시 도약·통합시대 나주 위상 높일 것”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wYnJzeW4tX2RPd3k2bzRMQ25tVFFKZkEwRzVPTXhxak5BcUF1WVVJMi16WllydDVzYVQxTnZ5cG1rTXp5N1QyWFRnTEpTNUMwOUx2VTBsb1p3a3BRbnlMWkZnY0ZkUDdQakd1VEJ3?oc=5",
+      "source": "위클리오늘",
+      "pub_time": "18:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "전남공고 ‘반도체 마이스터고’ 전환 재추진…2029년 개교",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PM2pjZUhGd2F5dURsOUxyTXY5RVVkYTFHZ21hWmxZU2NWQ3pIUnU1MEdEWDB1WEJUOF9LS2dWejlmMUtiNTIxYnYyb2V6UExHOEVyX1JPbVZSMGNBRU54LVp4WlRuN1gxd0tpNw?oc=5",
+      "source": "호남교육신문",
+      "pub_time": "18:05",
+      "round_step": 4
     }
   ]
 }
