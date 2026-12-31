@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "금",
@@ -121,6 +121,190 @@
       "source": "동아일보",
       "pub_time": "19:53",
       "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 시황] 비트코인, 연준 매파 본색에도 5만1000달러 돌파…양자컴퓨터 공포 완화",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xY2g4S1NQcXJCYWphVGo3Tnp2cHhXWUszQ3JmYlQ0VHpPVmE1NDB3eDM3S0lfMk50Um1xZXV6T1ZLdVhQVXktZEJLOEFkWVVyV2NxNWRUT1l2a00z?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "트럼프 이란 재공습 검토에 유가 6% 급등…‘호르무즈 완전 장악’ 무색",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hd3prMTM2b2tOQjNibGJSbnl1dnZPWW1uQVBNZ1BhOEZDNEFad0JsQTdCYk1hczRySTEyaTVHUXRBd0NaZHF3bHhxb1hsbi1TRkwwUnNVbVR2OUZLWTFPZnd4LW8tYUR0YlE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "20:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "인간 통제 벗어난 ‘깡패 AI’ 대재앙 올 수도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yUEhod00wSVE4T3YyaXEyRE1xT3F1RmtZaFpuSXg5bk1rMV9ibU84Z01zQlU4ZjR4NElDcmVyQkUyU2JoSGZkeWZwMDdOVTJWSVNTZEpVX3hFZ9IBX0FVX3lxTE1JNDhybnRkOXdfSlRkYjZ3VTJYaWhsZVdaSjBRQXhuOHNmdXBLTVpKZEU2cGliaGJMekpFdUJocFM3YVdxdlo5enNQMVlvUVUwa1AyYzBOU1VFWFduN2xN?oc=5",
+      "source": "경향신문",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "'전쟁·암살·사망'에 돈 못 건다…트럼프, 베팅금지법 최종 서명",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YZ2QxRDkzZElpeEhuc21tOHR2c2RpMWFKYTZDRGp4bGYtZXNSRHlzek9xd2NVUDNGRjYzZTY0UktDTTFJd2JXVFFJM3dDOFpzbkotWnFqeUo?oc=5",
+      "source": "뉴스1",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "20:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "[IT는 지금] 카카오, 신규 AI 윤리 원칙 마련 外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXdONjdLUXM4UEY1YjR0WmJrVmc2a2hmODN3UndKdHZhS3JQRjg4SDZwcVBpak43dDZORDJMb0RuUjJkNzhITW1oM1NDUFVXRDVDTXJoblNIdlFtM1J1cG16YWwzS3IwVEtHY09rUXFVd2NVVTJaYWpzR29nUkVORjc2aS01SG12UDFudlE1WQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "나주시, 금성산 해맞이 행사 취소…강풍·한파·강설 예보",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2al96QUZUTHlVX21QZW9wSjVwb1BfNVd4NkczTDVNSUR1ZmdLcGxlZFV0WGc5TlB4R2lYNWtzQm5HY0dE?oc=5",
+      "source": "일등방송",
+      "pub_time": "20:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "철학관 대신 생성형 AI·운세 앱으로 신년 운세 보는 20대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wSG9VOXl6ZVIzYndmM2tYSXltVnM2bjJ6SS1jWEpoODMwR3Q3SHJtNWk1ay1wY2t1Zk9lSlQ4dTE2bXRXMWRESVdfcEJRR1NVcmYyZC1jMkZyWDJaNG5qYm53RmloOWNxZTVr?oc=5",
+      "source": "시빅뉴스",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "[큐리언트 is]⑥ '오너 3세' 지분 늘린 동구바이오…큐리언트 역할론",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SVWMzU3dhdTMteElmM1plYllrZmxEbGNRY2NUSzd5a2dxQmpJb1V0WmpiOWVHeDNTYTFDRTJWTl9IWGdTbjBaLVdyMjdBS0FwbnVfWE1Ucno0XzV0LWlxZEhGeXpLT1d30gFsQVVfeXFMTWFxREx1SjhkQkxiMl9pdk51X3pwVWVSdVZOYndKS2F2aFFUbmZOa3BtM2hIeGV5ZXNObFhMTW04ZXNZWUhlVTNkTE9hNFFDdmM0OTlNUmNJRGZyTzNTa3BvTkdEWjE3MTBoQlRn?oc=5",
+      "source": "블로터",
+      "pub_time": "20:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "LH, 인천 영종하늘도시 항공·바이오 산업 육성 박차...토지매매계약 체결",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15el9GOGdsX3dRczVmbVdabnpzN2ZLU3ZKUGpmb1prT1FSUVo2Y1R4RHZaWDRpaDVFcTlUWVNKaHp1LWk5WHNraW1jci1vNlpiSEVwazdyWnBEeFVWZVQwMl9yaU9rdlptNmo5REdB?oc=5",
+      "source": "중부일보",
+      "pub_time": "20:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 SceneAnything, 영상 한 편을 편집 가능한 3D로 바꾸는 데 AI 비용 약 47달러",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV3FidmpiVXQyN1lQMU9JLTQtQ1VrMkt2V196Q09xV0hGNzEyQ3JVM0w5VktEN0JmS1Vzd0lYc3pfQWlQVnVlbWV4RmUwaWxiUnJrdXZ3TUpuY2IyMUdrajh6S05uN3RoV2ZUblZmVVRYaVZBdnY1MHNQUkdacjQ3MTc3cmhPTFhsUFRZdDRIT2hFRzVwd1QyQU5nN0VidENYNHliYTZaX3FkYzJmLU45Q2l1Nlc1dGZWSUZIMS1JTHdrdjZfVmppQkJlSlRMVndzU2JIVmxmekpMbnVpSTRaNVVNZlo2NzZVSlZqbHFqMmp6b001TkU2ZldEeWR6T2hVUWFxcVBtRkNZTEtXWG0wdVF4V2ZHdVg1VTlSTnNnMGk2b00?oc=5",
+      "source": "Martin Cid Magazine",
+      "pub_time": "20:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "명현관 해남군수, ‘AI·에너지’로 농어촌수도 기반 다지고 군민 살림 챙겨",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMjlmeERMTGhUUnRyQjFyZllZa1h5eW5CdzNvY0ltaG4yVThlcHJRakhETk13c2pzWFpyRVBQQV9FMzdLV2dDY1JPVl9JY25HbGxFeDN5QlpyR2lvOHVJNElnU3U?oc=5",
+      "source": "지이코노미",
+      "pub_time": "20:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "김건아 훈증궁 대표, 뷰티명장인 페스티벌 3관왕 영예",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50THNGUl9vVGt6TkJOek5HVzc1RVlXX0JtanVIVDZPSU9mQ0NZbGE5UmVoM2ZXZDI1RDUxcGNDNHJCMGFvRUFNUHQ5bHZEM0JjSmY3VXdIWTVNUzZV?oc=5",
+      "source": "부산경제",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "싱가포르인 방한 37만9000명…해외여행 둔화에도 한국 방문 12.8% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMXZlUGlNTmtzem1TSkpmenJjQTdHZEVWeVBhRkp6c1NXby15OHozMWYxQVJFMmJteFRhd1drb1hPYXhFOE96OGdYM1BqYlc3T3lMeGVBVVR5LUJkZ0RvdjViWHRoUQ?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "20:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "[단독] 시흥산업진흥원 옛 그룹웨어 해킹...직원 3명 이메일 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5MlFxV0lzc3hPMzRzYTNWc09HcjVhTEVUV2M2NTk0LWxDb3g4MlRaUlh0b1hZWnVQMHgxNnBhUG1pRjl0ODViRmdOVklESURib0hyZ2xwNmdpUDQ?oc=5",
+      "source": "경기일보",
+      "pub_time": "20:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체]",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBma3NxNW5BQl9teGJQbk9UaGV5dVZCcGpDd1M1MjltUkw1amVNOWk3VVhITUYwS3lFVldycDNJWjF2YUNkTzRIS3dNX1IyaUtHZUF2QV9pN3JzUVVzMzByUDhuVQ?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "경기도 장애인 개인정보 유출 ‘비상’…추미애, 긴급 보안점검 지시",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzTmFReDcycGNwdGJYb19iLWI2ZFJILVZKWUt4eEcyaTBsT054TXRkMEtBclRBWkJhRVllNjNzd1FhaDZUNkJha2d4b0NGYUNBXy1uazFkaHdJeWU2eThjRFBVS2JOLXh4MHhlb1dxUQ?oc=5",
+      "source": "중부일보",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "남북",
+      "title": "통일부, 北 최고인민회의 '남북관계 단절' 표명에 \"안타깝다\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WeC0tcWgtWXJDTFFyaG16STNSVG1rZVdYYWRfMTE5M0RYLVY0aWFsSi1ETnFQTDFCdjR1VUNpYmFaa29UaUdZYkV5UXRUQkdjODdTSGJ0azRVYnV3RzRtbTRPa3NtZThJM0V1YlBB?oc=5",
+      "source": "통일뉴스",
+      "pub_time": "20:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 창시자가 쓴 채굴기는 ‘플스3’?… 17년 만에 나온 단서",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBicE0wRHRtUkRYelFCTWlQYzY3WUN5WmVaWEw1SG4yNmRtVVFKa2FiVnVKbXlVSHg1Rkc0QjlsSGcxTmFyS2dDQ3NTTzZ5QzdWQmdJS2kxZlhWMkRKdC1BM3lOX29wbUwwU2JPMXB5Wk7SAXRBVV95cUxNODhpbm5pOXdGUzhBMGpJMjdfVVA4N0Q5ZTlfYXpOSXRQWlFwSDJkb1NzM3QxYndGcHRWR2NEMTRzOGF6dkZEbFJvNEc2T1dRUFZCOVNEUlhkTWYyZWJ3a1h3eUl2ZVJMZmV5a01MOW5sMzRsLQ?oc=5",
+      "source": "IT조선",
+      "pub_time": "20:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "뉴욕증시 선물 하락...국제유가 5% 급등·연준 긴축 우려",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRMDFmQy10SDRZNXhCSXhxQ2EwZnZJU09QRW5BLVJ1Umw2TWdrOUhzTUZGRkJRaWxOZG13dGF0Nzh0SUFGRXBpRmdoZ21CT3MwLVBEZTRHTXRxZU1tUi1ZY0JabDVtYXZySk05RFdUMGrSAXRBVV95cUxPR2FkRGZqbjJFS3Rhc3lDaU5JNUVoREpzNl9teENTaHdDNUE2WGgwamozeGRILVF4LUpNSEdud3RlTzZsRmhpTFBrc2dVUHhIRXR6VDFlZkdpVHVrR2t5VkpUVFBaVDd3bEoyQmxxWWhsSXNxOQ?oc=5",
+      "source": "더페어",
+      "pub_time": "20:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI로 ‘누전위험·전기요금 등 전기안전 정보’ 한눈에…전기안전공사, 서비스 개시",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yNUR5aENDMVVYdHR4ZEp2d19OUFZlZl9qX1ZmdEx1b3dQOHdFY3cyVjk5SnZDaTBsQnFqTHFoa3BXZkxiZHE2ZTl4RFMzUjFZSTFaaVJjR2xnQXZ3aEFQbUdxaGxJZG8wQ2tad0VkZHRNLTk3?oc=5",
+      "source": "부산일보",
+      "pub_time": "20:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "곡성군, 재생에너지 민관 협력체계 구축…주민참여형 사업 추진",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fWkt2dTJfR2NISkdHQ2IxbGM3SnpPaGM0UTY0aEVuQ1Rzd2ZNVVBkbXJTbDM3LXpZajdRUW5fZDk3R1haS2c?oc=5",
+      "source": "일등방송",
+      "pub_time": "20:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "‘둘리와 함께한 순천 원도심 여행’ … 80일간의 여정 마무리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRbWhxd0NOWmNMMFdCNWxPenpwZGNEc21NTzFwYXJ6TEpQX2xLMDctclZ0c2RjTG5qMWN3TVIzTEFmTzZtQ3NXOEdPSUxlN0pqd3NBQjFJR3RPWG9XVDRWZF9PcGhoeUNQN1NHNA?oc=5",
+      "source": "남도방송",
+      "pub_time": "20:15",
+      "round_step": 2
     }
   ]
 }
