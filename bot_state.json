@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "구리",
@@ -217,6 +217,158 @@
       "source": "연합뉴스",
       "pub_time": "05:04",
       "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[美특징주]애널로그디바이시스, 美 반도체 생산시설 인수에도 주가 하락",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWFdSdmVOM3JKbjFUN0ZNMkt4cVVDdE9IYzlwcHh0S2t4ZUhCZTdrWm80b0p5b3V6N0FZWlJwbnRmZW1vU1VNSzJjYXBEV2RYWlRiY3dXY0xGRG1NemlSVDBJNm80VmJkeFB2RWhiVzBlTTQxR2RuTHpwbk9IcXN6eA?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "[美특징주]귀금속株, 금·은 가격 반등에 주가 동반 강세",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWI4dkFCNzVWNlhGa00zWXBOdk93N0E5ajRsV2FpSElfVll5UjF2Smd6ZVRqMkJkeWFNd0VhQ2liejJFM3VqYklad1ktR3RESFpKZ25TSFlIWUpuNmNxSXVFVW1wcXNZYTM2VDBZWS1lUEZxVkNLQi14NkRLQnYzdQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "05:42",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "오유경 식약처장 \"AI로 마약류 오남용 잡고 의료제품 허가기간 단축\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Va19FNkhsWFluX1NaaDRZR1FYRE5VZl84Q2hQeFhna3E4SjhKLTNKZVNONDd5WTBaaUJRTS1PMUE4N01SUFFpczNlNVdXZVpDU1BOLUZlTGp4bllPa1ZxQnN6SGFUUmxPQmtQYw?oc=5",
+      "source": "약사공론",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "[2027 신년특집] AI와 공존하는 의사, 의료 전문직의 미래",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaWHNBeUM3V09oUC1DU3hqQUVVVWtwczA1LUozaWx3SzhmRXRtcmRURnp5T3ozSzJfcDJtY3dBcjBSN1F1ODctcWRBejh6ZF9aV2liZ3dya2hFczRidFA0S0E1SUtDeXFpMGc?oc=5",
+      "source": "의학신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "로봇의 폭주?…사람 향해 발길질하고 꽃병 깼다",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWU9XRld4NjBNUExLVGNfZlZaRi10Y0JPa09xODJOdEtoNjVjcWRhWGJ4N05HWXlkQzhXcG9XdnBqWWF6VHBLNHZsNWlhbVloSVI2Mm1ISEZ2ZUFYdXBjOUxUakNSV05rbjBvbFRUM0s3TUl6QU5wV1pybEowWllZVlZzckQxZG84Vk1KRks2czZiSlBhRG4wMWV1SEFxTHZPazB3cWhRejViUHpKUi1XY2xFWWZZME9VbmN2dXZvMFJqZDNIYXZLSl9kNXJFTTl3QVVEWi1yUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "[0101주요일정] 한국거래소, 상장폐지 기준 완화 시행 등",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tWjhhT2NCa2hPSEM4NTBoZUw4WDAwY2hCcW5jaEllR1BNVUYyX0ttai1EeWh5dzVvVXhKVl9wSHFBX1dha3h3UjJnc1NuRkRvNlBRY0ppckt0X1o4X3ozZmlET0x0ZlczcjdqcHNpenJIeUM3LUE?oc=5",
+      "source": "인포스탁데일리",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "7개월 만에 내린 주담대 금리…얼어붙은 강남 녹일까",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WaWZ3b2doWkNLdEl0U1N2eHpDYXRNSTJtR1J1Z19UUURkekpCbXMxWjd1WVpvLTFOVnFFR1NIVGx5a2JxaVppaTQ5VQ?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "김성환 기후환경부 장관 \"에너지 대전환 추진\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kU3F6anVMLVpmb1Y4NVFvQnoxcS1Ya09Yd0NTMHpiLWZ1M2o1RXJzYnVBYXpJUlpzanVmenU2cjh4TW5YZFpHbEttS1pwQ3R3dmxiY3pXRFVkVUpZdnNPdnU5WlhuVW9IblE?oc=5",
+      "source": "의학신문",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "美 백악관 \"AI발 사이버 위협 감소…보안 인프라 강화\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5eG43dlNkZ25wUU5oVVc5OFNJNWhGakJDU0t1U2Z4Y0loTGp2ZmlFUTBJa3JlVUJqRkVMb3lOWndYc0hWYkpTWDhPbE03Zk84dlRvbHJsazMzdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "[김대호 인물] 2027년 슈퍼리치 부자 순위... 머스크 vs 젠슨황",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkNyNFc0MVFPZTNvb0F3akZ2Yms2Y1E5V0ZvTnRLVlhiZ1QzU0xJdGpEemFDbFh2NldBUmlJbkxlamRUM0ZLQmN3Qmt1WUcyRUczYmRGU2dmQzVZT2E1dUpVRTJpNWxXTXNFZUZaOVIwRnViZTRxaGkxWC1iSlRKV1Rn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "05:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "기아자동차",
+      "title": "기아자동차 대봉대리점 대표 대구 남구청에 후원금 기탁!",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LY1hDdDE3bTF5MGFHSGhfbFZwQjFhMEdfR3Q3Z2F5T205aWUxMmI4WkFvN18tQmE2ZXRXN1YwY0lLNDhCTGYyd0FlQU54LTJCeldhekFCdWRpZnVpb3o3ZG1aOU1GY0U?oc=5",
+      "source": "씨원뉴스",
+      "pub_time": "05:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
+      "source": "비즈니스포스트",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "[경력채용] 셀트리온제약, 엘앤씨바이오, 제테마, 삼성제약, 큐로젠",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ka3RnWGIxblVCZXczdW54WWM3cXJOdFl1d3pyOGhNcDRlNS1pM1lEb0JpOUpfWjh4Ql9ZTG03RzdLQ2pPYmtRdHFwQ3pnbzlsb21YYUZfZW5nbGU2NWhGZ2l3SjY3eTlBX1BN?oc=5",
+      "source": "히트뉴스",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTG1laV8yd3VYNWhEamV4dE03QjNlREhBRjhkMzgwMExwX2dvRWFJbFJFQUVSV2tUWklRbmhCc2F0Z0Z0bHdvMnk1cFFYUEQ4VU5WRmV1N3VFLVXSAWBBVV95cUxPMWkwUzVRTjF1NXBjd3FRcXVZWkZEUUxEVTFHRlR1U3ZqRU1VRUNtTFNFS1JXWUxmNjJUOVRXV0RrWnJUME1fazRpakJ6VDk2SXRJeVJXOWsxRzN2ZlRRS2s?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sWlJQMzM4NGc0QkFJcVdyTDJVNVR6aU5Xd2U1N21IcTFUQnRXdTV0bGJESDhwNGpHd3pHeV9qdU0wdWxaNGVySkFVY2FBLWxlWFVGTlJBTERlR3FWMDBDUlFnV0JVUXZIU2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "05:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "최경숙 병원약사회장 \"의료 현장에서 살아 숨 쉬는 전문가, 국민과 함께하는 병원약사\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sazFPbGxLX0pGRHhodkE1bjdWUzlTQWFiTmpScm9DU2tvV21XREtXcDdFQXlUUzRHLTFXc1dZYnFtaWR5ck5PUHFzTFFkWnJaX2V5RHlyZTJwT3ZsMlJQMW4tTUd1S0ZXTkZ3dA?oc=5",
+      "source": "약사공론",
+      "pub_time": "05:50",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 10년물 국채금리 2026년 마지막 날 급등 마감…연간 2022년 이후 최대 상승",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43UGREbXZfNkJmcm12ZkYwelBqSExYNk5wMHhnNXFSb2k0ellhVHB1UnA4eTdmXzNaZTRXOC1OR29ScEVwWHRRT2RkWW1GeDE3WXN6R2Z4LXUzaFdi?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "재생에너지 20년 장기계약 시대, 발전사업자는 수익 안정성·정부는 발전단가 인하로 '윈-윈'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IQ29NSXVXcjJhSzNsWWlrMGdNWU1GcWtZMUZWbVhpQlBaVVg5MjVUM3lkVW1ZUHhUUzZ6UG4yTXcwYmpmUk9tMW40eHdGMUhjUmxKd0dKV1U4bHRUQmV3Uno2YjczVXJVTXlmQTc4TVFrMlE?oc=5",
+      "source": "비즈니스포스트",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "[K바이오 신약대전] '로수젯·아모잘탄' 잇는다…한미, K비만약 허가·3조 빅딜 판 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSY1JZc3hFa251RG5ydmxkUzRtbFNDdnR0UFB0bjl4R2d2ZVpDbU5pREdUYnp6UjZlbVhCZVV4Y3NaX0tpUDB0TzF3QWltUnFLM3NpcjVtRVpqNkppQlpXbA?oc=5",
+      "source": "더구루",
+      "pub_time": "06:00",
+      "round_step": 3
     }
   ]
 }
