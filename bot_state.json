@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -241,6 +241,246 @@
       "source": "연합뉴스",
       "pub_time": "16:44",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[꿈을 향한 교육] 전자신문, 글로벌학산고 AI 활용 콘텐츠 교육 실시",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mc1lNWk9uQmpoaDRicGozenc2VC1yTkdIa0RRWmFhcUw5WHpJazNsNW93OUdoZ2YwLXVTd2U4aUhUZGstT1FkbWpnY0hfUQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "17:23",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "17:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[사이언스게시판] 한국항공우주학회, 제40대 회장에 이관중 서울대 교수 外",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVGVWQVpEcGpXMkF2Y0dEenYyZVc2MmdQVmRJSlFxbmpLblpfTjA1MTdYT1J5VVZWaXhzd1ZEWUJjRHdXbTJVX0ZZNW9HVEhfMmFqTw?oc=5",
+      "source": "DongA Science",
+      "pub_time": "17:25",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "[연재⑬] 15세기 조선의 최첨단 천문이론서 《칠정산》 (2)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RalFUQl90QmZ2blJhdV9zRnFOMHk0VWl0VmF5aW5KbFNHQjE5VU01Sl9QSDVVdUhHam5nc3lHdmsyMWVJWU9sVF94NTRqNDlHRGwwS0EtamUzVDFoXy15RjdoV25CZkc5T3pjNHhR?oc=5",
+      "source": "현장언론 민플러스",
+      "pub_time": "17:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SMS16MHcySkhCYThUcTVKQl9LQ3RJWldXWFVhdXg5TVc3MGRMM3NWQjhXeHBnWlExWXpKazZmbFJaWjh4UThlR3lqbGpzZENQQmJNT3JXcWI3ZmN1ZWF1bkVnWHBMY2tXY1I0ZQ?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "17:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "37만원 갔던 삼성전자, '17만전자'로 폐장…신한證은 목표가 29%↓",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hd05yNEllVEdZZmZrOTR1QmdqUnpLc3dpVWc4cXVJcU5DTHhKRW1FVUhVM2ZMbVFwbnh0cHg5SVlYRTdfYVJ0T2lmQm40QjA5c2o3d0ctREkzWmZWRThWNGprSVo?oc=5",
+      "source": "매일일보",
+      "pub_time": "17:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "가천대 길병원, 법무부 ‘K-의료관광 우수 유치기관’ 선정",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQ2ZIejNIakw4cFZJbkxqNzRYZk51R201VjZHMzlrdnVUQVRXRG8xdHJrNGZybE1SVDhnOTBDU1VDVGdNSy1meGkzdVdwWlZvVHJCUHJWZWs1UmFOcWhmcHExS20ySnpHY3c?oc=5",
+      "source": "의학신문",
+      "pub_time": "17:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "[병오년을 관통한 10대 뉴스-항공·방산] '메가 캐리어' 출범부터 K-방산 실전 입증까지...파란만장했던 항공·방산",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41NnZ4MzRYZ25neUNtUXJmSkJ4cnZENjFqSjg3UGZoV0JMSmxCb3dVUkxKNTlINWxCcUE2clRmOTJCVlJSeVFOX2puNlpZM0NUaTc4YzI0eEpaSW0weFJBdWpObGlBZGhXa3c?oc=5",
+      "source": "월요신문",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[2026 에너지·친환경 기술大賞] 플러스에스제이, 폐플라스틱 열분해 실증설비 구축",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTNNUHcyR3dwbXBkWUZpamhrRmN4NkpQcVNNekZsSTRLMVk2XzhTS1FhbGdUX1d2R2RYU2dUNFFuZHNMOHZCVE5WNjZuUUpFOTN1V3pR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "17:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "내일 아침 영하 15도 ... 나주시 금성산 해맞이 행사 취소",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qcnhEbU5iUlFBTVBUVUU5ZWtwVFNWUEJLb0VNLVJRczI2ZWRqUUVQbTlCZVZLNk82aFNnQmF0M2ZBNllZU3p2MkxMc2oxLV9DTGN2dVc3LTVxQQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[천자칼럼] 전쟁과 음악",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BaUp0a2tSaDhxbEZwNlBVTHo0UFllZTVfSUtEZjc1Y0N1T2UxczVGT1lCbEVpZUlMZjAxMXpoUDlrbjA2YmVScWp6ZEdjTU1MQnh2N2YxcE5Jdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "2027년부터 부동산 세제 대개편… ‘단순 보유’보다 ‘실제 거주’ 우대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jdVFmdkF2YTNKTkVQaml5SzZMNGQ2Y21fYVdOR2FoSXpBR2t5bml0UTBPcUlVMmdwR3l0ZFdrbXRfMU4wajZVTjVBTmdwdzBvNV9HYU1XWjdFUzEyNG9FNTVkUFk5NVhud3FNUQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "17:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "[단독] 美 FDA, LG생활건강·코스맥스 화장품 통관 거부 … 과거에도 수입경보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lT0N1M3h1SlAwRlBpd1dRclk4cXYxUmlzaC1rdFI4NVF5bkw2bnpJVHNTRzYtYlJ0MjZndUZLSzUtd0xzWEk1ZXlJS1NfUk1jU2Q3eWUxamVXQzlGNEZJMmZybkZLMFU?oc=5",
+      "source": "헬스코리아뉴스",
+      "pub_time": "17:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "전북대, ‘한일청년 공감외교 프로젝트’ 성공 마무리",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uRHFTSUxrbGJHOVpVVk5FNFlWbkF4aEhXWC02WldhcXgyTzZLRUJXSm5IWWJSQ25VbVhGX2Q0ZWk3WlJpTk5rSElHeGVBNXVBUWtrYkplZ0dFQnpsYk1lU2tENlVMNEstVy13?oc=5",
+      "source": "호남제일신문",
+      "pub_time": "17:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[속보] 비트코인 5만1,000달러 돌파…도지코인 3.4%·이더리움 4.6%↑",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtOEFpRjNYa19yV2J4T1AwNlFzWVRFRWJhWENJVzRkYzZ5RmJYUjhVZkttNXl2TUhKcWpHRnNPWFJKYkNvekZsaDd0MnlBT3BMa2dWc2lsN1Zwc2lZZlU2WWcwbWltMlk?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "17:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오모빌리티, 中 세그웨이와 전기자전거 300억 계약",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYRlBjUDNGNURWTEJDMTNNM1ZOZEg0Q3o0MVZtbE1WdlZVYjlnekdVclBHWW9NdDhoc2FJVUVFSWVqdzlLa1NDNTAzS0p0b1g1UllDZHRRcy10M0Vwbzk1cW8wdThiVmVnTU92WWZJd9IBc0FVX3lxTE9wME9EMFV2Ym9vYi0zbk1La1VEcmV0WFNKMExFa1c5eUZyMk1ndUhOWEpvMkVJdGhPN05ZYWxVOHBhM3lWN1NXbTVrYjg5UG9RaUdZb3NrMGJ5LThRaGhyeDlkS2hadVJmbHdJY0QyRjRpZ2s?oc=5",
+      "source": "시사저널",
+      "pub_time": "17:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "포항시, 철강산단 도로 3㎞ 가로등 120본 스마트 교체…31일 점등",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54aEdOVHlmRjlKSGtBbzhzZFFsMEgyZzJWOUVHQ0ZXeUs0RmlORVRfUWFuWTBFNXUzREZOZ241TkQtNHEyWXkwdDZlRFNWZ09YY2h6WHBaUzZzdll1UnNWaGFnLTFKYk83ZUE?oc=5",
+      "source": "철강금속신문",
+      "pub_time": "17:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "조덕연 안보공단 대전세종본부장 취임",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQbjQxNlJEMkpnalRpQ2pic3MyZVNYOXRmRTVPQnVucHJWOHZHU0VxU1VybDkxa05kNzMwSVliQU0zX0EyVmdUUlhJR1pzZEptd3gxUEtOOTFDVHpCQ281Z21QemM?oc=5",
+      "source": "중도일보",
+      "pub_time": "17:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "모건스탠리 \"연준, 내년 1·3·4월 금리 올릴 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtdUZSX3E3cEhPOFV1RHFUZU81TWRVX2hnam9PZ2tHRzA4bkdiWlN0X0VnM0szNkJ2OENkWEJGaENFNFhBZUlnb0taUm85MGtj?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "17:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "서울 강서구 인공지능 제설 로봇 시범 도입",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80ZHpSMTd1ZlZiX1BzWjlxajVpNjk5QXlMQlZvTEVSSi16dWFnTEJPVDhzazRhSWljTUVKa0NLbnJxUmNFeGY4V0V6bXRib1RjbnNHSGNZbUhWbl9MaDhxQ2F2cEZDNjJkRnc?oc=5",
+      "source": "전파신문",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "통신 3사 ‘인공지능 데이터센터’에 투자 늘린다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TzJQSDZKcnRFaVVDZkpGeXp0NFM1M2NJdUVsekR0R1ZKTG9UNllQTzJ1bndyZnpMclJ5bW1FY1RsVWcyR1lueHRiVDlvWFZNTGx2Y25WdEtOS2VZRFNvYVBPS1N3M2pUS2wya1FkWFNIVWpY?oc=5",
+      "source": "부산일보",
+      "pub_time": "17:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차그룹, 美 IIHS 안전 평가 3년 연속 최다 선정…18개 차종 수상",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qM0xFOVVZUlNPMFYwMDJvSGtNR1Bla0dsZlE4Wkx3QklWdjFKRjBGa1dlVmRNS19PQVFIaENqNmlPUk9aYjZWSlhuWVVPUjI1cGloMEZxdjN0OUIwUXNGSVk1d2JlOE4y0gFrQVVfeXFMT0hJVWNwSzdTTHc5eDg1YVd0Nm9jN1dwZHlYSTlaT2VScGhBTlYyY3Nodjh3S2lHUlNYd1VMc0lpenBKc2YzQnhUS2pSYlJERld2V09acWE2OTJTN0ktMmVhd1NDdVA5dnY0U1k?oc=5",
+      "source": "논객닷컴",
+      "pub_time": "17:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "화학",
+      "title": "효성화학, 특수가스 공급계약 248억 원으로 정정…매출 대비 1.36%",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83MkRnNmJEV3pyQ1NSbTR1QXpRaTc5YUZEclhOc05XMjBDQ0RMQmNucko5QVFRY0hIMTlJNzFidTNUVWFyUEk2dDhjUUN6YnVNQkJhZjM1ejRpUmdDbmc4VWROWTMtWWZ0YUdrQQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "17:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "\"중국 반도체, 해외장비 의존 여전\"...美 새 규제 임박",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SWkhmdTNSWktydFlpaUdkYmhiOHlwcmV5VjdTMUhBWkR2bGp4STFfNV9SNjBWeU1hMm9JUzJoMkp1Z2pyVVFORzhCV280Zjl4Wm9mdzlR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "17:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "작년 소비자물가 상승률 2.7%… 유가 급등에 3년만에 최고",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54UnpiQkZSWFdibnByMVRPNXI5MDkxVEthRTJXZkEzbmNYTy1xV1lqVjR6MU90bEgyN2NNd0gyWGZrRWdLTG5tc2xhYWEwNFBxNXZaSjFvVGJWZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "17:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "‘잘 모른다’ 답변에 자질 논란… 신동화 구리시장, 김형수 임명 강행",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GemVkeDlCb2NBRl92N25LU3Y3RDVlbEU2YW5NTjJrX29hVHlPVDVVR0t6a0J5aEVLMHJpeUhHYkxSdlhQYzZHSVpaNV9CWkVTQkE?oc=5",
+      "source": "경인일보",
+      "pub_time": "17:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "웰리시스·강북삼성병원, 디지털 헬스케어 공동 연구개발 협약",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ycDAxbjVubmdRd1N2dW9YQ19tNm1SMFo0VGFET2R2aGx2R25vdDhjUFpsbzdxem02SktCOFRfZDhrYjBjeDdBNnZTOUYtTloyY0dGS01xcHZiNFJVSGdOR1FIcnk?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "17:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "[병오년을 관통한 10대 뉴스-게임] AI부터 CD까지, 한 시대의 끝",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56b3JzR2E3dXdtbWFxTTdBUEp0ZDJfMm1jYU5BcHdQUk9yR2U3ZUl0di02LXVCSW9naFYyWXdQU1ZHRGdWT1E2RFBKdTM1bHZ6UGk5Um1DWnJiXzdPMlhwblFuY3ZPNVA0Znc?oc=5",
+      "source": "월요신문",
+      "pub_time": "17:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "충주 반값여행, 1만 6천 명 다녀가며 24억원 썼다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tbUlCUEdVd1UwT05iR3g2VXA3WXpxb01qeHBPQ091dnVYRmc3V0FlcEVaUnNKdkpUNFhIOU0tUjNhdmh4UlhqUkZRYTBySHJNX3Q4MG5ReWlJSUdhZWZIVFp6dlFKemd0WjhkMg?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "17:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "증권",
+      "title": "DB증권, 곽봉석·최종천 각자대표 체제로…WM 경쟁력 강화 시험대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XWjhsQ1V4NXlJXzFud0ZQWHpHSUtlcXltWi1jemhqODVqcEZjRHU3WW94OVUzQ0dtMXBvb1FVT2VJVjZCWjBkU1h4X0JSeUEwWGNHMXUyNHRmWm9qX0FQVFZWVkR3Y1IyejROSWRkd3c?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "17:01",
+      "round_step": 2
     }
   ]
 }
