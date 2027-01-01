@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -769,6 +769,206 @@
       "source": "사이언스엠디뉴스",
       "pub_time": "12:44",
       "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "“조선사람 두뇌로”…김정은, 러 지원설 반박하며 탄도미사일 요격 공개",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZERqMWw2amZJQUdZYk1tSFFlVFZobkJPN2pBNWlBUTJlVkhOVXFDR3NDc3h0OWxaWEFhb0txU1ZvbmxadEtSNG94aUtrMmtfbnRFU1V3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "13:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "서울대 구글 연동 메일 이용자 개인정보 유출…“긴급 보안 조치”",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dmFyNUNrZzFkQmJ4ZllSTGllbDg4N1FGXzhBd2Y0U1NYQmlhUHZoMzlVdFB3ZFROaTF0S1BiTkM2bTM5cy1MR1FaVjJqbVNoMzJWbGRBbEk0VW5KLXAzQ2cwNzJnOEt1blEwMEozX0EtUQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "13:01",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "[영상] 원격조종 없이 축구하는 로봇…테슬라, 옵티머스 3세대 공개",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMG9kckNZRzh0OVVLaERva1dvWDZndm1PTVYtNHYyUmZrUmtzQjFOQW5ZQkFhZEZyZHltVjlYZHV5VDd4b2dsRkdnaUlMYmpYaWJNWFVXTXlkQU1jbFpfWlo0Tk92RzZWTFg5WTVEZkc3aFhn?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "13:08",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "또 날뛰는 전쟁·관세에 실종된 연말연시 랠리 [트럼프 스톡커]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDcV9jN05sLW1QNDZGLUJBWW4xVUltWnRXcS1fcE9JT1hCeXZVOGhwWEFwSU85YlpHclFQWmhfV05YTGJYdEVhVFF0X2Z0aEczZlHSAVNBVV95cUxOSkkzREc3YVVNUEhHN1E3ek9PQjhCVm5RWC04YkRXbGZLSGRUQUJ0c2tpVEIteWxFZG50b2VjcDJsQkVjaGF2UFF3d2F2clpFYVdXaw?oc=5",
+      "source": "서울경제",
+      "pub_time": "13:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "기아자동차",
+      "title": "기아자동차 대봉대리점 대표 대구 남구청에 후원금 기탁!",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZERobU0wT0J5dG5UOFU5ekNMQnk0X0tqdUlJLVlpQTQ2Uk1LQ3BvNkxJWWFOQ1Q3X2hXT1Q1RXZwdy1wbEozbk90Z1BmNUwyUkRpcGFNY1dPUEN3OThpVXNmYw?oc=5",
+      "source": "시사뉴스",
+      "pub_time": "13:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버 AI 판정 뒤 검색 상위 저품질 블로그 글 96% 감소",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GdzA4RHVRNzVlZnRVajNSWkFmaFB3N2FmMi0yNEFVR3BKcndhRjhtSEZXd3JtT3h4djYzalN2NnNhMkU2ZGRtUXZnc1hrR2owSU1mTnF6ejJ2RXYxdVVBRGhZRU5KQm85NW5fWWRKeWM?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "13:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "상장",
+      "title": "뉴욕 금융당국, 스테이블코인 자체 상장 허용",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrSTJfLXNHMkMyQnRFR2t2Z1FaWnBOV1FwRnRLeTdmb0piSGUxTWZRMzFtdmt3VGxPMl96dFJQVktmTmtDZXMxR2VudjlKQzFn?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "13:29",
+      "round_step": 5
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품 ‘타임특가’ 꼼수… 공정위, 6개사 과징금 15.8억·1만 2,111개 품목",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GUVJpTUUtVTM2eGdKRElyaHNISUR0SzRQek1jSEw2WHpua2JEcjdkT0NnUkpORGZmY3dHaVhLX0RTWjBXZ3dZWkxDTzVYa1k?oc=5",
+      "source": "이뉴스코리아",
+      "pub_time": "13:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 구글 이메일 해킹... 이름·소속 등 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWIxODFTMzVMcUF3bjdyVGg3dGFHUlVvYUROZldCVVVfVG5selFybklmbXhacWw5ZkNsajU1TV80dEdXQ0Y2VldvT2sxOEZwdk00VmdubXZid1ZieTlNanFBTVlLcnVKMHJ2OEd5cVVFN3VsSER1NktpdDdYQ2xUdWUtN0lISTVYY2h6NnRFSV8?oc=5",
+      "source": "조선일보",
+      "pub_time": "13:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "산업연구원장 “올해 한국 경제 3.5% 성장…반도체 편중은 과제”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sMzROSXpaa001d3duVmdzV0YtbmhxSDFPMV9wa2xhWk5wV3YwS0QzN2lSOE45RGR4OG02dzZNeG5XMW42TFVIQ3VXSWxsSEJCb25yWHdhTnMxaGxTOXJ5aDBkQW0?oc=5",
+      "source": "매일일보",
+      "pub_time": "13:24",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "“랭킹 1위가 운영자 계정”... 한국게임이용자협회, '거상' 운영사 공정위 신고",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xbUptVHFYTUthUUNGOW45Z0FkRkp1TkFIRjFvYWEyZ1B5bnd3S1pHM3ZQbmV5M3lGWUg1TWM3QTNGalJNQ0pBTDdyUW9Bdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "13:24",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사] 김성수 SK브로드밴드 사장 \"AI로 업무·사업 혁신\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zaFlJU1M2TzdlRUt1U05pTUQ3TnY5R1kyRDFLaHlNX3M4eHpWWGE5Nlg3YVY4R3pFQV9NZjROZllEVVdrNmowOUw2aDFyLVM1Mmc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "13:01",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "13:28",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "노태문 삼성전자 사장, KEA 회장 취임…AI 대전환 속도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TdU5XRzNVMnlIdUVVTWJnX2Y1ZVpyaXc5eVItdzhkY010bXNPUU1PWWRNN0FXYW8zY0dQN1AzeWQ4RkJRb1NEdlN3WUYtQUU2QTNUZVBHdnBVZw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "13:01",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 선물, 1억938만달러 청산…롱 비중 83.6%",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LSDBTd29uaFZHZXA3ZmsyQlZSZlNodW5ieDNURURrYVFtel9YVHlGM0UzQkNFdHRYZEVRbms1SlFncno1NDQtaDF3Y05lUGdt?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "13:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "대출 금리 오르는데 은행권 연말 보상 ‘잔치’...농협, 올해 추가 지급분까지 ‘600%+1000만원’",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZGZUYVVoOHJSV3VMR3doenVoQUZFdmUybTZVbU9lYTBjM2J2VkdqVUxjTzV0bXlqMDhYSk1WRV9UYy05U05ubHB0S1h0OVFCT01CRzBMQXd6M3dSai1HbUJ4bm0zQWFfSEtvd1p0Q3JIa3dpeDBieDBzdGlxYndQUXlRQUlEMzZBVEh3?oc=5",
+      "source": "조선일보",
+      "pub_time": "13:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "[뉴스후] 분산투자의 딜레마…주식 상승장에선 안전의 비용이 드러나...",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xRTFGRkl5YWV3cFc1M3BjZTR3MHdubGZuSDczSEdxVzZIeUNfZEMzMmdLVWtGaklJbVJFWFh0cE5DVUhka1ZtOXJNMlAtN2VIaHRmb0RMa19MUQ?oc=5",
+      "source": "데일리연합",
+      "pub_time": "13:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "조선기자재주, 오리엔탈정공·동성화인텍 소폭 상승…한화엔진·태광은 내려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43Zl9mc1VaQUxrekR2T1BoUkxuWmNaVWhET094Rkd6MHVmR3B1MGxxSkZYbmFHSXZ4MXRRWkZRWTl3UUo0M1pJTGZJWUFnbkR1MEVVRVoxc2x5akJOaUY1eXZZUGNoUmpt?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "13:14",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버, AI ‘버드’로 매장 관리까지…소상공인 업무 부담 줄인다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vcC1mMGxJaDhvbTBTbF9JWkZrcGZFTHNrRkNSX1dlZjBWM2U0cmFWUmRGYU5mdXdIZU9fcFMxWE9hRkt2TGo4YlRrSzJDR0RhMUZXX3dyN3Uxd1pHTnFRXzB1Ukk1bGZVRFB3TQ?oc=5",
+      "source": "한스경제",
+      "pub_time": "13:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "[AI스토리] 구글 이어 앤트로픽도 해킹 표적…AI 패권 경쟁, 보안 전쟁으로 번진다",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRF92MTRfX0RHUGgzMzVxb1hvQjRSaUtsdXNsUlNRSXpfbzI0dTNSSS15Q3JJM2RrTDdnNW5RWE9OaWdmbmxTTmNJbE1uWmNqVUZOekExemN6eHdQYmwxZ21qcl9zSExUekkwLS1JcktuUzc4c1FV?oc=5",
+      "source": "이코노미트리뷴",
+      "pub_time": "13:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인시, ‘용인반도체클러스터’ 1단계 공업용수 공급 시작",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zaEFXVF9IWUJzOUQ3bmRIRGsxam9PUU4zNW15MDdMSDNNa3gyaWRVMGpqYVJxZlplbkxpWGxzYVFBZkFUMzBKT3dUMDBfMzRPdHV6NTlpaGQ4MDJtN2hSVE1CdWJiNnV5MmZDaVB6UQ?oc=5",
+      "source": "기호일보",
+      "pub_time": "13:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "4Gamer, 2026년 연간 인기 기사 공개…게임 디바이스 용어 해설이 1위",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nMlc3ZnA4XzU4VlJPSkVIZWlOa0RncENiN0J6LW0wSTUzbTF2NWU5U0xDUWpBRjZfSW9FRnZWcjBONVRWRjNSbHMxZENvc3BXcWdwcW5mQ1lGNVNEcUpCSzhTd0FFLWZiLWg3dlhwb0Q5QQ?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "13:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[AI 예측] 엔비디아 H100 1월 대여료 2.6달러 넘을 확률 52%…하루 새 15%p↓",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKWm9TQ0YzalZVUHZjdUs4OUZuX25TS3c4aHBTOTZtUUg1Z3pKUGpvM2wybzd0NzlTMU1QTDg3Q3dhckstd3BZSWp3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "13:06",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 5만 달러 내줬다…4만 8,000달러 터치 확률 55%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ca3hfa3RJVUJzVlE3VkxmMnRmTGxNYmRYWmgyWkY0ZWtLOU54alBVbU9rYUlNNVlqR3RvOU1BUDl4cno4VzhlenR3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "13:02",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVSXo2R1VmLWViVWdsQk5fRzdNclgyT3ZQa2tUcGg5Wi1NVW9vQWlqcklZUHBkZE8yWldxZ0VrQ2NHeEV6cmpLcUN3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "13:04",
+      "round_step": 5
     }
   ]
 }
