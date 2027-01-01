@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -377,6 +377,102 @@
       "source": "코인리더스",
       "pub_time": "22:07",
       "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "통합 대한항공, 인천서 2027년 첫 손님맞이",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aMVNBZGFfdVFxbnQyUmlLUkpsMzZWSWozWjlndGdzOFBseTc2T3g3cFE5NW15Ul83aEJMN3BFcnd3M0NOMURiSlRad1dveTNkS09YUkNpZklnYkt5eTNzMWhR?oc=5",
+      "source": "시사매거진",
+      "pub_time": "22:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "최태원 회장 \"틀 바꿔야\"… SK그룹, AI 선순환 가속",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yelhBWW9NdWNEeFlSRXJpMnMwQ1RtdzZ1VXU2QnprTXNUZEdabU9SZ2p4VWlZYmlWV1RLV1dMWkx4Ul9Jd0liT3hlNDJZMDJVR3g3V0RiUXd2bjdLaHhiZzFn?oc=5",
+      "source": "시사매거진",
+      "pub_time": "22:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "'세무사 수석' 연인·가족, 인공지능 계정 대여",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BN3IwN0dsNF9QcW9UczVVaUdtVElLbWhNMFpwMFBoYlMyZ3FqajZJRzYwWHpqbGh3dmpGdEVid1Y0YllLTkV5b3pnNDMyVzVJRTRRbGNGNDFjOGExeXc?oc=5",
+      "source": "YTN",
+      "pub_time": "22:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "삼성 휴머노이드 로봇 손, 모터 40개보다 중요한 세 가지 — 1월 5일 공개 전 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SZWZ0Y2NkeDF2TlVOQ2llR3pYMEl3by0wZDJaNXdGLTlIMzVBRFlMZ3NKSUE0NHpuV1ZtXzBZb3Q2YVhJZElHaTBIaERmOHFhVHc?oc=5",
+      "source": "티스토리",
+      "pub_time": "22:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "유가의 물가에서 생활의 물가로, 경계를 늦출 때가 아니다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zRWNZTVBNOEhIaGFBMmhVODhpZXVNVUxMSWhxdHlNelplbVVuTzBsTFNFSWZLMndBc1I5NlJIZFNkNkEwaXFFbWk5aUhucW9LOVdmLUo3YjgtWVVpa1Y0MFFVWEpTZXA4ajJPZUJQQXlLZw?oc=5",
+      "source": "고령자주택신문",
+      "pub_time": "22:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "(최인식 AI경영이야기) 한국·일본, 나토 20조 방산시장 격돌…승부는 무기가 아닌 국가 신뢰다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hUnpJV1dmalN1dUw1OUlTWWNUVkdubUVDSUNOdWdEYXptZUVtaTNDVGwtTmV5UE5SRm81SmdSRVIzd0tmZmdaaExSSlZsRDFyc0tGMUt6eFlfYlpGYjRwSjF3MTNPTVJP?oc=5",
+      "source": "한국소통저널",
+      "pub_time": "22:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "'스타일난다' 김소희, 성수동 빌딩 470억 매입…부동산만 1500억원대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RU1GODhNZ0pLS0VQT2FuV3VBZXdib3ZOUWZCdVpfbG9EajI2VF92RHR0bVMzOEZaRnVwd2JKbm1tcHZSMnI2RHYwaU9YbFExREY2S252cmNOZF9GWU5uLUpxUURxNTRPSGfSAW9BVV95cUxQWFFBcV9TX0htQzlWWWFMN2x6aUhnVDRheHItNWx1RnV6dEpta2JfZ0V6VXotYU5mbTZ6ZG1UNW5BdGFrTV9YYlJmOVBzM09feHVjT3VqNTlBRjRiVmxRZnNaQ09Iekh0cFhVLTBUNmM?oc=5",
+      "source": "머니투데이",
+      "pub_time": "22:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "수혜",
+      "title": "트럼프 “美 공장 늘리면 車 관세 10%로 인하”…현대차 수혜 주목",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4TU5HR3E2Y1hLbnN3QmQzZTgtc1FucTNiYmxCZGIyYWgzUzF3UFR5Vmo0R0xRdVRhU1k1MWZUclQ3Y0N2TkJ6U01BX3Mycmx4MlB3LWFR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "22:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "[2027 의료제도] 기등재약 약가 인하 4월 시작…53.55%에서 매년 2%p씩 4년간 45%까지",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LUDMtODZPeFJsWjNDa05tUTREQTlQbUNUNWVsUnl6dmoyWUdLRnJ3Vm04azRFVFpnSDhnUjRFdk9kODhTS2tHYVhJWFRmQkE3THlEbkN3?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "23:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[비트매거진] [히든인디뷰티] \"마취 없이 레이저 시술 후 테스트\"…뉴베리프, 화해 1위 만든 집념 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlQzVjcxbmxTQUs5OUhfdlFnZk9jYklOTUpTUW9vNDdUd3NWZWNxdTd2R3RLYWZrRFg0eFFTMmhycGNpbUluMlNJTlVuSGgwUC1USVlRVXZhb19qVmpRNHJ2dHdSUlhfS1Nqc3gwdG9sOFRtQmJRTnloeDllTjc5blB2NlhjMDhPSzBKdXgxdw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "22:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사]최현덕 남양주시장, 'AI 경제 대전환'…100만 자족도시 도약",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BSXI4bzJSa3dBb29tQXZONlBuX01kYkxkNHV1cWh5ekNTaHp2bW1iSjJzSG9EbzhYWjdRLUR6T2ZySnhlZ3FZaEl0alNvQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "22:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "지역의료, 수가를 더하는 데에서 사람을 남기는 데로",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oZVFCdUxMNWxueGktYWNkbjBmM25TYTFWUEc3QzlaTGxxTWtVYXhYZHpmdV9ibzI0d29iNVlZQzVINmxNSmxjMDVJbFRTcTNDOUMwR0duTmwzUUhKcXJkckFUaXFWRWxweG83ejJOOXhWUQ?oc=5",
+      "source": "고령자주택신문",
+      "pub_time": "22:33",
+      "round_step": 4
     }
   ]
 }
