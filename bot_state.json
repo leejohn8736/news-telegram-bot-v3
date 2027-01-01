@@ -1,5 +1,118 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "AI",
+      "title": "앤트로픽이 미래생명연구소의 AI 안전성 평가에서 1위를 하며 받은 등급은 무엇일까요?",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WTJma3EySUxoeTJFX1lVMklmWG1fWmNxS0VPbWI0UUZlM0lnOUVMY1BnSm9ZWkVPRnBka3BldVJjZFhnZUlEQk91NEFtTk4wYUNMcDlsa1I2ZXRfdUpXb1djbkN3U3FRclc4ZG9B?oc=5",
+      "source": "스브스프리미엄",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "바이오 2027 : 섹터별 구분 및 상승 종목과 특징",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUhUTVVXZ3NiSnNYc3BqZUk3TDF2d2hfR2VrcGxSNGNKN0c0UFlMMkF5QjNiQVFXQnNXa2xkZWNfVU9rcGpKZFc4RFp0S19DVjliWHQzb01UbmY2d1hjT0F6WFpuZGw3d0hNTno5UE1FSzc1RE9PWHdIZTVSY3hJcWhpZw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "20:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "[신년사] 최태원 SK 회장 “AI 모델·서비스로 활동 무대 넓히자” : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkJZbTE0U0F1YUZIUVYwYnFsYThrRV9qS19kRW5CUGtvSFdGVWpjUG5rcFp2VTc5Q0ljbmtMOEFjN21IZjJ2UjB0LWpqTDNwTXVVRXpaQlBabVphTWpjeVN1QVNnOGVNWXRRNnJqdUhfVzZnUU8taURScE13bnhjYzBjX29JejhEMGljbFhnMA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "조선산업 육성계획 세운 신동식 한국해사기술 회장 별세",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwamRQTmp0NFYzbWVJYWZUSDN0OU82cFk3Y2pmdmt1MXpHNDhzLWh4M1ZCVDc0S05hUG5aY3RHUlNlQ1NncnZJdzNTS0NTSkY0ZTlLalgxa2sxUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "테슬라, 옵티머스 3세대 공개…\"원격조종 없이 축구하는 로봇\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jMk5nc096cUdKSlFLc2lHTDJiajZvRFpTNkdvd054MG9IXzJ0RzNIRG5VM1k0TWVNc3VFY0I0c3VZTHdtWS1lQVA5RWJtSnBRUVdaTERxS0xCcjNBdGxkOUdld0NjVDg?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "20:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "김종국, 아내 철통 보안하는 이유? \"그 덕에 아내가 자기 삶 편하게 살아\"",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11R0xGX3pfaE9MQmllN3VQZ3R0ZGdMSFJETjZTUUI4Z0RkdUtsRV8wNEFiSGVwblVIUDgzSVREeGNtNHladHJUWDI2aXZuWDg?oc=5",
+      "source": "조이뉴스24",
+      "pub_time": "20:47",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "서울시. 공무원의 소멸 예정 공적 항공마일리지 활용 하여 공적 자원의 사회 환원 및 나눔 실천",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qZVdLTndSYWMybE15MzF1dThTaDRpRnFlZ0I2X3N4OHdRNS1WOTU1SDZ0WklOZDB3UjFsby1HbWozTjdrZ3FCNG9FUkJVX2p6RUVGSDJpNGp5LVFLNHVHX0JlX3RaZzc5cGg4dzFBZUY?oc=5",
+      "source": "경찰뉴스24",
+      "pub_time": "20:45",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 또 개인정보 유출 사고…대학가 해킹 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50R3hyWjlEVnZUVE1hMGNkUnR0Wml2QjNvc05CSG4zVDVaNVg1clNjdkRDM0RwYlljQmNwTkgyUU1kQm1VejVsdnBlYXJuRlp2SDRCN1RPdnNTcDZWMmJ4R0g2dzI3NXMwd21DTUhB?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인반도체 클러스터 물줄기 새해 첫날 개통, 하반기 생산 '이상 무'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGxiRUlwSlQ1YjZlN19IY21PZ3JmZEhnSmZmMUk3RUNGNnF5d3lsTlJIZjlWQmdJZ1ByVjg5dzhaVlJVV0MzVDJjSHVUNm9HQThKSXp5WU02WUFCajlqR1FPZnk3Q0wtS0tuaThqdmRRMm5JdEtZZEpwU0M1VGc2bA?oc=5",
+      "source": "이데일리",
+      "pub_time": "20:32",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "오래 방치된 MMORPG 계정 구매해 수익 얻는 게임 공개",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZV2pEemNIS210MVZKM0taSVVYU3BPRWhsOW1mSEhYTHktOGNxSEhhdWQ1TUdZV1BibUhMZmNqYjczUXNIeWxDc0lZZnhPc01nMzVUblZMQTHSAVtBVV95cUxPSUwwVURCU0NSbFlyZElkeWRFbXZsRWVXS1FtNHptNHdfcm9wZWFDaVBSUkRXZkdmM3JBUmhnRjVCNC12SUl1eS1jU2JTc3FVcHQ5cHFiY3k1ZUlr?oc=5",
+      "source": "게임메카",
+      "pub_time": "21:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "한국미래산업고서 정영욱 작가 강연…인공지능 시대 창작 과정 소개",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QazBITTFoVU81VGhZYThFbHJOazBCYlFZbk1hWG83SERWZXZHR1ZWNHhwdFZHUUQ0bS1ETHBvaTJkZDFFbjBxRXduSHFoSVd4aHdGc2FyRHVLb3VLdkl1eVFqbDc3WDJ4UVRZYkFB?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "20:39",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[김한정의 AI 문화예술 ⑫] AI 가수가 정상에 오른 시대…2027년, 인간의 창작은 무엇으로 증명하는가",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkaXo5SHFWRm5LZjI2LVpmbVVqUTkzVVUxU3J2Q0Y1ejdTUDdrOVMyblNGU1lqd2RjejZPZU9nclRlYUpsY1V5ajNoaW5saVJIOFlfdkVFbzgxcE4wdUF0NGtwTDFHSHRfUmJOenpB?oc=5",
+      "source": "아트코리아방송",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "[네이버-두나무 M&A] 은행 품은 카카오·토스, 거래소 못 품은 이해진 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFlsWHpRNUpYWjFpNFAwa2ppRWJyWHBVQmVvcUFKWlZQX25ZSXJTMzYtZ2s3RFpxUEMzVkJ0SVctTWRUMzlDbkVtaGlkRjdlUWhmOEF5SWp6MWd0Wlp5WFB4NkFneEV1Wkl3dFVXalFCLTZxb1psbkJ5RG5ETlhVU2dSR0dyNU9TV2VsU0tydw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "20:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "‘K-조선산업의 아버지·영원한 현역’ 신동식 한국해사기술회장 영면…향년 95세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ckptbEN0WlFJMUZMVUktYzdfbFY3M1FQZ0ZSZUYzTnMtTXotNlpHTW9WZ052a21PNGhqdkF3MnBDZHpUaURCcnh5WWl6WjR5SmNNY0Q2WUJHbGplMjNydjhYVVQtcklz?oc=5",
+      "source": "강원도민일보",
+      "pub_time": "20:40",
+      "round_step": 1
+    }
+  ]
 }
