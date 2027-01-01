@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -81,6 +81,78 @@
       "source": "뉴스핌",
       "pub_time": "05:13",
       "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "캐나다에서 'AI 해킹 공포'에 현금 인출 쇄도",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mNVVfZG1CbktsQUFQYmNzcDhtZk14cmtVUmtDdjRHdG5YdmExNGFiZUZtWVBVNkY5eWV2UkJDaHpESkM3dVpCQU1YOXdZUEZMY2xtcFVCMU1YRkVCbWc?oc=5",
+      "source": "YTN",
+      "pub_time": "05:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjUzeWZ1a3BOUlpVTUQ1UE9Xdlh3SGJoNk16U2hQUkkxNVVEbVVlLWJZSDllT2dGcUJkRFM2VDl2VmNWZjFhS28tTVRaQTNLWkNmQV9XQ24zX1dNV2pGNXRYOS1ZM0pVVnEzSTdXUGFZSFJ6VzhUWld3QzZfeDM0VzA1TXpxODFW?oc=5",
+      "source": "미디어원",
+      "pub_time": "05:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "[ 2027년 1월 2일(토) 프랜차이즈 뉴스 ] : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVA1YkRnVVhOWm9SMExGbTFkbW1mOXJfeHVXcmczZXgtc1duWV9TR2JJSVJwNmE2QkJ5SlhzaHhTZGhyYjIzRm9MNDQ4ZFF2dUFSSnVTSFk4UVpwQ2tTdTI2NDhCMTRPaXJMaVJGY0xWWDBpcVdaREoxUzYteWx5blptb2xLc3VXMjVvNDZ3?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "05:49",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "트럼프, 새해 첫날부터 안보회의… 이란 공격 임박했나",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlGSW9XcWhEUmdpMnpQQzE0NEpJUUNhZnRRTXRjTHhrOFdYOXd2ajlndUNyNTlra3JxQXhpLUNNeFJPSUJHYnB5eXNQWFZmTnZyN25GTWpVZkJ3RG1nd2h3T09oM1lWcFBmQzN1UDA1N0VMQjlHeWZILXR4YUp0am0tRHM?oc=5",
+      "source": "조선일보",
+      "pub_time": "05:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZzJYM0pZVTNrLUhpS0Q1ZGRvVV9Ia29TNmV0enVzLV9vTlltV0dVSmFXc2xMRTJDNXA0ejVsOVlhdlhWcHdxMzdOWGFrVUpyOGlreGotV1NYUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PQ1hTV3JQME9aRmxQUmRsUm12SnNsZkU0TFlBTHRYZlJobzM3LTdFMWlXSTczWlVyalZWRDAyUGczMThsN090STJfaV9zaXpfVE5KY3JZdVhkYlh4dVE5ZzFmUDN0ZUdj0gFuQVVfeXFMTnlQNFBvZC01ZDZxOUtFbzNUTjhMUjZ2eGxEcV9WcWpoLXEtU2hrck1aYi1uSlp2R1ozX0JzUjFQUnJ3eWo5NEJodXJBTUNEVlV1cEptSDRpQkZNYVdVOFJ5OGRZYlNGWFhwT19PLWc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상①]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MzNsa29fNTZtdlNpa21MN0tDcUdHMmE0V1VpRlJUSFhrMktBM21BTnJ4OUMtMGxGcGEtcE9HNFZlRWl3MjdrYWhDaTNKM3FHcjIzLWpSZUlkZzZubXFDT9IBeEFVX3lxTE9SLXpicnRGa2VJM05ncEIyS1BqaHByN2hyeWlPOGhSemlWSk1OdW9tMW1YcktXbjMtMjE5c3NtYU9IY0h1RG5pa1RlY1d1d29NQ09kWDZzaVV6U1pTMmFRTFJUZVVHeFpYMWhFMTFiU3lMSjZ1cnBkNA?oc=5",
+      "source": "뉴시스",
+      "pub_time": "06:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "AI 해킹 위협 확산...미국 5개 주에서 비상사태 선포",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tQUx2QktsRm1wYnRPMlZlZ3A1RlI1V0NoU2ZOTm1NNl94Sk9fZDdDSFc2YWEtREhFekZkT1JPa1NWbC00azRUWFpMZThNQnpiTFduTVZBWWZiaHh6VWc?oc=5",
+      "source": "YTN",
+      "pub_time": "05:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[2027 교육] AI·첨단산업 시대 직업교육 재편…직업계고부터 전문대까지 혁신",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6eFV6VlQ3TVJkTFFIVXNndHZrMUlneDd2UDgyVzI0WFdud1VPbTZzcWV5V3pWY2NlOE9SdFl1eHZuUWpHVWdJNm5nLWlzNlNoaUFDZ0JQUkgyUTJM?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "06:00",
+      "round_step": 3
     }
   ]
 }
