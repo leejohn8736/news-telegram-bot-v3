@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -441,6 +441,206 @@
       "source": "에너지경제신문",
       "pub_time": "11:49",
       "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTW5GSWV2V0VfOTNDa0o0REVBQWp2Z21TcUdGdVFITDE2TXVYMENJZVV0LVgybUtzN083VHczYW51b29weGo2ZVN6VGplMDlGMjFuUU5UMEhWb2pSZ1ZZYWstQ1h0UkN1R2RlNVduV0VjSUJLVXRFa1V3Z05hQTY1Rzc4SHlKcVktcXIxeHVvOGFsc2tlNUozZ3FIemtNWEUzWVRGVWZBRFFhVk9KUXlQZmFSZmJuNGY0a2d5SmhhbFNDSU1YSGNtRlF2WGVTOVhhdXI5LTU5QjQxWm4weHBSR29vMjBXNEEtbk1wM2dpbkh1UXladXJiVXpIbmVpTU1mTGhYb3RwRms0dXhMSGFkQ2p5X29yV2Jyd0dKU0RfbjZ2RFJsMDZyUGMzRG9iTk0?oc=5",
+      "source": "뉴스필드",
+      "pub_time": "12:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "작년 수출 1조2천억달러…반도체 날개 단 韓경제, 세계 4위 수출 강국 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PMHN0dGNNNE9ZWEgwdkdqV21Fb3ZKYkxyS24wZXllaU54WXV2ODhCVkNQMjFUZXBjaHZ3Sk43ZDNEd2lwUnY3eUR6STBYVTNsQXd1VnRFSmlyQzh1SVBUNWFYRmXSAWhBVV95cUxNb0RneFdNV3hxTDYxWmdyTi1uN3hnUGR4dDFNaUVua3M0Rjc5TUVTcUNRb3VmbFc1U0V0ZHRha01sU2cxWTRQY2FxRDJ4V3JNODRGdnFYYnltVzdTSG5RSFIwLVNsbDdfUw?oc=5",
+      "source": "경인방송 뉴스",
+      "pub_time": "12:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[국제유가] 12월 진정세 하루 만에 깨졌다…중동 3대 악재에 또 90달러대",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSkh2M0ptMmVHbExLZ2NZNnhUVjFzRkpuUDA2cmFhOElHYm5kb1lCUE9OajUwWTQyQWtWUFJFeGtjdktNVWgzMk1RSU9VQlBWcThzYmN5ZUE4SU5KLW5QTnhrc1JJSjlpQlRRQXFXUzVTTUp1?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "12:29",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "베일 벗는 ’보안 민낯’…제약바이오·금융권 새해 ’공시 시험대’ By EBN",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XM0pmRy0xMGtOTkFDSEg1bW1EYUV1YUZYbXVwV0JhcU9IZnZicTdKeW5TejMzQWxORk9GX1F1NTVSYlF3d1M0MEFQbzNKajdWTnJCejJnejFIWEQ5UmxpdUI2ajdxSWlhOGNSNG1tMkI?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "12:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 베뉴 계기판 화면 꺼짐에 미국 리콜…2023~2024년형 대상",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oMkQzNFc0cUF2bzdGT3I3WEtWRVpYY0FxUUVCLVR5VW54M0pncnc1bTNNRzEtYktqVlNrcld4SmtEbFU5TGJBRnMydUcyaHc?oc=5",
+      "source": "센머니",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zak9jTXZCZk5McTF4MlpHSXBScklaZEp0Y1FxQU51YVdTSEJONVJtSWRnYWZoSXExaEMwMnluUkxka0Y3Wlg3RjRkUTFSNmZwSHZ4WW52NGk4a093NWZTcGpXUEU4OXc?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "12:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "[신년사]신영재 홍천군수, 100년 발전계획 세운다…철도·바이오 육성",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ISDRZODlYT0s0dzg5MUdiWGwwUUdpOVVheUVlX3JzQ2xYNVJrZTcwMVRaQkYzR3dnNUZqdVB1a0xNa0ptMGxVWW9hR1Fid21jdVp5bWhlTnpBdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "피터 시프 \"비트코인, 올해도 하락할 것...은 매수해라\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nczFPTFBRZVNULW1NZjJIR2QyTnBvZlBwNHlhTk5TMjNGNlhCWnF6cE1uNWJzVUU1bkp2LVpNeFllbTU2Z1lPQTk5OTNJM0lf?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "12:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "인도 세무당국, 삼성전자 임원 소환…OLED 부품 관세 15% 쟁점",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdWJfQ0pJMm9OaXpad01GU2ExWWtNLUIzSXFva25mNW5iaGNFV1FEc2hlU1dnUC1pdUxnMnc2SEhLQ3ZHQ0RlcXhza0FXd2M?oc=5",
+      "source": "센머니",
+      "pub_time": "12:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "다카이치, 새해 ‘적극 재정·적극 외교’ 내걸어…151조엔 ‘슈퍼 예산’",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPR3RSVGpETUFZZHBZanRwMGxoUXFGeHpNc1hDOWRPMWprRlEwV1ZZV3Y2cHBpU2EyX2xWX2xXWEdDVDRVWWtvTTJlTGU1ZXdJdlVUSHJpRWxKb1R3ZnpSd19LUGlWcG9Vdm1pN2x0SVRzV2JXZDV1NlRjdHlFY25MaEE1RWt0S2ppNndkU2FldnZKZlBNNmpBT0RlZm5CSXdOWXFRZDk2eGRuMHZ3Z3lrejRPQWVaM2Q3TFNGYjFHV1FRVERNeG9MYUR1aGUydW8xOVBTYnRISHg0SDR6bjdSaGlsSGdWRkYtTWJaMGtnTEJpNUZOUGV3cERfOFlpZEZWWXNKWU9mRXhwaGp3RERyYmZ3bEs0YWNrVlpUQmJMdGJpbEE?oc=5",
+      "source": "데일리안",
+      "pub_time": "12:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버-두나무 결합 무산에…증권가 “두나무 수익원 다변화 더욱 시급”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CeWZiR0gtZy15VTlweXNpVWpVa255aFNaNy1YYWxvbllQbmZHbk5aQmdjWF8xcFRQd1puZWtyYjBLUlJHTWRwRDZDeHpoWE9ZcEUzaUlRYlNsV2lFTDBoOXBuVTNxd00?oc=5",
+      "source": "한겨레",
+      "pub_time": "12:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "샤오미 휴머노이드 로봇, 공장서 20시간 동안 박스 3294개 접기 성공",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwaHdzZWNWY0k3UzgxYThDVzBUVmQydkJDY1UwOHZPUWpMU1Nkc2tjeFpYTWNSR2huYk4tSllLUjlwWmFhZGhmU0lnZ09sZl84a1NlYmd3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "12:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 구글메일 개인정보 유출…도서관 해킹 한 달여 만",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUmdnbWlkTnhIX2pXbVkzXzFzaC10alZJOVF1SF91dnVOVGxNazUtUUJGY1gxdEZXLTAyWTMtb1NnLWVMbk1fQ3lWSUZZZHRYYlFld1lyb0JGdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "12:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "12:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "카페24 \"AI 홈페이지 빌더, 7개월 만에 누적 가입자 1만명 돌파\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Md0ZmTm83QjlDR2l5R2hxRkstZzVVeFNKYjIwNnVabVZ4NUI4TW1tMXg4VkhEV2ZSNFpaZ2RKSGt6V0pOQjE0c3JGRXFCLVVEUC1vN213?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "12:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5ajcyeXpoZ2dlSmZUMXR5ckMyVEh1b3FIRDVYNG1LYXlvYXdETHpKa3NlOUhFcFRDQUkyME5hbFdhTXlSdWRMekVOSEVHbXp1TDMxUXg4Y0lURFc3TjhEWEVR?oc=5",
+      "source": "이코노미스트",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "전북도, 압축성장으로 피지컬 AI 중심지 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FOHdrcFkzZGpWQzU3dDYyUzVyRlJ0SVI2T3dBLTdwcjdUb0V5OFctVG1RN3lYS0VQU2hJZ3Vvb29vRERONThWMVVYNmhGRWEweFZKLWNZYXk5cW9sblBQU1BsOA?oc=5",
+      "source": "우리일보",
+      "pub_time": "12:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "파주병원 간호과, 지역사회 의료·복지 취약계층에 난방비 300만 원 후원",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mSXIxVHptNGZDRWtnMUlYS05QOEZTQi00N05LZjZDLVI1ZHU5UTFvMTdMaUdyYmRlQjZ1dnNGaXBwY3k0NzUyMjd6RQ?oc=5",
+      "source": "파주시대",
+      "pub_time": "12:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인반도체클러스터 공업용수 공급 시작…하루 최대 26만5000톤",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Q2oxcFZiZ0pKTlZuY3ViX2JiZkp6UG01Vnl1WlU2SURIM0FKbGF5N0YtWGJPWjNveDR6RlJnS3Itdmp4NF9TLWNka0NSU2Q0ZE9rcm1YRWpicFlNaHRfa2hETlhVRURObHY5MUhJazFIZw?oc=5",
+      "source": "디스커버리뉴스(DISCOVERYNEWS)",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVHBhU3c3SS11bThXTjdadHRud3hUcFdMMWFhclotRjc4OHV3M0hldWNWTmNVTmdFLWU5cUVQeG1JT1VSUk5Rb0ozTWdCRk0zaG9mTkNWRjFFcXBoa3J2b00ybG5ZbmZoaWtjRA?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "12:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "크립토퀀트 \"비트코인(BTC) 2027년 고점 7만4천~9만9천달러…바닥은 2026년\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GQVZYN3dEM3h2NFZTT2ZxdzBMa3VIOU9MRkRqN2FTOUF1Yll5UlJTLWhLcFVQYkRZc3hLSHZoV1Z0V0Vnd3BrS1NwcU9reHhaUHBTR1JaZnJZTUx0c2tFYU5yWVd4ZGs?oc=5",
+      "source": "제민일보",
+      "pub_time": "12:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "12:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "한미동맹, 북극과 에너지 협력으로 미래를 열다…임웅순 외교장관, 알래스카 주지사 면담",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Lcl9BRFBQZlVpSzd5cENNWVpkQkxfVlFhb0lma0dTbWdsOWt4VmxGWHRodXZxV0p1NlpiMEFlZnVwcUxZcVREeFBDSm9rYXNFMS1mOER1bnhPTzVnSll6d25MZWw?oc=5",
+      "source": "외교문화뉴스",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "일본 3대 은행, AI 해킹 위협에 고객정보 보유 최소화…불필요한 데이터 폐기",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZ1BZTEdUYUZJbU9vMWREQThOUmxfQlNkQU5HUXozRlFQOTNFcVdnMWUxSnFad3lERG5uNmV2OHQ1UlV4NVNVcnpQSElOeE1nclB3bThrSWFKY241XzFvWVpac05HamdkWHc?oc=5",
+      "source": "www.sisaworld.kr",
+      "pub_time": "12:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "식약처, 의료기기 표시·광고 모니터링 절차 담은 시행규칙 개정안 입법예고",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tM0NORXZZUS1UaVItei1qdTBiM25IUUJlU3hDWG1yellabGp2QmNocWYxWElaNWY4Sy1CSjdjeUEyQ0h0RDlVYlN1OWQwU0Q1Zk1qNjhnTQ?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "12:04",
+      "round_step": 3
     }
   ]
 }
