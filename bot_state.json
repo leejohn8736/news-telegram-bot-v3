@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -113,6 +113,182 @@
       "source": "강원도민일보",
       "pub_time": "20:40",
       "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "콴델라·싸토리우스 코리아, 양자 기술로 바이오공정 분석 협력",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lNXp4QWR0RU5GLVY5UERRV1QwZWFhN0M3eWgxdTRpNVN0ZUdaNlJEeEM0alAwRzJZS0FxVGFldERCV3YxbU91X3paandMZTg2Zjh0YXlwR3FxVVNpOEhJZVJqOGU?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "21:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[2027 신년사] 오태석 우주청장 “대체불가 우주항공 강국 도약”… 4대 중점 과제 제시",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ObnVZYXoyMF9xa0Z1TE80WVdUYUhjUV9sQ0F1b2ZEOFdQaHBIczFDZUprNDZudnF0MnRJcml5alk4UE13LVVGLVRUS0ZsYVN6SFFtcW9WYUJHX0ExS2dmSW05THBIeXdtRkE?oc=5",
+      "source": "천지일보",
+      "pub_time": "21:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "21:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "양충모 “공공의료·미래산업으로 남원 대도약…시민 체감하는 변화 만들 것\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZnBCRWdYLWJrMnhocTA0WlNUYmp2ck96cDY5dkpvc0JXNTRHZlVFT3BIT2lYVzZ3RXh6NGdxX0dpYnc3Z1IyY2x3aXpzRm56RlU3MWg3OHlRd250dG56c3NuSF9FckZXeTZJ?oc=5",
+      "source": "한스경제",
+      "pub_time": "21:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "21:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI 인사이트] AI를 만든 사람들은 왜 AI를 두려워하는가?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDSlFqRFRaZGR2WWRScmhkTEtmTk5mTUdESVZrT0dUMWxSU1VpRHdrZFJ4NU1zSm5mQ1hVTTBKaXNEZTRLMEpSelQ2QTJHUDRuX1REd3pfWl9EVXpybUtjc0NRQUhsenZpMEZCUTBQMA?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "21:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "1월 1일 (금) 뉴스룸 다시보기",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyZkJXaVd6N1p2SUpEYnJqc244Ymh2cnloTjhKMGtYcV9wbEZ4TWVYQ1AwS01QZ3JxVkJ0el8wdFV4OTVjLTBfUTJBTlFNd3hrUGc?oc=5",
+      "source": "JTBC",
+      "pub_time": "21:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "트럼프, 美 車공장 신·증설시 관세 10%…현대차 수혜 주목",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ud2llYjNicnVrdEowN3F1S05XQXFSR1hhT25Oam8wclYyV1NCcEVTem9nYUxET2l3eDMzekhZU1dVNWJLc3gyUzRXa1lrejVWcm81NFZQMG9Zdw?oc=5",
+      "source": "아주경제",
+      "pub_time": "21:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "사미자, `60억 아파트` 남편 단독명의였다…“내 명의 부동산 하나도 없어”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QRWd1VlR5amNjYlpiSzlKZlZUdEtGLXo4LVlWbTFTeEx6eHAyTm9NaXhUcEswMXBkbWE0ekh0ZFlrUWNBMzRraDFkaU9JcExfTDlyM0VFYk1lNVJfV2JqUjNhOFNUZw?oc=5",
+      "source": "마이데일리",
+      "pub_time": "21:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "2027년 떠나 2026년 도착…시간여행 항공편이 뭐길래?",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wZi1TUXFzWHJrUi1DVXNlekEwQmJvc0RTMzNmNlpseUdmbUpIaFVjcXNEbEFtWHZfX1ZYbXFOalZucGo5NloxU1pwZ0VneTlOQjAxQUVTT0RFZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "21:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "미국장 개장 브리핑(12/31): 중동 긴장에 따른 유가·금리 상승 속에 미국 3대 지수가 올해 마지막 거래일을 하락으로 시작했습니다",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGs0RjBJUGFLT3ZlSXBielk2MVFpR0k5UXh0azd4Rm92REdNMTFBMGFJZDVmaERFczhGeUFPdnNjLS1wN3V6eU5CRzFSeWZkdlQ3YkxqbVFQWlVBMmpRUkFQVFRCUGk0U0Vqck05VVo0eG1BU0ptUnhoQWwtb0Y0T0VtZU1kdDNFaGtENXBrQldOZERuTGZVQmRHYw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "21:19",
+      "round_step": 2
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "명의 헬스케어, EBS 〈명의〉 1,000회 특집으로 새 관심",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NMFd5YjV2MUVaTTM5TnRSU1VMUVZzOWpmdEpROFVBZGQyU1hyV3hub2R0NFZlTE1KeVRhME1uQ3FuQ3dHN042S3ByYw?oc=5",
+      "source": "재경일보",
+      "pub_time": "21:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "\"2027년 기업 AI판 최대 화두는 보안...평가 체계 갖춰야 자동화 가능\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83X2VrMEZ5c2dUZWQ4OGcwS3lqbFl3d0ktVVhTNFhLOWNzVzVVTXVvOHNJbUNqX2h0WFdRSzdEbkoxbF9CVlRoQW9DUzB2MFhHTmJadmlaRmdVMC1kYXRQdDhaX2dfSTc2WG14QzZORjlIUkE?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "21:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "스팀 4분기 신작 1일 평균 161편, 55%가 '생성형 AI 활용'",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5heXROdmtFYnFIdFlZYmwtMlVVVjlpZkxxakpoeElxYU9NVElCUHBsNl8wNEdPaUhta3NHQVlwZ0ZRY0tNdF9hUHlNdkRNNXQta1BtVzd1WTDSAVtBVV95cUxOdU83S3ppNTRWc3dxc1lTMWpZZ3c4bGtBQTF5VVBaMVhEdnppNjBXVVVFeXBUdEUzVGd3UkFzMkFORV9XTExzWV9FY0ZzUjZ0QzhXckNSNGJMQUVJ?oc=5",
+      "source": "게임메카",
+      "pub_time": "21:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[2027 신년특집④] 달라지는 경기도…반도체 산업 육성에서 생활복지까지",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lczJfam9CRDVxamZMeGdwVC1JckF6TjNEaG9NZ3Y4cVNWWU95MEVMTmVKSjkyYWNHeVRIYUlsWDl2OERiT3RYSVNzREgxSjQzc3IwQldmZ1BxTTEtQzl3VjBGX2phUGVJWXhweQ?oc=5",
+      "source": "폴리타임즈",
+      "pub_time": "21:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "유럽중앙은행, 물가 잡지 못한 채 새해 맞아…3월 추가 금리 인상 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92RXExWUMyY3pVSkxTdzJkNnVQbUEyZE1CYnBsZnp0eURzQS1oSkF4STFNbXFZb0hPQS1FVWRHckRRSmpWWXFnQWNhaVVja0lDczJaOGQ1ak5rbEdDV1prLXhMaVhBbmM?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"비트코인, 사상 처음으로 2년 연속 연간 하락세 기록\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTzlHNnhiUHRaUmdMVU5qOGEzdTJDLWVyRVhpNWdybWhyMVlINnJWdFN5VS00S3c1VWsxNEx4djJxelRCOTJLTUdqX0RIX01j?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "21:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "오래 방치된 MMORPG 계정 구매해 수익 얻는 게임 공개",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZV2pEemNIS210MVZKM0taSVVYU3BPRWhsOW1mSEhYTHktOGNxSEhhdWQ1TUdZV1BibUhMZmNqYjczUXNIeWxDc0lZZnhPc01nMzVUblZMQTHSAVtBVV95cUxPSUwwVURCU0NSbFlyZElkeWRFbXZsRWVXS1FtNHptNHdfcm9wZWFDaVBSUkRXZkdmM3JBUmhnRjVCNC12SUl1eS1jU2JTc3FVcHQ5cHFiY3k1ZUlr?oc=5",
+      "source": "게임메카",
+      "pub_time": "21:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업 '리버AI'의 도전…2조6600억 매개변수 모델 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45cVl3S2lmQVZuR2RaUjIwd1lBUzRtY0lhTVlnVER0b1NoWDhwN0wxa0NoMmhnR28yOUk3UnpzS0Fab0ZzcDN2ME54aTdDZVFmWHpLWE5GQkhPd1ZmekhkZGh5bEdzZ00?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "21:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "트럼프 “미국에 車공장 더 지으면 관세 10%”…현대차 수혜 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUUV4d25iQllaWDVwUk5JbURIZ0loRHZkSXdvSXNISk1OM1R1RC1uNGR0TU00R3RBRUs5ZFgta0N0U3otM1ExNWpfWUdiMEctNEdBM1BFZ012ZUFQdURUU0lVbXk?oc=5",
+      "source": "포쓰저널",
+      "pub_time": "21:01",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSQTc3QkY2Q085NU85emFQZ2RCZ1oybC1wUUEyV3c3MW1NMXh4NDI2Rk9QaGN4QmZrSFBDcGRqemU4enh1ZkFmeGxxSHM1UWhVbTlQZ2ltVHFKUQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "21:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 2027년 전망, 1만~14만달러…극단적 약세론 극복이 과제",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBicTF6WDd6WkdndmhGOEQxTUxJRzBxMmwxUTVEOWdrTjZqTFB4dF9lQXJsLTlrcDRwMHVscVZZMFZuZXJRdEQtNFE2RkNvcnVGY3dUMXhnUFQ?oc=5",
+      "source": "블록미디어",
+      "pub_time": "21:21",
+      "round_step": 2
     }
   ]
 }
