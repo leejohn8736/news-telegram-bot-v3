@@ -1,5 +1,206 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "통신",
+      "title": "[신년사] 정재헌 SK텔레콤 CEO, 통신 AI 전환과 기업용 AI 시장 선점 강조",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oTEtieG9pQW1oUXBKR3lQVUJONlpmSlE1bmxYTGhNTHZrQzZPa3UxNUE3cFdmSXBRVHh2RHpodXdRX3JINDhna1VlUTFYVVRLaFBrN2R4Q0VzZFJIbHFyQlFtUU12d0lwczNRX0xYa19XZENpNGt1cDBB?oc=5",
+      "source": "로이슈",
+      "pub_time": "11:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 노태문 사장, 한국전자정보통신산업진흥회장 취임",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oMWtaV04wWlhmNTZRdHUyUzRiLVZQUG0tLXZLbXQ1dndlSDRKR3N6U1BiYlRPYUFaaWhEeEhjMXJFLTRKM2RyNFhINUtxX0t6VlkyeGFfSlFUck9wOWdMYjFQN0lVNnhmR2djbjVJRjBzVE80a0dRRg?oc=5",
+      "source": "부산일보",
+      "pub_time": "11:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "서도밴드, `조선팝`으로 연 `2026 KBS 연기대상`…배우들도 감탄 연발",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyYU5aNkF3UEVJTzZzem9aRXl4akJUR3ViaFBXcjZBY1hzYVJIUW12c2dfcWVNNEJKSVFZdy1xT0c0T1lFZEFSdjRQZHJTWE0wZl8zS2VCdmZoODBkRHo4VFU3TkJEUQ?oc=5",
+      "source": "마이데일리",
+      "pub_time": "11:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yZ3dTa2QwQU0xakdiQUNjRFdRa0R0V1NlMWd4SU9HS1ZxMzM1cW1uRzBKQ1NkTzBQb3JsOHl2M3l1Zk5XTHhRNWI0d0ZvdC13VnFVcFNVWmxkTDRBeTlLNjIxdnUyZGs?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "11:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "새해 세계 경제도 한국 경제도 불안…AI투자 꺾이면 직격탄",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uaTNocEZhS29IdUNrT2NaTEFLNzFnTF9nOXdJZHNUQ09oQUx4VEt3OHlRU1ZxUDdjM0lxMFpxZ2NzT0I0NjFvNkhZWUY1RWJWMHYwcEdBSmFuU3A2NFlrNHcxZWFxaVNBVHQ0?oc=5",
+      "source": "영남일보",
+      "pub_time": "11:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0SXB0NzZwbjl0cUtQUUsyXzBnRTFKODlJM3JmcnpGLXdpZUdLbm5RWEFKaUdLLWRCXy1xT0tvM3FKSllOakwyNFFhYVNaRF9lT1NQWkhnZHN3X3fSAWBBVV95cUxPeC1yZnhnQ096NFUtb2dSZWw0VVRDT3ZpMFRtc0Z1VTYwSzlKeW1VRzZzVzVYSHVPLVpTcjNVTmgwUU5OeF9iVUxELUJaaHVHTTJ0S1A2SjF1Nk5wRDFiM2k?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "11:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "[평가와전망: 사이버 보안] 취약점 관리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNOGhCalp3Qk5SYmFCaHJaVVY1VERPZ0FndFVEQU5XSmFpOTU4UnRRUjdsTVh5R2loV0preVdRdXltWEpMZUh4d2ZxQzZOYWIyeFk4UU11UGh1R1RBWEowTlprSzFaelNOWEMzTQ?oc=5",
+      "source": "데이터넷",
+      "pub_time": "11:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "임병택 시흥시장 “AI·바이오·해양레저 결실로 시민 삶 바꿀 것”",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43eE9nUnoxbXlKems3a2lWcGdBRndvSHBWTkhSYmdTSG0zOEFmRFBqajJWc2V4eWU2cy05NzVwRWFmNmt1bUY0ZnFBcjB3MTNDUldnTkJrOTB3S0pmYVJsQw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "11:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "'반도체 잭팟' 화성 6조·평택 4조…반도체 세수 잔치, 시민의 삶도 달라질까",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YWjBLZmpnWFIwMXZKQ1BuME5yNzBBbDlMLXdjWWdrX21iVXZRZ1Q3T2lHSWhLREo1MFdJOU9CNnJEalhna3lIYWV0Q2lPRk85WFNFNHozc2ZvbDVhbVo3a1NIdHZjQlZWNmc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "11:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 통합 후 새해 첫 고객맞이 행사…“든든한 하늘길 열것”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pYXNuZGNhMGg4c2ZpbkJNWEhpc0x5UklyMkhBSVhBR25KVExITUhLTXN6TnZfRzU5enlxakNsU1FZLTh3RXRBVmpzdC12UQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:29",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xeXRFYlNyTl9OdmNrd19zX1NERkxFUmk2OGxQVlhyOC1IWlNjb3pXVW9JQkpsaVQzUE9aUzlFMVVyOUs5RWxFQVZPWUJIODVTY1VQUzljY0lJQjJkUG12RTlnaHBsX2JIdUE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "11:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "명현관 해남군수 \"2027년 농어촌수도 해남 도약…AI·에너지 대전환 본격화\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRSll4a244S2tnWXVFMWxpenR5clpUd1BiZ1NldFNpbkdDOU9OQy0zZ29pOUJtQVBMMGJtZUJSZDM0U19RVWU0SmNpWkRBZFlwaVQ0cE8ySVJiQQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "11:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWVzJYVnVWZGFaQi1WRVZyOTdvU05FMF92R09SZm9iVzVpWlM1YUtZZm8yNEgxMFk2N0FJcUk4Z1hGbW5jVmVRVmt5b2w3QQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차 정의선 회장, 한 달 새 세 번째 피고발…中부품 ‘국산 둔갑’ 협력사 경영진도",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQY0tMX1NWZ202UmhUQ1ZlWTFOMWVvZlhnTVljNXpwZWN4a0ZqUzVPRUt5bWpqbjR4MWNJWDlPQlBsay1wazF2Rnd3VkVRSzI1cklQUHF4Q3lpQkVJNGlleXRjMERsMUN3SGNyQy15UGFwS29XekRwc2NhWDFtRVprVDFmRDlJNTFocHRKandFYnlKaDQ2QTR2dUc5MURyQkxibENacXctQlc2OWFIMlg3Skc3X3FjeXZ4bkltMnVtT3RUaWl2eUNxZjdwN1FxOEdIMDFKdXk0Nmc0UHU1eFJodGxxSE1nWFZyTjk5QXRTb3RBM0NaZW1jdVE4MG0wZFRqMDBsbjMzczJ2SnBSR0NxbmpRZWZNVXN3LWRpblRkNm9OMzktMUUxbVZTSlRadlRaMzI0ZEZn?oc=5",
+      "source": "뉴스필드",
+      "pub_time": "11:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "G마켓 새해 첫 '월첫세일' 시작…겨울용품·뷰티 특가",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OMlRhZzZLUEE5aUM4S1hNdGlQQ0c1OVd1Mk1pU1RfMGlQWE9qRHZKNWlqSFdkaFVDTkE2NzVTVkdkbFB4ekx3ZEpoM3RaTHlYQ09xLTg1QzE0bVlPd2lYay1UZFNhRlpEX05Z?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "11:29",
+      "round_step": 1
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "‘불륜 의혹’ 젠슨황, 세계 부호 톱10 탈락…이재용 韓 유일 100위권",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WTENjcVBoMlFFaGVqRy1EUUwwOVBVb0ZraDN3Sk95VW5FYUdYbnQ3d0tWWVRFT3Bud0JMMjk1RlF5bks4YU51cUdyTEh0aURXM3JaRlktOS1ReXRIR194T2FpbVFXVkJGMUFZ0gFvQVVfeXFMTWhsLW5EN3VnLThZQUhWRHZsVjBRSlRHLWVoWWpDV1U0Q09iNGhyaWtadTlSXzFObnNnT0dyV0ZrYTlIRUxpczdxN2dhVllEZUJqZ3VvcGZvck1IM2Q4ck5RblVHR3BfN05GTTdNVnlz?oc=5",
+      "source": "한스경제",
+      "pub_time": "11:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "[신년사] 정재헌 SKT CEO “통신 AX 혁신·AI 사업화로 성과 창출”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwYjA3NDdYb0o2a3lURDBNU2xWVTFtUXE0Y295Yzh1MjRXNVY4VU93dUlEX1pUZHVWOGExazA3cllSYTRFUi1NMm5SeXc5QVg0RDN0SFg2NXAxeWlLSEN4SjVxSF9IVGVwNkJlT19yamnSAXRBVV95cUxPR3c4Q09TUHhXc2lzZG1fbG8xWGUtQW9RWE1xcjBuczVTckpTTERMUm9sNnpXZUgzczRVb3MySFhkNGtMbHJnSFdibnlSWUNXTENIYXR4ekprS0J3Y0J2WDlqQzBaQ0hwQjcxMVZrSkhMR3c5dw?oc=5",
+      "source": "산경투데이",
+      "pub_time": "11:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WSl9mRUZOOGJWT25hN3VsWm5jYlYxQnZocjVUaTZoWFRqdVlfNE45cGZjdklTaTRpR2VBcEhmN09YR3FpWjBCanJ4YkxPUHRjQllEM2U3VGpvMG91b19SUUVCVEtEWWFqcWc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "11:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "“해킹도 아닌데 대체?”…소노호텔앤리조트서 투숙객 신상 줄줄 샜다",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kbEtPWUg1SGRkZ25wZGp1N3VDSXBaV3hlX2dwZE9WMjVrX3g0TS1xWjlwRGRyS1l6VjNtZzhCcndnWDRZWnZwbS1yRmtWV1Ru?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "[2027 신년사] 임병택 시흥시장 “AI·바이오 산업 기반으로 시민 체감형 도시 발전 추진”",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLdi1CRkdDTTU2V3NmZ0VaaTQ0WGMweEpZb1lJTU5ubE1lb3F2czEtM2dJUXh2WDdhcFpPSUpnY0NUUXAwaWkxc1FPSEtsMHBPSVM5aUQzX0l3aHoyUlFva3pR?oc=5",
+      "source": "livesnews.com",
+      "pub_time": "11:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJSmYtQ1JPV1M0OGl3TExuNkNPb3BTUVVjaTluR25iazdMREl1Y2lIOEZ3bXRoekNaOGJOS2R3TF93TEFuVnNPZ1FfazRvTTB0QnhtY2NDcTRoV3hEcmxmUTZLbjhFZTQtXzZ4MUxfb01RQVVx?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "11:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 통합 출범 후 첫 새해 고객맞이 행사 개최",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxUUdqZ1pfbUc2RUtKSUJGSTd2dVBmNnU2OFdvd20xYzRpV2lxcnJfdm9uRS1tb3NLN0Zoek9TNFN1bVBoZXk4ZVozQTlvbGhoT21mNXhfbW56MDFJM2gyM1JIY21Md1FmQmJF?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "11:28",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 30% 가까이 빠졌는데…그래도 '사라'는 월가, 왜?",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiOW5BZVRpWXZtZkVHdlluNXZDRjg0WjR3OTQ4QUdTbTJOYjFUYmpuUE40Q1YtaUpZRlBicGRpSzl6MnhrQ3NiSXZHYWRNNEEy?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "11:21",
+      "round_step": 1
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차·기아, 미국 3분기 신차 등록서 12.2%로 포드 제치고 첫 3위 등극",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlg0dU1vMkFqZzY5bmtwOWFJRGd2d3lzZ3hSbDJBd05NWXJEUGdLY0ZrQkhpbXJLN2tYbms0LWxkc0xhcm9lMGIydy1UQlpqMnVMQm1oMTZXY01TekloWG15UjVDb1R4ZVBwSnc5SUx1ZFFDbG9EeldPMkJPM3dSbmRn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "11:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "뷰티",
+      "title": "1월의 뷰티 신제품 #2",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jVkhOc1U3SHYxSEswX2cyOGMxQ2RWOG1kNjEzZGx5SGRnVjU3N3QyWlNON2pSbmhXWmdDbFJtLVZQUG03MWdQN0szRi1DeXBVV3ZWUzl0VFhXYkpYaEtCamdzZENJaC1HN3YwVXBzUkxDNVQ4N0dv?oc=5",
+      "source": "Marie Claire Korea",
+      "pub_time": "11:02",
+      "round_step": 1
+    }
+  ]
 }
