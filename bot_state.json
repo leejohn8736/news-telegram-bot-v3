@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -201,6 +201,246 @@
       "source": "Marie Claire Korea",
       "pub_time": "11:02",
       "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "서울대 이메일 개인정보 또 유출…대학가 보안 위협 확산",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoekJrSFhSTUZMNVNkUDVsRkZTQ0RwWjRMUGx1a3FHdS1YaW9ac3RHSktNbUlqVTdILTI4LVZLN19hV0ZxVTROQlR5LUlMZ1pXUlpmMXQ3MnBTUHJZcjNHTDhTOFY?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "11:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 시대에 누가 진실에 대한 비용을 지불할 것인가?",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PVWhwcVRfM2Zmem9tdzF2QWlFM201RzdJbDdnclpSNE5kdTVVaXJRNGoxa2h5WGd5ZV9laTJadkNEcDByRjFQZFhyMzR6eHgwSWh0SWFQdkNnY0g4dmRpckJVdlNtalBVZ1VIZjhzaEtjdk4zeTNfdExYVQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "11:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "AI가 피부 상태 읽고 맞춤형 립스틱 만든다… 국내 뷰티업계, CES서 기술 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByWGVtWG9oa2NyU244VXB2ZEIxS0ROck1OS0dEdUNGQzZuelRoZVQ1MmhnYlc3bWFGNHQ2c1JFWFJmV2EyR2VXVGd3OUdoUTRPcXR5cHhSSGxXcmM1ZUpaZUF0MFN0dWhRN3c?oc=5",
+      "source": "천지일보",
+      "pub_time": "11:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "축구하고 실패하면 재도전⋯테슬라가 공개한 '로봇의 진화'",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0td3owTkpLZnJhYnczTFNRSjJQZk92VTlRajZRUlcxV0ladF8xOGVoRU1RUlVPNUVNNVMzU1dhN2o4bGp2b0toYml6N2g?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "11:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "한-이집트 외교장관 통화…전략적 동반자 관계 강화 및 경제·문화협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByZnZweHROLThzdk9ieURCNnBWaS1FdF8tWmJKTDhDRDIwb3gzYUVHb3A0ZzVxMmU1VDJLQ3poNWpSazhVR2lhYmdSVkpXQzZWaHJFYVlMdlRmUFBtRmxMckFjYXQ?oc=5",
+      "source": "외교문화뉴스",
+      "pub_time": "11:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "부동산금융 베테랑 잇단 퇴임…금융투자업계 세대교체",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTc0VnlPOFB3dGZqOVA5ZHh1c0t5bEMxSVQ0LVBBTjFYdko2NHFHT1ZvRlFfWXRYWERMZkRuYk8xZkozZTNQTy1CWU1WXzVMNjVrNW5Iek1xWFBxLXFZQUxGS2d3dXR5cDJvM3ZsS0U3akVQZGMtVGl0VDk4MWNzWWd5X05TX1dWZlNXaXRMQ1F2UFJ4eXp3d09zaW0?oc=5",
+      "source": "딜북뉴스",
+      "pub_time": "11:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "1월 1일 금시세, 순금 한 돈 살 때 64만3400원·팔 때 57만1900원",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9INzRoajFQSnU1MHFWOVIyM2pibVU3V0lfSXJneW5NQ3hWa1Y2dUplYW9JbDJwSDlnYVpzMzZncmRJSGR6cFNObXlFbWRNSXRTeHl3cy1WWjNsTzRWTzZIVzlSLW9VQQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "11:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 주가 급락에도…월가 새해 전망 '낙관'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbklRdHVJRm1MZnlic2xWOEFKT1c0bGIwTkNkV2ZOWWVteVpHY2xKRjdfcmEtRzJVMEw0Wm1mdzNVUXJkNEpzMmVlTEFjVXl6TUZxQ0xING1SWlV5cUNMag?oc=5",
+      "source": "아시아경제",
+      "pub_time": "11:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "[쩐의흔적] HDC현대산업개발, 잠실마이스 주식 담보 40년 넘게 제공",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdmJ5RHVzMWs5a0JrTGl6NEs2N2VkS1BzWmFNSm5UeFBRc1FoR01mZnQteUlZT240S2ozdDZfV2twTkdsM3hwc005YTBFZHFZb3hYMHNUeVgzcWZYUHRrOHlKYnF0OVdDOVIw0gFvQVVfeXFMTkQ2dEZBSFFPTTNQV0tPZXNFYlQtSEFKYzVzWkJHQ3dUUHJDQklXekVwcFllUDVwSEF1S2tQSnJTM2IzR21RWWpfM1AzbTdXc0FlOTRZQmVmd2pxYV9ydGc0aTRWSjJmQjcwUGE1OWlr?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "11:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "깨진 혈맹, 새로운 동맹…모바일 게임 제패한 김택진[韓 IT열전]⑦",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdzFMaHg5ODU5eFVkd3FkYUN6dzVpMDEwaVRpVm9CeXZJaEpMTkRpVXg4MzJ2ZlA2SU9QWThzWXBINzlrUHQ0Y254MndaMDBVVnRJdm5DcW1ZSi1TQm1LOXpPQ25iaEUyUHJqdFFoUEItOFVLMFlNTTAxVW9zdHRMaQ?oc=5",
+      "source": "이데일리",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 5342억 달러…수출 1조 넘고 '세계 4강' 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43MHk4SW9jU1dUWDJQNWpZOHRXbXNFNEZMSVZFaEhXQmJ2SHNveEI1NHZ0YXNuX0ZpS3F5WDJlNmxmS0VxMlNsRV85NzRHNVUtWXJyVHdUUFVPTWk4Ty03ZXlIdUctbWhmY2k5OWtvMA?oc=5",
+      "source": "조세일보",
+      "pub_time": "11:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "기름값, 이란전쟁 이후 ‘최저’…새해 ‘하향 안정’ 무게",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBZ0hzWWNXNTVGeTNDSDNyOE80NzBwUl9OcG9zR3Q3Z1NhZFV6NXU2cHA1NWhLUDE1RU45OEZWRXFfWmZHVzNYaVppUHJxWW1xR0djTHlhRm5JOWdWSmM5cw?oc=5",
+      "source": "뉴스토마토",
+      "pub_time": "11:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "[신년사] 정재헌 SKT CEO \"따뜻한 패기로 통신 혁신·AI 사업화 결실 낼 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWnRVX0hNR1ctR2VCVEdHUVdENlAxbHBKRkl0bWVYTWN2amM5ZzJ5TlFDYkJxUVBKcVZPb2FXcFFxNV9kMTdZVjU4MjJKN3NtZzRiY2pvMXpRbGJ5TGxNM3RaRmIyN0l4?oc=5",
+      "source": "IT타임스",
+      "pub_time": "11:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "“삼성전자도 SK하이닉스도 아니었다”…‘킹산직’ 만족도 1위는 기아",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzdHZWU1hvWno5OGJBTDBkZkZ1SGVXR1g1Vm9kUnRQTEZoQ21fSzJPYmZMRmUybHB5bUo1YXVUSTRPYTlwRUpteWRBUF9wdnZOcG9aUVVHR1diS0VYY2s1MFNjZ1dKUUQtWGxv0gFvQVVfeXFMT0NfLW53SDdzZFNoQ05YWkVkYzJfMjZCbC1wWk9nbWFxM2dUZGlkcm1ycHJjc1VmN05aTHVOQkJQRnd0OWdMN1JfTzdNcmZIcHQyZkpwWUo0WUNYR2ZRbVYyU0o0RVh1eWd4bWZPTHlV?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "11:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "금리",
+      "title": "경제 헤드라인(12/31): 이란 추가 공습 검토 보도와 미국 구리 관세로 유가·금리가 올랐지만, 원·달러 환율은 1,325.9원으로 내렸습니다",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3VYV2V0dzU0NU52Wmx2NEh1c25jRnVaYXUzdXpnNkVjWUljZzU4TEFLVlRKaFh1cTd3X25HSE4wX2YzTnA1LWcxYmdtZ19uSGhBSnEtZkZKVkVyUXJNT1VKNG5FYXJaUURobXFvcHJ0VFduREQzU1JONm81VzQwUkhndFVhSEUwamJRY2hfV2NZSmxVaUFvRmNiaw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "11:42",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 새해 첫날 '삼세페' 돌입…트레이더스 20개점에 삼성스토어 모바일 동시 오픈",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MkwyLS1mWFBxcFVzcG9IZWFBZGg0NnRycFRfYnJfei1PS2Zyenc3M2VDWlhYYXRWMUxwRkxGejhjWXpvOEMyLW1CR1JQaXFOdGJjQXdmWFg0Q3E5QnRFeHVqOEtqb1N0TVVv0gFvQVVfeXFMTWwwTzBKSUxGRXFUcXh5N2ZXelVnU1lobWhZdUJmS0VDUlRnU0NjYmltM0huVkpUdjkxVzUyNEVNbTFtQlJuR2V5a0xfNEVNVnpLSzh3ZTFOSHNSRmxfUEd5bTFpNDhBQ0hXQTVBTXhn?oc=5",
+      "source": "펜앤마이크",
+      "pub_time": "11:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[신년사] 박상형 한전KDN 사장 \"전략을 실행으로…에너지 AI·해외 직접투자로 고객 다변화\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMnJWcTJMSU1JRHhRRkhaWV95bHMxbzdiRWtPeXQyd1lfeWpJZ2ZSYld5Zm5CMm9lcEhYSlkwaTEwMmF1cjNNLWdvOGJiNVhFRkNORzZWcXFmMXoxc2VXRXhzajE2MFk?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "11:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[한국경제 한 수는?] 하나 된 대한항공, ‘글로벌 톱10’ 정조준",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBMWI0dmx4eWVMTGtfbG5tYVU4b0VvZlhpc0RhT09qSXdoYWRvQmZjZFlhU3BRRktqbTBIcUNzSnVPUGRlb09mRjF2MjRPY3d2a3ZGWExIN2pNTlJJTDdBbnVkZV9KTGtZN3N1VA?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "[한국경제 한 수는?] AI에 달린 기상도…반도체·조선 ‘맑음’, 철강·화학 ‘흐림’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuOV9LOGF3empnazUxUXVuVnpncVdqcFhwcXBlM0pkT3RPOTIyMXRyY0lfcTFOOEpMVnkyMy1aTnRiSHVmd1NWMFhBN3AzcjZ0bEoxVXBDYmNmUk1aeHI5bkFxX2ZUMGlMbThieg?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "현대차",
+      "title": "[시승기] 넓은 공간에 연비까지 챙겼다…현대차 스타리아 하이브리드",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cd2FQclhza1RaOFZXbU0yaXdkZWtkZHJjNkxmZEdqeFFCVFRSU1B6MXBlMFZtTlJWRkc3SkpkOGlTS0YxLUpsa1lOd3U1QXViVWxmWVBKWFFCMWJIZWpwOFNYcTBYamNlZHp4eGhB?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오, 새로운 AI 윤리 원칙 마련…자율 에이전트 안전 관리 강화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAycXYyMG54OG8wbU9TWEMwVFBaYlBQVEJISnEyci1BckI2aXlrdXR5dnVsUV9vVjNXMVFRX1lGSmVfUmNzSzY2Tm8zOTlOckJzMmM5Wm5kWE90QWY1MDVBQ1E2UThvYVlKUkE?oc=5",
+      "source": "한국면세뉴스",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인, ‘1억원’ 재돌파 시험대…새해 전망 ‘6만~10만달러’",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFNGhWbjhGelM3MmZxSmtpYm1sZks2S1BWUnlNZXBWWlVJVnpsT1RwV2c2bmEwcU1Oa3hPQm5sQ0hjME10NjhSZ0ZqOGQwXzVQSGJiMVJ5UzRXamN1XzRUT0NUQ3kwVmJHajFOOEFiZ3BqelBqd2VzejN0OXM?oc=5",
+      "source": "글로벌에픽",
+      "pub_time": "11:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "“며느리의 AI 비서입니다. 곰국 잘 먹었대요”…인간관계도 외주 주는 시대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQnd5c1lWRDNSS0FYRUR1ZmExUnVmNjZCdFlKbGVMWm9pc2kyQ280VEZBZ3JWMjFfS21MQXI5TnFtM3gyTUYxX05oVldFTEFtcEVZalVtdmVFLTEtdDc2YlRFaWdVbjA1Y2NV?oc=5",
+      "source": "주간조선",
+      "pub_time": "11:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 이번엔 이메일 정보 유출…대학가 잇단 해킹 비상(종합)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c010TG51WllVRmRHcS1jX1N6WC15LVN3RzhYV2htVkdmWUZoR0ZPQzJ3LVluUmRLU09pSlJmd1VYeVF0b1pELWZ4VDVqN0RoRHdvNHFXYVZ5YkkzU3FTdmRYVjhtTWpDY1E0SEktbw?oc=5",
+      "source": "서울신문",
+      "pub_time": "11:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "\"AI 에이전트도 통신 가입자가 된다\"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWm5WRENBVEM2YTNBX19OcjluTmxia1ZKMEctcXAxZlN4SUVudnl5VXc0ckRSUEJOUkpQa3V0YlRhU1o2emFQMlQzMmZ3Z3hBZi16UjhLQW5zUkF2dFNhMUlLMG9hXzg?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "11:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "현대모비스는 '손', LG디스플레이는 '얼굴'… CES서 로봇 부품 수주전",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMmVtT2VWUXVhOXZaSlFuVHBhTHRpQVFoek9MbGxsOWYyY1hzYjVGM3h5SVZTZVJLSWFlMUoyXzBsaW1mQXlpZ2tTUHJBQmpMTUFiMzB6dzFoSng5eG10TnVvOFkxS1B1cXVZ0gFvQVVfeXFMTzZ1eXdzRkt4eWMwR3BETWNuX2xwZWdaRmQyNHFCOEo3NFlBaXBuQjIyNUFMakxEN1FjcXd1dWFkUnQzU05YZTI5a2lhU3lBNG93Um9EaExnOENnYjQ3cThkc0JZdkJDTW5hREJsa0ZR?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "11:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "한-UAE 외교장관 통화…‘100년을 함께할 동반자’로 전략적 협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRFU1V1JvU1FTU0RsbGR6OHdyMU85SmRmOGhPS1RtTkVVLWUwYmo1bkgzOWJkcUFfZ3o2ZWg1SXA2MktrMms3b29VU1dwY0JPeHdBTExLNENLMUFoM0NsYlJmS0M?oc=5",
+      "source": "외교문화뉴스",
+      "pub_time": "11:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "[이슈+]'보유'에서 '실거주'로 바뀐 2027 부동산…세제·금융 조이고 공공공급 띄운다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVElmbWsyQTUtZlJpRUotTFdHUmRVVmJlcjRIZHpMa1pGWDJNcC10b2xRekVnczFqVWFWUTRaN0x4UzJkNXMxR0ZKbDNkZktfS1Z3OVF3QWF3WEQ0YWx4TE5SOXF3MVhvLTVwUmlR?oc=5",
+      "source": "비즈니스플러스",
+      "pub_time": "11:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "농사 게임 하다 진짜 농부가 된 美 청년들",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0VCSVpqdFlYYUx6eGNpek5xcnBFRE9YWFduZGlpOF9kbFNRVnFKUV9CY25NU19YZVBqTmd0OW9kWnhaWkpQOGlab3E2RGdRd1B3THVnX2JZbzZ3Wkg1clVLdWRpRGcxbVlTSk1VRm1RalM5M0VyNUJVWFItbW0yYw?oc=5",
+      "source": "이데일리",
+      "pub_time": "11:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 쏘아올린 수출 ‘신기록’…1조달러 넘겨 “세계 4위 유력”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80TkxlMkNVVnBna1NmNy0xbDQyNlBpVklnRjl3TnF3ZGF0eE9lN3dvcUplR2tFMVRzMmNRUE1JT25QOXNrWENsbkhLUmtnRFJvazZuNFFkbEdwdHc?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "11:49",
+      "round_step": 2
     }
   ]
 }
