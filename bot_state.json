@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "AI",
@@ -473,6 +473,46 @@
       "source": "고령자주택신문",
       "pub_time": "22:33",
       "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 통합 후 첫 새해 고객맞이...오사카발 승객 환영",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VVDZjQm9UaHI2MVJqQkREdjF4QmlJMTlBZE1aV2ZnX2hUM0kxeldaN2F1NERidFBpNmQ0WFRvMUVxOUhJcGJtOUVDX2lhMHM4YUZQb1pRdDdzRmFMSlE?oc=5",
+      "source": "YTN",
+      "pub_time": "23:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "주식",
+      "title": "단기간에 종잣돈을 불리려면…단계별 주식 투자 전략 [도서]",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ibThtcEpYcjVSWTI0dkplaUZGNzNER2JBNzVnZ2FqLV95OUFMNEhvQV9RS1BfSjBaQ0JIOURyUnViM04yUlBYSVpjeWpDR3AzR2pxMGt5WGtRbGNCN3BUV1RVbWRJSGdnQS1maQ?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "23:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "중국 여행 무비자인데 한국인 사전 신고 의무화된다, 1월 4일부터 적용",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9odTJocG5Lb3Y1SDRxcEdLRFVDLTBsWnpQQXRZcVZLTWNmMjV0SGFXR2Jsc3ZyYjN4M0NYcFB0cjF2ZGRWZzNhSkxsdGIwZkwycHhKVWRR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "23:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "LG에너지솔루션, 개인정보 유출 가능성···외부 클라우드PC 격리·차단",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kUjZYMnE1di1oV1VfbWNPWXNyeTY5NVVIUVlNUGRCSk1qVWY4dHpsLWQ2ODNwaXp5ZTlubXEteG9DMHhGZWp0dWdnTkhwNUwxM203Y3B6dHhlcWJyOUd1Sk1tSWNnVF94MTRj?oc=5",
+      "source": "내외경제TV",
+      "pub_time": "23:15",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "발추나스 “비트코인, 17년간 50% 폭락 7번 버텼다”…ETF가 ‘중개인 문제’ 풀었다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0c3LWJvUE5Ia1V2aU8xaExmZFBZdEUyUGhyRUkyM1Y2WFRtVEM2V1Z6YmZUal9WUjREYWd4LWJBRUtPWk1EUEFoYnV2bjlaNHlDaUxB?oc=5",
+      "source": "위키트리",
+      "pub_time": "23:02",
+      "round_step": 5
     }
   ]
 }
