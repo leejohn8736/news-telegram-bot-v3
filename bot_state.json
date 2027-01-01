@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -137,6 +137,190 @@
       "source": "금융소비자뉴스",
       "pub_time": "14:17",
       "round_step": 1
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "자산 1257조원 머스크, 세계 부자 1위…‘스캔들’ 젠슨황 53조원 줄어 16위",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02QkktTExETkZSTUg1eDRsZzZ6d0lYaUozSi1iM1NpVkRpZV8ySHJqWWVKTUgtMENDdk5XbWNzckpkOXN5UFgyZ1VIWHowSTQ4aHZSZzVWWHlGZkRkZWxQS2ZsNzZ3azI3YnRTZ0Ezb3hGazTSAWZBVV95cUxONzlWTF9lV2IyXzAyNmxIckF3NlozU2xfYkc4RlVxU205VkZYX1NnaWpSd2FlTkFHamVBdGtjQVEydUJEQTl0RkpITXhVaFB5NEx6WThMT0hoakptd21FUUlNWTVRelE?oc=5",
+      "source": "동아일보",
+      "pub_time": "14:35",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jT2VLNDVPTDczcGE1MW5weV9LX3hIR2NKT3c0Zk5CMjZmdmc4UXJJV1FGWnhoTEtXU1U5MlUtajJ2TzZxUHNqRm41ZjZ6Zw?oc=5",
+      "source": "전자신문",
+      "pub_time": "14:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 美 테일러 2나노 양산 채비…승부처는 수율",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QdWRLb3c3YnFqUHhMSHdyZV94X1RQN1FYajBqOVVXRHk0SXN4dGw1bmtubS1Fb2JpRklrM2s1U0pQNWFoTW4yaDlHeEJOd25HeEdMako2WlFnczVjM1I0S1RYd1ZZUnBUbXFB?oc=5",
+      "source": "솔루션뉴스",
+      "pub_time": "14:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "대만 주변 中 군용기 출격 반토막… 시진핑, ‘전쟁 없는 통일’ 노리나",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmZpY2s3MmxMUGMwbkM1NWdXZzFTUG84eUtGRV9HdWF6LTdGTUhKZ2I0ZEQ3MkNabENlenZnVUpseFFhdmUxendoRTEwaTNVN1BNcWxPbUtPR2xheUw2eUFybEJJR0pqdkxxajU4YUpTeHUxZnQxYUItV3NoWEhHU0tUbkh3VkVyMmMxZE1DMTNmaEotd0NZLUEwTzBtUQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "14:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "공 차고 소파 나르고…테슬라, 3세대 ‘옵티머스’ 로봇 공개 “원격 조종 없었다”",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTUUtYnlJbk1JVE5xVGoycFd4MWpSZi1wN3VfTnRUcEZMbmEzdGVTWFBEbldoMDRDTzk0LWw2am96VTZyY01TTUZ3R2p2b0ZDQWI3OE5ZYWs3WVd1WXZRV3BjWXpTOWdvS3hsZUdodXU2bnRNenVBaDJGaw?oc=5",
+      "source": "서울신문",
+      "pub_time": "14:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "소변 대신 손가락으로 마약 검사…美바이오업체 주가 장중 40% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcF9nc1VlRXRCWFZKNVVKdEpNcHJmX0hVc1V5d3FDREdINm43R1Y3bm80WXRGWDhsVmdLOE5meFBHa0E3M1NJUlc2cUJ5ZExVWVk5TGR6Q2xOdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "14:56",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "‘KBS 연기대상’ 오프닝, ‘조선팝 창시자’ 서도밴드였다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LTG9VX05uUG53NjdGd3V3YVhQMXE5NUJVblYzMGtOT08yc05WMzlYeVhrRWJ3aG93TjVqMC1KY3BrMUZqamhKYVlvWldyX21qYWNmMzBmdlA?oc=5",
+      "source": "스포츠서울",
+      "pub_time": "14:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "재생에너지 6.8GW 전력망 조기 연결…한국 에너지 대전환의 최대 병목 뚫는다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VRXF0Z29tWU0yZTVhT1lRTkNhN3F6TDZHWlVaWE1Tb29PakQyX284UTE5VXlDMnpOd3JqYzIzQ0V4NEZSeFpVVmltTmNJc3d6ZkQ2elVvWTZ6ZXNPeFpzTjFDTDNWckN4b05wcg?oc=5",
+      "source": "www.climatepol.com",
+      "pub_time": "14:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "[AI카드뉴스] 원전 기술 수입국에서 수출국으로…한수원, SMR로 '미래 50년' 연다",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfbk5kWlJZQmllcEF6WjZHQkR6RUNTamg2NTJVUWhENGFmRE5zT0hieW44NG1jUklHemxBRVVXS1hYd3N1VVBPMERLanRuaGh2aTJuajFoY04xZTlU?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "트럼프 대통령",
+      "title": "정용진 신세계그룹 회장, 트럼프 대통령과 美 첨단산업 협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2U3JPQ1NIdlZGT3FYbGhZWml4UjlPVzlkaGVBN09hSHZtSHhrV0dDZnFLYURTc1hFeXRKdERrT05QYXlzU2d6bGhkYTh0VFJCUkVfcGNLQnRldF9wWmZ0bktjQWI2bl9SZ3pJ?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "14:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "[CEO풍향계] ’양띠 주식부자’ 이해진…’피감기관 직행’ 이세훈",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fVWdsZ2dwbjZwdUppYkZuV0JiNUJ6c1Rob09rMTRENkNSX0ljVTU0bkN0TGV4WXR4TjdUbkRtRFIxMlBleW5uVExETVF0ZTM0YWkzMFhpOWdURjlfdk8xdlVQXzlDeEk?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "15:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "글로벌 규제주도 K-뷰티 성장 지원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41YjFwY09ISnp0RGpHdWFxUkFwdFd0VlJrQ0QxWWpKMmRpdkktOW9xVjVPQ0R6dTJja2Q5dEstWVJmN2MyUGhodldyZ2xTYlliVGNNX1VOOEgyVERQekVIWkxCYWdXdmV1ZGxfMW9R?oc=5",
+      "source": "주간코스메틱",
+      "pub_time": "14:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "화장품",
+      "title": "2026년 화장품 수출 156억달러(+57%) 역대 최대 신기록 경신... 2027년 200억달러 돌파 가시화",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkdmlJeldaMHVmeGNqTmJHTFVVaXl3aU1saXFIRmFEZmFveWJ2eUMwQk9iM016elNwZllhWFhTUmtTcWJXdHd5STVpcXdCanBvTzFJcHhYMm5kNlgteGo2eFhB?oc=5",
+      "source": "CNC NEWS",
+      "pub_time": "14:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[신년사]윤철민 파라타항공 대표 “미주 취항 원년…경쟁력 입증할 것”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYTkFpOFRLV0NtYjQ3Y0ljWW5Qc25pcURGd2dDREJzTWdUUnY5anViUkNDVnJ1cFRTYjdWbGhHYUptSS0zOGpkX0JWZVZWRWpQa0c3YWtXMU02TlNnUlZZRWtnclI?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[청년 지갑, 지금] ③ 밥약에서 AI 구독까지…10년이 바꾼 대학생 지갑",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CYUNRUDAtV1VSXzJjZGNOeGxSTFlsbnZnbllrcnAyRzE5RjBJSGxJTGtZSzk2bl9sTEhwVjN6a3hsTlF2SC16a01qRTBUeWtWaHVtQktOZlRpTlF1VWg3bTF1NUp1NGZFQlE?oc=5",
+      "source": "인천일보",
+      "pub_time": "15:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "정재헌 SK텔레콤 대표 “통신 전반 AI 전환 가속화…AI 사업화 결실 맺자”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxd3VsMm1VbUFtNmJ1T2VrLTl4MC1FVDZQZlRWNzZFako2aXphNERwWkVRTkQzaUY2ZnVEZlFPb0lpWUtVcjFmYy1FdkNjOWZ5MkJ2WW1MRWM4dmozZWNhV2MxbjBNQXJMcGNKMjZZclBwYW8?oc=5",
+      "source": "소비자가 만드는 신문",
+      "pub_time": "14:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "[오후판] 프리포트 맥모란 주가 13.67% 급등…구리 관세 발효",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zR3lfWGJJS3NYc2pheFg1dHlLc0l3NHU5NGNrWERsV3VLNTM4TlNqZXpCR3VGV0ttQjVUa1JqcGdmQU8yekV0Mjh3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "14:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "방산",
+      "title": "[신년사]김일동 방위사업청장 “차세대 수출품목 발굴…K-방산 제2의 도약”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9taC00Xzlfb0FyTjE5azRPeGhIMzVJS0RUdGpDdzRJYXlOUnllcE1xa0xKTWpMN01fQWxZZ0FUZlA4bzZRSzVKYjhJU1FobTdaMlRMTmpHem1tOGQ3U2h3Y1l4ajA?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "트럼프, 유엔 외교 공백에 젤딘 환경보호청장 투입",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYVVCM3J5eDBaUV85U2JiTW5PMmZZckZ0Ym1YUkMxbUZLMXdtb2k4MWNINzU3dlROdXlpVV9JbUUwTDkzeTFPQ0taRDhuVVo1OGdkbDY5aUpOdkM4UkNxMWd1ek9BWVVrSDBmQw?oc=5",
+      "source": "스페셜경제",
+      "pub_time": "14:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "[AI카드뉴스] 원전 하나가 지역경제 바꾼다…일자리부터 세수·교육·의료까지",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hODBndHZxTWNjQkJFT2RxbnBqemFZVFczMS0wc0ZENTZSc2o4R1lSOHFZdW5BV283TnZOakpqTUpRWWJYank1RXRtN3dtNW8zWTlNOW9qN2xtTkhs?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 통합 항공사 출범 후 첫 새해 고객맞이 행사",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13UlhSOWRyRDh6Q1RwLXhJU3ZwU1lZWHEtU2p1amU2Q0h2aGJtYWstVjA3WHVHUGFMZ2JPUFlBUzQxT2o4TVlhbFZLenRxNUpfbndVMXVaR1YzMzA5NGtLRmZ2SGY?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "싸게 빌려 쓰던 AI, 돈 내도 못 쓴다?…·빅테크 빗장에 ‘AI 독립’ 속도내는 국가들",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uUHAxcUstenpuMGlEd3FqX2FkLVVfTU96VWQ2TlhjekMza3F2aUlYWnVfWTVQTXRHal80VUZUcWx0MldIa25aWmpuS0RKNEtQZDVzWUQyV2lOQdIBX0FVX3lxTE9mXzY3V1JvZTI1cWV6UzdQY0RURGxtd0VQUmZ6SzRjdXdKZDFucEpyU005d0RDNjVBN0xfOEtydkZLTlBBMEZ5WVpqTVozQWlGRTlUM2g1NEpYMnloYkZr?oc=5",
+      "source": "경향신문",
+      "pub_time": "14:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "통신",
+      "title": "[신년사] 정재헌 SKT CEO \"따뜻한 패기로 통신 혁신·AI 사업화 성과 낼 것\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPelpzdllfdWhlNGpZbGxrUVZ5SThRVWJ4aDdKZE41STJXdl92VE1PaTNtVkNjc2RSN2Jrd2NRSUxyOFhLWHkwSGNwb3IwZ2tEWjlBSUdfU0JPWDNpb2xFQmdvRWgydmRwNDBr?oc=5",
+      "source": "파이낸셜신문",
+      "pub_time": "14:47",
+      "round_step": 2
     }
   ]
 }
