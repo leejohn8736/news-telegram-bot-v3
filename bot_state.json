@@ -1,5 +1,206 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "의료",
+      "title": "[새인물] 정해숙 건보공단 대구경북본부장 취임 \"지역민 건강·의료환경 발전에 최선”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ndmhwWUltUHhuWGhmRnRZdG45UmlLV2lsTFFBeFZtMUpLWC1IRzJnRE4yT1V1RnBPWkZFa21oT1lVbXZOcjRsejgtdGV2S2toTjFLZlY5Njg?oc=5",
+      "source": "경북신문",
+      "pub_time": "07:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "트럼프, 이스라엘 총리와 이란 문제 논의…새해 첫날 안보회의",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01YnZIWjdvLUFOSjBhTFlsYS1PQWgyUkQ0SE9oOTNybHd0ZC10ODZZa0VTbzJLTHFoczZnX3BsbmNkLTJWbmJBdVo4ZjhrZEkxS3NJd1Y5eGQzVlhFdnc3dlRaN0h0S3N0?oc=5",
+      "source": "공감신문",
+      "pub_time": "07:49",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 베트남 MB뱅크 앱서 갤럭시 판매…현지 유통망 다변화",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QbW0wMXNRU3NkOXdkLXdtX3ZDbDgxY1hFTTV6NDNSZTdVeTBZYlItTVZJWGJGWGZMTk5melB1Yk9WUDBhODlCRTdkQTNYMjZ5SUgtbDdLZEROZWxpN3p4dTNmVQ?oc=5",
+      "source": "더구루",
+      "pub_time": "07:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "영하 40도에도 용량 90% 유지…中 CATL 나트륨 배터리의 비밀",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZWFlZnY1OUszb3ZsejdQMnEtT0NWa2lkeUFUR2VISnJ5S1dVMkk2N0Q5OVB6d1l1cFgwWm02aFoxNHZWWTZ2ZGNfT2YwVUpnY0FvcVE1UDBtWFJNTzhnUGlQWQ?oc=5",
+      "source": "더구루",
+      "pub_time": "07:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "말 한마디 못하는데 500만원?…2만명 사로잡은 '느린 로봇'",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tQm5WWWVQTFBGUTNhNS1aMFJKRkR5RXdvQnQ3V1RnUnpReTh0RVNTLVMzaXA2bWxUUGg2YkNTLTFpZnVXNXFvWHRGczNXUDkyODJ1NDJLOEdEV1U4X0ZwMGtVT3RGcVXSAWxBVV95cUxNRnNfMUR6QU42Qi1aWC1sNVF5bld4S0FzanVOY05xZl82QjhWdWcxY1lCTWNqVlZrN2pucVR3d2t2RGdxNl8yQmlOYWZZZUVqdXlwaVVsZm1LVTBjMm52RHlqNHZselg1bU5kLVU?oc=5",
+      "source": "머니투데이",
+      "pub_time": "07:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[마켓엑세스] 에너지 수요 80% 수입에 의존하는 韓…2027년 자본 향방 가를 ‘전략적 자율성’",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQWlXRDU4b3BLZHl5VEZJaUstTE42WDd5TkhfMVo4ellqMVk1RHlkMTJzcURObzFFWk9wX3Z6enhyWXVkZ1Z3OXR5Y2RaTy0zUUc4aHdON194eld5cFBrcC1kSjRuZkxMdkZiNHFtX3ozWVE0NDI2eHBqX2V2elB3Rg?oc=5",
+      "source": "이데일리",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "미·중 무역 긴장 재점화…대중국 반도체 수출 통제법 2일 시행",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlNOWUVDaEt6M0doX0oxMnpnb3ZDNEwxanpUd0JGNVc0QTlFelZOcDcwcmRQWHVTdHhnSEhyc2d5SzV4bTAzbWpTRXFEdEVzck5jcHVlUHhxNl90SUd5N1pZTUFZTkhWc0FkaTZyTmI1OHprbkxTMXJfUWU3MFVRNGd3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "07:59",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "반도체·조선 ‘질주’, 철강·석유화학 ‘버티기’…2027년 산업 기상도",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZzllTFFBTHc2UmhieUVYYnlqc3F3S2dqcVJwTW1kemR3US1HbzBrM2x6QnZaLWJjdV90ODkxSEVoclFRSHpKcmtpSTlLakpoeDllSHliSjMza0V3NWRXTTU5Mmo1X3Q5bzM1SQ?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "\"게임, 어떻게 오래 기억되는 세계가 되나\"…넥슨 '크리에이티브 어택'이 던진 질문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ob0drWk5CdEZHZEZlcmVoNy12ZW5lNzNjLW5OYnpTSUlPTFR5Yk5KbkJSWXlRQktJYTFTcmJqUFJTOVN1emUxNWc2SXRVMVZScy1kUkVTaUlpWXpBQnMxdzJvWEZGRDQ?oc=5",
+      "source": "청년일보",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "Chengjue 구리 PC 케이스 VC2300, 약 2,100달러에 판매",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11VzRyQmtRWlhObkUydlAtZnYtZ2ttQlRCbUpJRGRGbm8wTjVWZkF1bVBfUU5zZlkwaXFjSnM4SDNMYTgzRzJwNGpIVEM1VUpBVjBVRzZXNmkzdV9NMnRqZ0JLakk4RHZ3SXltdWJhSlY?oc=5",
+      "source": "디지털포커스",
+      "pub_time": "07:46",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 65% 폭락·유가 30달러 경고…낙관론 뒤덮은 월가 '4대 뇌관'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTYi1DQ3Z5OW85cVVxZnd4UW8ycnc5Vm5hdGFPUV9lX1lfb2JQNGo3bFlSM1hiTEx1TXdtaVpQaDljczdNbkl4WUNPRktVTUdHLVBxVGkwb1U5WWJuVmVycm9DZkJFUVNr0gFuQVVfeXFMTUF5Mk9rSDJzVHBtbm91WTUtMHNNZzdrTjVhRTdDcFhUeldYbkVNN0tLTjB4NndpV19LWG44TmZjdThBejV6d0t2WndxSkRYcng1SjRiTTRFZW5VU0RrTWlDQ2hYeWZvaDZvenQwdXc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "07:43",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "술레이만 MS AI CEO “내년 AI 통제불능 사고 가능”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5URnFzUkV4dTdDWEV5bFJTRV83UDVmS3JVM2g0bXVpbjZsWDhnMENiRy1yaUltYVdYZzBBWkt4WjAtOExqaU81Snd0LXZDOWkwRXhKMVlUOE1Ua1VxRzJMNm5NOWs?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(1월 2일) 금 가격: 금 가격은 새해 초에 전환점을 맞이할 것으로 예상됩니다.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUDlqTUNXVHIwaGRnVXRvWmE1MDJTck5ENDBoVnVrLWZmd09iOWVOMjc3aEx6UmZzNUc5eDBGdGlhYmJJbjVDaUdfY1BlOVlUbTEzUjcwMWZXekUyVFFuV0ZoVGFSM0JMU0RNZWNpelVnbm16NHVpbXBjZktJbnNiUVVB?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "07:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "MC몽, 오늘 비공개 결혼 예정…파혼설에 해킹 반박",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KbjJGQkNUU1BQTjNNc19jWU1pcU1yLW1RZjBZczQ0ZzFzZm52cHhXNzF2MlhaaFJzbHNWV042a2x2STJ3aGpvQk9FRXc4SllrMkptYVA0TDhuRHFwVVA2b9IBeEFVX3lxTE5iVG5BZjJaYjFDdERBUXFGcVQ2b0tUYk9fU2ZwQkRZYzdVOGNlM3NaVlRQRzMtQXhMUjVCWVkwVVZzcldQdVlTaWVDRmZNcktTRmRuMkE3ZjUzNVNSUXhKd0VGUFoyQUY0X19LZlN4UEZWWkV4TnU0Vg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "07:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[부동산 경제] 종합부동산세 폭탄, 27년부터 진짜다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnUW9RbHUyZ2R1UGRJanJiTVB1ZUxvcGhaOWxxOE52bEJqY25UT0JCTXpNNHQ1NHUzMUY3N0ZJUzhhZDhQQU9lancwbHZpLWZKSm5kZE9fc3A4cTZMUlpqVGM1bVNMQkQxeEE?oc=5",
+      "source": "Queen 이코노미퀸",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) ETF 73억 달러 털렸다…막판 유입",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWUkhsRFM1U0szVVVlM3hpODZjNUxhdGlfX3UtSDI0dUJvWnNrZ3F1LURqZDhZd05BYllZdzczS0FUdzJNQTF2TWp3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "07:42",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "국고채·회사채 금리 동반 하락…기업 자금조달 여건 주목",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83V2hhMDBzTkVMWVYtdnJYMVlfWnhTcW5ycjVGMnF1eFBWU0l2OWJWbi1aNDRKZklUZUdwbG1xZTVxTGUwcFF6TDJMdGYxSFhfZzJ4eGUtTlBxdDNFQlg4VFF3ajlId3J4ejRj?oc=5",
+      "source": "충청메트로",
+      "pub_time": "07:44",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 그룹 심장부 서린빌딩으로…SK이노베이션은 30년 만에 이전",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wLXlSbm5zcmpkZ1UydC1HOG00NlQteWsyV1lmMi1zTlVyTHRJRW94bDhTeE9aWHgwR0ZnaTBjUnJfcTBiXzdZQ0x0czF1YW1yRlRIUHFIMk9sdHFPc0wtOW5JQ20?oc=5",
+      "source": "베타뉴스",
+      "pub_time": "07:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "여수시, 2026년 의료급여사업 평가 ‘최우수기관’ 선정 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43VW5sd0dsNDN5Y3VhNWlsaWlOS1BDeEVxZXFqek9hdGtaWXdDclg3NVN5eDBsY3NKc0FGYXplenBULTJXOGxaSlN2MA?oc=5",
+      "source": "더코리아",
+      "pub_time": "07:34",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "영국, 이란 주재 공관 인력 철수…버넘 총리 긴급 안보회의",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yYWZlTjBsT19jem9ma0pzcHJ2cnFIM09FN09ienU5cHJMSlA4SHp2UlpWMUxDUTd4Zy1PVFJBcGlzd3hyMkNjNmI5T2M2NjJwS0x4bjY4dkxtZjkyakJ0VUUwcmVLVDNhZG5rdkVrRlJzZw?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "07:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "[기자수첩] 한전 에너지캐시백 최소 3% 환원…전기 1% 줄여도 차감 없다",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02b2VFbWJMVFl1alhoTWU2NUdONHljMlkyakZaRGUxVzJnSTJaLWdjTjBySFpHcGpxUXNwNk9Zc1JCREE1dUtPaDdOUjhWaEE?oc=5",
+      "source": "센머니",
+      "pub_time": "07:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "이상일 용인시장, “새해에도 새 역사”…반도체·교통망 확충",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eU9DWmVkazRHb0ZLYmtsVmZFZjZjYlRKX1pndUtQNW9UQVgwcnBHYktSTE5yNWFjdFF5Z1NRMzNqQ2tTMHJGYjVSZ2duUXNMMi16c3l6RHp1enNTX2cwR3FSNkNCMUg3dDBz?oc=5",
+      "source": "팔당유역신문",
+      "pub_time": "07:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "게임",
+      "title": "PS Plus 1월 게임에 ‘요테이’ 등장···그런데 본편은 아니다?",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydWlUaGFPakxSV2hncjZsNVloZ3A3MzBuMWFGUm5RSnM4ZjB1c0tZR3hqQ2RGX25NcUEydTRtdktBNDNIa0VFNFZJaXp2Y0dpdGdvRkNhbkc3OEhjTTJsSFIzYUduRVZRdUEtVVY2X0o3M1M3?oc=5",
+      "source": "캠페인 인사이트",
+      "pub_time": "07:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "미·중 AI 경쟁에 양다리 걸쳤다…젠슨 황도 “선구적인 AI국” 추켜세운 이 나라",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZzZkeWZHem5YSXV0Q2J4X3NhWVFZYWc2aG1mWmk1Q01oSWhISnhoMjFwSlUwVEdYeGlhUWY5Sm92eF9kYzBVeXhGRFFyU0R2VVR3TU1B?oc=5",
+      "source": "중앙일보",
+      "pub_time": "08:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국투자부동산신탁, 안양역 도심복합개발사업 사업시행예정자 결정 外",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdFJSc1JYMjJTNV81S3lMRlpVTEN4UmN0YTI1QXpTTEk0TWd5SllYeEFxc0ZJWXplRUY0U3lZSHYzMk5BY1JDYWhPdXpYbFdCYlFEWDM5ZW16SHRkMnZNTFExMmF6OXZP0gFsQVVfeXFMTU5KcXRZdkpsZFByVy1mR2xZMlhUM2lUdm5RNkFLMzNCbFFJMnBGa0p5UEYtSEIzSVpuODN1TTF1RWROazJXeUE4MWdrZC1qbldqY1ZieXI0YnZaU3VKUzVZWVpLLWFCT3hNMkZQ?oc=5",
+      "source": "리얼캐스트",
+      "pub_time": "07:36",
+      "round_step": 1
+    }
+  ]
 }
