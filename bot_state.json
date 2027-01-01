@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -697,6 +697,214 @@
       "source": "AI타임스",
       "pub_time": "16:05",
       "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "휘발유 상한 해제 발표한 날 국제유가 7% 급등…'리터당 20원 인하' 불투명",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NQ2RIblNYcjFrMzFldXRDUFZrVEtwTEZhZUlZRXpvc1FHQ01DNjFRQVZFM2ZBUkQtTmprZzl3NHJWRlhDYnphVGl1ZWdjQzlIQkFqNF9iLTJ2TG1yaklPZEtnV1pka3RGa1E?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "16:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "美 전기차 성장 둔화 직격탄 … K배터리 계약해지에 '흔들'",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taXJYUmJMVC0xMmFFYm95c2hEejdNTVdmblBzcFlzZ29fVkJKZDBRV19vdHNXMjdZV3N3aU0yc3hTV25rRkFxY2kxcVQzbnA0UVdlSXNB?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:40",
+      "round_step": 5
+    },
+    {
+      "keyword": "뷰티",
+      "title": "2026 K-뷰티, 역대 최대 수출…이제는 국가 경제적 위상을 논할 때",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14REVZMGYtQkRWUzBacFRwQ1dyVDFLb3hTMnlSVHFrRjBVWmhybTd1YUhRRFlWNS1JWVZVN200UXdXOUdvQlE0d1Y0Yzg4U2ZrWVR0VmJEVXJULUczRmthRElRSDFqM0JKWXc?oc=5",
+      "source": "뷰티경제",
+      "pub_time": "16:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "구리도시공사 역무원, 신속한 심폐소생술로 승객 생명 구해",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rU19VWkF0NE1lVWJCdFU1TTFKZVJDQlMxa01yb1JBV3Z0SnZUcjZwTzQweGJDVW9GTk1mZFI5UVhnUQ?oc=5",
+      "source": "브레이크뉴스",
+      "pub_time": "16:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "노태문 삼성전자 사장, KEA 회장 취임…AI 융합 신산업 육성",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiMVdCbFFGa2U4RkZvMzBtTVMzeVlreWRqOFQtb3dHSkNSTG9JeV9MdUN6NDk3NWFJSXN1bEtiTW5iUW40c1h6dWNkZEd5LWlfSXBuLVNVN2wzSlE4dzNLXzJB?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "16:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 용인 반도체클러스터, 공업용수 공급 본격화…10월 HBM 수출 전망",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZlYwbUpURUFnMjl1ZkpDbTJaNmVLM2VNNzdqR1hvNkJsaHRyV3lLMXA2OWhLLVA1SXJPVGhqbzk2UVRtTU5pdDlPVFpxX0NkVGE0ZWtjTkswSzFvYU9ZSTJFMzB6QzBkaTBEWA?oc=5",
+      "source": "폴리타임즈",
+      "pub_time": "16:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "‘세무사 수석’ 연인·가족 ‘AI 커닝’ 도왔나…“계정 20여개 활용”",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZDJpZWxJMEpDVE5sWDVTUjFMclJkT1VCcVByVXZZTXJVc2JGOTJzUjFoU3lVQzAySnhXOEIwR0VFYktONW9FUVRqbUkzMl9XYmhSalhfVGhveklNMnFEeVhVeWE0RzdTc3FrUmpxNkRsQQ?oc=5",
+      "source": "한겨레",
+      "pub_time": "16:57",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "\"로봇 두 대가 축구하고 소파도 옮겨\"…테슬라, 옵티머스 3세대 공개",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcmNPZnBDT1JyU3Fxa0o5NDVLcVN1WHZrMDFGb0xOYXcySGdhZ3dnUlJCclJ5M2UyYURPLUtxRy1kNlNfcGgtb0RGajBqXy1EUUhOZzRsX0lWbS1pQ0dRdw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "16:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HVXhveGhsU21kTmRYU29PQ015TVliTUdhVWplb1N2S2tyNDhCMUZMeTNNZHA0Yk1DdVozSzBLWTRSaUkxdk55WVh4VFpBazhMWlIyblJJYjlwemJiTWxsbE5XNVB1eDdxc2VB?oc=5",
+      "source": "한스경제",
+      "pub_time": "16:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "정한용 서브 두 방에 삼성화재 흔들…대한항공, 하루 만에 2위 탈환",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2VkQi1jTFMxdjVpLXA1eGZsY2hJUUt1RlFLS200N0puS0hwenctQTR5bFFDamZHbzFSbUhEYUh2MWVveDBQWE1oWktqa29CUDNRWWp3SlJ3aHNvNHBpZkU4VXJCTUhVNWltZ0d2QmJZOS1nUTNlcTltNzRqSUZmaw?oc=5",
+      "source": "이데일리",
+      "pub_time": "16:56",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "[신년사] 정재헌 SKT CEO, 통신 혁신 넘어 AI 사업화 결실 주문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vUGhjSTVDY0VtWXdGWGZfQnVEQ1BPVFJFYWJROFdZZEk3M1lGV25FaEt2SDBoZW5fcU9vQnc3bjIyN2Nqd0VWS211RU9CN2x2RVhVLVBOdVBRV2tudHc0RldsNlJ1dzZlal82cnRvVTNndw?oc=5",
+      "source": "인더스트리뉴스",
+      "pub_time": "16:52",
+      "round_step": 5
+    },
+    {
+      "keyword": "수혜",
+      "title": "[주末머니]해약환급금 규제 완화…진짜 보험 수혜주는",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCV3ZDLWdhWWg5UzFKd05yOWlkSHE5LUFNQU9DVmY1Sm9JSDZyUndLTUVoaVZhblg0RDNqdS1rTHRJMTdHWFlmdnFoQnI3djY2WUp6RzVTSmd6VWM0Nzd5eg?oc=5",
+      "source": "아시아경제",
+      "pub_time": "16:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "[르포] 주차차단기 미루고 페인트칠 4억 증액…장충금 갈등 또 터졌다 [세상&]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPNVdzWTBidDZNRjZualpEQUNuOHJBSUtMelNqb19GNTNBU3pydTRfbFdLTllTT0I2VGx1Mkp5S2NpZWR4OXV2U0RReklsR0hiazNQaWZR?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "16:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "[외교특집] 그리스, 민주주의의 발상지에서 해양협력의 동반자로",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HTWpnVnFWU3Etenh1UlNQek5xeUd4OEtXTmVKdVN4UVQ1WE91cWhvaXpLYkRmYVo1aVlIeXZEcGlhWVdiZXFQUmRLZng1cDdNaGFnMFhjVlowUDNzY3pkejBZRjA?oc=5",
+      "source": "외교저널",
+      "pub_time": "17:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "10년간 연말 금리 전망과 수익 상관관계",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YSEJQdm1HN3phb1pwR1hJSjZWdVZCcmVHT3IyTGlfa0lrLTlvdkFWUmN3OEhGUjRGcVpCVVNya0syUUkxbGJObTZZZjFxREIwMU9pSnVVa2Nqc3VfSFNpV200am96UVVR?oc=5",
+      "source": "신동아",
+      "pub_time": "17:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "증권",
+      "title": "[2026 리그테이블] ①삼성증권, IPO 사상 첫 1위... ‘엘리스’ 주관하며 대역전",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZTnAxQ2d2MjVqZ2NmU3FKd1A4clFuLTlBWnFra0NEWjA1UXdwRWZ6Y3dYRklOaGRHSWlzakRUR3owVnFMNGtObUJ3TWVzWFRhR0lKUg?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "16:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "배낭 메고 '신년 맞이' 여행...\"설렘 안고 떠나요\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QaXBkY3p2YkVXVHRoZHNjRE5PZFdfLTkwNXNqZFZrSVJqekM5d2xhc0k5TUlxeVlNa000REU4OEtqaWM1UUVVajY2Q0ZTYmhzRFp1MnBScFV0NjQ1S2c?oc=5",
+      "source": "YTN",
+      "pub_time": "16:48",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "日\"반도체 설계인재 키우자\"…소니·히타치 등 11社 뭉쳤다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WcmE0czk1OFFIeDJrZnd1cFpXanE0MHZ3dTdja3FHUVN2SkZiTTNReTVvVHQ3WUlNVk9DWDBkSEhad0libVpWVnNJMlBwN1J6V3ZqVV8zMUhydw?oc=5",
+      "source": "한국경제",
+      "pub_time": "16:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "공포게임 주옥 제로의 장, 스팀 버전 정식 출시",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUnVZRnJKZ21HZmNsdTRnOGs1OEFFUVZsa1JDZEJDcnItdTdJcnZOSklZRF9ZTFUyUkF4VHl2ekpWSERtWnBvRmZ0ME10elR3Z2E2YzhSdjDSAVtBVV95cUxPVmQtdmVQNlJPNWFzLTJGdjlYNTVFTEZtLWFZLXMyUmZWYzQtYjFCR1BwVXlxb3M3NTJDR0M4RmxlS1hyaktVY0hQcURvSmY4S2loWWF0ZzJRNEQ0?oc=5",
+      "source": "게임메카",
+      "pub_time": "16:42",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "2027년 공급 과잉 전망 속 석유 시장, 새로운 변동성에 대비",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOLWsteUlXTGhBTnJ5QWJyUTBZRkFNd0t3bGtEQWcwNnoxdDd1ZzBjZnJjdFVoZGo5U3l4MWNWUXE5NFp5SC1Rb0UwNHhJZ0NaM3RLdFR3andtTmlIVm1yem1qRERkemhvWVNBRGFIYU1OUFI1Q3F0akxvZm9rNFV1dTVza1Iya2J2OUlnZWlPQV81QWFtMlAzSTlMeE56REppWnpuSVNDUHFnc3dNN3dmNFRUS0tXYUJZLUg1dGpMeFJKN2tMSUhHRjJkb296Wm9mczhIWnI5QVg4RHozMlhGNFVHaVNialBzN2VlSnN1Q3U5cHQtRGNUUm41c29ER2dDZllsSG5acEFhYXFxOGZGckREVzJDUTJUYV9ERWFtblNEbHJzSVlRa2pkaEthUmVnUTNpQ3JubVdDT25oODFUaTc2U203SXlCNkYzYklUTlk1WjlEUXV5RTZfQThPd0RqMDNoaQ?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "17:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KRFZMM29kTUtQUi1DUGlDRmNaZUtSNDZ3dHg4TWRIYnpjMVFub3g2NVZPdnUwd1R0aGNiNVZoTHBIYmdyRjlpb3FOanJWRmU5TFMwYUEwMUVpeFNTUGtZbk4zQXU?oc=5",
+      "source": "매일일보",
+      "pub_time": "16:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "구리",
+      "title": "신동화 구리시장 \"2027년은 ‘새로운 40년’ 첫해…‘담대한 도전, 빛나는 구리’로\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lR1NRbVJsaURsUmtxeW9zcWxFWHB4ZFhRQWlNYjV4ZkNJc0xRZzA4aFVTU3EzU2gzN1B1SFJtM0NQY2pVZDR4ME5zdGFvMjdsVTJLN2VzRlFWT0QzVmY2VF9B?oc=5",
+      "source": "경기신문",
+      "pub_time": "16:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 부정행위 세무사 수석, 연인·가족 계정 20여개 빌려 범행",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZRzR2WVF3dXVhamxSZzNFdlc3cjZNbldGa3lwLW5RTlNWTzFuWkl1bG1hVGJaaDlCbmFrN0FPdEJyZ21nZFc0Njk1a3YtVGdNb0hEZDZ0TEFwYWVoZU50QnR5ZEQtOE9qazFPWnVLYw?oc=5",
+      "source": "전남일보|진일보",
+      "pub_time": "16:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "‘통합 대한항공’ 첫 새해 문 열었다…인천공항 첫 입국편 고객맞이 행사",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QOW5hemFFY2tISmdhWUxNV0NpRjBJVHZtQklpVXY5a010NkVFOXEwa3NkeFFXbUMxNFg5S29wdTBadld6UVRUakhVZ1lsdjJIbXM4MHhlZy1VUGdwNkg0a1I4MUp4VG9GNmh4RjdPakc5UQ?oc=5",
+      "source": "인더스트리뉴스",
+      "pub_time": "16:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "이기형 김포시장, 일낙천금(一諾千金)의 각오로 2027년 '김포 대도약' 이끈다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GNU9kWFNJdG5EZmdJby1UbjlOTFdtSkNLb2I4bTVUWmJPR3hHYWdGWTNfTW95TnB3YTJUdkFqdmdhSkkxblJCTVhRWWpDNTZ0aWVpU0tLdlNUUQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "16:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "[이재명 대통령 신년사] 실용 중심의 전략적 경제‧안보 외교 전개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6MExaRm1Wa2RtQzA4RlQ1bHpkUXp4T1JhQkNDNmwwRkhSZ1lVcE5ac1hxOW5YRk5pWHpjcjNTTlJmZ2FZc2ZnV1BuT3FoWnJLUEFHZy1oWFVwa082TW5PbWJtM0ZGVmxQN1JJYg?oc=5",
+      "source": "재외동포신문",
+      "pub_time": "16:37",
+      "round_step": 5
     }
   ]
 }
