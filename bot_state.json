@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -113,6 +113,150 @@
       "source": "아시아경제",
       "pub_time": "17:44",
       "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "전북자치도, 제17대 남원의료원장에 강영석 원장 임명",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OUjJ4bkJvWldaaHNJU0lJU0s1UlNZY2NQYk9Vekg3S0xGOUt2anF5RHU3ZXhaV3EtUnpSckNQNi1ONlF1UUd2NXdWdk11Z21Mc242c282Y0d2dEtuVlpRZFZMM2h0eHRTaTA4Vg?oc=5",
+      "source": "축제뉴스",
+      "pub_time": "18:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "18:02",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "2027년 AI 화두는 성과와 통제 - 조선일보 1면, 인간을 넘어선 AI, 인간은 준비됐나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UZW1vMk00NEpLeTBnY0pqUHFuU0xCRjRWVnpyZDUtRG85ZkszUDgyR2laSEpjejZqa1dubjluOEFHLVFRaTFnYTd3?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "18:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[책마을] AI가 숙제하는 시대, 아이들은 무엇을 배워야 하나",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ROXBRZXNVX3M5MWpxelZCUU1ZX3ZTakxKRl9Ta0pwQnpILXdYN0dnU1FTbi1KeXRGY0xVUVVhRGVrUkpyWkptSFlqSjBJMF9faTJTZnJJQnBjUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoWHI5X3pzZDlraXVGVDBLWGtVc3NuVGp3SmZlYmtZTVlQd2xJRWJBUkY0WUt4QmthbGc5eGJkYXFjVEJpNzlmZkVQQksyT1Qx?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 호황 믿고 꺼낸 '기본사회'…200조 기금 소진땐 감당 불가",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "편도 최대 25만원은 떨어진다는데…새해 유류세 인하, 항공권 예매 적기? [항공+]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RU091YTlqbk1XejNpZk1RRDJvbVFxWjlObk9aWnNGR1BoQWlwenJKcVhhUlo3THdCMXZTUDIxcU9BSG44M2Y0aEc4U2pfZU5wQU5oQnBB?oc=5",
+      "source": "매일경제",
+      "pub_time": "18:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "캐나다 | 콘도 주민의 전기차 고민… 배터리 충전소가 풀어줄까",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UVXNzZENpRXgxUWRWMk9HamlZOE1ZM1c2SUdPMHN6aXBiVUxIU040OEEwTWIxVWtFeEhFU2w1NHMzUnJjVjlQajNVX1lOT1RYQllELVdFQXJhMEowZWEtOXFIU3BkVEVzMjlibDdfSGRjS0hiZndj?oc=5",
+      "source": "밴쿠버 중앙일보",
+      "pub_time": "18:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "사미자, 6억 보험 깨서 집 샀는데…정작 본인 명의 부동산은 '0개' (오미자)",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJbXB0eUZzYkdIaVl2UUk0RXJGNHFVWVVadUt1YmhNVFpweW8yZkdWWm9YbXN1YXJMLTJFQWdnWXRkVkh1Mlpva21xUFBVeFcwTVpnUQ?oc=5",
+      "source": "엑스포츠뉴스",
+      "pub_time": "18:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "릴레이 프로토콜, 해킹에 서비스 전면 중단…\"이용자 자산은 안전\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43Y0g2ai1JazhYdi1EZUNzZk5BejlfODJCc0lhRzFXNDJnd3BVUk5lNmNjOW1XYkh0ZWtkNTdqeVZpcjNhbHBfeEdJVEZ5NXJT?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "18:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "[봇규, 그거 업계 용어죠?!] 일솜씨 | “대충 저기쯤 놔봐” 사람에겐 심부름, 로봇에겐 공학",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIVVpxUXhSVm11clYwc2RZclVXS0dtbVJYZ2tEdW9qTmVSd2NPa0tvcFdEMm1GOWNtR0c5bjdRS25zTk9uN1N6TjhIQm9vLXdXcDJlMnZvd1pkNk9zN09n?oc=5",
+      "source": "헬로티",
+      "pub_time": "18:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "18:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "CFTC, 1월 5일 기한 앞두고 주식 무기한 계약 차단 가처분에 항소",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02VGVVNmFManEwUkpjbWo3YlRUY0tseWlYcGxXQ2ktVENETkhNcF9OZ1JwQmNkMkdPRHpCU0ZWdXhPc3diVldtaDBhMjBWOVFEUGU1SXlCdzFuaXdMX3ZkOWtyeGkxUXl1UEZjNUZrRlpCN29rc00xY3pMMA?oc=5",
+      "source": "Cryptonews",
+      "pub_time": "18:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "구리",
+      "title": "[2027년 신년사] 신동화 구리시장",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jYTUxeEYxUGc1aDlqM3VaN2M4N3k0Wl9wMk5YWGo5UlB0bE5OOEdTQWttbjE3X2RrNWpqaEhGUVNJSnVxZG1IRkU3NFFfaVpjdzA4Wmh5cnZ4QUhQb2p6dEJ0UW5yZERjb1hn?oc=5",
+      "source": "일간투데이",
+      "pub_time": "18:20",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI는 절대 베낄 수 없는 '손맛'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CWFp0MGhMbXZNdW1yM2dSeHd2NkJXUGJRZXVsblpkNE1sa0hrakRQZ2dJMTVaT2g1bmktMHBNNlhQZG03ZkN2UTZoYmVJQlcwY0V0dEZnRGNKUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "배터리",
+      "title": "2027년 1월 1일 강화된 보조배터리 기내 반입 규정, 용량 계산법부터 기내 사용 및 보관 수칙까지",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtVGxSRUxGZll0MVNtVjNZUEJQNGpDemNOdlhuSVlSUmJwQ0llTjBVWDVNXy1sN2VVcV9uSW9faUVNM1l3ekFPc2F1M2VLWVFmdk1DMm4wVVhlZHhseVZ4ck44bGJlQQ?oc=5",
+      "source": "파이트타임즈",
+      "pub_time": "18:13",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hS1dQVVNxUFJRTXplRjZvQTl5LWFXUU5zVXl6UlVJWDB2dnI2RlF6WGI5Q3EtRkpCS3RpMzFJa3JZYzRVX3BFM1RxbGVSell2blVsSWhPNWtFQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "18:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대, 유지보수 업체 해킹에 이메일 사용자 목록 유출",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11LUdBcWhoVTdqY0hrekg1V0s4MGRPbW9FTHNJTjFsSE9FbXlkd3VYcUpZQ1RlNnl3T2tGVnpfQkdyRGYxWkx5RnEtOXdnajcxUWh1ODdR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "18:06",
+      "round_step": 2
     }
   ]
 }
