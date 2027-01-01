@@ -1,5 +1,142 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "로봇",
+      "title": "로봇 관절 만드는 中 Ti5, 2,000억 원 가까이 투자 유치",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GbUZxYmZkVFVMdXl5am9YN3dHWV9uZ0NhOUxwTks1SlRNdjNoUlp2R2JQb0tTbDJ3V0ZtUUpwdGk0LXgxUmZ3SkZmVTdIRzNSbXNmNg?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "14:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "'자동차 해킹 최대 징역 10년' 커넥티드카 사이버보안 규제 강화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TalJENjlsazdDTDJmaEVEWmxnRUo2bzRTRkVHQzVjdmVjckkzUGFibXp2NFBsR0tndlhtSHh3RG8tczBTdWF3ZU8ta1Y?oc=5",
+      "source": "다나와 자동차",
+      "pub_time": "14:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "서울만 늘어난 수도권 주택 인허가…전국은 역대 최저 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGdOVXBzNVdnS2tybTl4cC1DSzlkVEpkS2xtelBZQWxmWTQweE5GdHhTMW5rdDZzbWpHa1VlOGtiSVhYaUxFZTZwaVQ0QmpPTU12Y1hsdmZVZDJUdFNwdFJuemZwOTJTQnVqM1hDdUktNmtqX200cU5fQXVNRlVXSUZsWlFxQ0ZPdG9fWXdQNA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "14:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "서울대, 외부 협력사 해킹에 개인정보 노출…대학가 사이버 보안 비상",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3SUMzT1VpcHZ0LXllX3ZKQzMxVG55QTdaZG1sZTVDLUxOd0lMcTRhQTVoZFBaa2toWmU3ZDFPcHBUaXE4Q1hON3pmNVppWTFHc2lGTTVtbE5MbXJBQ3ppWVFTYmV3Zw?oc=5",
+      "source": "제민일보",
+      "pub_time": "14:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "수이(SUI) 해킹 볼트 예상 상환율 11% 충격…11일 청산 마감 앞두고 4%대 약세",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94SV91NzZVRE1CWFgxUURvd0JrekZBN19LUXE5ZDB3Vl94M2RCU2VPOXV2N3p3Y1RiOTVUcDlhWDduLUlwaHJkaHBPMWlLMjlpek5rR1hNc0J0NnB5SXBCZ29DRll3dw?oc=5",
+      "source": "제민일보",
+      "pub_time": "14:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "AI 의료 조언, 환자 반박에 안전했던 대화 82.6% 기준 미달",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMemRTcFEwMmFIaDBNTXFJa0dMN1BpektDSW5FUlNQM0ktUXluMkRHYVRjV19WR01WQ19kYTczS2Nid2hZRk1FQXJSSXlEUTlWek9lSFVXYi12OGF6aUw0QnVaN0o?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "14:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "원전",
+      "title": "[K-원전의 힘] ② 일자리 늘고 세수도 '쑥'…지역경제 살리는 원전",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VZkk5VjdvN1A0VnFaTklzdzZ0SmpjenQxQXRhYS1hUHBNcU5xR0tkOWFuWU9nLXFkNWRDcklaX3pfdUNKOUU0UE5rYTRoaEV2VVpic3I4WDBtZzZm?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "[2027 금융리포트/투자전략] \"금리 고점 온다\"···예금은 단기, 채권은 2~5년물",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1Wk5fY1c0WmFnX3lfc19XaVVXa0xsbEFqaHdCQkw2SHhOSVBPMEtodTh4d2Rzcm9DNk5OcF9sZXdXTmdTYjlEQkx4bl9UdGFpUHI0bHNDS1ZXc0lpTXNLZ245aFN2WWRMaHc?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "14:30",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "휘발유·경유 20원대 ’뚝’…이란전쟁 이후 최저",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHV09fX01RWnlxZG9aSkViaFdDSzcwX0ZnbTJxTzB2a1k2VnBjdzVYdXVnODFCOVFVRVhsZ3V2cFlXMm5nT00ySlJ4cFp4d3RKVFF1MlJWQ2taTF9HV0dyVVhXWXMwUjQ?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVk5aVGpwdmxKamJWZ3R6cUtPUUtVdjQ1aEpsVjRuVEktR0NVVjNxVnVfbHFXUVhlczBkdUFjdHhkTlVmOXB5QUFqWUxIdmd5MDE2RlZBTUYwQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "14:28",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 대부부터 데뷔 50주년 산울림까지...2027년 눈길 끄는 신간들",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zSl9HUXRCd1FDWVdRZ2lHZEtSTDl4QlBycExKTUZSc1gzZTZscU9QQk9nLWNQQmpwdGtmS1hCdWNnTkNqMDBDYTVrUW9Hay0yZWRtanlR?oc=5",
+      "source": "중앙일보",
+      "pub_time": "14:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xWVBXTlJKdGwwTWZXU2Yyb1N2bGZSZ3FDUkpkN3d1VnJmMVp4NThNR1lTR09oN3l2TC05SThaMHhvVk82ZjYwUGFNYW1hNEVNMDlsWHdXbE4xQW9ScFRBel9jbDFIZ1E?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "14:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "김성환 “녹색산업 육성으로 에너지 대전환 가속화”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUMFVxRWdvYWdnVVRZTjViYzBxY1ZoNy0xOGV3aVRSU0VFWkxkS3pNbjh6Z1Z2X3hheVEwVHBzNm9fVmV2ZUJzTlk4M1k1SzNtbmx3SkZNVHdjS0V6RWFEYTA1WXlXTVVzcXJYWg?oc=5",
+      "source": "투데이에너지",
+      "pub_time": "14:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "소니·히타치 등 日기업들, 반도체 설계 인재 공동 육성",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZW1UZFE4Z0RzQXpfcHh3RVlNX2dVNDdSbDZ3WVl4N3p2YVQ5ZXFYQmNHaXNHQ1Y0aC1MZV83UW9PQTdWWk9fYVBoN3AwY3FUN01VNmd3NExFdjDSAWBBVV95cUxPaGFDTU40Y3ZxWXFhWkxfbVQwQVFvcFpfT0drR0FSdFh1clNzUVZJR0dnRnAwWmVXNnNabTBwNkZxM2d4Qk83VU1iZkZHclZxdXN2WkN3Wnh2emIyektoR08?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "14:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "푸두 로보틱스, 약 1,995억 원 투자 유치…로봇 15만 대 출하",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tMkh3Q01icTlBbkdhcnhJd1EwNmM0dWlidDJjbEtnTGQ3aFRUUkVDQTRPRTN5SmFjNERMVkZ2ZnAxcWJWUF82SzEwaDV4SVBSUjVrWg?oc=5",
+      "source": "AI 매터스",
+      "pub_time": "14:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "2027년 사이버 위협 ‘10대 키워드’ 총망라… AI가 바꾼 공격의 판",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53NmhjM3k5UFd3eHRVRnRqcEpYNWJ3QXBNZlVFSUVsdUp0OUQ2N0JpMmxtaGotZGx4WmQyNVdXbXM0SUJUQlVDc2pmZ1hhVFFrczVJa01sVGJ3Xzltd0RuSXRjc19vazlrUGZZ?oc=5",
+      "source": "보안뉴스",
+      "pub_time": "14:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체의 '질주'...작년 수출 1조2천억달러·세계 4강 눈앞에",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5maXMyWVhLY3JaaEZWUi11SnVqMm9IX2FPVzhoUllnZXB4Mk9ZYzdVTzBsYk5WVWZpU21sRV9LWjRac1NTRXJPY2d1dGtGWnFmVHVGWWNyTl84Q01Dc0Nhb0drZEYyQmQ5Unc?oc=5",
+      "source": "금융소비자뉴스",
+      "pub_time": "14:17",
+      "round_step": 1
+    }
+  ]
 }
