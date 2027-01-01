@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -377,6 +377,102 @@
       "source": "스페셜타임스",
       "pub_time": "18:38",
       "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "[금리·물가 예측] 영란은행 4월 동결 확률 39%…하루 새 17%p 하락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42eHp0aEpqWkhUbjZWRHFMTkNFN3pFWlVwNk1tUHNJRjlneVlQbFBvMTl3WTVPbGlBRFdYYVRuc3g1TGNIMi1FNEJR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인특례시, 용인반도체클러스터 1단계 공업용수 공급시설 가동",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dGdaSHc0VkduY0g4OEwxOGhjVjdZZWdmekIydEpNTXh6cm4yOEJtT2tFeTdnTXBXWjZ0WU9CS1ptU1BnZlpMa0NZTm11alpLdlhqeHBaQWJINHd4TEFCZE42RUk?oc=5",
+      "source": "매일일보",
+      "pub_time": "19:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "이집트 엘다바원전, 전력생산 넘어 해수담수화로",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNjMzVVNRZXZJMllHY21zeTJ3OERaajg4NEdXZEpjTUpJMzQxeFp0T0k3Qi0yekVfSTM0OEc5bkwtR1A1c3E3ZG9nWVpzRFhvM0hCN3k3U3ZVVG5XVUpWVVM0a1Ffdw?oc=5",
+      "source": "인사이트N파워",
+      "pub_time": "19:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 5만 2,000달러 확률 19%…하루 새 48%p 급락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aV19GdnhPRGQzZlYzTHhNUEQydVlOeWtQV2o5T1FRQU4yUVIxRjFwaERKZ2lyc0NrdXlTWGJjcGgwR2lqUWFET2dn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[힘내라 자영업자] 피부·뷰티·미용업계의 아름다운 도전, 정안뉴스가 소상공인의 성장을 응원합니다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJdVNyekVKWUs4US05ZzV3a1NWbDRtVDMxNWVyTU8yd2hkeVFLSldmT2dPek1pblY4d0lHUjE1MkJWTVFpU1JOQ0J4VW5ibjdwTTJDTnF3b0tST2lLcnJNNjJNd1g?oc=5",
+      "source": "정안뉴스",
+      "pub_time": "19:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[新신중국] ② 실패를 자산으로 삼는 기술굴기, AI·로봇·혁신신약 '신신삼양' 새성장엔진",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EazJvY0RTa2FsaHAtUVlGRlE4eHhia2t0LUpzQmRicnNTeXhHdHJ3VFlqZ2hvYmtoODItNVNMOGxEVmhXZDItbmNKUTFlWXMtelk3bWVweDBxT1oz?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "19:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "연초에 후에로 여행을 갑니다.",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fa2ExNjFTY21kdkd6YmxYa0RfNEREUzFTS0hndGU4bXA5OU9YaEpEZVpBRUd2SlFLZHVCcFFBU2VPSENYT1ZEREZLaDRWWXpKbXV6LVpJYlRQdXpO?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "19:28",
+      "round_step": 4
+    },
+    {
+      "keyword": "자율주행",
+      "title": "자율주행, 어디까지 와 있나",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tUFk1ZkFjM1ZvSUdCdGRmcWRLaENOa0pGNjU5ZDVPV3BTUTdhaVhRTjVreFBFRVJwaUtUdlM0ejBVcmJaQ1p3aFNPVzV6TktlYWc5NE1EU3pjMTJiLVRueFN4MDE5dmlqbkM0?oc=5",
+      "source": "열린정책뉴스",
+      "pub_time": "19:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 이메일 해킹…학적정보 노출도 2년 가까이 몰라(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BVUJ2c1hac3ZrYW1wekNteU5mWU9pYzVNMVl4QUFTVGtkcGRqT1BTNDZSYWE2NVJKVXQ5eDAyaWkwX1ZwNW9xVU9aSVB3R1ltUEZWNTFMMW16eGdOaGIyWNIBeEFVX3lxTE1DN09mZlhIR1R5MGNBWUNvazBlRV9DdjdDQjNGZjdYMlpBRlhVU0ZVN0hrNFJCa3ZxWDJTU2YtQlFMQnR1UE1DS1djeFppWl9FSVNuMENLMDFzaGtna0JqbFQ2RWxGWE9OdW9pZ3p4bDV6YUxUVnJjbw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "19:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "종합부동산세, 실거주 안 하면 세금 2배… 전세대출 연장도 차단",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTUWs5OTlqcktacjdwTFU3X3FyX3ZZRHlXeWx3ZFRObzhTQlJuRGpUd210aWdZQm1tbzVXV05sd2pmN3BGS0tndVNDLTlKZ0NCNGtOdlBpZWtEdzhzQVFhUg?oc=5",
+      "source": "자치의정브리핑",
+      "pub_time": "19:11",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 새해 첫날부터 고공비행... 삼성화재 3-0 완파, 2위 탈환",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QemJpa0xVaUxfY05JUEdSYWY4OUhMcVhUdE0xU0Z0NXo1MzMzQVBOUjdhWEdsT1VjTDRHVVBLdWtLa01ac2VWNjY1cHZNX0xvZFhkMmNzUUg3X1JYSFlfdHhCckpDMzc3emMySVF0QQ?oc=5",
+      "source": "STN SPORTS",
+      "pub_time": "19:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "[신년사] SKT 정재헌 CEO \"통신 혁신·AI 사업화로 결실 맺자\"",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IelJEamxuSlVsQUM4UWtpUHFiY2NTNE96anBwdlNJOVVHTmhKaUlyYlFPRy1TR0pNZ0R5bmM5SllDYmF4REVVWWMwSFV0Z1lxamY2QkdPYjA0SWlQbXZaVWMwUEI4dy11N0l1Zldrc0ZmUDExOFQxZ0duM3E?oc=5",
+      "source": "비욘드포스트",
+      "pub_time": "19:18",
+      "round_step": 4
     }
   ]
 }
