@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -473,6 +473,142 @@
       "source": "비욘드포스트",
       "pub_time": "19:18",
       "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ETEluWl9IVnJ2bExuc1ZlYXZieDViNXo2QV9XLXNwNjlHX180dDdCbmt6bHN4UHR5NkJiNTNjYXIzbU5uMjczU04tLS1mOUZkaFRJNmdnUjRVLUZORjhyRVhuYlhWa25KZlE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:54",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "인천 서해구, 경인미래봉사회·(주)그린화학 이웃돕기 물품 전달",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zVnM4NUlLcjN4TWEyaHNGTGZ4YzhRMVlYRURoTnByM0diM1I5dzBISmJXdFJuZ2psMk5yQzhwTTFJcFNEN3pUNV80OHZKY0FrSmhOdjJTSUtlZ1R0NFBlN3g0WlBlZWJlY2Fv?oc=5",
+      "source": "일간투데이",
+      "pub_time": "19:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZN2JUVlFidU8yZGRXcER5U09HYzNReHlxblFOaVUxWDkycHZDOFAyNUpHRGdnRHRqVWxyVmd5ejA1WlVvUmxrME45RG1uUGJQQ3dXUS1oSEdMZ2NqdElCYXJSMFhWaE0?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "19:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "보건산업진흥원, 해외 의학회 연계 의료기기 교육훈련 8개 과제 공모",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4dXJkQmNLSG1qMVVPVzBsdXBhU0hqWHZFSjk2MTNudkFheFhGMjY1R2FDcmNDY0w5ME5CVkJuTHA3NXJnZFBFalVfWmRWb2tTbTFSd2JYRFltNUpIM01Bb3loSm8?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "19:50",
+      "round_step": 5
+    },
+    {
+      "keyword": "조선",
+      "title": "YTN 최대주주 승인 취소…경향 “만시지탄” 조선 “민주당이 만든 ‘2인 체제’”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoQWluV2FKdEU3SVozZEhGYTNnallvOVdxekRhZ0ZQS2NHX3Z1TUZ6NUUyMTBZa0V5OGJxOWtKdndtWVhDQUd4Y3BiVmdaRnBOdFpmNmsxUFVlOXktNkh3ek8teVJhc2dxN3k4ejA3Qi0?oc=5",
+      "source": "미디어오늘",
+      "pub_time": "19:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "석유공사, 우수 혁신기업 성장 · 발전 지원",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUy1EcklIVnZpZ1F0djFIb3dxN1FTbW52VFg5LVNmaUd1SGFBR0c0d21DYzdzVlh3bG9MS05SS3dtNHpTYmlueVlFOUczOHc1clpBaXZwZUtQUlVUV0QwZU5rTjJZMTZYdkdRag?oc=5",
+      "source": "투데이에너지",
+      "pub_time": "19:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "유가람, 친정 GS칼텍스 격파…SOOP 창단 첫 연승 이끌었다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6M0pnMnZacXJ0OVlyX0RNdWNJajJ6ckVlclJjbzJzdjNtQ3B0cWw0QXl1elNOa0ZIbTBXcHdTVEx5OXpXT1F1aFFsaXd6WkpibU42cWtSQkc1cXk0UEtJdVV0czZkaFdVY2ttbUVXYkx5Zw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "19:38",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "[신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBMzNmdkw3anRINERTWkZFbU54T0xCNGVQS2JNV1F6SFU0Q3JBeGpqem5vcUZXYTZnMFZ3VlZyblEwN3hhaEVzVzhUSXRKQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "19:49",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "역사적 사이클 무너진 비트코인…2027년에도 하락세 이어질까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6d1VXc0dkTWl0Z1dSYTVDRl9pemZwTW1hNWhmQk02WlhiRWZzTzZTSnVpeXFPZUFoVXo0c0tnNC1oYThTZk9lTDdR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:37",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oazQyLUdfVjVNVlo2NWN4blhlaVVnLXV6NFZva2Ytd1NwQ3hET2lSOFRWRXBWd2xoc2JvSmhpOWVCS2xZM3RFRF9tcllOSFQ5Sldtd3JBYzU1NnUwRDVyTjA2aXV0Rzd2WUhNNzRjSQ?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "19:34",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 통합 후 첫 새해 고객맞이... 오사카발 승객 환영",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pTGNMQW9iVUNVd0pucWJmQ3ZnOTdRdWFQX1FTSmdabDVxd3R3eXloNFRiTXJ2cE9jRWlua1BJUWpyUThRSmZzN2JSQk1rNWV5QlcycnpsUzMzSDlqemcxTXptNi1rYzY0V0ZhZHpoYVM?oc=5",
+      "source": "시장경제신문",
+      "pub_time": "19:55",
+      "round_step": 5
+    },
+    {
+      "keyword": "현대차",
+      "title": "\"차 관세 10%로\"…트럼프식 ‘당근’ 현대차 언급은 없었다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GUnBmUUVVSkh5ZkVkN0dVbURfOEstNDhaNEtyRHpsbzhqLXVWQ0hrLUNZWktuZlNmaC1aZ3FPNFVpU05vaU1zTGNZUk56OGdyZnBwRg?oc=5",
+      "source": "JTBC",
+      "pub_time": "19:32",
+      "round_step": 5
+    },
+    {
+      "keyword": "방산",
+      "title": "[글로벌 방산] 슬로바키아 공화국 수립일: 후보에 다시 오른 K2, 조건은 레오파르트보다 30% 낮은 가격",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZEJnc2ZCUkh3X3FQYndzdnFLTDlEX0g0TzRtb0hObjdSZEpDeW5IVjJLTWpqdUFtNnZwYkFkREszSHJQSWtnNTg1ZGhIWVhmSUFlRXJYOUwxRHVJUkxFcGJseFZ3WHFKTzJRdHh3?oc=5",
+      "source": "디펜스투데이",
+      "pub_time": "19:41",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByN3RlTUJEQjJVaGlDbnQ0ajNBZ25Ccy01b0FDRTh6al9DWkdKS0tXR0paOUdTbDhlRUNJcU5RUWI0NllVZTN3ZGVNQ1QxakdLVHhjbXo2M2RlbEczZEpvU29NaGJZWHVVd2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "볼보자동차코리아 고객정보 유출 가능성…해킹 사고 조사",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdZUjZtNW1sWWpZM0NWeFA1TzV4WnFxNFdqYmt6d3Fjd0xTNFFzemhwZHB4dTJrempiZkkxcHVUQjVfb2dWVUh1dTduUGFmTHhBZFFqWWNnSzZYVE9NN25Tb0JWbE5pU1FVMEFBOWFONk5FakxlWGxqNE1JTnNzTlA5YnNRTVpNbHpRdzZn?oc=5",
+      "source": "국제신문",
+      "pub_time": "19:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 힘입어 수출 ’역대 최대’…세계 4위 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1SHBFZ203Qmwya3p3RmpIZ2JmZVJERTQ5UDRLWk9DcHk1VmJUSU1tN25kYkw5VzZBOE9GdVk5SFl3MTJMSUZJbnB6OXpjdUxQMXMtZFZEeW15dXN1c0dMbjZkRndncWc?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "19:44",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oUkQwbkwxbFdWTk5fNkRIWUItQkl0NWRPY0diZ2VnMElodDg4dnJhWG1Wc01XbDZNaVZEbEdIUURaVTZGdlBZanc0RG9aa2RkZHhicGFaM3VkSWRhTXczN1N6dFRrdU9aa0E?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:42",
+      "round_step": 5
     }
   ]
 }
