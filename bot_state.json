@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -529,6 +529,174 @@
       "source": "조선일보",
       "pub_time": "15:04",
       "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "AI 해킹 우려에 주방위군까지 소집…비상사태 선포한 미국 주 12월에만 5곳",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yZWtWbFBPdUpaR3N5dGxrQjB6VTlDTXA2S3k0cVRvRHRtNUVHWDc0dW5TbzFYUHdRYjZiYklfNXdBREZfLVI0b0VTcDJWNDhjbldiODlRQzhHOTMtN2NKczJKR1N0NnU2OHc?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "16:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJdUpLbmVBUnNUbURsd0Uxa05WTHo0V2M1eHpWUE5jaHQ3OG9NcmpyZ2NCZjhWTFJGMVg2V0IydmxNWnRBZlJfSzhxQnBMTUdINjU2bnlQZkhxakEyTDVLZjNsOUhVa0hVMEpxOUYzM0U2YkE?oc=5",
+      "source": "마켓인",
+      "pub_time": "16:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[경제] AI·로봇·혁신 신약...中 새 간판으로 떠오른 '신신3종'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11d2hYQWlDazBpb0hkbWNLRTA3cXpaUjlhMTRKX190eWZsSzRHRzhtNDhua0hCbFd5QVB0QWR0NXhBZXVsZ0VyeWlzdUk5STZSSFpkdVljdURXYTZRalhlR3lNbWJ0MXdGWjNN?oc=5",
+      "source": "서울뉴스통신",
+      "pub_time": "16:14",
+      "round_step": 4
+    },
+    {
+      "keyword": "IPO",
+      "title": "[현대IFC IPO] 3393억에 인수한 우리-베일리…5000억 IPO 몸값의 변수 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVWVfbUU2bF96c1hpTVlZek00ZkR2NjhQMlEteENQYlo0MkFRekRiMndvLTVPRUo4Y21fcWg1VVJjWVk0TE9ZRXlIeW9tUmRFN3ROd0I0T283Y1pKcExTZDhURnFOa0dONUY3TnRZbjdRVlhfWHZKUHdubWt3VHBKQ19jZ0hGQVN0bjUyLVhFNA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "16:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "서울대병원, 중증의료 강화·AI 혁신으로 국가중앙병원 책임 높인다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54R2szcmRXRXYydm9fOFpncy1hSXVZZmJRa0NCZU9QQjN2TzZXY3NWdzkxZFVEMmJkRFVUNGcyZ185cUJvUEI2bDhoUW1NMkVYSjhCREoxRWN6dmZZMFZGelZ3SWV2bmFy?oc=5",
+      "source": "헬스이슈앤뉴스",
+      "pub_time": "16:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "원전",
+      "title": "홍의락 가스공사 사장 \"12차 전기본, 원전·재생에 가스 더한 새 판 짜야\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVd0tZcHhMU252ZlNpckM5UlNvNnhEdkpRZXNKU2VDdFdvWlRLTlBuZHJpVkdXSDNIWHpqdFdqZ3hSRDM3UjB6WWZQSGwzUmhPOGg5VE9fUzdqSmQ1clRPUQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "16:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "인천대, 화이트바이오·글로벌 기술규제 대응 무역인재 양성",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNlZrbE54OVlDdzcyZlNaODlMSGhlcmpidjVTMHJOTWRSVC1PR1JvZXdmZ3pZUUluRXZxNHJjdkx0MEZxY0JScVNYZEpHbzRocGRwS05kNnF4ZHpNUHdKUDBn?oc=5",
+      "source": "livesnews.com",
+      "pub_time": "16:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "[여행 리뷰] 노홍철이 반한 인도양의 보석, 모리셔스 여행법",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rTU5Ma2d5R3VST0RnMFljclAwempXUVVrZzFRUk9OdWN5VkN5WGlHUmxGdTRyYVhJT2M5U01CclRrb2NuT0pyUFhHejdPMVhBWmhhOUE4U1JLdW4yYl9RRlZ1QXNQclVhZTZPODd1V1o?oc=5",
+      "source": "리뷰타임스",
+      "pub_time": "16:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "[최지연 항공칼럼] 하늘에서 맺은 10년 인연...에어서울과 다카마쓰의 우동",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fN2U0X1V1UllRRURLMEJTekJYbjl5alQ4UXlwQWJRQ3c2Qnl2NDM4dzNaTjUwYXRrX2ZlN2c2d255elNTQThOOFptd3pqT1ZXclRuQ1lGMVZ1WGJYY2pNOXZid9IBZ0FVX3lxTE9QZHY5X2EwdnJBZVZjdjNYbWlSRW1yUDdXSzJidVp5MnJZay1CWGMya0tacVdnUWt5c2xiZ0xvNkcyMFphazUwN3A5MEs2Q2xFNnNSbzlGdGRnZV9ZV0x0OHB0YW4zNFE?oc=5",
+      "source": "ABC뉴스",
+      "pub_time": "16:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "[심층분석] SK텔레콤, 2027년 AI 사업화 원년 선언…통신 AX·AI 데이터센터로 성장구조 재편",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsdi1nUHBiNkVGZWhwa1JXUGo4dktXR01vVE5BV3hCUTA2elJSLTQ3aW03YVhLMHRKcGtUTmFmZnVJVDF0dzdkUndXUmJEUWhoWEFZc3hMRkh4akR2dDNpM09jLW1qaGIzanc?oc=5",
+      "source": "뉴스밸류",
+      "pub_time": "16:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkVqdGI0akhSRWVzaU5SVldjWVdvUEduaEhkUUJ5Z05YWkJZaVA0WWVCSWt1OE13bnlFMFF0UzVHVWxLdENuT1NKOUxYUGZYUEpaTE82Nk93T3hzV2txRmFUcXZ6QQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "16:26",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "조선은 화약무기에 미친 나라였다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcUg5MlJyc0JCU0ZnSl9yWWZXbWlMZXJFd1hqQzMwU3VjeEl6THBvVW9RVEtSTmZ2UWpkVGM0RzBJX1h2N0RlMVNRZVJVdkpHNnZiUg?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "망할뻔한 기업이 '방산거인'으로 … 전쟁은 기술 집어삼키며 커진다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Qk5DRzc3R1YtT0hvN2hMejEtbEFMUW9YenlGaGdkN0tlU3ZBUEl0UHN3NXNTbVpIMGhqU3ZUZExmT1VUQWNRckVGU0Q4Yy1fX21iVg?oc=5",
+      "source": "매일경제",
+      "pub_time": "16:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "노태문 삼성전자 사장, KEA 회장 취임…전자산업 AI 전환 이끈다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03RGVGUWNuOElUWUZldFdWQVVOZ2NoaGhoX0FjeXMtUV9xSHZyVTlCc1hxQ0JSZ25EZEpqYXhlNUdSVHF5aXZPR2ZTdjJlcGM5Vlp4QmxDZERrVVN5aExMa2VCc3BhVGtYX2xjbTBR?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "16:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "[신년사] 방사청장 “K방산, 제2의 도약 위해 역량 하나로”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Z2ZjNG5PZmYtNFQ2TzllYWxLZkRPR19nVjlxTWNoUWRLNVBZWHU0SHh4c2F5cS1DMHFmbnVWZnY5MDU0ek8zSzA2WnJrQUlnUVRSRVVGMDl0cXhxREtnaUs2S3NfaHlxcmcxQ0NiUTPSAXRBVV95cUxNTUlncjB5Nm9EdHczNkl3U3VKbVV6QnAxa0Y1emMxX1ZZUHppUml0ZXllS0dtZXZvbHNEVS1nWG5OMVN6S1dFMnBuZFgwckszY05Mdjd6bVJqa1RqNktPNURQdzUzRmJHVFlvN1hLT0Q3WUhJTw?oc=5",
+      "source": "이뉴스투데이",
+      "pub_time": "16:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcmoxSFNuR1JYNjJZalB3cDZzVzlPX1R6NG0wczR6bnFxLUhydEpNODdibkl2QUlDWG1KVnkxYlpPcm1GTmxUcnFBaHJrVFl2SWl3UWkxb0tfRU00bGc1bnAzSmo5WmJXU2c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "16:13",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "붉은 양의 해, 사람과 로봇이 함께 그리는 내일[청계천 옆 사진관]",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yejBRbmhuRUdKQUVRQTE5VUk4LWRaRGJKN2llb3QyYjNYNHpXazY4VlZEWXgxRU9WNVUwSjl2bzRkYWUteWtKdjhKLVVRRkRZQ2w1amU3cE9naVNra0g3SG1CdzBnNk9YQ3lYTjdSZnk2SXVWMXfSAWZBVV95cUxNa3gzUFFqeTNmNmdKNmQxS1hNV2lPMHpvSE1nNlNMWm01SFREOWhIM0NpS0EtWG0xd0FJdU01THo4ajVweGxMTlJ3bmNhem02M3JmZVJmNm51OE9MRl9QMUJhTDJsVkE?oc=5",
+      "source": "동아일보",
+      "pub_time": "16:01",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "광교의 도심에서 바다를 만난다…한겨울 아이와 떠나는 수족관 생태여행",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVp6TmRiOE1GUTlaMjV0LVV1MjEzYWdDSEswaTFvT2dzbGpLbm9ScVpGM3lucUl0REtJdGZhWkwxMFMwNV9uYWVKRUl5dVNEZEtPSFFCc21TUkZBYnVIMFRpUXRoSTdGSkpwVjBLRnpwU1lGanB6ajdMSGNYYUlRdE1TYXJ2UlJR?oc=5",
+      "source": "여행레저신문",
+      "pub_time": "16:19",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 호키-왕빈 침묵한 삼성화재 3-0 완파… 2위 도약",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNFFhRGppQnpFXzZvNlRnM3JoemxTTm9xQ2R0WEd3TEZrbDJ2aW5vVW54b2RZY1l1MEo5aXF4bU9pWThzRmthVjF2SFdTUk1QbnNabGRwcGZJZm5LNUdhMmtEYkVPdGlxb052Ukl30gFzQVVfeXFMUGdCSnJmWWk5THNuTUNQNW52OG1VSVVpMUlfVG5oZEpRd3BGMUEyYnVBeFJpYjc4cThRbUltbFFvSXpXcFN0c1pmd0sxOTJmMk9aNXhubHRhME9Nc2V3Q0FaNDZEVU5fak80M0dWWnJnTXdLTQ?oc=5",
+      "source": "한국일보",
+      "pub_time": "16:12",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "12월 반도체 수출, 車 1년 치 넘었다···韓 연수출 첫 1조달러 시대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5keW5ybGRGaGVZWVJBS1BxcURUcVNqVHJ6QXc2aTNVVkpRNWM0eno1d25GNzFNQ0s5VURkZXVZRkVqckVxTGpKRFJfcnhWNE44cnVfWl9yMmpvRzkwNnp1MzIwd1BzT2o1WWVNMEYtaG1OQdIBdkFVX3lxTE9rOHJncHRkYVIzVWE4djVJcGsxR2xMWVdVZHZRWlhQV2IxZXJXSHh5bFFRNEVQeE5TT1hUZXh1dm8wZnpFUW5pZ0tTNFkwWXhjMS1zVHJLS3pxcXdOaTFoZTZxTnVnaGVMWjdKczNWU1kzdTRDZ0E?oc=5",
+      "source": "시사저널e",
+      "pub_time": "16:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wcHpJUHBweVctQ0UzRktSWW5oanAzb2FNeUVnZU1ZRmFlM3ZaYWZZY3hleFNfbGQtU1JjQl9SRk5fd2pfV0h5SGhXbllqdGdtMVdXVGhHTnhScklSdHp0S085VS1hZUtMaEE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "16:05",
+      "round_step": 4
     }
   ]
 }
