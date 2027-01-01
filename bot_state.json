@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -257,6 +257,126 @@
       "source": "지디넷코리아",
       "pub_time": "18:06",
       "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "[외교특집] 남아프리카공화국, 자유와 화합으로 새로운 미래를 열다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uMndFc0k0aC1JQ2FHVDlCYmlRdzhnVERGc00yc2F4MnRzaWZvMGVlWEJneFdScEw0YVNnSlY4RUFkQjBkS1FQNmptUFZhSmxsLTI2c2ZoQlJ6Q1c5dVFtdDZGX1A?oc=5",
+      "source": "유엔저널",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 새해 첫날 삼성화재 완파하고 2위 탈환",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00ZDhvNkFfQWxTREMtb0I1OEo4WmtzX0locUxHRHFGZGdxeEFSTVREOGowR2h0VjJNbHE0Q1RqNGpZTF9XTV9OUER5TXlnTnc3NTFEc0Z3Wm1qRnBBX1Q4TkJZck1FRFF6VDJzdlN6MnlvbTQ?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "18:38",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전망｜2027 기후전쟁…슈퍼 엘니뇨, 세계 식탁과 물류를 덮친다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JUHd6NnE1Um43NktrNjdFekcxZkJwVHdvM0xuYU5qbW1aUEc0YzVwSF9HWjFZZFZvUDFIb2JQb1l5REpURVFQU3VSRDd3WXRtYktIT0NGN2ZIQWVJUXB2eU5WLUxnNkJpUHc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "18:45",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xOHZfcEdqQ3kxRjVFVXUwYjc1Q3FRdlFoV1hrSHFNWXhESmZYRk9wU3c3NWZxRUFyc0Y1WlBTcldhN201NnlpNGtNNHVGcFlFd0FLNnY2a2YxYVk?oc=5",
+      "source": "경기일보",
+      "pub_time": "18:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "BNK금융, 조선·기계 훈풍 내년 동남권 2.7% 성장 전망",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8teXpZUFlmTVNCRnBFLVd4Sml1bmpHRmdmUU1odF9aM01PaDNCSUdGWEdoamZvN05JY2EzY2lsdUE2dGhOMjN5alRJNko5LVp5VDFEdi01UHdYcVdnRE9Zd216ZEo5UmZzVXJR?oc=5",
+      "source": "경남일보",
+      "pub_time": "18:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 1500억대 추산",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUZ1ZPNU1Pc3Vtc2RQeWxBN2M4bXJWRFpQeXRuQUVWRENibmVUdGg5VXlHQ3VRRlJFekxTQmRnc0FaaVZLczNsMHZILTRtT0xZbE5XX0Zn?oc=5",
+      "source": "매일경제",
+      "pub_time": "18:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "[2027 의료제도] ​​환자기본법 4월 29일 시행…환자안전사고 복지부가 조사· 병원에 개선활동 보고 요청",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uRTFSanNZQzVRajNDbnBqcmVPUnUwOGJteTdnUEpHdmhEekx4LVdkMmtObGF2amxsT3VBRlRYbHdvbXZuYlhNQklMMzA1Q1hQY1JIYjcxaw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "18:56",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품만 팔지 않았다…김병훈이 바꾼 K뷰티 성공 공식",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WUoyVHA3d3Zld3pEaHlBNl9oV3ZzZ3pqQ3czUTZ2UmdxMm1PYmxGT24zSm8yMlJTNDRkeW9KWTJLdFVlMDgxWUl1Ujk0dDJtRUxLc3NuLU5IUmRSNUFqVkNn?oc=5",
+      "source": "이코노미스트",
+      "pub_time": "18:35",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "`공범 없다`던 `AI 커닝` 세무냥이…여친·가족 계정 20여개 빌려 부정행위",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQklDeV92dmdBVWpTeF8tMXh0VEZNTHBQMURRY0VMUzBSd2ctQjJ3QW5lTDZQaXRvZVdGX3dubXJxYl9RU3hKVU00MVdTQjlSNmtnRXc3X1RaZXdTUE9YTjB3?oc=5",
+      "source": "매일신문",
+      "pub_time": "18:40",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jdWc5QVh4enpxTk8xN3NVTnlGZEJyWml3VTNVZmZ5cTA1WnB1cmM1TWRHNWFkSC0yUzc5ZzJSX1VFWldNSXFkdFB5cTZxS1o0SVltWQ?oc=5",
+      "source": "이투데이",
+      "pub_time": "18:44",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 새해 첫 경기 승리로 2위 도약…SOOP은 첫 2연승(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGb3dUak5FQ2VKUHE5U2ctOHduMThDS00yVGhLN1l4Nnp6UThCZEl4V01ITXB6cFZ4VVdCdXh4T01mclp2WHZRTFNZZUZONDcyR1NZb0NTUDF5QQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "18:37",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "전망｜2027 이란전쟁, 종전보다 장기 교착에 무게",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTEQ2NmEtR2dKUnN0VmFJNUxBSHQ3U01wdTh0ejl3ZDdvZWVSM0c5RnZoUldXWndaSG44eldBVzJwVHlmdmhrdGJLN0NDRUEtSzBLV29odEVrbk9yV3dmYlY0Z2oyc2pxQUE?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "18:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "춘해보건대 김기홍 사업단장, 지역 보건의료 인재 양성 공로 울산광역시장 표창 수상",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zMFJ3RHljeDNaYWtIX01DVGVvZ0J0UzVTZkI4ZWJwQllLTlIyejNmTmFKcE9mbDc3eE1MRGtRN0JZRWRaVUxZWk80bFRzaUJMWV9hUE1SRkpZMWdRazFfYVZ0VkZDdw?oc=5",
+      "source": "한국대학신문",
+      "pub_time": "18:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "세무냥이, 여친·가족에게 AI 계정 20여개 빌렸다…경찰, 공범 의혹 수사",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44c0U4NXFHZzJOdzJ5MWVSYnZCTmUtSmNqRS1RbVNJOVpMYnlHMEFFYWg3bllCeVJaRWNOYnhmOF9RajNTNDdoZG5oWGxYVnB1MW85ei1ON0J5VlE?oc=5",
+      "source": "경기일보",
+      "pub_time": "18:32",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대 메일 업체 해킹…학적정보 노출도 2년간 방치",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tWXJFWHBrRWQ5cHlvSXQtRDdjTC1fT3QtUFp2NVNRQWN2VmROejc1RXhjbmpBcS16TWVjYlMyMWdoWFREbDlVa1RWQWN5NXFBdlFGV0FHU3R2WnVoNUZNVXQ5TGY5empXcHRBMGpDaTVLcFk?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "18:38",
+      "round_step": 3
     }
   ]
 }
