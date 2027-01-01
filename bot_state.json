@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -153,6 +153,150 @@
       "source": "뉴스핌",
       "pub_time": "06:00",
       "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "자율형 AI 해킹 공습에 美 5개 주 '사이버 비상사태'…이틀 만에 3000곳 뚫려",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BMmI4ZVptdFFNdk5taGhveEhsRkNZbzRLTEtIMlhQTWFyN3JfVG9YR2RVM0I4VUYwQnVyRVRmTGNqZXNLM0VwRGsyQmlaclYtVjZwMDlBNVQyZ2V4ZHd6Y0gwVWFFRHNVZ3Y0dw?oc=5",
+      "source": "뉴시안",
+      "pub_time": "06:15",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "AI 투자 1조6,000억 달러 전망에도 유가 90달러…2027년 세계 경제의 두 얼굴",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1JvUnNmNGtNQXdIc21KMVltRkxlZ3pxTnd2WWlSNXJUTGxwNlU5ZnVBRmFHMWxHNUtPZ0owSEdXazhtVTM5SElUM0Z1TGxaSElRcWNCVnVsR3plTnBucWxTOVB5RFhpbmI5OTAwV1hlVTY5MG5SY0xiOVRfa0hJTkE0VC1xMFhG?oc=5",
+      "source": "미디어원",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 12단 대신 8단 32GB HBM4E 먼저 양산…고객 요구가 순서 바꿨다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWU19IWEhoUTJ0Mlg4NDB6UFBWYjI5Si1fd05ZWXAwcHI4Y25TQ1pSelJRRkljQXoxZTBBOEZvQXpZM1dsbnhYa2FtSFRGcTNhUExSUG5n?oc=5",
+      "source": "위키트리",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "트럼프·이스라엘 '이란 통화'…새해 첫날도 안보회의, 공습 초읽기?",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aOWpBMGxqVVJMOTMxTHVPc3BqVFFRbW1BNS1YNUw3UGhRajZaYjFFNkVuYWtXVUVOSXEzaUFreHFyWkhxWTZYWnVxZjNaV3FBbHdGWmxJaUw1WHJOMTJDNkNMblFsTEpU0gFuQVVfeXFMTUpxRXFaUG5fYkhhTUctQnFRWDJlSVkwMkozb1puc0c4by1zNzJDSXNXWURnQVpiTlpycW85TUZmMl94cnYwT1ptczNZTVJRbklvTEJKcUpHLUd2SnEyb21reGQ2M09CQlUydDROeFE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "아르시 AI, 4260억·2060억 파라미터 오픈웨이트 모델 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNzY2LWlvUWRiWk5WZUdZNEdINFNvUW5sVktFR1FTZjVDbU95MzMyQWdELXVyblp1Tjk1REotQWxMNlFTWFhNWFdFOFhETVNvYzZPOWY3UUlwSXdmVks2MU1OalRNQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "06:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "토큰화 실물자산, 분산 가치 56조원대",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GS1dIemFxWHRpVEloLXNLb2NUSWhOTkgyQXlNazdjeG5MZGJFa2RmOFBGbkJ1dGxMNTdiQ3BGREFKMEhKSHRidWRWOUx5aDBoUUlGczYyZzFTaVM5alI4ZtIBZkFVX3lxTE9XaU9seUw1T0tndkk4Q0k0TzNWT01pc21vU2pKT3VCUXM1dzNfMW1aWjhLR05Zamlva2tKT3NVZ3dMM0xQcXBsVTJhVFJYV2M3bkp3RnlEMldqVGJKRkhTQlhSVDRGUQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "06:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "中 로비안트 ‘로봇 두뇌’ 1.2조 유치… 韓 5년 예산 7배",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1h1UTBmSFBNTUNUSjBwRXFjQ1FIZENNaEZ4VU9DUUZZWDRCSXRsQ2lucHBDOUN6Z0p2TmM0NzhseG5QMFNVX0tfbEg5Z3R6dXJzcWNnNVdBM0Vfb0JSLWVNN3N6U1RGaVRldTVHTjFzX3VkalE3eTMxMXdlemZHck1idw?oc=5",
+      "source": "조선일보",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "‘천무’부터 ‘타이퍼스’까지 알쏭달쏭 K방산 무기 이름의 유래는?",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWw3QjFDcjRHQ2VQR3hLODVsSFJUbk9Yb3N1a04xY0k2SnFEWVl5enpLRHBydHByeEtYZm5Jc2NELWZWUjlUbkxOTTRtVHFEMmVMYzZVS3VtX2pjSHlPa005NEFlVjc3bmlYTkFmNkZZQ0ozNDBYWWNiQXdSc2s1NHVXNHZTNm5WSVBvUXdRVQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxZkVKQVdNbVRqbXB3QVh0enJrd2pQamRpVmlUa2FBVHJMRG9ieHc2UXRtSVR5d1JhRWtpcjRWYTRuNTJYQzA4T214QmpiY2NFSHc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "새해에도 반도체·AI 산업 기대감 ↑…순풍 이어지나",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYkJvamJKTGNTM1FVM3NWajUwaE1pMlczLWpBaWZiT09TU3F5Y0ZtcFFkdmhjelhsZjJjYnM4TWNJemRkOElFck9GcC1Zb2ZnOXpPa3E0MGcxanRKczdfRXpVMnZYc2t4clHSAWZBVV95cUxOX09ZbVFCaEc2Nkp4WVg2U3lvRVRFU3dnWFBUU3VIMWh3anIzaHF4N3pZQnhnNlVpbFF2cEFXNENkUEtYZ2FReVowR2V1MVFGYVZLVTViYld5N2pUdzZXTnY2eHo5aGc?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "06:21",
+      "round_step": 4
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lbTh4NWYtbEFVZWR5cTRfeFdwSktpcmYyMEszczh6YWRjZkFjRVAxNTd6aUdLN1VYZlFCVW1QRVVFRWpPVEhSWTNYTDhpM3c4S1E?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "06:20",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[오전 브리핑] 비트코인 6,499만원…4만8,000달러 하회, 선물 강제청산",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTNCV0l2LTR6eko5eDBkSlVEQUdzMllhWmhOaVg5WG1sTW5tT3MyQndsNHZlTTJQVkdZMk1uRnJ0WDNZMWpkVTV3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "06:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "총투자 60억원 규모… 에스피에너지 30억원 투자·국내외 유통 맡아",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUTlCTHNpTEpwaGJaN25TRk1TTk1IcGRuTjVvd05iQnJsVlV6QTgzaXRjOG9NN0F1V2ZqU2V5cVMzTk9oclFVMlZnZzdneDVkTFVmMVFIZk5kbE0tREdZYUl6dW5kVURMeWZTVg?oc=5",
+      "source": "메가충청뉴스",
+      "pub_time": "06:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "[2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한국의 몸값은 뛴다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYllyWVJ6V1hfTTZZakVJM3lWYnlDSGhDcmNOUVdxMVcxekJOYzhhV1V0b1dPUzFMTW9sbkVoZ0Q2YllKdjR4UWxzQ1NhamRjMGFYcUd5MkFzUEZIWWlKTEp5X0FzZ3ViVGtwaXJLQ2NpZG9QSDNSWUZDX25zZW4zcmpR?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:05",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[인공지능 줌인] 더 싸지는 AI, 더 비싸지는 인프라… 2027년 AI 생태계에 닥칠 대격변",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1URzl3ZkVKd2tzYjJUMVFFYVYwcmZ6cmVXU09zYkNJTlB5RWxXWkZybTJKSk1fLUlubjFDN0N3bmZtMjBxLWxKenhGQllPc1FjdGhBYWdqUlZjTUp4UlprUGg4WHl3OVFEbFN6MVNSenM?oc=5",
+      "source": "위키리크스한국",
+      "pub_time": "06:02",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "우리 집 막내는 로봇? 밥 한술 못 떠도 이미 '식구'...공존 택한 일본",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fYWR5eGNjOG9tY0czd2hrZnhuY0dzVDUtbkJSS21hYzJ5Z1hBc1RWRjNhRGx4dmdOdWpTdy0wajBwUEZUTU1aNW1DM3FJZnBiM2Y0X0VUTnl6ejJTejY4V0EwUG5WSFHSAWxBVV95cUxNN0lPNVRhYjJtelBfZjNpblhlMVhLMXNTMzdHQkRFd2Z6VndoS1BQMWFDRE1OSUQ1YWtUQ3hORm1RbU93dS00NmdmaUhpamVuTmo3MjU2WHF4QUdkSXNYd01yYklwVVRxb3Y4QjY?oc=5",
+      "source": "머니투데이",
+      "pub_time": "06:04",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "프랑스 자주포 납기 36개월서 15개월로…K방산 ‘속도 우위’ 흔들리나",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTJXU2FmOFZwcjRCOU1KczFyMU1DMGNTb2ZnblB3TmcwTjhjQkJRbTk2STljV1AyVTkzbl9zSkFYUHA3WmZSbDdYdnFBaEhFRWVIZFJHcFVlVGt6a3ZKNE94b2FXNDQteUhzZkh5cXVLcmJoNGc2Z2VGYUd0M2toWl9iRTBRUQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "06:02",
+      "round_step": 4
     }
   ]
 }
