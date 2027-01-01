@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "의료",
@@ -201,6 +201,174 @@
       "source": "리얼캐스트",
       "pub_time": "07:36",
       "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "250대 기업 ESG 평가…삼성전자·KT&G '최고 등급'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZ0RXVGtGWEgydVdiS2FVQXRzdnd1eEFEbnpNRHFzRXZqODNFZVFhVTRJaXVFem9FN0FtRXY5dlNBT0U4VXVBOXlRRTdFRzVHd3JIWUtWc0d5M1k3dVUya0hGbjRGSVkyV0Vxd9IBb0FVX3lxTE1vVm5SZ0xCdzN2dVZhdWVfRlRHUVVLVzhBUDRscnVuc0FOaWxGVFRRd1JBaDRjNHFWaWRGMTJFRnVkMlBxUDhGTWdPazhpcGs5R2laVjZQbjFEVC15YklLeVJRQ1RSVjN3TEVHSDVaSQ?oc=5",
+      "source": "한스경제",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "2027년 SK하이닉스 곽노정 대표이사 사장 신년사",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45Tl9RWGRqdGNXY2R2RWZBX2FrNEZxSGpfRkF6bmNSdFUxRDY0NG53WUMxMW1LZElCWkVxR0puM2JMdWgzU3MzNmh5M19uYTRjMmJ1WmliclRCdmlGbnc?oc=5",
+      "source": "SK hynix",
+      "pub_time": "08:29",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MNWNYbkd4R0p2UEFNb1REaGtXWEJoVVE2Ul90VlE0RUY3X3FoZ0VUaloxOVRVZ091MUN5d1Z0RWZzb3huVkFWMEE0QnVoRmtoV3I5UHhoM2FsVThTTlF5Yml5Q0MtVC1BS2pPX1JkUERGanM?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "08:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "철강",
+      "title": "EU 이어 英도 '탄소장벽'…韓 철강 수출길 좁아지나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUmdOdHZ1NFpod2tWR3lBUUlSbTJmTzVFdWpNN1h2WHE5azlrSk1wbWZ0cEdKaFFrb1BuVHNKUXRzQVExTHJLYkhzRzBKSGU4anZfUnlRQWs3U3drQ3ltQXVFa2F5Q1V3eWthbdIBb0FVX3lxTFAxV09lU2J3d0dDX0NzZjN3YmVndGhKb0d5VThjWDBKN0dDQUZSNnZYVERVQUlQUjA0c1BJOUZzOERzVlNSbXJGYzYtVGtERW85cGhMSzVhMm1JYUNabFZpeEpNamxLSlBEWlV3cjFYdw?oc=5",
+      "source": "한스경제",
+      "pub_time": "08:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "삼양홀딩스, 434억원에 지투엔 인수…반도체 소재 사업 확장",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJZWUyUlY2YW9hVFIyTVVDNlRiMS1jUTloNTVmRmxyV1BPckZvZ0RTZi14NThKRG5JWS02VmNKRE9vT2QwRXA1VUoybXVWeXkzVDRFWDlIRlJtMGZkM2paUGhOejNuaHY4NHZz0gFvQVVfeXFMTW03andETkN4amF6UXljWUJmdW5na3hjZTJWQ1BBM2JlZWdFZlBBOUdNbTV2dy1RMXkzUmNQYWlMTVM5MXF1ZGxZMUdIa0tiSkQ0czJUUDR0ZU4yWVQxQkVpc1FvM3J1eVhFLVUwOTFN?oc=5",
+      "source": "한스경제",
+      "pub_time": "08:04",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "메타 AI 리서치, 에이전트 보안 해법 '수학적 증명' 제시",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45ei0yVHRmNm1adGRJZEZOcnFDWWtrbUtRUTJXb1VqdTJqMUZaOTdUQ3k0RUR0WUlxODFpY04ySkVzdnkxaEk1MXVRd01FMjFjWlg0?oc=5",
+      "source": "유스연합",
+      "pub_time": "08:12",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "北 “2026년 국제정세는 다극화·안보위기 심화\"...자력갱생·무력증강 강조",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1POGtmU3ZXUG03WUVtTUFrTnd1aVlNXzIzNTdtdkpnSkxVZ1c4bXh6Z1pDa0JnekJPX3hCckZ4YUszOFczQVVLeDVjaHpsWDN5QXl5T1o0cG9BOG9wVEd0R05xc1BrOHdzQjZj?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "08:09",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 끝났다는 비관론에 맞선 전문가 “반등은 반드시 온다”",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10cmtvWUJpT0ZWTWtJSnlvOFM4TFpPbXZVRERfcVRVNW53YkRqYk5faVd1Z2RzQjhJYkVTdzZ4VzA5RWNOb19Da09n?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:28",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZzRmLW5RSWZrUWRzNXRPMjNGaDNwUEIxbkM3aS1OUWx2S2d3RDFBekp4c3JKUnFCMVIwRUVWZ2hTV0ZjdXRvOHVTOXFCdlYwak5vZjgyZlJEY09FTFFOZ0s1WEVmWVE?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "08:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[게임노트] '자존심 대결에서 이겼다' 대한항공, 삼성화재에 3-0 완승으로 2위 복귀...상대전 2승 1패 우위(27-01-01)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iOVp2b1VUUnFJS25rWkRjdGZoVTE1SGZqeW1rRUxxMUt0dWRjTDRKUUs5NVF3dFVxa25XdVJvdDJsRVQwckNSTTdBZ0hxTWkxODZGY3pNWUVQVllwRUZjNmJsd19ubi03aXN3bnY4U0NwUDJmcmc?oc=5",
+      "source": "스포츠타임스",
+      "pub_time": "08:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[신년사] 네이처셀 라정찬 회장 “글로벌 재생의료 시장의 새표준 될 것…상반기 ‘조인트스템‘ 품목허가 신청”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01NWJwejU0d2NoM2F0Z3hKSGllN29COGhWbEZLRThoT1RyRUFnbk1Oek1CeFBHUklVQlpiNjlGcld5a3lDTDNleVo1UDhULUczVFFLc0tQQWNYS1F2OFQ4RkMxX01vclU?oc=5",
+      "source": "팍스경제TV",
+      "pub_time": "08:06",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "中 헝다부동산 결국 파산…240조원 빚 남기고 청산",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VR1BOd0YwZkduZ3JRTEg1aEI3cXlGdVl3UWluajM0cm1BUjJrNFFVTWpvUjVLbGxCbEppcHA4VnVHX0FoZC1KTU82RTAyRGtscmZYb3A5OFVqRmhMRWIxeGYtQXU3ZllTNHdn?oc=5",
+      "source": "한국신용신문",
+      "pub_time": "08:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TalU5bFk0UTVSLUh1YW82SGRSRG9wTFdHU2syS3JDWmdVVXU3MWJYaWxlVE02UTBDV2xDV3I3VWt6MVY4dGZWNWd1ZU9CQQ?oc=5",
+      "source": "전자신문",
+      "pub_time": "08:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "원전",
+      "title": "중국 원전 52기 착공할 때 한국은 4기에 그쳤다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzTlJSUVczWHZIZG1KNzQ4d1dMQTZ6ZTVjSVZPUGE4a3JXbi10ODVCbDlTVURwMnFKQURscjI3WVVWVDNpN09ZVFdHYkFRamZtY1YwSHlQb19iOHRjMnFHVTJ4R0Y?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "08:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "트럼프 관세 35% 충격…미국 자동차 부품사, 공장 접고 방산·로봇으로 탈출",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmd3LVpaV1F1SFVsUUYyMUh6ekhja0VETmhQN2R3RXpJVmxDMkh5dldLRjZodDg0MlhEQmNnQ1ZvVFM3QURncHg4WjJPLWI2NlZlckRRa2NNSldpeWl0VjNTaHktTE9nS1dEXy1JU0pweWt0d1dhQ2FZR1BmM1N0RElB?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "08:11",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "[윤성임 AI에이전트] 카카오 '프로젝트 단골' AI 교육…동네 가게 매출 3.7배가 말하는 것",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wUEVWd0Y4Y3Q0NG9EXzk1a04yWlpOaEVSUEhQTTBTUlI2TWlrTlBNQ2U0OWxXTTdYcmZYTEd4OWhlVDR2MmV0am5kbk1LaUxIT1lHbmtQdDdvaTN2UjFsNThUVU4waldNOTJWSg?oc=5",
+      "source": "파이낸스투데이",
+      "pub_time": "08:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3aTVhNWZEajQ4WVZQdzlJMU5hQWpvRzliMkRKaDRkWXRDSWtDMm9IZnVlWmF2RHRIdmJvLXRjNDdZLWJUWWEtbERkV3Z5WFRKTXdpcnY3QVRHQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "AI·보안 열풍에 다시 뜨는 SI 기업들…지주사 가치도 '들썩'",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KcFRuemRTMWM1cS1McmFUWHdqSUNBRERtVjdFNGozOGJNazhnRmhhMnlRSTdxeGg4dHdLOE1kQnlSeVNQNHV0ZXdSSVJxaENqenJUWW8wTzFIVGZ1T0tnWFE4MzdUTy1MemxJUGZpQ3M?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "08:05",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 30% 폭락시킨 양자컴퓨터 공포…실제 위협 수준은?",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FbnFLVGZXenF0VVNLOGpOWEVERk9sQ19GUTBQUTRPWWZTOTRRaXVWaXROSWdDajA4UkJQU2pmR0hnWWNBVXR4UUdB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "08:26",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "신중한 GPT·열혈 제미나이…AI 9종에도 ‘성격’ 있었다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiX3JqSnBFbWJaN2RGZlhFMmVUajRGWDg0TGJxelRVNVJzRmNYUlh1RW03Qk5lbW10QUhPdVBRQlJlVF9rMEUzalpfTmJKNks1dlZrNDEwelJRdw?oc=5",
+      "source": "경북매일",
+      "pub_time": "08:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오뱅크 AI 이모지 퀴즈 정답 1월 2일, 금융 관련 이모지가 뜻하는 낱말은?",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Vmx5ekRLdnBCY0U0akpoa1gyamNYREJxa1dpbWNRbXBCaF9jdmFfa1JtSktZSmJLTUllVnFPLXEzTDBzYWxfY1FNVTE1MURHN2tpaGJR?oc=5",
+      "source": "위키트리",
+      "pub_time": "08:07",
+      "round_step": 2
     }
   ]
 }
