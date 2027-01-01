@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -641,6 +641,134 @@
       "source": "MEDI:GATE NEWS",
       "pub_time": "12:04",
       "round_step": 3
+    },
+    {
+      "keyword": "통신",
+      "title": "새해에는 외계인 찾을 수 있을까? ‘공장 배출 가스’부터 레이저 통신까지 추적",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTQtNFpfTFZDbjNPMHU3V2dZa001WWQ0a0hEeTh0Tm9laVdoNlE0VXBEc3lMY19GUkFWZFJUMkIyNm9RZ3dfRnNGeDcycGJwc2JCZUdUVXVmb2xkYnVjRW16LUZsY3RUMWFfX2lSMUtSUUl5elFmUU8weWt3UUxOa01URExjeE9sSW1qRtIBoAFBVV95cUxQOURWeGd3aW9LZGN6YUFZUjRteEd2Y2lyY2NBamFSNFVVQXRRWm9FTWNmczBzdGlpVGtNZG1QaUFYa2pkQk1aQjc4Y3JjbHBJaXFoQkNDWFBpVHZ5NGUtQjlFVUhVOE0zZ3RUNGgzQm9JOGpzbU1CYk1BSjdKWGlPWTNnY0plaGduejFRNDNJS0RlcVRrcl9UYkx6UklpRjly?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "12:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ScWlwa1Nxd09fb1kxNTE1MjhqTElubFJyeFllRTM1dnN1aUFUWUhndV9tenNtbHhFaXYwclg2c1ctYW8zRWpLMDBDblAyOE52OXBKZHJFSldtNHRBR0RJVk5jaVZvc1k?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "12:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버플레이스 검색노출, 순위 기준과 제재받는 작업 구분하기 - 마케팅 - 정보공유",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05VF9ibncwS29CM1hGSVNieWVSaXJYSDFWUXF3ZlktWXNwU0Nnd2t4LTVSbUxMSnJlQXVYbUF4RXZsZHpKZmFuMEVPYzd6bjQ?oc=5",
+      "source": "아이보스",
+      "pub_time": "12:30",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "역대급 반도체 호황에 2026년 수출 1조1931억 달러 달성",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oazg1MTU4bGRueGliTmNzRmNLbmNQcW1SLVZMMzA1MG56OE1TY2JNX0lpZk50WWZnaXhXLVR2MmU0aENSVlZjNHVVb1FNSFc3WmMxSWhJTk9oeGhDMjdIQzFkOVZma2VHNG51MA?oc=5",
+      "source": "데일리중앙",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "[신년기획 / 중국 조선굴기②] 머스크는 왜 한국 조선소를 외면했나",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVQ1dzd2tPUE5CUkUyOTloTVV5SnJNZlZjSVVNUE8xMzNqUmR4UmFma0RSVGd6TTA2a1Z0aDdTLXJITDhTbFlBQmd6U1BneGtvU0xnZ25sZHZaaDZldnBLRnpPeWxPbFJkdmc?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "13:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "토큰",
+      "title": "[로빈후드 온체인] 앤트로픽 A주 토큰 42만달러 신규 발행...오르비오소 거래 3.9배",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53bFlEQ1dxNFNmZlVCZ2t2c3NhZ0xaaTRwZWhCdENDbG9Ha0JqZEt2R0ZRaTQtWXlUM0N4SEpWbWtWZmdmckxHQmJFZFQ1ZHVlZUh2U3VVTHV6OGPSAWBBVV95cUxOVXRXU2FDUk83WTF6MXEwRF8yNDlnZ1ZjcmdCNm96N09pdzZIR1FxMERMeDhDQjBIQl9KNGw5WjBScmRaVE1YdlNpWVBtMWhmQTAxVXhJaktGelM1ZnZCN1c?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "12:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "통합 대한항공 새해 첫 고객맞이…\"세계 연결하는 든든한 하늘길 열겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByb2F1bFc5M1RnWGhKbl9pMmVoSXZ2cG1iaTVQejktcXIwXzdUbk1PVUszSVNrQnNMckZSOGowWGJ5b0tsRVhwTVF2N0hjV09ZaDdlWkpiakJfQko2aHNlekFta0JEYTRVTS02MEZ4bXI0NDNn?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "12:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "현대차",
+      "title": "현대차, 1월 1일 증시 휴장으로 주가 거래 없어",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10RDFVUUtUbzZnU0NvdmV2TDhNRm94Wk0wZHp4UTRnRDZfSVJhUjVGWUdPSkhCeW9uTmxiMEQxZ1JHMnRNclRNTDItMA?oc=5",
+      "source": "재경일보",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "[기고] 재생에너지 시대, 전력망 안정화 해법 ‘E-STATCOM’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03dEo1cENMdHB4Y2M2U1QyQS1HUnZuT0gzbXVhY0Fod0lXNTh0eGpoM3prZklHNHNXTWJ6UHcxWG5ZUGVUQnBVd3RHX2hNMUNzdmNGMDVSQ2piaXlPcHI3ZGlHbUZ0eF9vajhDRw?oc=5",
+      "source": "투데이에너지",
+      "pub_time": "12:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "임산부 태우고 300㎞, 도로 위에서 1시간 넘게 전화···구급대원들의 의료대란 증언",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84OWlIOFhkMVJiS3AtVFlRQ1lKMzNLbDBndkRKQ1BPY2ZPMDh5MmRUOHZBcVZVZEc0MndNMmhkUWFBTkJZcjQtNFgwdWhFaDlCYm5IMVp2cURla3loQWZB0gFfQVVfeXFMTzg5aUg4WGQxUmJLcC1UWVFDWUozM0tsMGd2REpDUE9jZk8wOHkyZFQ4dkFxVlVkRzQyd00yaGRRYUFOQllyNC00WDB1aEVoOUJibkgxWnZxRGVreWhBZkE?oc=5",
+      "source": "경향신문",
+      "pub_time": "12:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "화장품",
+      "title": "화장품만 팔지 않았다…김병훈이 바꾼 K뷰티 성공 공식",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WUoyVHA3d3Zld3pEaHlBNl9oV3ZzZ3pqQ3czUTZ2UmdxMm1PYmxGT24zSm8yMlJTNDRkeW9KWTJLdFVlMDgxWUl1Ujk0dDJtRUxLc3NuLU5IUmRSNUFqVkNn?oc=5",
+      "source": "이코노미스트",
+      "pub_time": "12:39",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "실리콘-탄소 배터리, 프라이버시 보호 스크린, 그리고 2027년까지 보편화될 스마트폰 기능 세 가지.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnl5eHF1SnNNV0N4X0ZrSVFSZlBSZV9QX1ZZTklnalBJeWFSRkd4NUNTTG9GS0NBVHRZTHB1OW5ieF9wQVQ3NnFjamtMT280RlRRNkx2U0VxYlV1emRfRWZwMHZyMmd6NnBFdjlfbEhyTWtDV2ZKZTE2bmNtQ2xldjdLa25ub0d2VzJmbXBBVmJYTTJfVkFkQm1XZUVUVUhlWGNtbWhFMU90T2d4aGJQR1U3NktVZ2Qt?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "12:43",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "캄보디아서 25세 북한 국적자 구속…12억 달러 비트코인 거래 확인",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wYWFfS1ZYMTVDdmF0bVlJYW8yOERlTVE1TDMwM0FnblZSdlpGZnVaLVBLOWpRTmlHY2RaTDgzQXJwUnVvM3o3R25fRlBJdWlMdHhnWjRR?oc=5",
+      "source": "인터내셔널포커스",
+      "pub_time": "12:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "통신",
+      "title": "[신년사] 정재헌 SKT CEO \"통신 전 영역 혁신…AI 사업화 본격 확대\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERkJacElCTXdRNi1EYzFfNFFMbDZBTE9JXzFhdXp3WEhBYW91b3hRcnhmREN2NjdOYk9pSTZxd2hxdHdiOFI4V1hHaWQ4MlEwZjJmbmZjV0Mzdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "12:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "메모리 호황 이어지지만…가격 조정發 수익성 시험대 [2027 투자노트-① 반도체]",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpM1BYdERLbUY4Z2lLc0tEMEhBVXRsY1RRSnUtY2xnZ3pLeE5Zd21leGhyMVkzZ1ZIdEdoaHJxWlNra25kcEJ6UnZpb0lxTTFHVVlWR0tVVGx2NUE?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "12:48",
+      "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "시지메드텍, 글로벌 ECM 공략 본격화 인체조직·의료기기 생산",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSnBUUVVoNndicEhidTR2aEg4VEpFODFqZ1UtV1NUaUVxc1NUdk9HTE9mYnBUS0JZRlNSblpMVWdUUV9EOTZ3a1BvZ2FSYnRidWEtbHo0R0xIbTg?oc=5",
+      "source": "사이언스엠디뉴스",
+      "pub_time": "12:44",
+      "round_step": 4
     }
   ]
 }
