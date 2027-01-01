@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "로봇",
@@ -321,6 +321,214 @@
       "source": "파이낸셜신문",
       "pub_time": "14:47",
       "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[2027 의료제도] 검체검사 수탁기관 '45%' 공단서 수령…심사 삭감분은 청구한 위탁기관 부담",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vVjYyZkNyOG9NeVZnRVVBei1xOU8tTnQ3OUpxZGlxMktYX3pCckhkckZxN25xaEk1ckRwTXZUSXhKUjVnMzhZMkt5ZGRTcU15LWRHZ1c2Zw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "15:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[시세] 솔라나(SOL) 59.83달러 밀려났다…유가가 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wVWJmNm5fN253WGNHbGdXbDhpSExabU15MC1RRDRTTnFpZC1URVZNVzA2bVhueGNLMk5EN2FWOGYyZGdRYkhncjBn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "뷰티",
+      "title": "핑클 VS 브아걸, 그시절 우리가 사랑했던 언니들의 뷰티코어 총망라",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQZGUzSWo3dUd1M25YWDNDWkNlZ1ZPSVhQSWFaRlZQTGZZelBNamZKbVRIRW55a2NERGk0VDNIYUEzdmJNNnpoaUdXRjdHU1o0UzBmTWZqdUl1ZXpEeHhOV1VrZUtPR25pTE5FblpuMlhmT0R1U1VzRkgyYjhLRXFlellNNnBkWEZfeUNPVktjcmR5aXNyU0hrRE5VQUgxbWlCNHdxbC1iZE5yZGt6dVZ3ZW56TEtJZnA5bS1fcVNHd2Zid2hwckpUVTVXdC1lQXY5NlhSS0F6UEpOc0cwLUFLM0tsLTZ1bXhsU0ZsUGdseFB5eFNqRTNiYkdCY21mMmpmSWtvWEJEQ1AzWFZ4aFNsVnBPb0ZvYU5nckhuNk1qQWQwQ2Z6cTR2SE1UVHBkVnpJdE9MZURLV1RNaVdtMUxZTGExU3NoLWJRWldyR1ZuQUNjTWpma2YteUZR?oc=5",
+      "source": "얼루어 코리아",
+      "pub_time": "15:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) ETF 73억 달러 털렸다…금 ETF 닮았나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xMUxjaVY0Z3ZfZ183WnkyWFJ6bUJSZHgtbVpWXzBsWjc1S04tLTFQOEdod19hVmZUeS1MV1lRUTZKUnVrSUNzR2pB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "[X파일] 일본, 오늘부터 '게임과몰입' 질병으로 규정",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kaEFJX3BQWkw3T2NyZmFTd0dtVHd0QnVDVlhTX1NlcWxORDUwRmdpa1k3a3gyQzZCSFdqU3o5allvVnJVRkNNME5yN3I1aDNNUjMycUZ4SDhxWVppOXg4dVUwR09PZWhUYnRhSg?oc=5",
+      "source": "더게임스",
+      "pub_time": "15:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "KF-21 팔아도 미사일 시장 놓치면 반쪽 성공…한국 방산의 다음 승부",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHU1TVg5LTJ1WmVQTUJlcjVSUjgxdXB2YldlUkJDYWlRdzNIdi1QazlUOGlVdjlsMTk0TUdGcDNfVnFZdjE3Y0xGN0RpMzRMUFI2TFVIQ21wWTNfM2hyOVRMQ3d6UFJsQldKckdTU2tvQjByOGtSUnhpNE5OU0pJelMtTXk4dw?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "15:03",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "송재도 에경연 원장 “석유·가스 공급 불확실성 커져…화석연료 의존도 낮춰야”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ3IzZXV2a256TFk1ejFXdVVsWkdSMlRwTlV5aFFONFdhM3ktSEFYUjZTb1pqaUdtenFDX3Nzelc5SklvakFZMXo0LXVwM1JYMmhGQ2FPNVltdTJhVnc?oc=5",
+      "source": "기후에너지데이터뱅크",
+      "pub_time": "15:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "IPO",
+      "title": "일론 머스크 순자산 1260조원 '1위'…AI·IPO 열풍 속 부호 지형 요동",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnY29RRGZPMmdpYVh1WWpFMkZoV3ZyXzcyVHFGTTRvVkFHMzZqX0RIR2d3ZENtSEk0V1Q5ald1b1dKdlJtSjZzN1ZqU18wN1h5RFhlT2V4Z3lSd3Itcm8tVlZTWGdkSGk5U2ZCdm130gFzQVVfeXFMUHNfbG5ha0xvWFNDNExyNTU4M2xWWWhkNXVCdDRfbU1wbVl1enZWRTdlZmpBM0c2MV80ZlAxczFZOUxBZm5FbmVWa3V1UnFHN1Jfd1RLcXBSeTc5TkNPV08tajE2dk5VSlhTOVFrQlFMVHZTbw?oc=5",
+      "source": "한국일보",
+      "pub_time": "15:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ET1FlN2JEbUZXNUZsZExlVTBQb0g4T3FocFhuS29Od2xnbVhIaXZ5MnpUSDMwTVUwLWJtYVQ3ZU5ScjVkcjJaN2VVLVRRZGVlN0pTU0h6Rm14VXQzMmszTHVuRXI?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "나주시, 공공기관 32곳 시대…윤병태 시장 \"글로벌 에너지 특화도시 도약\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UVZCeVFvNTFERnpMSnk0QVoyVFV6VFJ6aVc1U1cyeFNZano3Y0J6ZHVfcWNXdkRkWXJQcURZclJYOVJGRUZPR1g2MTZic2lfa3ZmX1JPRUlBckx4QVlyVTRHVVJERnVfcUl3?oc=5",
+      "source": "프레시안",
+      "pub_time": "15:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "\"AI방어 오작동\"...국내외 11개 기업이 내다본 2027년 보안",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZDdwSnM1V0RCYWtqYVR4Z0c3cUpGVTY5YTNISnp0TjdlMkdIeGRUcHJTcGptOVZYbUpKREVmMGFHeUVGcVVOaWxmaTZ6ZnlsRzBaSnpR?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "15:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[단독]AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43VEdneGdxTWNRcmUtMVlCcEdSM1dMTzZ2WTBJSUQ0eFByMXltU3hlQVowb2FTRHU3ZUx2b0xKNmg4eFBYbGxiemdOSWUyWDhqaDNGdFpXYTk5dw?oc=5",
+      "source": "한국경제",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "인도, 배터리 40% 자국산 의무화…셀 수입은 열어둬",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPejBvLUFvVTFvLU1pTnJzWVNKaWdjeEJOSzN2RXBubjJieTk5LVJ3N3FBa05ocU03N0NtRkhmMVFidndsMkx4RUtPbUVfcXQtU2E4U2tmYUZUdkVlc0N5ZjhKaE1NNUI0YjVrN2dITm1CZFdxVlZuOV9vU0xBeVZTajd3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "15:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "노태문 삼성전자 사장, KEA 신임 회장 취임",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqLXozdUF0VzNCc25JVHRJZ2F2Z2hvRkFNWFRLZFhqTWxjMlA2NDNoVGNST0ZHbUFOYkwtWU5zdTlVejJkc2JLNDlQd2ZWQlZ0dGpaOHBKN2RoYm9IaXB5cmVORWE?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "12월 반도체 수출 사상 첫 700억 달러 돌파",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5saDZKOF9pb1dkWndQMlNYWTNKNnVXc0x2bXI3TFFQT1F0UXZkSlhhS0xrRWFDTUp4TURiOEZQMlhqTURwVEphYm9pa01UbFR0U0tBaDR1czk3ZGFBWlU2MFFmdFVLaTlTblZEVE40UGozMGdf?oc=5",
+      "source": "부산일보",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "“손잡이만 금 갔는데?” 유리컵을 다시 쓰기 어려운 까닭",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wUzc0VWNhSEpTeXBzYmJLaFpKeEdaWEhkUDlDTGU3NTItOVoyZExhaUhybkVYcEFibDI1d1pQZ3ZFY213UG50VWd5U0RFVXdpT1gxX2tGS0NpQ3ZSZnZ6VEljV0p3QQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "15:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "파리바게뜨 네이버 멤버십 더블혜택, 새해에도 QR 결제로 5% 할인·5% 적립 | is보험 토크",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2ZTVEMXhEZV9fR1k0SlNaU1pGNHN3QXFocjc4RVNzRlphUjR3d1FTLXU2WVItUGVIZHNOTlhKeldON29HVmhWZlNEMUtCR0UxcklpTE4yNnU3ekhjS0ltVVJ3?oc=5",
+      "source": "이즈보험",
+      "pub_time": "15:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "서울대·연세대·경희대 줄줄이 뚫렸다…대학가 해킹 ‘빨간불’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqMjZUaWpCdlJnOWw5Y1J6MjBZNFI0RHRMZTNCemp3enpVZDJONnBsSTBOeDhjVUFKT2x4aUtUTGVvTDRxbjdIbWl2eTFuR0xNVE1tU2JmcjNBaXR0UGdDbXZxTjktNjJ5WFRF0gFvQVVfeXFMTkVtWmFNeGZSNm1EY2Rtd2thMndwVnNrU09Lc05HQnZ2SndsMGVXeDl1UFVESmlITmtEeWJtQXpmOV9Vcmh0dzR3YlBxRUVTZnhFd0dkdE5UZGZxTjZkcHdXUzA4T25QdGprT2lHVUhr?oc=5",
+      "source": "한스경제",
+      "pub_time": "15:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "\"국가필수 의료기기 안정 공급 추진\" 제도 마련[새해 달라지는 것]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiaW1ZX1dOX2tiamFrS3hJM3BkemVJajRPNXZGYV91NXB4NVAwMFh3blBzX3FzbTFNTnR3SEZSbzNtd21JMjVZUThzczNScEVkemExLTdZZzFKZXJzNmRSa9IBeEFVX3lxTE56R0otT0FCOGM3dVNFd25tUGp0VUlJZ1UzSThDSWV3S3UxLVlCUUFFWkpBMW1hcDZvNzJfRTFLV3JrelJjNVMzcVhnS1BlS3NKVGlTalB1cVFsWVBvY25sbFZqT3BrZ1JFMlRqMGxHQjJMRmtFOVJyRw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "15:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[시세] 이더리움(ETH) 유가·금리에 털렸다…1,586달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSOTVEaEZyWkFxTUtWRnJTRjlsaHU2RVZaaEw1MGwtR3J2QmtMZ2JnRFhiSGx6RDZiZDV2blFsWkwtOG8zODM2cnh3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[시세] 비트코인(BTC) 4만 9,103달러 밀렸다…유가 불안",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11UGlleC02ZDJ4ZjBHb1ozczdZMVgxUHNzUDBXUUo4VllKMFl2andLV1BQTC1RSlBvdzBPcmtrSHU2enZOWDV1RHlR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "15:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "바이브 코딩으로 처음 만든 게임이 1위를 했다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMHFia1ZuVGJQTEFiME53TVNoQ1pGazZnblFlMkNPMno0TFR5WHZ3RU9fVWJRVDlGUzd0emVDbmxjNWNUaVRmSg?oc=5",
+      "source": "브런치",
+      "pub_time": "15:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "하이브리드 넘어 차세대 EV로… 토요타 전고체 배터리 출시 일정 재확인",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SZFdMOEtuYnVsZmI0TW9jOFpQWDRUYVRkNkp5T2VlM1BKNlZCNGtyT2xOVFdMSmtzMzhORTZweHhraDB4a1B3Y2FSZVEwT09zN2g2QW0xVjF4YXdIZm5XSGNGY1ZpS3g5aG9wRmFHWWx2eHh6NkRyLUpKc3FPRlE?oc=5",
+      "source": "스타뉴스",
+      "pub_time": "15:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 1년 만에 영업이익 9배…새해엔 600조 바라본다",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hN1B3a1ppUUc3WHEyZFJ1WnA4Nk5wUUNtR0FTd0phajRnNlE5S1BPN0trYzhQV0JiTTBuRXRDVzlHUVVPWW9Velo5YmZjaU1nb1RLU0d2ZVJ5WGs3dVl4Q05PdEVWemxoVEV4N9IBckFVX3lxTE9lbDZFUUd2WXVjTGhQR3ZPMUFLZkNpeFNsSDhmd2JsY1U2SHFfaW9YZnhxWXp1cFJkUTJBZ1lsTUtoNmY3U242M2ZGWTY0RGxnZjdMX2ZfMVczTFBEb0R3aEdvSnJlMlZaQ1VLMlNzLWk0Zw?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "김민석 “반도체 추가 세수, 국민께 돌려드릴 것…정부와 적극 협의”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IWmFoSFlTc2pwLUFtbW5nYzFncTB3M18tMW1ucUQyWWtGbXNBaXRSY0VEcU01a3E2LWtSMkFGOUZzVXFpTDBtM0J5WjRwUWZj?oc=5",
+      "source": "문화일보",
+      "pub_time": "15:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹에 유럽 일상 마비",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmliQlRaQmN6ZC1NZlFOX0MyTUduRzdmVTZDeGxYUm5McHJGdFctX0h5T1JRVHhZWUFvUnJzc0lIR0prejllZEs5RW5FUW1yRzNsRVRSYkZ5a05VRlc4algxQUZINEhrSjVZWEVva2pnUmVEOFRJNV9qWVNDSlVCcFRkd2ljaXFuNDB1N3dzdHBlUHgxTU02d1NJZFhidw?oc=5",
+      "source": "조선일보",
+      "pub_time": "15:04",
+      "round_step": 3
     }
   ]
 }
