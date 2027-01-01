@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "부동산",
@@ -41,6 +41,46 @@
       "source": "경충일보",
       "pub_time": "04:57",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI에 500조 찍고 출렁인 ETF 시장… 본부장 6인이 바라본 새해는",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycXZtSVpzaFZSYlBvYWprVTd6dno1TzM3b3FSa0p1bXlDd0o4ZEpPcUFwZlNnWUdDZUtlWWY1UVNBQkkxU3BQcG9peTlFejdIRjY0REhRVGEyNDlnMndqbDdQOGN1TUhn0gFuQVVfeXFMTTRROXl3M2s0bjBhWS1VVmlUZHZiekZ4VXd6QWZNaEtRMUNQMHFmWXBmSlVXRWQ2VnFHSTZERWtIYzN6bVVmbW5mY1dvM1d6aHFmNGRaVnBkX1lmUDEtLUI5ZEFHY1VDOHpBb1kwVmc?oc=5",
+      "source": "머니투데이",
+      "pub_time": "05:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美 법무부, 엑스알피·비트코인 등 108억원 규모 가상자산 몰수 추진…89% 바이낸스서 압류",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoVy1LVEZQMnFhb0RhT3Jlci1XMllKcFRzSFpZZEdTN25Cbnd3WGMzdENNdGhqMzd3bGVIMFIzR2lVRVdHWWRzSkFQMF9HLWNZ?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:10",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "바이낸스, 아이폰 이용자에 긴급 보안 경고…악성 웹페이지 접속만으로 계정 탈취 위험",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BQmQ0NG5RbmV3RkhIXzl5S01UMVJxSXVZRTBGU1Y4R3MzMEdoa0hwVFJmT01pbGs3V0poZ09rZmRVSjc2eUJvaFlDWnhodklO?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "05:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "\"트럼프, 이스라엘 총리와 '이란 문제' 논의…1일 안보회의 개최\" 악시오스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NkFFY3RSSlRBMUQwUFZmZjdxV0tZbks5Z3RhTXhMYVdmLThBa3cxMGRMTXAySzY3dmxYWGhIZXpzT3hCWUgtVkRaNG54UVh4bEtnaWdudXFKdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "05:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[AI연예가] 김연경, 여성 운동선수 최초 연예대상 수상부터 박병은 결혼 소식까지",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50c25FbG80WVA5SjVEbUpBZjJXVW5fdjRybEJWWkpfak1HYVFPakN6MWg1aWxLaHZxVTFmZXpVaDl0WWxaU3M3NVhZd0NnRG92bmpyM3dDREt1TU5P?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "05:13",
+      "round_step": 2
     }
   ]
 }
