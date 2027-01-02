@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "비트코인",
@@ -329,6 +329,214 @@
       "source": "더파워",
       "pub_time": "14:52",
       "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[신년사] 곽노정 SK하이닉스 CEO \"고객 맞춤형 통합 AI 메모리 역량 확보해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52bi1HcURxQldNLVprMU1OQ01rdDdUdWNzMmtKQ3FZR2tDbEhWdm1wNGgzTWp3OWx1dU50R3lObFJ3TkdWOG92RmhoWDRiRnh0SFh0UFZQQXdMSk50T0lEV2xXQ2M5bjBw?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "15:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "“게임이 초지능 발전을 이끌 것”…마이크로소프트 Xbox 샤르마 CEO, AI로 게임 제작 장벽 붕괴",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93aWRKS0FkWllJTmg4OWNTQmFYakNkbVNDMVJjTW5PZ1dFYl9HQmU5eEtFVWhtZXJmcjVQeHF6SDhhTVFuOEV2S0dRd19IbmxWcy1NbmFHaHR1bEZFNWt5Rjhmc1lXUlk?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "15:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "“소고기 샀는데 돼지 DNA만 검출”…화학물질 뿌려 속였다 ‘54톤 유통’ 발칵 [월드픽]",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdWVXTExmWTNZN3NPeGhkMC1tekt4X0dudDdvU3pfcVRyamNBYmV5Zl8wbnRaZFpPTkNyaW1nbFgwa0tIclFQeG0yMXRSdUJzOUF4TThwdVFjb0t3bjRIcFZQZVlTMnhwUFZDVWNlelVMekdlR2N2cjJSRGxHb2I3cEtWRXkwQ09h?oc=5",
+      "source": "서울신문",
+      "pub_time": "15:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "방산",
+      "title": "엔키화이트햇, 새해 'AI 보안·사이버 방산·글로벌 확장' 본격화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5peEVPdzNaUzN0VUVnRDBnMXpteFVsM0Z5ODhQMUNMY1Z1eGxTdFFUaXRQTEVjeC16QlhyWEVCT1MxS1poejB5SlNlMnFwbmZZWm5IbGNYUXQ1b0lJeUl5Z0REYnJnRVJSMEtJRQ?oc=5",
+      "source": "프라임경제",
+      "pub_time": "15:01",
+      "round_step": 3
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 65% 하락 시나리오…증시는 1월 4일 재개",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYY0JPc1ZDZWlHME56eDhHMF9GX0VvSmZzakpOQTdfNGdZM3lvelIybGZMVFRncmUzSnJDUnF5S251aUdZUVdTZlhubw?oc=5",
+      "source": "재경일보",
+      "pub_time": "15:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "자율주행",
+      "title": "테슬라는 공식 출시일을 기다리며 베트남 인근에서 자율주행차 테스트를 진행하고 있다.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWVVY3ctME84NHlVOHBYWnp4Q2tBSDJxeHB4cXhfdDZ1VkZQRDJBVV9NMmVVNUQtM3hiMTF3ZmFpWTk0RFA1dEtid0QwY1ZNZ2lXY0VKdXlEU0hENHpCOUxyV3pmMFc0V19TWEpNTmI3amtWT3FZck00X0tZNHN0T0VBbWV5cTVqQ1hQOXB2V2ZjTVJOZWVXU2NmempyQQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "15:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90U2lqYkdWaWxCZXZYX0F5cktKdkdCMGVCMnJpRHR2TDAzMHBYNXVGLVlyTFl5QjRQSHhxSW9oc2tLdUFFWG9yYVZjeUp5M2Z6anc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "15:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "정부 \"이란전쟁 장기화 배제 못해\"…중동 韓대사들 긴급 소집[미, 이란戰 재개]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pSURDaVRBSWloSU5EUWpZMklQWUdfZ0dvYlE2NU0xTGZMUjZ3NW9ORnhvMGxNLWVNMlBKVzJ1WUJzRFdMU3laVGpkZC1PaVViN3U3NXB1RmUwUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "15:29",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "라이트닝 지갑 알비(Alby), 해킹에 서비스 중단…3.23비트코인(BTC) 유출 추적",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFSVd6cWp6bjlOcUQwZ0FsZ2dONXoxb3FLRmJKNVpiUWVKR2trMFJ4REc2SjFSWGxvRGNsQzlJb1RwWEtsM3NEQmoxTDBnMzhnME44Z290WktlX2lNWDE3RnVfbW9ETDQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "15:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순 외교장관 “미·이란 충돌 장기화 배제 못해…유가·공급망 불안 우려”[미, 이란 공습 재개]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kZVdPNmRvS2pRYlRBeVlkUEJCM3NIaGJKQnYzVmE4bzdFcjNOOFIzYVNKTlFUNVAxR3hNRy02Si0yVGpBelFfdm9neXQzb2JMMDlnZ2dxRjFEZ9IBX0FVX3lxTE1Oc1hDaktNT3dWVkJUdmliY0Z5YkdlR0RmcTgxNGluSi0yZThUZzlUNS16YVV0NlQ0Rmt5dHJQV0RwRlJQOTRpTGhKRnRRR3BCT0lTNXpiQTRNbnNfVDhj?oc=5",
+      "source": "경향신문",
+      "pub_time": "15:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "美 이란 재공습에 정부 긴급 경제점검회의…유가·물가 대응",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2ckFVZ1VtOFFqTTMzX2cxaG0yN0ZTNk9BZ2VBVmN1LUh0VUIxUEhHRFFfMzNocmZVUnc3V2ptLUYxb1Nhc29kNFBoTUNXSnVxNjVhaQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "15:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "[2027 전망] 글로벌 제약·의료기기 경영진 75%가 낙관…AI 업무 전반 통합은 28%뿐",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pcmtYQUJBa0o2cEhjTE92QTNJZW5SN3JFUDhDQUpqbWY4YkZKM0NSZm5wbUdHem5tcVJLa0ZPTXlfVUU1WEpnQ0lhQmU5X1g3Wm0xVzlNRQ?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "15:28",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "수출용 공장인데 국내 약사법 잣대?…바이오 CDMO, 새해부터 ‘전용 트랙’ 가동",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRdDFuMzNnMUVxOUR6c013NWs1VlVwVE1QVTBzZWxfc2lhdjZpY2ZQUG1tdHZnZWI3eUloM0Jsc1BfcmVnTFJGOVhkdGlHbXRuNFdOdw?oc=5",
+      "source": "더글로벌기빙뉴스",
+      "pub_time": "15:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "비영리 홈페이지 64% 보안점검 필요…복지관 80%서 위험 신호",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5GQ1UwSG92UWJld3ZPOUhCalVyU0owTEpVLTd5VkdzQmVyYjJCTm01SXVDM1EtaTh4Z21Tcl9jYw?oc=5",
+      "source": "사회적경제뉴스",
+      "pub_time": "15:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "[주末머니]\"국고채 금리 하락, 과도해…3년물 3.60%대 매수\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KVWh1b0tpRmpRbjVETVRTOW9JajRCaU9MTTdyYklDYVV1U1NmSVNWb3RXYlEwLWo4bjZkRWxMbjNDdVplTUJjbHhONFM5SU5Kbm50Rm1BMTVqZm9JOWVCZDNR?oc=5",
+      "source": "아시아경제",
+      "pub_time": "15:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "금",
+      "title": "3배 늘려도 전기 잘 통하는 금 전극 개발…움직이는 장기 이상까지 감지",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XVFFrbldyWjZtRUo3eFhOdlhISGpTY2ZrRnhqWHlOczhNSUNLSUd2RVdyOHl5bkNfeFd4YUFKbktBX2swdnVIbkE3eWhvaTJpN2xpNHlIdW5RbWdoUGFj?oc=5",
+      "source": "헬로티",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "우리 집 막내는 로봇? 밥 한술 못 떠도 이미 '식구'...공존 택한 일본",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fYWR5eGNjOG9tY0czd2hrZnhuY0dzVDUtbkJSS21hYzJ5Z1hBc1RWRjNhRGx4dmdOdWpTdy0wajBwUEZUTU1aNW1DM3FJZnBiM2Y0X0VUTnl6ejJTejY4V0EwUG5WSFHSAWxBVV95cUxNN0lPNVRhYjJtelBfZjNpblhlMVhLMXNTMzdHQkRFd2Z6VndoS1BQMWFDRE1OSUQ1YWtUQ3hORm1RbU93dS00NmdmaUhpamVuTmo3MjU2WHF4QUdkSXNYd01yYklwVVRxb3Y4QjY?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "김현 “TV조선 점수조작? 어처구니 없어… 방미통위원장 나서야”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEU1RkdWtvLWZ1RkhpX2RUUXBHR3FXb1Q0SzR0ZDd3V3pUNVVzRHE4UlZCNlVWWHFCMkVwcGF2VUF6WUVoYjktQVBOcG5jU0dBQzVOUGdRMTdkTW5ucXBSX0FxTkk0eDV4VHhrWDJLZms?oc=5",
+      "source": "미디어오늘",
+      "pub_time": "15:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "LG에너지솔루션, 채용 지원자 개인정보 유출 가능성 안내",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWDVxbjhmQVlQLW5mZE5NanhPNTJHNVFSY3RMZFBSNjNOWnlIZnVXRUxIbnRtUndOYnZXWHJBTzI3SXdHd2RXUlY3OTJUcXEwYUg4TzdZbzVxSUZUQzItYVRmVFp1UQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "15:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "청해부대 작전구역 이란 쪽 확대 나흘 만에 전쟁…“장병 안전 우려, 우회파병 철회해야”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FVF9wZFZWUFZ0YXpubXIwczJxUjgwWE5EOEh2NkdjMGZkeGV4Zy1wSThtd2pCa3VUSUJoMUZEbDA4NGpDbkduVk5uNkh2UWtnLS02R29YWHpIUHA5V1htUkp2Y1dXVHk2?oc=5",
+      "source": "한겨레",
+      "pub_time": "15:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "美·이스라엘, 이란 공습에…새해 벽두 비트코인 6300만원대로 추락",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ZC10MW9sbzBsaHl2Wk9ONWZUb1NoclFVRWNlaVpPQUs0VlQ4RHF2Mk5mOGdLZ2d1eTZzLWd2Rm83NFdaSkFRV053Z1RtT1lXVGE0UWNoSGVfRy1pVUJlSdIBeEFVX3lxTE9JUzUxYXlsb0lfVkxrVXBvQ2F0TVFOUDRxVWlxdEtVcTFYSmRUX25BMGhoRGVIMlJEemV5ZHhhVXhrTmxkbDNLTFBwSHVMWHdlVkprNzNoOENWVENqbGVVdk9FTXRWaHR4Y0dJYUdYVlQ0ZUkwM3JYeQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "15:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "외교장관 \"중동 충돌 격화·장기화 가능성…유가 상승·공급망 불안 우려\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwMG1BQ080X0dqdTZlc241OTQ0aTR5c0VEQ1ZTTEFRTVo3TlNxbTR6LXAwMmJCWkVHa054bkxPX2NvT1hOYjlMQTBHdTBidFpzYU56YTdJcXlQU3RSQS14NUE1TGsxSnM?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "중동 위기 재점화…국제유가 100달러 돌파 우려",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0TWgzbkZnVkh4WnA4NDdNTjZwTTNka0VJTFpiQ0tKYmsyMjBwamVHamR0NWVQQTlsTFRpUnZyWjZINzN3ZUhSQUl2bWp2WkwxeFpfazdCa2I4cEZHc202bEREQlg?oc=5",
+      "source": "매일일보",
+      "pub_time": "15:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "K-보건의료 기술 세계 최고 수준의 82%…재생의료는 과제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16eDN5QXZFU3I2R1BPVjRUR0hNbzZGM2NMZjlMTUFNTTdWaGNvd0NpX2xVOVpQMHNiSjhleHU2cEVUWEh2NU5UZkxoQUZLU20zaXgwTGt1UHl4endTSG45WlZhMEhGNjNGUERvTmN3?oc=5",
+      "source": "뉴스후플러스",
+      "pub_time": "15:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "[2027 전망] 바이오헬스 수출 388억달러…보건산업진흥원 국내 생산기반 강화와 통상 대응이 과제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIMjlHN0hhX3JOeHJKM2V1V1BJUWV3NXlVWDlaZ3RsRzg2Ylpsd2hSRDhhQ2tlMUhiTUZFald3aXVLaGxNYkk3UTNKbGhvYTBkRHIyN3h1dw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "15:06",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "새해부터 중동發 '고유가 복병'…물가·환율·금리까지 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IRXl1WFd1cGxBd05ob0c0Y0xqVlpwRmZ2OW9Fb0k0MF9BTXhJcXR3NFBJdXZQeEtLMHpoekVlQjVXUEJtSzZpczROMWVNNEZRNVR1X3k0cnpaeDVoMzI3a1BEcGs0QWZFM25V0gFwQVVfeXFMT1E1b2RmZ2wxM1YyNUs2WG51WnhJMy0zUndIeW1GMnFOcmRpb0dua0huN2g4T3JnMURyMWNESlhIcGd4Tjc4NFpTQVdYMlNkdkVTN0tka1hXaTc3Z3pXc3pnX1RmSjFjaG1ONkUwOVdleg?oc=5",
+      "source": "머니투데이",
+      "pub_time": "15:04",
+      "round_step": 3
     }
   ]
 }
