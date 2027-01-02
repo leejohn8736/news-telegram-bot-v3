@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -121,6 +121,126 @@
       "source": "스페셜타임스",
       "pub_time": "20:50",
       "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "NIA \"2027년 AI 에이전트 확산, 신뢰와 통제가 경쟁력 좌우\"",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jZUpFTVcwOVQ4UHN3WEw4RFpOYlhBM3N2Mm5wdnQtZVN1emxSclp0eldWYUdxWFRRU3cwS2tydjRZcnd3cm1pbDh3R3FRZFJvZ3ZJZ1FYcUg?oc=5",
+      "source": "경북신문",
+      "pub_time": "21:18",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "새해 첫 로또 1등 경북 구미서 2게임 당첨…자동·수동 나란히 `31억7천만원` 대박",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yVjVWclhKbnFkenNvM0tOV1MxWEpyVU1ZSDZmX3ZOX1FFNXpUdWpOWklwbXctT3p2UzNfUjYyWWUzdU9BTVRwcGtJYVdodXQzbEswUDBaWnBpTTFYTHhXX1pR?oc=5",
+      "source": "매일신문",
+      "pub_time": "21:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "[美 이란공격 재개] 호르무즈 해협 긴장감 고조…에너지 위기 재점화 우려",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93cEEzNlQ4YjhlbDhWYjBvTUNTN01INGVJSUZPNGNEa01rU1d2S1FubXZESnRwRnRmbjgyRHVtYVlTcGZlWkRJNEFRZ2JZUnplX3c?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "21:15",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) 연말 종가 4만9,331달러…채굴업체 2분기 생산비보다 35% 낮아",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdzYzSHl5OWpOWU82N3o0ak4yLUZWUnVjalJaMTE2VVA5R3ZnUTBiemxuYlhWNjBsaTFXbkl5OVN2aTNIRkZXd2t5clJJRmNQWVloYlVWaU1fQm5tZGprMnJQeXJLRVE?oc=5",
+      "source": "제민일보",
+      "pub_time": "21:16",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[뉴스+]이란 재공습에 유가·물류 '이중 압박'…산업계, 원가 부담 '경계'",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SR3l2Vll6S3RfT2Jwc2wzakI4NllSS1FDNWpXMktfenBreC1JMW90Q01RZ2RSQkhqSFdTZ2RSOW9xNEw1UXBscFNxNS1kNXhpZnJGNVNqTzh1QXotLThJSkJRb3M0YUlNZWxIbHFB?oc=5",
+      "source": "비즈니스플러스",
+      "pub_time": "21:22",
+      "round_step": 2
+    },
+    {
+      "keyword": "주식",
+      "title": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jNl9aYTFtczBKNnNFRS1MQXdzUzVkTjBVTTZ1X3BaRlVSQ0dHak1lLWJ1NDNHbkpsRW93MnVxUWxSX3FMdGtFZ1Qwc1BDaV9EQWc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "21:14",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, 국토부 공직복무 평가 우수기관 선정",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zSlU4Tk5PRVdCTWEwbGNpZTU4Sl9FODdSNk5rb29kcm9YMW9jeWs1aFpGRE5iQWE5TVM0QmhmR0VMT3ViVDhaekhiM0x6RDhyakZOSTFmMmg?oc=5",
+      "source": "경북신문",
+      "pub_time": "21:24",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[항공] 베트남행 승객 주의…기내 흡연 최대 1000만 동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BOWgwaGszWVJZX2hEQ3dZa1pSSnBBcUs1aXcwODl6RDl6dFBuWlROdFhfT3V5Q2xiR1gya0tRbEs4M08zaWdiMEdwclFLdFdCVS1VSGNDSXBIZnZ0TGpvblg0Y2hESjJ2ZEl5eWd2X1M?oc=5",
+      "source": "굿모닝베트남미디어",
+      "pub_time": "21:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "이규한♥솔비, 공개 연애 전 비밀 여행 사진 풀었다..태국서 역대급 생일 이벤트 \"베이비 축하해\"",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWhXb1laTi1SeE5LdUpkWEQ5T2tqMnBrQ1dHRlFmempteHM4QnRVTXg4ckFZNmFmbG54M2dWTEpWNU1GRFUxU3lQX1BhZGJibDlESWxwVTRKRTR5LWQwWVQwRzI0aGFiWVZ2TWNPZUNpYXNwYnVHeXNPUVVTTWtPbUUtRS1kS1dwWmhVaEZibw?oc=5",
+      "source": "조선일보",
+      "pub_time": "21:21",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "김해시, 스마트공장·첨단제조로봇으로 제조업 AI 전환 가속",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVkFDcFdWQW5sN3FocUdZaE9Lb0tjeVc5Ql9EdERDcnFKdU1KNjFSRkRDUmFDMXgyNVNfSDBXc3NBVGZvV01lYnB1WUo4TERCWTdJTVdPSzY2ekcwV29TTVZGb2xkc1U?oc=5",
+      "source": "영남매일",
+      "pub_time": "21:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "HD현대중공업, 조선호황 연말 성과금 5000억 지급…‘상생경영’ 주목",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15MUtEdUpNa2JZcmxrczJwNE1FU29Sci1MU1QtVXJHVEdfWWVMakEzUFV3TWU5WE5RMDByVUJwakR3WEkxVjFLdEVCd3JldU5paVhVekxBbXRFLUFLWS1qX0hMdzBYcmtMR1VsYw?oc=5",
+      "source": "공뉴스",
+      "pub_time": "21:07",
+      "round_step": 2
+    },
+    {
+      "keyword": "카카오",
+      "title": "1월 2일 카카오뱅크 AI 이모지 퀴즈 저녁 정답은 ‘육지화’",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56em5lZ25ENl9ObVR1UGZQd09IdE1MNmNKWG5zSnRVMXE1Q0QzeTRSX2RWYlVoU1RPTGtuX2JXeFp1RWpDV2N4anhtUTRCUnNXYi1IV1RtbUJELW1hOUZ2cUFOVGhBUQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "21:08",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "채용·대출·의료까지 맡긴 AI, 판단은 믿어도 될까…정부, 검증 기준 공개",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56ZWN1Ym1oMGo0eGF6dkowcDlVX0x0emZfbzJXcmwtdzVGUEc4dU1iTTZJNHdKUFNQZGxkNkQxV3hXWWV3NnJLYnhIOUk1QnRKR2VhcmJXUzc2Vm1vOXhKZ1IwVkU3bElqczVJ?oc=5",
+      "source": "산학뉴스",
+      "pub_time": "21:17",
+      "round_step": 2
+    },
+    {
+      "keyword": "게임",
+      "title": "1257회 로또당첨번호조회, 자동 9게임·경기 3게임",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWwxc3ZiZWVKUGNJdDZHOUxLaFg0RkRVVFVCcC02dlctWW5XNVJzS1F3MVNaRm9pRThoeXF6VmF5YllSa1pSV3NVbnZHdVZudW8xbHBGRnExRlo1NjVud0I5SkN3dEd5X01QVUhyQl9kdw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "21:03",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "이규한♥솔비, 공개 연애 전 비밀 여행 사진 풀었다..태국서 역대급 생일 이벤트 “베이비 축하해”",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVJLOGxGMFVDRkNuc3R4R1VMV25PbGZ5aEZoRGFRb0FVdTRlbENCUHFnTDQ2TEJDSW5nSU5FQnhDdjhpVlNsdXhxV0hHUGxmSWc5eFB6ZVJfd19uQTFIRkRUWGJRdmI0cXZJYjV1ak1UelZWekNONHF5ZTdpb3JJd0ZzMWROTWlRdkJ5Um0xMVRDR2PSAacBQVVfeXFMTjVjamthVDRTWXBSbEFLczQ1aWpWRUpfMGVDLXNhTWtaV0M1LXF2MVdFNU5rRmFTUzk3Rkppdjg5WkdhdnI4VEIzSW5wc0hhdWlkLVBldTNWRDh0djhRb2RsSXpBNVFxSmVNUlhPVllWdHdaUlBUaE9lQ1RwZVF2bVEzNHAwQlU0UkhhR2ZZX2tSSTUzNXJTUkZ2azQwc0d2WU1fQUZ3eXc?oc=5",
+      "source": "Chosunbiz",
+      "pub_time": "21:21",
+      "round_step": 2
     }
   ]
 }
