@@ -1,5 +1,190 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "원전",
+      "title": "[신간] 41년 원전 현장 경험 담았다…김범년 교수, 영문 기술경영서 출간",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Mck5TTUwwMU9IcmNxNnZoRk9BdW1hdmxTeWNjTFpsVVppSnF3cTRUNl84SmlFTjl3VWR6M0NMTHp4YVNmNHlXQUw3Q2p4X0pwZ1h6b0hCT09pNmc?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "17:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 초대장 검증 공유와 SNS 크리에이터 라운지 (DropLink)",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXRVExWXJIcGgyT3JrN0pYLVpvb2R4RU5xNF8tdHRXMTRHQUZuRHQ3Q2lISWVaNVR0clpVMG4yNUd5ZlRPUXFqVTIxVQ?oc=5",
+      "source": "GeekNews",
+      "pub_time": "17:26",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "의료기기 쇼핑몰 메디칼데포 해킹…회원 근무처·생년월일·비밀번호 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QRDBIak12bW9rQUtjMlUyRXRGUEtQR3ktOTBIc21fT1VqeWNOR1d4akctNkpoUjJnUGJGNFJZUEdLckVKbjVHVGtTWGNodmpjdy12Umw5eDEtOThEX2l0YWNtcW5mZFR5cldVSg?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "17:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "헬스케어",
+      "title": "【헬스케어】KAIST, 장 속에‘블랙박스’만들었다…세균이 스스로 DNA에 기록",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNeS1NekdKUWxGbkNmdlMxMXV1RVg3NmpGek5oTFhVeUVVVUtPX2pOMDdiSXk4Rll4a1RRcGNCRUc4dGNLX1J6RzNOR2YtM0M4TUdpdGh5OXY5ZTBSRjNBUGk3endFUQ?oc=5",
+      "source": "코리아플러스",
+      "pub_time": "17:07",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kQjBtTmV6WTlYLVhzNlliWUFqLWw1Q1lMZE5nVl9xbEt6U2daU1FvSDc5OG1qQUhiVlprY1RJekZrcHpWOGdWT3JHX3cycXRiMGc?oc=5",
+      "source": "매일경제",
+      "pub_time": "17:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "사토시 비트코인 채굴서 엔비디아 GPU 사용 흔적 발견",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjUlBjZjJFV2o5NXdYUnh4bUNqZXNOcE9fTW41bjV5QUp2eUs0Znd5R1VkcHFIV3BlVHhKWnBwenFXUm5YU2JhUDBXcVRNdF84?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "17:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "[헬로즈업] “AI가 직접 무선 알고리즘 짠다”… 키사이트·엔비디아, ‘에이전틱 AI’ 기반 6G 테스트베드 최초 시연",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Sb0RBR0FpU21qTHVfTGxLSl9FanMzMVd4Wld3ZnE1YkNzYzJLUGNTa2FmSzFpVTBKXzI3bDdiWklFLVJoQkxjdjdJWmprNzA0MUNTVkx6Ym5TX2hnOUg4?oc=5",
+      "source": "헬로티",
+      "pub_time": "17:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "美 이란 재공습에… 정부 \"석유 최고가격제 도입 재검토\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NbFp0QzJJRm1MTmZZUi1BRWhuX1FGb0VJb2F4LXJ6cUZwZThKSHc4T0FXSnUzQmtYMmw1UEV5R0h1cUZtQU9lSDUzNGl1WjI1QzVvV0pMRDZmYWRXbEFJdHFMNkt0SlhHc1V6VnlLLVTSAXRBVV95cUxNNnBQNFprV2YyOUxveHozWl9jZGFVU3EwWkFtYXpZSEwzTm5jbl92QUFjTEJhZFRNU2Vfbl9oZmRQcU5NOTZWRUpacUZVdW5ESEd5T1lNZ1p3dkxHc01wNXJ4QzNJNjJiTEphVlVQYWZlR3d0RA?oc=5",
+      "source": "IT조선",
+      "pub_time": "17:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "하이퍼리퀴드 WTI 계약 87.89달러, 금 계약 하락",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pNVREUktRREpZUlRTbkg4cFBpbVJqVG1TVWFpXzFBMlpWZ3VNdUxFT1pqMFg5Uk5KQlF4aWd5Ym81NTQtb3JpUkJ4c04zaEpJZ01UYjVMSdIBXEFVX3lxTE5kb2lyYnZMM1FWd25hNHI2ajFOZUxaN3lRUW5kNzVLeUE5VW5ZY0lsSFpod2F6Nk1VR0J1SnJQTUhoVFJ4QmpqaEpUM1F5SmhOaTBHZVpTNExienlH?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "17:26",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "사라지는 수학여행… 책임만 있고 권한은 없는 학교, 국회가 풀어야",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mcnpHTVM0NUhOQWY0UnU1cEJRa3FWbFVlOU96cUl2RDFvYnhVZnU2Qm9zdUR0MGtrMzRYNkJNeFBpOFhhakhpWlBabEdaY0VucFFTaVNRcUJBTEtoZ09wenRPV3RLeEhhMXc?oc=5",
+      "source": "파주민보",
+      "pub_time": "17:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "[주末머니]\"화학株, 올라도 여전히 저평가…NCC 기업 주목\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UeFI5ZWstVzh3WVJvdExSYXdwZnRzcUlZVVJybFhjYUdaSlc4S3lNQVdEZjY0QUYtdnZveXAxdlh2YUVaRjgydnBiWHpaRzBLenJRVG1MeFhpYmY3UDRXbQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "17:29",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "[신년사]이상일 용인시장 \"새해에도 새 역사\"…반도체·교통망 확충에 속도",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wSWIwcGc5cDV2NGltODdPaFRmMkhGZ1RiS3VHS1FlMXpxOFdjOUFJWTNZSXdKMHpKZ1ZLcDFwdm1YN1ZleEJvbUROWEpfcWRSeGZ4ZlZMLXdMWWpu?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "17:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "네이버",
+      "title": "LG전자 공식몰 1월 네이버페이 행사, 100만원 이상 결제 시 7% 포인트 추가 적립 | is보험 토크",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82ckxnUWhBbEpNUVdTYWZoM211ZUllcVZqRERQRHJaUm1LLWlvYUhUNmdSN0VoWlVYNTE1a09BY0U1ZndueE45MkREbGphejdZWVc5MVM5T3Z4Y3RSTThhR1lB?oc=5",
+      "source": "이즈보험",
+      "pub_time": "17:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "토큰",
+      "title": "아서 헤이즈 연관 지갑, 4종 토큰 이동에도 잔액 남아",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XeGFHLVhrbTRXbnlwalZhaXd5MW1ZeDlneDlUT0J6bHdpVF9OWmNfQTZoXzNWVG95UnZpczR3Zk96d2djTEV1bEFCN0dtZDRlWHllN2dyMXNXZjJST1A0U9IBZkFVX3lxTE5UNm1ULVVsQ0x4bk5UOWJyYW5uR08tSWhqVHh3X1F2d1pSdlpqMXhjZlNKWjlSbmhYRFZrQ2cwM2YxbDNsSFpPLTRpenBGSmlGT09NS0U0QVNCZTV4NUw2aHZ0WWc2QQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "17:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능 학습 기회 확대",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94SFpBMDZKMm1Pd0NwcmlLb3R6V2lIUmxOQW1FZG8xWUMyLXVvTTRBLWVlcERVeEl2UnhNNzBrVHFYc1NrMDlEc0UwTUtLVkVpM2pEY3I5eHUydXc?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "17:09",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "올해. 사상 처음으로 국방예산 70조 원 시대가 열리면서 각종 안보 정책에 힘 실려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRWWEyWGlpeE11Q2JNMURqMUpXX3R3aU9oQnJWNDVYZ3ROMU5tV1EzakhPNHhVd1RKdTRLZUx5cm9xRE1GOWFqZml2eFdCbXYyQzVWS0tIejVidS1aZ01sQU9qSXo4SU8x?oc=5",
+      "source": "정경시사 FOCUS",
+      "pub_time": "17:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순 외교장관, 재외국민보호대책본부 회의 주재",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZlJUSkZCZ3lvZTdnaDMxdkNYWEhhWWF0X3J0MUFIVDRURDMzNDFqNjB2dXBzSVJxVFlYM1h2R0lyOWg3RE5SeXJaUGF2ajBFTlZuN3ctZ0xBYWxWOW1DWjVpaXlacjFtdHpEag?oc=5",
+      "source": "샌드타임즈",
+      "pub_time": "17:15",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "정기선 HD현대 회장 \"모든 임직원이 AI 네이티브로 거듭나야\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01Y3FsQkpiMENCaGpqSGkzMWZlc3VYQjZuX1V4UGRtd3drdnlQWHYyLTJpdHVheElyS19uSURNMEs3dUhETWpYdTZSbUkxclBCZEh5ZUZtdVNFdXF3czZ2dW12Q0I2dw?oc=5",
+      "source": "디일렉",
+      "pub_time": "17:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVlRXRlN2LVRoTGpRcWE5bVVKSk5qT0ZOeEJIeENqSW9lWjgwZ1FyT0s1Z1hQSHFvMkRQdFNvYUJPcld3MmxNM1BydnJkOUtkY0NGeUtvUjhnWnduRGt0TEdvMlA1V2xqanJVZg?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "17:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "‘미 이란 공습 재개’… 정부 “국제유가 급등시 휘발유 최고가격제 재도입”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xNXFtaXRCV0NHZ1U4V3lfWUVPTXk2WFVBVzQ1ZlM0VDlSMHBCblFxWXRzenFNYUlsaEdIaEZPaS0yaE1xaHl1TkwxdzdmUXNxYndvazI4d0NGUQ?oc=5",
+      "source": "브릿지경제",
+      "pub_time": "17:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "한국은행 13년 만에 금 샀다…값보다 안전을 택했다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SaHdUR1dKcWRoWWowUlczUE5laEF5OXFTTUR0SGJZZDFkQWR3cGQ4ZVNLcloyeUJQNjFFZ1dmdnllcWRQd3NGVDZpbnhpcnlYWUhzcmtWWklRVTVPb3Q0emV5WVM4RFM1?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "17:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "화학",
+      "title": "美, 이란 화학·생물무기 공격 시나리오 공개…텔아비브 사망자 최대 2.3만명 추정",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HMDJBcUtUekJJWm9YZDRoWnZWSTFwNXpMSm14dDJxNm12YTRWZVRxTkN0ZGZPYWNaZm5IcURZVXBHUE1pOHpyTzBKLUpYeEZuWHUtbUNOZFUzczRtSVdyYw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "17:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인반도체클러스터 1단계 공업용수 공급 시작…하루 최대 26.5만t",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNnJ4M2pUMlB1OUtNWHdFZVhfZ3lfcjBTS2pDY3p3VE1WLTZYeFB4eHBpMm95QXJpcFU1VEtzdHZjdDRnMkNFRlhraXRGaXNubGg3U1JmOVh1QmJl?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "17:04",
+      "round_step": 1
+    }
+  ]
 }
