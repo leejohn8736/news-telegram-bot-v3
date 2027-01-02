@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -473,6 +473,238 @@
       "source": "한국경제",
       "pub_time": "11:38",
       "round_step": 2
+    },
+    {
+      "keyword": "인공지능",
+      "title": "경남교육청, 초·중·고 잇는 인공지능·디지털 리터러시 교육과정 및 교과서 개발 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1obTg2aHRiRjhoZ1JRRHBJaGtVdW1nblBVc0pYbnFTLVdXWV9Wc2ZydngzMjNwTVc1NTVKZTZPS3dFTV9B?oc=5",
+      "source": "더코리아",
+      "pub_time": "12:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "남북",
+      "title": "[신년 인터뷰] 김영희 남북하나재단 이사장 “탈북민 정착 지원, 생애주기별 맞춤형으로 전환해야”",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZlZKZ3M5Y1dBM0hGckg5U3pjZGZycUtXODBLek9BY1ZvZFlpSVZ0TjdIa250Sm5JRUtpNlRlM2dLdjZ2YU1VQzFjOUFBeEtEMDhvOUVYY0hXa2xoWlU1dmU5QnBmUjJpMjg3RlJsUUtRdXp0YlF6N0Ffdm9zck9UWTYwb2RyeFJsY0JkcEdRTEp2OU9sdzh6N2pnelk3dw?oc=5",
+      "source": "Radio Free Asia",
+      "pub_time": "12:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "美·이스라엘 공습에 이란 前안보수장 일가 사망",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rSnZpams3dnhpbUtzYU1MdTlpV0V0U0VVX3ZUN3lIZlh6Q2hmaEVXSjJZSWszVzlfd2hMOVg5WFlOTTR0TF9hMlhpNGRHR3pqM3FpeTFIelJycS1RTjhjZ1J0NkVkUkw20gFuQVVfeXFMTlUyVWlvLTc5MHFldkdvLThkSkdjaXZ0d2drbkQ0bHEwVTFSTlBwcTRiLWRuelpJdjg5eUpXSVpIaHhPeXFUOWstRW8wM09FUnlMQnFLX0pMUDFGTmt4aDc3NUdBSFp6b0dab1I5UlE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "[신년인터뷰] 박동식 사천시장 \"우주항공산업의 성장과 시민의 일상 함께 살피겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4NWVDeTlqbnpNaE84WlZ3dWN2YVlTUnk5RDRjU0RmeUVxTW9uNzdpeU1fRXdZV2h4QmJWYmdfNHpPRnZELS1VY21aeHJsMUNpWGFmS1FQcExDMGZMY0VaajFCNWJBSzFhbXFaYmx3?oc=5",
+      "source": "국제뉴스",
+      "pub_time": "12:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMGJuNnRfdjNWMGlQczdQLU85US05V0lrUUUtUmcxZ2x5U0ZCdTRmWC01dXZFMnBpOTlrMTNncmhYRTliLWE3eVQ0ekpuY1ZNeXNrUmNXaXR2MThZ?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "12:28",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "충주 반값여행 성과…8개월만 관광객 1.6만명 유치",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEOVEwdkZTQy12SXNiUlBXNmt2WTlqUkplZmVIY09Ea2tqbi0wWk9WNVJHYUlVWkFjYlY2UFFuMkhxUmZZWnVjMHFEeXFyU3VJajU4d1draHFTN0szR3pPNtIBeEFVX3lxTE9SVmdPWlNpWlNhMVhWa3k3T2F0RXRCUERoWHF5UUYwVVRLdlFiS05CZ2VlNVRkYmt4Vk1XSzNiYkxjNGxyeWRDRjhJS1IzNVRzLXpqNXFadXRqcThhZ19qOWU0b3lSa1Flb3Vpd25WaEt4Mjl0TzhNVw?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "현대차",
+      "title": "노르웨이 중국차 점유율 20.1%, 현대차·기아는 어떤 전기차로 경쟁해야 하나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5LWNzTEZWWGF2b0ZHa1pMb0xVWW9jZlBFY2daX1hnR0E1V0tQN0gzUUJUR1ZOa2NJQzJyQTdTVnNTWHJWcmlleENIVlZRTGJlREpQRzFzZzVYbUNOdWxlTDFGWGRvU3cwQWh4YQ?oc=5",
+      "source": "모터매거진",
+      "pub_time": "12:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "트럼프, 새해벽두 전쟁 불길…쿠바 나흘 만에 이란 때렸다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WbzF3N2hBMkpSeWlPVTRqRndCUWpxUmZmQ1pYQno4dXNuOXhYM1NZd0RIbG5hNGdiVW0zYnFxTlJ4YmhyY1BFaVFxQjB1V2toM1V3UHlkZkJKSnh5Sk80akZGRHNIYUlYbWc?oc=5",
+      "source": "SBS 뉴스",
+      "pub_time": "12:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "의료",
+      "title": "의료서비스업 고용 2.4% 증가…의료기관별 고용 온도차",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0QV9teVJfblJFalVhYlNJY1p2QkFuSnpvelZoNk9HdU1Ud1JHaHFnRE1KRFd6SmZxZ2VIVkdrR1plT3NIMEY2VFlvRG9GbXlYTGxzRXlKWS1YN3doZnlwMEMtY1hkSmx3NUE?oc=5",
+      "source": "경기메디뉴스",
+      "pub_time": "12:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[CEO 위클리] 삼성전자 이재용 2일 사장단과 신년 만찬…신세계 정용진 '마러라고'서 새해맞이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JWFV5MlBRVVhaemJXWmQzYVZ3XzNEOGdQRHRmcDU4RlJFbmNjekYzQUJzeXpLWE9IdHRqSUI3SjRtRVV3am1Ocko0ZWdsYnZldkJ2bWJkMkZjUE8xMWdzZzF5VmlOZG5nZldJ?oc=5",
+      "source": "서울타임즈뉴스",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "보스턴다이내믹스 아틀라스, 물류시장 정조준…기아와 CES서 로봇 사업 청사진",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jeGNuZ01BYzR2dE1mb3NkSHhvSXRUdHVvN0htdHROVi1lb1RPLVdkTmVtTks4cVpUMXdfcEROU3AtdDRoNWtYMHVscW50bzE4bFp3QUp4QTFNMUtzbk5COUFrMEhnTVU?oc=5",
+      "source": "제민일보",
+      "pub_time": "12:17",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "임창열 경기도의원, 구리·남양주 광역소각시설 대보수사업 협의 나서…사업 정상화 위한 협력 당부",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05Mmd5ODB4TTRJNkhpZWlkUGZFQk13N2VzdHU5RmxveWlZZW40WkpOcVV4OXp5aHVrdDdJRFUyaERHTDNxWlozVGFEWQ?oc=5",
+      "source": "더코리아",
+      "pub_time": "12:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "베니스 토큰, 2026년 2018.78% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04LS1FYThId3ltdEFBZmFjZnlLZ29oNkJXdnBoMTd6eUZFdUhYWXJ0a2F3NzF1WldKVFREbjBYaGFnWjZPZ3NENWpVczl5SFhIckdNMXlnLUdpSG1LbzJrM9IBZkFVX3lxTE00TGU3S2NxQTl3TFVTelRDTnZ3d3pBZE8tTGFGb3gxTmt0Z1JZUC1BNDBUdDRKc3FWSV81S2R1WkRuY1JLZWdoeVdaal9YY01OdHRLMWxBelpfdDVOVy1PTzc4MTZRQQ?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "12:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "대만 부총통, 오스트리아 깜짝 방문…\"문화외교 위한 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0YkJVTUNZZmZnZFhvMHRKWUVtdjdSd1RQazNGMVoxZlNfQTBuRjU5WE9JSktUOEhEYWxWbTNVM2RMd2Fid08wQ1p0REx6RmNWaHphbFREbUlEMm_SAWBBVV95cUxPMHpUSm5BcTJVZjZaM21QR0FIbmY5c1dZVlNxQnBVcjI5QXRkdzN4Qi1WMmN2OURSVkR3OEUxYlFOSDNQSEtIMnJsR0lmNGlWWGNMY3JfZ1VlbWtWUlJldGo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "12:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "반도체가 만든 대중 흑자…석유화학·철강, 반덤핑으로 버틴다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkMHo5V2NkMXpnUF9fRFYxbS13VVRrZm13a0YzdzR3bGh3ZHoxSy1TZ192RzRNOC0xMFFwYlp6QmlPVzVLVjkyX1JTZ1pkbTQzZXNSd3UwOUVLTlRYVmxHZEtUQ3YzQ1NMVFJsNHk4cmQwWDlS?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "12:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "K-조선, 고선가 선박 인도 효과..지난해 수출액 343억달러",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lYWd0aWRXaUxQU2YtQU50NXBSTXprQXBfMm50SnV2M3AxT2RMYnNyQnZvcFBqbFlQWEUtNkRCOEtCY3ZRLXRuMkp1R0NrVHRvZGc?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "12:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "세븐일렉 ‘헬스앤유’ 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보까지 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzYmdNZEp1VGJIQXdCMHhIUjlSRHpqV25CZXE2MHZySmh4aXI5ZFN5WjQySDJLSkdZM2RDeXM5cEV3am9BMHNQUXR4SUw5cmg1Z3dzMjVwNnRzQTdibkNyMnhnUTFPVVRVN3luZg?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "12:09",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "크립토퀀트 “비트코인, 2026년 바닥 형성 가능성”···2027년 반등 가로막을 변수는?",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONGxDS1hLVWZPMV9DX0NoOUppemFDdml0R2t0Q25GMzBCcEFfYTRTdk0xbzJjSXpRTGI1cGdJQkVocy1CRDdCdHNnUDVGZl9XUmZyd0hxQ2l4cFhyUGJ0TVhzLTBGTHVydmRTX1RnWlE4WGF4dDk2OE9UTzBIbzd3TG45S3Y5M3plb0s4eEs0OUxoZERUSmJnNGdrYTA0WndKVU5INjV5SERsZXdjNlNKbWkxM0Q1QVZXMExOMnJEbGcxMjlRSVA0by1aejlLa3ZVc3hjaU16c3dKcGxBTUJZYTlPOFFVdGJmQXB3UGdaaHBpTXRxWlBfTGJXeXFiTW81S0twaW1kWlpiVlBiRVFhd0lfNm9XOHFJdmZ1MHo0b2NyZUE1MEY4MGNVYw?oc=5",
+      "source": "Benzinga",
+      "pub_time": "12:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "구로마누스DC PFV, 구로 렌터카 차고지 데이터센터로 탈바꿈 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMV9qZXcxS2J5aTZuOW1KV0xaTlhQZEVkZEc0Qjd1ZF9HVUJhUFBOSkV2dzVpb0pjRXU3dzBuNkxIRk9zTUlsZjFsX3I4QlpOZzJ5X3BWR0g2WVBCNTJfZHJOQ0R0bGFsdlZUaGRPRy1udUxkYk12TFBJRmxCX3A0c3cxV1o0NXdJM1BYQ19wNA?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "12:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오게임즈 ‘우마무스메 프리티 더비’, GS25와 2월 9일까지 컬래버레이션",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lX2IyZm5CUHhmYjUyTTVWNklUODJ6MkRGd20td0I4X0RoUHZsTVdseGUxYXFHMDlWM2ZBblM4SnA0RHNRWFdmSjlZbnRvaThHZk1IWl9lNGs3UDF1SG50ZEg3LVFTRE0wYWlVZQ?oc=5",
+      "source": "워크투데이",
+      "pub_time": "12:21",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[신년 인터뷰] 김이강 서구청장 \"서창 호남 반도체 전진기지 육성\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySDVQS0c5WUdfLXpRb3JYeWhhN1VsYldrY0pjMWh1NkJ3WTg0amhyYnJ0S05uVWJKRmcwUGxSUFYwaGJ5eF9RczNpS0NPeTdxREFZUWJhU25PWFI4ZlBHTw?oc=5",
+      "source": "아시아경제",
+      "pub_time": "12:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "보안",
+      "title": "구글·앤스로픽·미스트랄 겨냥한 AI 기술 탈취전…속도전 늦추고 보안 장벽 높인다",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXVMeGFhXy1QTFFxRmhLbzA0ZTZ1Y3BlOVkyQU1rWjNzVkVhc2J5ZF8zSk1pZG5SLUJERkU2ck85aGUtRHpzWEdRc25jMTFPNW9ibkxtaU9UZ1BQZjNrR0I3RUVnYnhxQ0Y3YzR2OGdXYXczZjhyMGNBRjJxU2FvbWJjb0h0OWo5?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:25",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "[美 이란공격 재개] 이란 안보수장 \"역내 넘어 美·이스라엘 이익에 치명타\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TGFBQjBxejVTWWNqelMxc05YbUFucmxVMFd4Q05zb1A4VDFTMWVmTXhSVXgzX3lmTFFFYThHTGp5U0U3bm8zNVR5cjBlX0daUm5qUHpIeWNxYWfSAWBBVV95cUxON0lWQ0VhVDJjQm55aXJkZ1NOaXhPS3MxVVVaWlN3cjkwT29kbS1XWFFQbkxBYUlFS3gtaVh2ZG9JUjVNV1NTbGR6ajA3VG5PTzR0bDV1ZGNhaHN2X3JqQU0?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "12:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "정부, 휘발유 최고가격제 해제 하루 만에 중동 긴장…유가 불안",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16U2p4S1hCVk5fOFgzdVVUUGZUTEtUYWFRcmhnUEJSZUNObXVVVmtWdG1aXzRneHQ0VHB2eWtNbkZSYmZvMzZRS09VdzRpaDJEUDQyekhVWHVpclpqTUxZeDdpM2ZWbWRXLUdrakxn?oc=5",
+      "source": "주간시사매거진",
+      "pub_time": "12:23",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "우리 집 막내는 로봇? 밥 한술 못 떠도 이미 '식구'...공존 택한 일본",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fYWR5eGNjOG9tY0czd2hrZnhuY0dzVDUtbkJSS21hYzJ5Z1hBc1RWRjNhRGx4dmdOdWpTdy0wajBwUEZUTU1aNW1DM3FJZnBiM2Y0X0VUTnl6ejJTejY4V0EwUG5WSFHSAWxBVV95cUxNN0lPNVRhYjJtelBfZjNpblhlMVhLMXNTMzdHQkRFd2Z6VndoS1BQMWFDRE1OSUQ1YWtUQ3hORm1RbU93dS00NmdmaUhpamVuTmo3MjU2WHF4QUdkSXNYd01yYklwVVRxb3Y4QjY?oc=5",
+      "source": "머니투데이",
+      "pub_time": "12:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "구리",
+      "title": "구리문화재단, 발레 뮤지컬 〈미녀와 야수〉 전석 매진 속 성황리 마무리 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LakprZDlvcEVYdDBrSTJkdTBwVEtIS1FaRi1sd3U4Rm9Fb3hRVkhLYjA4aEFsQk9ld3ZCekRjeXJnZExENURJdGFfcw?oc=5",
+      "source": "더코리아",
+      "pub_time": "12:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "네타냐후 실각 23일만 이란 공격한 아이젠코트…“미국, 외교 수명 다했다 판단”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lTU4yVk1nTThHZ1RvLVVYN25XazY1NjJJVlA2eWQ2RDJ4d3VZOUltMERhSmQ0RER3YURSdFlKRzNBMWZBTGIyMUIzdVhSN3RwZjlSQnh3?oc=5",
+      "source": "중앙일보",
+      "pub_time": "12:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "북한 조선중앙TV, 김정은 기록영화서 ‘강릉 무장공비 침투’ 8분 37초 통째 삭제ㅣNorth Korean TV Cuts 1996 Gangneung Submarine Infiltration Segment From Kim Jong Un Documentary",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByVVFFTk9lazR5N2ZJdE9NNVI3X2JLYWJkd3BvR09McTBhLWFVSjUzWW5YRmVTUDRsRlhHOFNOWDFKek1aUzRvbF9TUVV1MXdLMTU0ZHQzU2tMWkN6OTI4d2pXOWZZMDVhMjF2VFFmdGdqUQ?oc=5",
+      "source": "글로벌휴먼타임즈",
+      "pub_time": "12:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코인 5%↓",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVRzVNZTI3V0JsVXgyTWU1Z0JXUUpnZ0hNNEYyMy1oQVZ6SldoMXlScHlXTHhuTFFmZFlGeHlDUlA5S3pzNVNkVzVvcDdjaThDai10NlRlMVlqR3A0Nk9mc1dySzI3cTRX?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "12:01",
+      "round_step": 3
     }
   ]
 }
