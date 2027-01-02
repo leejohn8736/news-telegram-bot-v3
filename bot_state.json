@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "비트코인",
@@ -537,6 +537,206 @@
       "source": "머니투데이",
       "pub_time": "15:04",
       "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "꼬깔콘 1800원·마가렛트 7200원…새해 벽두 과자·음료·화장품 줄인상",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94SUxEQUt0T0JrTWZKcTdCakZTNnNkdjQtbnRqQWU3WlB6MnJLX1RNVzF6NzhnTXVTeDhKSEhDWEFMVi1wcTdkRksxM0laTlJ0WjVHRjNUTzZ6OXAxMkdRM05tbnl3Qlo3?oc=5",
+      "source": "공감신문",
+      "pub_time": "15:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "작전명 바꾸면 또 60일 전쟁?…트럼프 '전쟁 쪼개기' 논란",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RjdsNC0zLWozNi00WDZXbk9uNG4zcXBNdEFrZmJkRFpXMVhYdVl3dHItLXJaSXNSY2thanljMGpsdlNyM2NvOGpsQldNaFFQajAteXlBd0xRU3Rf?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "AI 해킹 우려에 캐나다서 현금 인출 급증…금융당국 진화 나서",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BWWdER2t5bmF5RGhvcFZjaFZ4X3NDUEtwQkc2TkpPZ2h5b3hqbjBCZWhMZGtMTkx3dlJXWWFTRnV3ZVlBbVVrSWR5Vjhfc1dGcjB4aDdLaWd5QkJTbHlEeQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "15:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "[기획]③2026 TK 상장사 증시성적표: 경북 상장사 시총 1.3조 증가…한화시스템 효과",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdUpBMkZjSFZxOTRYaFhFUENGXzUwVGZaV2Zya05PZG9KUWNPVXA4U1Jnc0lMZGZ1TEZ0T0w4c2JOZkFpeXcyb1NsczV2eFBwaUpWYS1tVHlIdw?oc=5",
+      "source": "경북매일",
+      "pub_time": "15:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "이란 공습 재개에 유가 급등 우려⋯브렌트유 다시 100달러 넘나",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OZ0FkVlNrN1Z4Q0JKNEdkcFZWeUdIeHhRUGdYWGFmUmJUWkp6Z2QxeG0yQy1OVS15cGRBbl9wd2JuQ1I3WGx2eHpIZFM?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "15:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "AMD, CES 2027서 AI 기술 경쟁력 과시…로봇·데이터센터로 사업 영역 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lNVhfWWFwSG9TQmlLU0lpS0RYSEZqMmRGdTFwMFVuOVo0aGhnV2Y3NUhsblZoWTZBT0JSOU9RRkVYemx2WGJXR1ZlTWl4M3NKOGFiOXhVOGF4YnVwTXFWRjkzY3NsMGM?oc=5",
+      "source": "제민일보",
+      "pub_time": "15:49",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "이전 PlayStation 4 독점 게임이었던 The Order 1886이 DLSS 5를 통해 차세대 그래픽으로 PC에서 출시됩니다.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNnhJUHRVV3ZyUWJleGFUUjBEZE1YdEN2Ulkzc3dCZHZYY3pwZjZIT3ltZFd0S1RxZy1PMDZyTEJBTkVrMVNQbzlqaXl1d244U0d1enJWZUg0aHdlM1d5X1kwY0syZlZoSjQ2Q241cE5nMmQxbkRTVnp1YkF5bUI1UXh2aFlqSU9yXzM4M3c3Z1pTR3FFWkhwYW80M0h5cEJpZG16WU1yeGlhOFlCVjFfbUlXM09pVUZnMnFhZHBSSTJ1NGNxbDNJWEZ3?oc=5",
+      "source": "GameGPU",
+      "pub_time": "15:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "현대차그룹 로봇 시대 열린다…현대모비스가 핵심 부품 맡는다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsY19taFVBZk52SFlGUjVFcWRIZ3ZxTjdUc0pHdTVvNnQxVENYMlhlYnhtekxFQXZEN3lBa0lUc3RaMUprMF9pak1nRkZEUUZwMlhpZEFkZDc4aUJ4ZVVpNnU1R2Jndy1RVjdhS0Y2R21Nd1E?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "15:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "이란 공습 재개에 비트코인 4% 넘게 급락⋯4만7000달러대로",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82U1RtaUhEVGtiTEFvdUxtd1ZZQWQzUzlFbnZlV2ZGTHpPeExacmJJNnI2OXdkUFh3UkcyWmtaU2VuRDZrSlQ1S2tMemc?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "15:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "피지컬 AI",
+      "title": "CES 2027 6일 개막…삼성·LG, 휴머노이드로 피지컬 AI 맞대결",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jNlUwRmxSNll1bXd0ZllNYnpqR2pKb2ZvQ1JJSmRVOUxpYW1IcWpJYXNGV2lOcDJhcExiV01DU0E1b0ROQ1RCV2VGY1FNeW1vcGg3Y2VNemdJN0pXZkRrUU1HUFhmQkE?oc=5",
+      "source": "공감신문",
+      "pub_time": "15:58",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "연휴에 만나는 ‘뷰티레스트 블랙’… 시몬스 정상 영업",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zWXVBMXNWdmhKQUpQWkdUX3RYRnBVaHNHWGROcHRaRWhlbHN1QnphcUxxUWtObXBqRXhLbG90Wm1OSndMQ245bkhUa0VPTUNkakh6c0V5NXo?oc=5",
+      "source": "뷰어스",
+      "pub_time": "16:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "인공지능",
+      "title": "인공지능의 인간 통제권, 기술적 약속에서 법적 의무로...프런티어 AI 안전 규제의 새로운 국면",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kNkFQeWwweGNFVnZqaEdLdml5WnYwS1FnRkZVS1d2RDBCUjlwRDhqc3RWNWdJWDVaTXJkcENMWkJ0WHJjOUNDNTdTdXpCUUdEU3dhTWRKN2M3OHphSDIzMXptT1Jta3c?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "15:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "현대오토에버, 그룹 보안·AI 데이터센터까지…2027년 기업가치 달라진다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EbmZjeXlTbnZ2MDJfQW9US1B6TUVQZDFoVVVPcWdOMG5QbFk4eVlTSW5YNlhEQXZsWmZ6dDJMSUdiaXdDTDRmTFd5d2Y4NkRMMTZMaGRxRXJuM3Z2a2tEQlF6OWNhSk1TLVJlQUU1X2laWEk?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "15:58",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "충주 반값여행 성과…지난해 1만6000명 방문·24억 소비",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xQ1dCR2FOX1phOHU0NkRUeXZZekQwM2s4S3BIOVZPZjJ4Q2FvZU92Mkl5b0kyYUpPbnpWWi1WSWlHUmZzMkt2aHlnSGY?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "15:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "미 정보수장들 \"이란, 공습 전 화학무기 탄두 개발 가속화\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcUhLX2FKUVNHZGFwN1IzendNU3VCd3ZvSDF3NWJ3ZEFZZjBnTG1rcTJTNWVlNW9JVFNDZ0JmTVM4VTdMRFJmTXBJak5CZkdyMExndEhpcWR4QXZH?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "15:51",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인특례시, ‘용인반도체클러스터’ 1단계 공업용수 공급 시작",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTNWVDQkh2aE1fU1ZaRXVNd2lMTW9xSnNaRWxDX0VqeGlfV1hBdGlPdkc2d0lUNVJxZ0JDRWJIX3d5NENmdWpyYTFkWjNWNTNxRHpPYWMzc3VzbHVDNGEzMQ?oc=5",
+      "source": "경기경제신문",
+      "pub_time": "15:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "해킹",
+      "title": "시흥산업진흥원 개인정보 유출…그룹웨어 이메일 해킹",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTU1WWHdQempwQUVqRnJ4MTJka2UtYWZqSjEwUUN3bkVvVlQySGZCQllwX1dXb013dXpYSWY2ZkhfNW5JSHVxU2RiUDdzSi1Xd2ltbVdWMHZFaUHSAWBBVV95cUxQc3FXWC16WTVnR0E2Q3BLd2M0aUJZT3JJa0tteTZzUWN3LVZ4a1c5cUtJdUJNTS1FLXc2a2M5YTBHbUlBZEIzaGlwMFFyS0FKTVktWko4a0VJd3AtRXNtVDc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "15:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "[기획]①2026 TK 상장사 증시성적표: TK 상장사 시총 4조 증발…대구·경북 희비",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtN3F2TENxYUllVkVCWkE0NFMtclQzRTQ4ZVQ5Y2R3ekgwQ09aeVhHaERqUmpHU2N1NnI0WkdBemw2Mk10ZVF0b1U5QlVtaVloUGRBRVU4U0s0UQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "15:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[美 이란공격 재개] 국제유가 재급등 우려…\"해운·인프라 장기차질 위험\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14TXlHMnI4eElfbVgzOXc0X1NPQWI0SUg5Z1BEXzl4b1l6Z3d0YTZPbmVwMUsxSnV0Qk8zd3VVTTQ2Q2tzRXFlOFBXS09TMkZWMzAzejV3NFFucVHSAWBBVV95cUxQXzNfWmx1QWV1Z1FZU2VuWkFFdFE1UzhENWRfaTlra21yNmRkajNEYjg4bm1xX2FPcXlFdFNicmlyazg5MjFOdXNZTzJ4NkYwXy00MVcyUU9Fc3V6WVRicEo?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "15:48",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "인간은 왜 'AI'와 사랑에 빠지는가...이재현 서울대 교수의 'AI와의 성과 사랑' 출간",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLNmZudUc4UjVFdWpiNjBhY1VmWlVtUE8zVXhLdERYQTVLblZCaUhBRE1oMUZhRmIzQ2pTT3k1N0JBVjhuc0tUYUJIZXZtMjhIVV9wYnplV3lpQUFhc2IxQkdhWXlDcWM?oc=5",
+      "source": "교수신문",
+      "pub_time": "15:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "자동차 램프 만들던 에스엘, 액추에이터까지…로봇 사업 본격화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QaVhlOTFKWkI0UWtHWlZQcnJKUXpWMWhfNUJFb2RBOXJqQmdJUVNLdFBEQWlDaVpnRXA3Y045OFBPd2p4RWpETW51aXdHbjJ5TWIzdGFDR3EyVkJ5R3dTejFQTV9fUnVqZlowZVZDTkU1NWc?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "15:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트디어, 이번주 비트코인 280.3개 채굴…전량 매도",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CenAyZEpyNWsxS2VYMkRxcXJNM1Z6cWNnYmxJSHJZcjFGbkRtNm85NU9ZUk15V05xZklkSm4tRGNBQXFVZ0twY09kdmJGQUhL?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "15:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "보안 철저하다더니…이란 ‘포르도 핵시설’ 공격 당했다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQVGNXUm9kUXFFSklUMkV2OFVvVFk2VDJjcHgzRWdZWWZzRnA3QXFqdlFwV01LcFNtX3ZDNjFNcTk2OUhGOXJSdmJ1UlVlcWxqUGJmcmhn?oc=5",
+      "source": "중앙일보",
+      "pub_time": "15:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "‘그냥사람친구’ 이서진·한지민, 티격태격 벨기에 여행…최고 6.8%",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VLVNOanB2VFJJZ0ZzWWxyS21QU21uZ0wzZEdVWkJMQmtVcEFiMHk3OGkwRmJnRk4yR1UzLWVXQnB4OXoxcG0wdFZZX1djZ3phOTYyRVlOcGs0ZnR3dWhMaWdsUXdMZw?oc=5",
+      "source": "매일경제",
+      "pub_time": "15:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "반도체",
+      "title": "[케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”… 케이던스 ‘에이전틱 AI’, 르네사스 차량용 반도체 개발 공수 94% 절감",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdWNwWHBzTnJyWDRpbUs0b1JiZU1zb3lXR3NxaWY1Tzk2ZWhfc2UtQzk2WUdObkZaekdEeUYxM3BxY19fYXlzUEZyeXpsUkdhbURIY0ZkMnRERGJrckJN?oc=5",
+      "source": "헬로티",
+      "pub_time": "15:33",
+      "round_step": 4
     }
   ]
 }
