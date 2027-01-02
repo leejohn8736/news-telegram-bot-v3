@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "비트코인",
@@ -153,6 +153,182 @@
       "source": "테크M",
       "pub_time": "14:09",
       "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 갤럭시 버즈3 FE 블루투스 이어폰 살펴보기",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tQzhwaTN5Mm55TjZWeWpEMzZnZDZweUFJeUJ4RTBJWFdYOUs1ek1pazFCUFpqVkdBWkRKMnZkS21Cay0wT1JIR210VQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "14:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "미국 증시 휴장 사이 비트코인 급락…중동 전쟁 공포 확산",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pbUhuVi1hTnNsOUZvSUlpMEYxRUtCejVrZ0JsajFnZTZiR0VoOW5LajhzMEg4dndNSC1KZkVyRlNRa2JPR3M2TFdB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "14:44",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "[2027 의료제도] 의원 초진 2만1210원·재진 1만4030원으로 인상…인구감소지역 진찰료 5%↑",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5za01GN1RCaHZMS1drVjhtbHlGTW16Q0x5dDNjelJ3R1A3QjluTWY1X2s2YU9hcFBVS0pRVlJ3SXhaQmRRWFVWT1liMUkySVJYQUp0NXhBbw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "14:38",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "이란 안보수장 “전쟁 가담한 모든 이들의 이익 강력 타격할 것” [미, 이란 공습 재개]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHdDNXZy1hQUV0RFRnSG5JbUMtb3dVbWlqT0ZnSHByUlh4QlVOTnNSV01BTVhCcmVUSER2TWVqX3lSVDVWM3Z4T2tRU1NVeENIMUoxVlBsckMxZw?oc=5",
+      "source": "경향신문",
+      "pub_time": "14:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "23조원 기술수출에도 주가 38% 하락…K바이오, 올해는 투자자 마음 돌릴까",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obTlBMXFyMWZLNFltVzFrZjRfUWFkV3VQak9sNnpnY3VpQWdpSG01RE93cXhkYUNubm50MWxTZnhwdjIzdXVQZjgtRnJqTjlVQjdQZU00eGhHQQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "14:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "갚을 돈 240조원, 현금은 760억원…헝다부동산 결국 파산",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sM2FmNGlpbi1jUGk3Si11NzYtRmJkUnV0M2VPWFJqdC1yMEhSSWpYQ1Vnd0RNOGNFcmo0b1hGZnZta3E3SERGcEdZc3FQVFNXQk1zZFJHakZiT3JTR0p1RUp3b04wZkU?oc=5",
+      "source": "M이코노미뉴스",
+      "pub_time": "14:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "재외국민보호대책본부 회의 주재하는 임웅순 외교장관",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56NVZNOXRqR1kxSUZfNUE4NjktRXY1Q0JEa084dFpXWUVGNkxPUkVkekdNby04U2hsNVJiNTdCVFdvVmYyOGRSQ3g0WQ?oc=5",
+      "source": "뉴스1",
+      "pub_time": "14:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "장성군 행정조직 확 바뀐다…AI·에너지 전담부서 신설",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zWnF2MUZYSXBKYlhBNlFBMDc2REc4Z19PckNyOFZRMzdhTzlDSWVabnVVeHR3UGY3Uk51QXJRWF9UOEMzLVhkUDM3MFlfb1M4TEVXYmN4eEN1TGlDQ1NOSkt5Y0Y?oc=5",
+      "source": "베타뉴스",
+      "pub_time": "14:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "조선",
+      "title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자노트-②조선]",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jeGpBamlXVkVIR2QzMnhORDFBYjJqNnhuYlFCWUdxendQellYMTRQOHI1T3B5clp2QzBYRGZaWjZFODlQaXRiZTluWW9TaTk2TUlnWjZST09Dbzg?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "15:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "새해 벽두부터 중동발 악재…비트코인 급락, 4일 개장 코스피 초긴장",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmX2lCekhRcUFfdHBfbkszdHZ0NkZIazNtOFNsbEdONkd0ekptV2JLeUxoVTVCYzBnWEsxcGJTYnNMN0hIV1N1UGtNQWxKT2YxOTE0U3M2UDRXZw?oc=5",
+      "source": "경북매일",
+      "pub_time": "14:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[2027 AI분업 원년(1)] AI가 일터를 지배해도 인간의 4가지 역할은 부상한다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBweWZGeTAzbjIwcGwweEN2SGVDd2lyREsxeU9yYnpjd0s3RjNyQ05iZ0JDMk9abjVaNlctQTlOa21nX0tOMmJwZEMxeEZmM3R1WHhnNlBLMWFPX3d0T2c?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "15:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "용인특례시, 반도체클러스터 공업용수 공급 본격화…하루 26만 5000톤",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPQ3NVQVp1QnlsYWJ6UWRXenh0OGFIeGNCc0dCMWo5cHUyM2R0dk5XLWFtRTJMQlhaSnpnVEJBdG14OGJxejBOMGhDc21STlFjRjVqRjJ6UjFHSE1LUXFFTzRsbDRYWldFbHZn?oc=5",
+      "source": "일간투데이",
+      "pub_time": "14:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "이란, 걸프해역 유조선 입항 금지…주말 유가 8% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDNFVUU2lVRi1nUUtvM3ljVXpRbkItM25JX3NSUDl5WWtzLXhORkNnWjRnb0ZaYWoxX3ZhbkFadmVHVGNabWVmRFR4QjV1REdG?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "14:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 서린빌딩에 핵심 조직 집결…SK이노는 수송동으로",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5weVNSVmFfUzZSemVDZ0E4N3A5Z1ZzS1FfNkViemxsMGxzbWN2Rmp5VEEzaS02N1pmR3J4cXNvOXg4SjVyWHdjQldzSHhEUkpQejV6aTMtNy0yZUJSREFlUEtwdTA?oc=5",
+      "source": "매일일보",
+      "pub_time": "14:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 메모리 현물가격 하락에도 실적 자신감…주가 반등 가능성",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JRDVXdjV4T0g4amd4eWpDdFVHUTREbTVJRUUyUWhqZHJQei1jM2tyb1ZfM0dtLXBSUHFRRW12bFZMUzRGeHAwR1E4UWxJcDl0Z1BzMlNTTUgzX2NGbVdqbVJCcEZFT3FMX2piVWhkcERqN28?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "14:31",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란, 유엔 안보리 긴급회의 소집 요청 \"美 침략 전쟁 논의하자\"",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ25oWnVLdS02ckx1dFVrNUFFQzk1clBFejBZWXNRb3pqNEVSQnVFcjFzeG1xVW9OSWpLN0ZEdzYzNUxGbHdSb0ttSHoxQlNtalJhb3pYOW9hZmF6MGxvZU5kVU14VXBKTXVZTkl2TzBFc3NMcEtsLWRLUE9xemNvRnZJNTUtRVJ4QVl3N1VjTkJLa2thcE5FdEJ2TUJVQQ?oc=5",
+      "source": "조선일보",
+      "pub_time": "14:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "빚 240조원에 현금은 760억뿐…중국 ‘부동산 위기 상징’ 헝다 핵심 자회사 파산 선고 [자막뉴스]",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaOWVZaHVvb3IxWjBNdnRxbWwzMmZZcnY5OW91RVNoaFVYTUxoRmM2YlE3OWZ0OFk1MXU4Z29vYXVNRk54Z2FyTk9iLXd6dWQ0eEhsUDhDSHBuQkYzRGfSAWNBVV95cUxNX2o4dENGV1pxYzJyWnVVRlFkWXZsUjRzbUZzbEIzUmtqVnVDalpKbDJHb1FpT1FfQWM0UldLT3RZV1VhWmQ2N2h1cHF2bEQxcmpleVpRaUZWRzUxem1WZXdvbmc?oc=5",
+      "source": "채널A",
+      "pub_time": "14:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "외교장관 주재 재외국민보호대책회의",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sQU5zelZEMGFnS0N6TnBMZ2NVR2wxaW1wRnRkbjQzeE1pbE85VUMySkVFRzRGbXhZOUVhZTlrSmlMWXY2VjJ0NjVCSnMyZzN5UElvSWpzVFZsVnIxZFliWg?oc=5",
+      "source": "뉴시스",
+      "pub_time": "14:45",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "겨울 소나무 잎의 색소, 남는 빛 에너지를 열로 흩는다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RdWNkak04SWRDT3FGQkFKMEsxbWZKc0x2SXgySi1fOHBYdlVkNzk1SFhSVXMyNzNkX0dYVXZONnIyMjlCTkhKZ3QtR2g3bnFlc1dPTktZSFAzdEF1SDR2Q2l1WE15QQ?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "14:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "숏폼으로 조회수 5천만…기업 광고도 ’AI 시대’",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xWFFLNmxoTV94VUhucG5mcXdyd05kaFRZdmdscXZ1RVBGVE5xekRacS0zVnlJV2U1YlBreXFqcXZhY1lGN1hSeXMzTW5GOFZfUTZKa1FIeFAtZ1U2eFFmakFFdUY3S3c?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "14:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "[신년사] 이상일 용인특례시장, 반도체 가동·철도망 확충 앞세워 ‘150만 광역시’ 기반 다진다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oYmNzN211Z2xhSnc0ZF9DS3drQmtseEVJWnpsT1ZQMEt0SE4tRjItTG9PMzdIY25WZy1LQ1FlQmpKTXQ4a2tzNWxlWDUwWTA4V1BJbE00czVWTkNRN0FNdw?oc=5",
+      "source": "NSP통신",
+      "pub_time": "14:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[신년사] 곽노정 SK하이닉스 사장 “AI가 세상을 바꾸는 속도보다 우리의 변화는 더욱 빨라야”",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PVkh1UWJfZnRCcnRVaW9FSVJmdUdGUk5tZEd6M3dIWS1GZ1htRW00WWwxdXUtZi1Qci15TW9NdlF6cDdha3pEaElsYUpROVNWUGJmeGlQeW1seDlnbFhBUU1ONURNb3UzV1psSWZkbk44VndRbFI0bDYtM28?oc=5",
+      "source": "더파워",
+      "pub_time": "14:52",
+      "round_step": 2
     }
   ]
 }
