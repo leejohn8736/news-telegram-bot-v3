@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -681,6 +681,166 @@
       "source": "녹색경제신문",
       "pub_time": "18:42",
       "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "정부, 중동발 유가·금융시장 충격 대비…24시간 비상점검체계 가동",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd3JuYXd4X1YwSUc0N0E2ejFKaWdMbDFMNGFwU1RIelJYdF9EbERMOHBTYjg1QXdBVHBYZnpydHltR0E5Z0tUanc2bmV2ZmVOZTZNakhBNy1lb3I3Rmo5N05GTk5rSHBfQkpRX1VzUdIBc0FVX3lxTE5OcWswTkpRaTNqOU84X3p0STJFbldPMVdnMTIwME9TTW82WUN0V0lTTm9MY3VKb1RhWWtfMWRMS3FQVm05OHhmVHUySDBOem8wQ253dGxWV2pUejBfbjBMNlJhSHZlWUVqNDVLX2F6c09iRDg?oc=5",
+      "source": "대전일보",
+      "pub_time": "19:21",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "스페이스X, 미국 425억 달러 통신 지원사업에 제동…스타링크 경쟁력 부각",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Z1ZGNkRFTUVQeVQ3eG5PNjhSeU9YNl9XTjR3THE3SVVHUFNYMDZlYXd3a3lZVFA4b005Q3l3VGlidXNULVlCc1hkbDJjUUZYTHpoRG9aQk1SODBQdDJCdUNueFJUXzQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "19:09",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버파이낸셜·두나무 기업결합 불허…플랫폼 독점력 남용 원천 차단",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82aFloMDZBWDRzeW0wb0lLdDk2NXNwOXdJLU5HMWNGUGRkaGxoWFBUaFZOVzl2ZC1NT2JNS09TaFNza29iVEpyMGZYd2NDUQ?oc=5",
+      "source": "한국IT산업뉴스",
+      "pub_time": "19:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "귀여운 동물들과, 대전 카드게임 '케모후다' 2월 출시",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BOTJnY1BRSE1QMGxwTVJWU0tfaTladjJkSWZpdzNQVS1zRnlBUG5fZ0cyR3YyOUxSUUZpWDJCdnNxRnhNcFJib2VFYVJSRlhEdWtWSks5UTjSAVtBVV95cUxPU19HamQtbmVFejItcnRyV19rM3VQa0hZaEppWlF4VnhzeUtZdmlEVThELTFJbUpmVlpTRXRPQU5ESmpkS3JvVnEzNVpSeUdfUXE3WVZYamEtMEx3?oc=5",
+      "source": "게임메카",
+      "pub_time": "19:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "금리",
+      "title": "[금리·물가 예측] 연준 금리 상단 5% 도달 확률 하루 새 20%p 올라 57%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPdmRkNExXU1o4Um5UdWt1Z1dPYUVhalRVbDlBQ29WWUxIM0RKNGgxR3BBWENEOU4ybnN3dkZBTVV5RnpTaHRGU2VB?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "이란 혁명수비대 \"美 화학무기·암살 모의 주장은 거짓말…역사적 대응\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53VXhfeXQ4cUtCRm4wVDhCVy05akJXTkhIR3pZSlJhbGM4ZFcxdXpIWFU3SGZkck5WV0J0bXZTakUxMEgxMDF4enRNN3hJWWpNQW4yM0k3NUowYVRpR3R1ag?oc=5",
+      "source": "아시아경제",
+      "pub_time": "19:19",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "제주테크노파크, 사용후 배터리 활용제품 100대 보급 완료",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51VVN4U0NkRlMzODR3QzJZVUxXX3VEVHIydi04XzVUSjJPdC11N2s4QkdDTll6NDczanVKNDh6REN2TUZlT3czOVRieS1YX19oZGV1M3RiUUl2RzdMa2pMRS1Jc1BqMjYtcDFiSQ?oc=5",
+      "source": "뉴스N제주",
+      "pub_time": "19:08",
+      "round_step": 5
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[코인 예측] 비트코인(BTC) 4만 달러 확률 36%…이란 공습에 14%p↑",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PWUVrLUQ3cXg2X3QwM0VoQ0lpWnk3THVKMmEya3N4RHdnNkNZSVdTZ0J2SmpkRVFrOEdUVHRSa2JsakJQM0EydGF3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "19:02",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "㈜GSL바이오, 취약계층 지원 후원물품 116,000,000원 상당 후원",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNG9FWktFalhObHM5TldMSG5VdFdSTFMtMGRMSTZkQmxPVWRFT29wVWJUYk42cHQwdnR0NXRVUklLNEZrMUJQQ2d4MFg5RFpkOTl6ZG1vOGlfUnUtSGdoQzloTTJhcXMycjFIdQ?oc=5",
+      "source": "뉴스N제주",
+      "pub_time": "19:04",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[속보] 또 전쟁, 청와대 “국민·기업 보호 조치 지속”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zczFSNnRpT0N5d09XaXdRRVRGemxnbWlFdmVfV1Y4Uk93QUxKWmZiQUxsQnUweVhYNElfSVhZdHF2NjNuNURyYzFfM3dWQWlTR3VRQk9qY2R3UFRpQWRYRDhaay1Lc0tzbzc5RExRT1U?oc=5",
+      "source": "미디어오늘",
+      "pub_time": "19:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1keVZVbjRXU3dRQmlJaG9vc29ZOG9QczN0UngtbFRDN2ZjTlc1S3dOZWxBVDRmYk9XWnAxS0VPazVpenRVLWNVZW9QdkFkNloxLV9MT3FXR2hFWTdDM1I1QngxNndpYkg5MEE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:23",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "[국제경제·안보 특집] 중동의 화염, 세계 경제를 흔든다…한국 경제에 닥친 에너지·물가 복합 충격",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mdVlMeW8zaXF2SFE0ZFN3Q1NRdVFaNWxjWE44RGs3RDg1WmVmaHM3UHFjQXp1b1Z5WWt6MnltVFVndFdzRFg3c3RtRThzbzh5UDVRMUY1bXg4bGtVQkpVUjFHT3dHSVE?oc=5",
+      "source": "양파티브이뉴스",
+      "pub_time": "19:11",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "김성범 의원, 지역 의료공백 해소 위한 ‘공공임상교수제 도입 5법’ 대표발의",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BM25JbUpwd19ZMUptbG1SM05RX1psX0pseGNzYWpwWkJ1OGN6RG1JYTVETU5yRzFqWHBSNkRyb3U4T1hma3lNdGMteFBXTHZtdmQtUVhEcWsxMTM5aVVqa3l3QkNDV1N1QWZ1dA?oc=5",
+      "source": "뉴스N제주",
+      "pub_time": "19:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "여행",
+      "title": "엔저 타고 ‘일본행’ 1000만명...카드사, 여행 특화 혜택 쏟아낸다",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBveFdNcm5sbXV2akxYaGM4ME8wQ1pLRld4cXhkaHNvSmxHYmZHcUxUWUQ4X1FUVTk3bERONWo5OXNrb2tLcDFrUThyZmN2dlpOemhxYmY3cWUyU2k5eldoSktvdw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "19:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "정부, 이란 상황 24시간 점검…“국제유가·금융시장 급변 시 신속 조치”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NZ1JkTC11NktBZ050SFRYTzdQZk9JTEhwaWJGYml2Y05YYzJpbFZSeWdPbXBndzgzLTROdGhSY0ZHMmlPRk11Snp3dzVzWVYtVTJxLS0zbWdGU3NxcmRCNWhOaw?oc=5",
+      "source": "에너지경제신문",
+      "pub_time": "19:07",
+      "round_step": 5
+    },
+    {
+      "keyword": "게임",
+      "title": "[오늘의 게임·콘텐츠 소식] 송병준 컴투스 의장, 서울대 창업동아리 데모데이서 후배 창업가 격려 外",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmRYTHY3UFMxd1JzZzRZVkh3Rk40NXZVRmhSZVVnUG1ZTkZLeVhybS12eVg5M0hTQ3BjLUNrVGlEdUdyTTJSaVFmOHZyZGpNeUtWczAxSWNSV09nTWIzdmlIcmY4aGhaYXFBWWdoM0plSjBHT1I5TFZBbjZxRk52X2I5SEE5YjRTcHoySzFHUQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "19:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "화학",
+      "title": "이란 \"화학무기·암살모의는 트럼프의 새 거짓말\"…대대적 보복 예고",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQVnVuVS1QN3VKUnZuSTR5Z2dGMEQxTE5MU191LW1hR1JTb2xHWVBxb183SzRaazVBR1dobHo1MzkwcVozNWp0U05iVXB6Yng1S3NhU1lvei0zbWxzT0s4TTJR?oc=5",
+      "source": "뉴스1",
+      "pub_time": "19:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[김남현의 채권썰] 이란 전쟁보다 국제유가",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DeVdhY1RSTnBmNUo5QWppNHY0WWwxbXVWVkktdFFWU18yOU5FX0g2MnJjWFR6Y1d4X195X25XelZfVmowMDYyaVNkOHBNc0NXRm13Wg?oc=5",
+      "source": "이투데이",
+      "pub_time": "19:01",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "\"AI 시대 유토피아와 디스토피아 가르는 것은 부의 분배\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43R3U0S2IzRWd0bjBHWTN2SFNZaFFpUzJjSDhlSWh2Umh5T2Jia2VCSHQ3MmlwYXVGWUNlNm5hVXR6dUNueEFYeGxnZ3FfRzV6Skl6cGF5UW5VV0FXbElqaUl5djJGYXFRaXc?oc=5",
+      "source": "AI타임스",
+      "pub_time": "19:22",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "英, 이란 주재 외교관 철수…긴급안보회의 개최",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0YklJOFUzV1k1UTVkbE5YaHJVQ0kzYUJMOUZvR2pPRE81WFBCdGVGYVAxckEtcGIyWlhMM0lHUjBwNzl4a2l3VC1BS2NXTkVG?oc=5",
+      "source": "문화일보",
+      "pub_time": "19:05",
+      "round_step": 5
     }
   ]
 }
