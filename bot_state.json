@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -505,6 +505,182 @@
       "source": "문화일보",
       "pub_time": "18:16",
       "round_step": 3
+    },
+    {
+      "keyword": "주식",
+      "title": "\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EM0hTcXROVGMzSExKYXhSaTNCbEI1VWVFWlJGQjVRNktqTURseFpSNXZGTllRYXFVdUxlSEo2TDJ5d1pYNEVqNTFfOUhZRl9vVFcwUElpRXZESVgzMWt2Z9IBeEFVX3lxTE94cnhsWHdEa3JXYXlCQWJXU1ItV0w1UU9vSGVsT3drVElDZWdjOXQteHlfRVBYQ01lLURHOU1LT2pEOTR2Vk5IZXhIM1BpR1JhOEUzUjZfRFM5NDdyUDlYdDlrbWdiSnhCeWtrT1FTLXk3Q2dld3AxNQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "18:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "K바이오 5곳, JP모건 헬스케어 콘퍼런스서 기업발표…글로벌 확장 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9odXpLVl8weTlYdmJRMEtFVHktSE5nLUxQWUV6alA2V1pUMjBRcUxHR0Njemhtd29ra2VoSXhnV3lWVEJtcGkwTlR4bzN3MDhxMmlkUnFFdFVwUkNVeFUxNEFEOTNocVdP?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "18:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "카타르에너지, 항만 운영 중단…모든 선박에 즉시 출항 지시",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mbE5SMVV6dXBsMkZObWloX2RaLUdNUFd4VElncjhibkU2UFJkUG9NbXo4TG9wT2owTGNoWEhBc21UWTg0TGtpNXh0VWJVcXBCUzF3MnhYbGNTa29ZeUhpVU1n?oc=5",
+      "source": "뉴스1",
+      "pub_time": "18:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "방산",
+      "title": "[신년사] 백성현 논산시장 \"방산·첨단산업 중심도시 도약…딸기엑스포 성공 개최\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45cmxFdjR5d0NFbVlnS3BiM2l0NUE1Y0RQVGc1bzRVLVJ2WnZpM2pIZjFkMWM5d1ZjYVpGVE45bFI1WXpZbXZRa2VIZ1YyNEhvZVJKUng1dVF2MEFvVDM0RVdLZ0s5NXdvSmlDSA?oc=5",
+      "source": "프라임경제",
+      "pub_time": "18:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[美 이란공격 재개] 이란 혁명수비대 \"美, 화학무기·암살 거짓말로 전쟁 정당화\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDX09CNXhpVHJtQ0I4NUlnaEVsT09FZ3RaVGZaVXcyendINjMyWGpQa2czSzI2S2RPUkN3WUVnQWFnYUU5U3RxaFpFR0d2MXZwME92UHNMOC1DM0HSAWBBVV95cUxNSkk3ak11dU55RmNnZ3pyd0FkUTVZWDNDZVJLdEhxVkU3VHBsa0RzVW1WMWREWV9xR2tzY2FhamJhSXRCUk84bjN5OVZpc0o2TGtiN0lLVldaV1prVVlROEE?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "18:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "미군, 이란 공습 재개 직후 호르무즈 해협 선박 안보 지원 중단",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5c0Vxc1R0N3Q2RDlLZ1hySDg2cWt4aGJUdUJHdlZwVEluaEtRSnNEQ3dRdnY1RUxlZWxRWEtHaWhpQjViLUpDdE8yMlJTdG5iRkVZVWZfV3FPNWQ4UjdkZQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "18:54",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "해경, 유조선 사고 기름 밀려든 제주 해변에 로봇 투입 검토",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrWWVQcXVCZ2owZUV2Z1hIRTNGVDkxRnpNS1dXM19CQkpTMk1kdjRBVXg1aVJ0SnZPd0ExLUN6M0FPQVN0NWhxcjRYUThLTks0?oc=5",
+      "source": "뉴스1",
+      "pub_time": "18:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "석유",
+      "title": "[종합]이란 \"페르시아만·오만만 석유 터미널 유조선 접안 금지\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CTHd5YlN5QnU1RnpxeWRiRjVJb2RCRWZ1UDJJcUxGNTB6em9WRVpPd094MWZ2eVFfbWJ1NmxUOXJiNGRKTWoxaG5XeWUwX1F2eDM0OGphYUEzZEcw?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "18:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KOC1IYWlJYVNaaUdCU0dJVGFoS0piTVNHSFlNMmtnT1d5OVp0UlZpZGppNGdfN2dPVTlNSEl0a1hpT0FCaTNlSFBQMjhVc1FCQmZGNEVNTGt6Zw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:55",
+      "round_step": 4
+    },
+    {
+      "keyword": "구리",
+      "title": "신동화 구리시장, ‘시민 공감 로드체킹’ 현장점검 연말 맞아 구리전통시장 찾아 상인 격려 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsZVNlMml6bmRwbG9ROGVLX3M4SEtyYUVRdk1YeFEzeFc5T0dNOHRSeXlUdHEyWWtYM1JVeDJ6RU90NnBH?oc=5",
+      "source": "더코리아",
+      "pub_time": "18:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "화학",
+      "title": "[美 이란공격 재개] 이란 혁명수비대 “화학무기·암살 거짓말로 불법 전쟁 정당화…역사적 대응 뒤따를 것”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bmNieDVuTm1oRGhmQUgtMmw0YnRVVndUSERpbkl3WDhQaGYzeDlUVldXM3pCbk1LMk5Ua3FiN3U4Sy1zbk55YkJXRDJrbks1MlFZd21GRWR1cTNIaW1fdE5TZFZWZnBYcmxmYkhR?oc=5",
+      "source": "코리아포스트 한글판",
+      "pub_time": "18:52",
+      "round_step": 4
+    },
+    {
+      "keyword": "보안",
+      "title": "Relay 프로토콜 보안 사고로 Binance Wallet 암호화폐 전송 서비스 중단",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOdWI5Q1pnelptMlh6ZFVSbnM5akRwYkxXMUplTS1rMloxZ0FYQlNoQzZDaWVHa3FVRHIwZDgyOXZjeTNGampDTExOaElBYW1yeE9SanQ2Y2pVWGlMb1k3M3FTZUVDV0RkUmYyQlM4YXNjUGdCeHNrX1BwNU0tRkhIODZEd3V0d0w4SC05T3lERVpMcDFnNVZfcVp1M3YxNXJyYWstWFVJM3JFRzd5TUYzc2RYaUJpQ0tPZkJMamVuWkptMnJjRG02bGd2cTJqcVpYRG5JZExjUGxDaXN5QjlUbUtSQUZNT2hKRzBEaFZuNWViTEQ0SXZrQU5Yd0lnOTdUclRUTlY5U1dqOUc3Ml94OU1sU1dwZ3ptTlBFZEFrM3lDQm0zUzlfQXhxaEhhNUdLb2NxVGRHaWV0Nm0tcHpXMS1BN1F2NkJRZEttazlSSFMwQlNQaVU2ZGVnT1NDRnVQM3lKUHZKaTVXTXJZdmVxQnN1bUR6MVk?oc=5",
+      "source": "IDNFinancials",
+      "pub_time": "19:00",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "신한은행, 자산관리에 증권 출신 임혁…퇴직연금엔 임범준",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wZEx1cTBoNkxJV01Hc09kUFMtN0p4cEZSbHk0V2tSV2ZFZVhuYV9FNG5qSWZqM242aUNOUWp5S0hsa2o5bjlMUzdWdllPT2hycnZYS1VQT1RnZEN5eks0Y0JuR01TNWdITjBMSXUteHg5UQ?oc=5",
+      "source": "웹이코노미",
+      "pub_time": "18:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "금 가격 오늘 $3,579: 이란 공격 후 일요일 개장",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dXFJWjlqQ3Btb0NaV0Z5OGZNLUtPZlVNWUlhaDZwYTdQUldicEY0V1NzdHAya3BxRDdTYmp0SUpmSzg3LXd0cHZqTG9kb1lzWUU5Yll5VjZqLWo5bnF6UGxhVElZRWU0Szk3WnhVNlZaTXlz?oc=5",
+      "source": "FinanceFeeds",
+      "pub_time": "18:57",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTHlMWVlZY0p3dEpNemZwRi1zZkJzLUpmNzItZ0U2bnhENTFPTUhRMEFnOTczWVZ1SHdaNWxvR3ZBTDJMbExfUGVLTm12bGhDcm9qaFB1VllDTG5nMElrOHF1T0RJR3I0VEE?oc=5",
+      "source": "AI타임스",
+      "pub_time": "18:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "항공",
+      "title": "알래스카항공, 매출 증가분은 어디로 갔을까요?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmdlOEJfTmxpelhvU2VHNTc4U3A5ZXdXRWVaanFXTkFaSUU3RXo3cTYyTU92cndvLXRfS2VWcHh2bUdDNEw3T3B4eWt6R3VhV0dUZWRBLUViLWJGbVRqSWZJbU9ZLVBhc3BCN2Rya2VfekhNOWxSNXR2YnJPVzBmSnJjNXlHenJ2WG5qMExTUS0?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "18:37",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "국내 여행 할인 지원 사업 총정리…2027년 예산·신청법",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlbE96ajE1TERqN0dxaHNWQUI5bDBfN1YtMG95ME1RNDl0SjU1eGJpMDM1amVoZjdrYVZGVDBTc2lodkM4My1JLUVmRQ?oc=5",
+      "source": "재경일보",
+      "pub_time": "18:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "게임",
+      "title": "코지마 프로덕션은 2027년에 특정 하드웨어에서 공포 게임 OD의 빌드 테스트를 시작할 예정입니다.",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnpWZjgwRVp6U3ZhRktQdVVMRS1RM3B1UFJITFNlYWhWU1pfRnBMOERib1BLTWdZcGc3RldXWDJuNU4tdnhnVmRscUxqem1nOFlsSHhxanZqV1Z0amlvRTM0QVlZUG5HTEI1TWwtVjRHWlRjaUp1RFF3ZUpNZV9SdEE0ci1yTUtVV041Z2xEeWRiZm5JdGtncWxVVG1JUm1QYjA4S1JQbXp3SFl5dkF5ZnZWRE1wdUhIYmVaajUyemtsckE?oc=5",
+      "source": "GameGPU",
+      "pub_time": "18:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "【시사토픽Q=(국제.안보)긴급 뉴스특보 ① 美 이란공격 재개】 美, 두 개의 전쟁 동시 진행하나?…쿠바도 위기감 고조",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wUVJqNlM5enhwZ3VhdjFiSm00ZUh3eHNNNDNQSElWQ1N2NUxoZTIwQnRtVFZMLXlIUWVZbTBobEtxemxROGVkVE0zaGZ2NnN6WG9DdUFhV1dNMjA5eXBPVUpyYw?oc=5",
+      "source": "데일리NGO뉴스",
+      "pub_time": "18:47",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[美이란 재공습] 정부 “국제유가·금융시장 변동성 대비 24시간 점검”",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVYzelU4TV80aDFPSUpXX2dmVnZYakluZFFyUzhpRFdsTDBnOTV4N1EyTF9RTHRsR0tzazVWTUZkTDNleFplN3lISDdTRkR2SERsYXVtRVZNUkdKWElmWS1GRHVTU0FQeDVhV3JnSFdEb0pFNFZ0a3d4VWZSeFp3MA?oc=5",
+      "source": "이데일리",
+      "pub_time": "18:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "‘금’ 대신 이걸 알았더라면…금값 추락할 때 30% 넘게 오른 자산 따로 있었다 [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2U1o0dEY0S05kLWJ2czNESU02T2dUQjl3WnhRQnFfeWMxSDMxUkR1ZEhrVS00VXlBa0g5LTE4Q2REUDhqWDZUcG5WMklTVXhJakYxNHpB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "18:40",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[CES 2027] 클레로보틱스, 3D 비전 기반 피지컬AI 기술 공개…북미 시장 공략",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zbmxyTkNXZUJ2Yzg5ZU5aN2owWEJRc2R4QzRYaWZ2emhaYkNqaVN1ZkxhS2FfR3RZWGY4eW9yZC1DS1plMjlCU2tWd3kwanVBZkEyenNvNHBpczFHQ2NhT2hLdzBnem5V?oc=5",
+      "source": "녹색경제신문",
+      "pub_time": "18:42",
+      "round_step": 4
     }
   ]
 }
