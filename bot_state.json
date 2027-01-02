@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "의료",
@@ -369,6 +369,246 @@
       "source": "위키트리",
       "pub_time": "08:07",
       "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[시세] 알고랜드(ALGO) 4.89% 하락한 0.1067달러…유가·금리 압박",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yOTBCMXBBajdtdXFZSVhhVVJUUHpQeHBNMHRseTdjQ2pwUG12ZUhKRTNaTmhzZnFENXpGNjFOWXFGSEcwMUxMUmJn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "카카오페이 영업이익 317% 급증…증권 자회사가 실적 끌었다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZXlwc2FIVjZ1Zm9mRVROMTUwZmJYSGVraEFBeUNQWkQtdG9NejExV2FNUi0tdERwSHJycWM3bnp0WG40Ylo1Y0F4RnVoLVJiRkttMUduTmY4TVBQVXU2Q2ZTZzNNOVM4SkFxUWhDSkhGTm8?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "09:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "앤트로픽 상장 후 급락한 SK텔레콤…통신 본업 가치는 절반도 안 담겼다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Tk41N3NMSGxoWGx3S2N1R2dlbXVCVWdCc1FDTFpVWnFqd0dvYzdDZ1RMSWVpa2p4Z3VpcWExdy0xYldkSWdUVUZXRk8tNnAyNHlVTURPckFNVUYtRnpoTk5JTEtJaVdvRnJNQXAtTXlvWkU?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "09:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "토큰",
+      "title": "[시세] 베니스 토큰(VVV) 역주행…36.46달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX1Z6UWoxMUlfOHlCTmRRVkJiNlRfZU5kc0JGU0IzMHRBYjY0bXpJcEFuaHp4ZTJGTm0wRjlnR0JvQWFwOWRTQUtn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "맞춤형 AI 반도체, 올해 GPU 출하량 첫 추월 전망…엔비디아 독주 흔들리나",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFZwbzRwUEdiME1kRl90alQ0RjVkU2U0R05HdWc0TnBnSDQwQnJ1WktTNUd3aDNaZzl6SHdfQlZuY1c4MnFOX0JobVVOYURCRWhUc0F6RkFiNU9Ib3ZQaW1kTnprQ0xfUzJEOXBDb000UUFVMXl6ODdyYkpZMVhpTw?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "에코프로비엠 9%대 상승·나노신소재 6%대…전고체배터리주 대체로 강세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rQWNvSUJUeEdPODZCcnhvNHhNX1J4SHM3UnBZNDZrSk1qSVl6RDY0WWdyYkRScDdoRGtZUC1URUotNGdMY21EdXlUb2RHVEduYmNxYmlRaXg5TkhfRTBUenJsajBMYkpa?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "09:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "[외교특집] 쿠바, 혁명의 역사와 한·쿠바의 새로운 미래",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SZmFGVS1pTm5GYXZwMk9LTTdSNHBRU091c3M5cXNDd3JfUmJRdkNUQUlTci1iLS1BaEtLT2pqOFhaSkktNlJSSWhuNE1SRVRyQ2EwX2pPQXNSX2V6ZTRwTGloeXU?oc=5",
+      "source": "유엔저널",
+      "pub_time": "09:28",
+      "round_step": 3
+    },
+    {
+      "keyword": "원전",
+      "title": "원전 기준가격 1원에 1,800억…누가 결정하나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fWG5tTk1iRzNSY3E2QkJqTTBxU1NmYTdpZ3dTeVpuVjVUbW1qRWIxM2JsVkVyc2EwVWJUX2ZwMGtCbUFJbnFiR2gtMUx6d1AtYlczd3FZYVFGd0JSMEVqZzFkNVU?oc=5",
+      "source": "에너지안전신문",
+      "pub_time": "09:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50aXFOV19Pc01YNjBUN1JvTnRVcEdiYXQ5QURyS1ZIZ01KZlhDcG1oejZwSS0yelQ3RmppV0tmR1YyOUw3aHI3NEZ2MEVLQlRrQnZTeE9n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "볼보차코리아 해킹에 고객 개인정보 유출 가능성 \"진심으로 사과\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkpqUEt5N2wydl9XcWJ4X3ExSEU5MEhYUWhvdW5La2dRaGtqUkhldmw3VVVvcDZ4V0V4V2hLU0o3cEtTQ3o2bmR6ZFEyeFpJSFNNbEcxcnpQYVlZX2t4VjNsaEJxRnVSNklxSF9hdHBGek0tTno4Nm5SSW5MMmdGQg?oc=5",
+      "source": "이데일리",
+      "pub_time": "09:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "美 민주당 \"이란 전쟁 끝내야\"…우방 영국·사우디도 공습 만류",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HQ2dCd255UlR6OXpER0ExWGhUUWk2a184d0dKQnFqOXV0VU5iaVJGM1VlM3FsamJEU2dIX1JJNWs0cU9tMnRkX2VNVUx0MkF4dTVEN2RFakVOS1puZGdUNzY3NEtiQWtU0gFuQVVfeXFMTUYwdlp1cTVUTW9ZZ3FfWl9FS1U5d2k5OWJSQ2o1WXRhc0VKS0pJNzNmb1FTWUJSNHdqc2IyV1BSTkpkTFRJSjUzX3YxOENibGlZTGpmaTRRcVNMZzRycEtJS2NGRVpIODJndzJXNlE?oc=5",
+      "source": "머니투데이",
+      "pub_time": "09:26",
+      "round_step": 3
+    },
+    {
+      "keyword": "화학",
+      "title": "[속보] 美당국자 \"이란 핵시설·화학무기 개발시설도 공격대상\"[NYT]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtU3hVNXNRcWNseGZmWnZHSlVjdUJpRlFVbXRNelQ0cmFtVjcwMVgxQXAzSTZPYlpjUndTX2FuejlMcnF2WGFJRjBRWnVOcW13UHM2cmlZX2o5UQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "09:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BLXFxbVgzQ2VTTDJSbUlXSDF5ZFlxU0VVM1VUNklya3MwbF9GTHBiVTRMdDFPWmo5SmN6elhLRzBXWm5iRUp0UkpBZmlIc2pp?oc=5",
+      "source": "문화일보",
+      "pub_time": "09:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "석유",
+      "title": "美 이란 공격에 원유시장 초비상…WP \"이란, 걸프 석유시설 타격 예상\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnY055V2pxVUJFRkhNV0xvcFVlTUczY2N4STNZOXdjakkzaFhVUXAxcEJlWGlrTFJNd2wyaTBzMXhsd0FoVENGUWRlUDlTTWdQOWh6TWU3VTBVZExo?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "09:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "엔저·물가 압박 받는 日 BOJ…2027년 기준금리 '2% 벽' 넘을까",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMktmSkEwRXJCa1pFOXB6WC1hY3NmN3lqM19FRl9rZUFPdXlWMmpQWmE4eTFPblNka1NCUTN1Y0FhV2dQNWk1WTdFYVF3bGdvVGlDWlNBMk1qUHE1Z2szX1NTZXNoRDF5TVUtOUZBYTFPQnJSTm1n?oc=5",
+      "source": "www.thecommoditiesnews.com",
+      "pub_time": "09:28",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "광상테크 등 중국 피지컬AI 로봇, 고급차 공장 진입과 2027년 대규모 배치 예고",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUDVHNnQ4ODlGaVZtSVItRDBlVEZnZllWSTVTdlA1Y2Rhc1kxamZXYlNGME9TczB3NnRONlQtUWNxcjc4cjlrRlphbGJBcXFXUENod2RnWllBQXVWZW8wUVFGZlJnMldqYTBTNDhmUW5ra1UwY3Q5aHN4STZ5WTVqR2tn?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "09:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "네이버",
+      "title": "공정위, 네이버·두나무 결합 불허…독과점 차단",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kTTRMUUhpQUlXVUxfZ0Zsd1czb0tkVEViOXVka2Y0QmU3ZktvVWZYLWwtTlFiSmFsSzJYWmVLeTg4LUhQakI0X3JUNA?oc=5",
+      "source": "재경일보",
+      "pub_time": "09:18",
+      "round_step": 3
+    },
+    {
+      "keyword": "화장품",
+      "title": "LG생활건강 화장품·생활용품 동반 부진…실적 반전 언제쯤?",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaWJWWGNTN01KLTV2ODkzdWxOOEZRb2R4dndXSVplNDMzbTJOajA3a0J6N09BR0cySVVjMXkzVW1OVUh2YzZKRTN6d2NQVjVseElqQ3JVV2pYWm9Xc2FJZUQzWEtOUG14cTJxQUs0VnZpb0k?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "09:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "항공",
+      "title": "영종구 출범부터 통합 대한항공까지…영종뉴스 선정 2026년 10대 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MN25CTGdRRkF6LXlCV20wQWxXaEFNSFc2UmxWUFN5NnEwd3BNRUs1M2dwckQwTk5wZmhWSVBiTHo5RlNaLV9KWE13aWMwQ29CenNhQ3FfdFlHMzFpRmVfcUp3RlAwRWJhY2Y1RA?oc=5",
+      "source": "영종뉴스",
+      "pub_time": "09:17",
+      "round_step": 3
+    },
+    {
+      "keyword": "조선",
+      "title": "‘화력의 나라’, 화약 무기로 다시 읽는 조선 500년",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yQlRnQ0QyU1h1MUwzbWxhOEFxRzV4OEFQempzZlR1TVIzcm9xWThkVGZSVkpiQ0IxVmlfRmw2Q2NPb21hM0MyWW1xYk9KMHdjYWZGdm1HcGdtZ2YyMm0xdjViWEdTR3JaMWJwaEF5WQ?oc=5",
+      "source": "피플투데이",
+      "pub_time": "09:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "에너지",
+      "title": "트럼프, 대이란 군사공격 공식 확인…“에너지·기반시설 초토화” 경고",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NeTNxNGJBWEZwZlI5X3VGZTFhU25sb0NhQWxlUzI0ZmtVbEZyN3lzWWFjd1AzUXp5dTNGR0syWWZ5d3FjcWNrdGFfeGIwWGZ1dlVia09lTjFqUHhsT2FTeWxURjc1OW1ra2U4?oc=5",
+      "source": "BBS불교방송",
+      "pub_time": "09:19",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사] SK 곽노정 CEO \"AI가 세상 바꾸는 속도보다 더 빨리 변해야\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSYlExeWgwSXBPTkF6YU1mZDlxSnNDRFJoOUJTOXZnNkVrbmtaaUlYSjdJQTYxZXpiXzB1eDNKbVNkUzhBWWY2dTQ4TnJxTE5DTzlkbkRqM0pWczY5THhmNFhxV3F0QzJsdk1rM2lqTWFLLWtV?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "pub_time": "09:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "[시세] 리플(XRP) 1.35% 하락해 0.7291달러…유가·금리 상승 부담",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nOVNlNkIyUjd5MDdWS1pOTHZaeGFCZ3pnT3A2THlJVEx4cV9waVR1d2R4aDQ0X3MyOWxuUVd5Y1o0NXZkTjNvX3pn?oc=5",
+      "source": "코인리더스",
+      "pub_time": "09:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "상장",
+      "title": "[IPO] 에이딘로보틱스,코스닥 상장 도전...이윤행 대표 \"손끝부터 관절까지 힘 느껴야 진짜 로봇\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16SGtoblhLZzdpMFh4MTFLUHRJWW5IUndsenVoUXJRUHNVbUFRbzVPTGdOOGxSdnpvWjd0QjJ3eXJNdTE5a3psa1d0LTlhM3RBMGZPaTJHWGhOR2YwVkI1SXNqNEVKVUVaS2xxeGxSdEZMVVA2?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "09:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lRzhnSnpHUGM5b2ZKbTZncHNkLVh6aG1BcEdvQ2dtWHVQMmt6UVdQc0ZFUDl1MGlLaVlPT0NkSUVGNUVt?oc=5",
+      "source": "산업일보",
+      "pub_time": "09:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "배터리",
+      "title": "[위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 '43%' 하락 까지",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FZzdCbWd0aUE5THVNXzlLc0Q3akV6b1NKU19Od25hTHhmOXlFQ0psdlp0SF94N3ZTSDFnRU1sZWVHQmY4bEVkdEdBTVJIWnpsYjM4eFk3cGZZcDVqV05pVWFad0lmZjdZMWJXZTFkbjZXQQ?oc=5",
+      "source": "오피니언뉴스",
+      "pub_time": "09:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "[외교특집] 파라과이, 남미의 심장에서 한국과 미래를 열다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56LVJUQXVSNnpvWklSWjdBdVF2UDF6d0RnSnlUM0Y5MEF2Q2NieTFYYkg5aVFBek1MZUtBYS0wa3lhSHN2S2NrWmcwRl9Qa2dsUDZBVVRzbHNDUld5VkozZHJFM1A?oc=5",
+      "source": "외교저널",
+      "pub_time": "09:17",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 그룹 본사에 전략·영업 기능 모은다",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BRkpoNTJWaUdwVlRlU1E1UkJZQ3ZsQW9rcy0tdjVoOWpxc1VVTUxSMUZDNnFVOTRtcElMSWp4UEtYRW1ETi1NRW1uUU5pMk01NkFGNGZma3dKdnBiLVNBdzg5Unp6Ukt1MkI1UkdTV1pjbXlYWnVEeU82RQ?oc=5",
+      "source": "시사매거진",
+      "pub_time": "09:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XMzR1OTRrSDZCSXQ3djN4R01mNnVucVFJa01LZFJmV2RUOTBCd285d2FLTktYZzAwWGY1ZC1MYzhiWkp0QUYtY08wSEplNTB4NnZ0U1Z3?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "09:11",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[속보] 트럼프, 전쟁이 위대하게 만드나…“2027년 미국 역사상 가장 위대한 해 만들 것”",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQi1ISHlfYk1rWkxlUnVid3p4TFkzSEhSWDd6NzM4SjJtWjV0OTVOck1jVVI0SzRPOG1yQWpjNXFZdFloeG00d3BCUUl4eTlKRjNRZUVHLXV1UENLWDNqbGFXZ3ZNOV8td3FxclNhcm5scVotaW5CUUdMYnJwY3RwV1N0YkxneElubW9B?oc=5",
+      "source": "국제신문",
+      "pub_time": "09:24",
+      "round_step": 3
     }
   ]
 }
