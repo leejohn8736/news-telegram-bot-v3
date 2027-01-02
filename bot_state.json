@@ -1,5 +1,158 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "비트코인",
+      "title": "비트코인 거래량 두 배 늘었는데…이더리움은 하루도 못 이겼다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSW01X093OWxzWXRlNnVhNlZGZ3hTQzJmdDZfSTRoSUI4eXE3OFljMGZha3BCaWVyNnlDQ0RxU2FiMnF5RzVMaVBmLWNoSlN4YXlHVHVua0NwSVBoeWFhUm5RVF9uNHR3ZHRFVDd2eFZPWTQ?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "14:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란, 美공습에 “전쟁 가담 세력 모두 타격” 경고…유엔 안보리 회의 소집 요청",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52dlZyVTZnMmpuZWNlQURlSTUxM1hpeWIwUWVpczNua19fVnBacXpmaG5OSndhc3lfamVGeF9naWRfVUVZX2R0dG53c3R4R1VlcVBFOFc1S0Q4M3lHRjZuUnJ5M0hUQlRPRldVTjg4cm56dm9xUjlr?oc=5",
+      "source": "서울신문",
+      "pub_time": "14:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "금",
+      "title": "오늘(1월 2일) 금 가격: 휴일로 인해 일시적으로 안정세를 보입니다.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02d1U1SWlTa0t5Z01PeTlSbm1SRE5aeDREMEgwa0trU3dicndsWkhUVFEwOVRjcDFRUDJRZUd5U2RRenliR3Vnd2ZHR1QydlZZMzBYY1VueXJ2WGlaX1hyTzhvSXhSd09RS3JBaVdBMnF2MmJZR0E?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "14:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "구리",
+      "title": "트럼프, 정제구리에 15% 관세…내년 30%로 인상",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBza0ZZZWtMcEdzSDRaLUNjVEhnWmpsMlRKeG9oeEUtelZ0Y01KR0FmbkwwSGJrc3hUdTZvMHJrTmRmLThSd2dwbU9Tbw?oc=5",
+      "source": "재경일보",
+      "pub_time": "14:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "국립공원 100달러 추가에 관제 쇼크까지… 미주 단체여행 셈법이 꼬였다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDWklBRGxrYmdsU01Tb1BHR3Y3VkFPX252YUdLYUpnVG1KQ1Z2RWZ3ZXlLUUZvb3VOMEp3ZlpraVhVdHdVTFRSN1pVdVRQcjZ3UmdPOEh0aXF5dkRwQkg0VnpPanlRdw?oc=5",
+      "source": "뉴스트래블",
+      "pub_time": "14:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "바이오",
+      "title": "포항 5500억원 바이오매스 발전사업…시유지 102억원에 분양계약",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rWmZXNUVGSGFNMkFxSVkyRm83Y0pxSmFUYno3amhzeUVxZmpKTm9kbzByWnRZNHZCQ3NudEFwd2xDd0JXcEtmdW9sZ3dlUVU5bTRoUXU1ZkN2bkNGa3o4b21DdFphY1ZHVklidA?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "14:11",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "【기획④】 반도체를 살리는 물길, 오산의 몫은 어디에 있는가",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDhkdHNsTDRGRmY0aVVmbEpBZ2FzTlpUaFdYd01YTHhpS2otWUh6YmxmMWJYME9HX0h5REM3cFhuem1TdXZtQkptaDJXdVhjNVdrMURheFdoUEJCSlhxWUtMM2ZwRzRMQThnQUZEZ1IyRU5obGpPQXJtUnVyVXNOYkFMWGNMUTdhak0zUGtrU3F0dw?oc=5",
+      "source": "오산인터넷뉴스",
+      "pub_time": "14:28",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "xAI, 차세대 AI '그록 5' 베타 공개…코딩·엔지니어링 성능 앞세워",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QeFF2TGdpV1FFYTBlYmZ5SFdrZGJTckdjTDA0dnAwdmFITzBCenEybnBwS1h5UTNfRm5mdmQyb29ObmdPOHpZbW83M2UtbDhHREs2akRGMTQxbkh6RkhfS1FVRUZSSjhFcmlVQVdTSm1WUQ?oc=5",
+      "source": "https://www.newscenterkorea.com/",
+      "pub_time": "14:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "이란 혁명수비대, 걸프·오만만 석유 터미널 유조선 접안 금지",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ORkRFamhQOTBQRzVvdWg0TFNvVVNwSFVvcFVZclg5clVPcTF3ZmF6RXRDZ3EzYVdCMnpZWmFBSEh3cXpsakVuX2RuWlVjM0x5ekFwNjNkY0N1TU51aFc5bUNZUHdIbUhoVzJZVFEyd24?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "14:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "이란 공습 재개, 유가 다시 100달러 우려⋯증시 전망도 불투명",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0c2x0ZDFGQm1GVHpWTjVGSE5wOFdTR0JaUldDUklWck1wanB3dkNxQlFsZUo5TkViaVliM2FFT2NzZjJQdkNNV1lDekthUDNmRlNOcENtZVc?oc=5",
+      "source": "블록미디어",
+      "pub_time": "14:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "방산",
+      "title": "중동 긴장 고조에 방산주도 부각…한화에어로·LIG넥스원 주가 향방",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rTDc3M0RUZGI0eWZyT0hnRWM3d3dTWHB2bUtuZnpiNHFMcmNOeGZLS3JNUDlmQjVXZTRLMHpaeTZGWTdCMUcwVXpYZWZuRUJ2YXJBWkN2aF84UUFPZFBTWG9LU2dQTWcxUzBTaFZ2VUJGejg?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "14:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "인천국제공항보안 보안검색직 최종 합격자 배출",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mYTltTG5QUGtIbEl4VHZWc1JaSUFNYzZLUWhtUlZTYU5WOTdZempvUkdOZ1luOTZndDU3a2ExYVFZT09EUVdEQXdlQVJVMmVFMmkxZDJCcmhNZnFXc3dGNl9ibGFVcy1o?oc=5",
+      "source": "DWBNEWS",
+      "pub_time": "14:01",
+      "round_step": 1
+    },
+    {
+      "keyword": "배터리",
+      "title": "HMD는 아이폰 에어와 비슷하게 생겼지만 배터리 용량이 두 배인 스마트폰을 출시할 예정이다.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGtFUWcwcGk4enlVMEM4enpxUGJTR08zYkRoVE9kYWd2THJnOFlrQ19oSEpJdlZfdTBpSmFINkRpZy1ET0dZeGcyR1VrR2haRVo3STJBRGxwZDlIRWc0OHkyRzNPQklWNDF3aFRrSnNWa0dOSk1vTmtKWkd1VFNWZEx5Njh5RFBUSzFxZTJFNU0tdzFE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "14:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[2027 신년사] 곽노정 SK하이닉스 사장 “다시 긴장의 끈 조일 때”…속도전 주문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wajdySTNNZnpEX190TWhVS2dKbXFDWlY0OXIzM051WXR0Uk43emxLMVFMNjV4bjBrM0xGUVhPZXhRd3dxZTE5cHJBQmRDY29NempyZ1NPcWQ1WkUwTk0ySnhMNXd2VXZmQm9kaw?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pub_time": "14:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "코인 한파에 거래 판도 급변…비트코인·이더리움 희비",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHQyS2JnN29odF96LUlMTEdMRk1LdUhmNjBBdWVjbHkwU3hiS0EzZ1FrNnoteVZUNV9JLWVCcjNfXzVHSTI3UExOWWNsRXo3SFdIVzl0dUQ5dw?oc=5",
+      "source": "경북매일",
+      "pub_time": "14:10",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "설정을 꺼도 나간 AI 데이터…앤트로픽·오픈AI 삭제 착수",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ldmVsS2lxUzJySkRZYmRBUlA4N1dVVGZiZU1NOE9NeHlIcVJsM0JURUJ4MGRSQWwyS1dQRGVOVVNlWHdycjk0VlgxZE1sTEU?oc=5",
+      "source": "와우테일",
+      "pub_time": "14:06",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "이란 혁명수비대 \"페르시아만·오만만 석유 터미널 유조선 접안 금지\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96NHJNRXRobE5vOVh3X0tpVUM0c1YyMFdQZDZoRGZTRFRuX1dzekltOU9ITk1MV0Q1RUJHQ1MtdzNxT2xSS1hrXzdvck1CWVl5RnRzUno2c3V2VFdi?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "14:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[美이란재공습] 하나증권 \"전쟁보단 국제유가 상승기간이 중요\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnprcG5XRVhaSGRpN3g5d3hBbHE0SWZyMi00Zm1JSE1vaTFLckgtOWEyZUlnaGY3dXRwQzBMblF3Ym05OUhBbzJwTHZlNDFLb2l0LXI2bFpnYnUxOHZ2d0NVWi0wTHdFN2FTdTFzOUVBYmtWZGN4MkVlN1dzVWQzcA?oc=5",
+      "source": "이데일리",
+      "pub_time": "14:12",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[신년사] 곽노정 SK하이닉스 대표 '맞춤형 통합 AI 메모리 선점'",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mZWRFSUNSWk1wbnNqNW9wU2lqc3BMbTFwOXY2anRRbEpXX195SXFYbTNud2tOOEoxajBJZmtEek5PZ3NJZXhCODRTTWRXelp3bk5vQmJsUkM2ejlxVHV5Z2s2ZVZOQdIBakFVX3lxTFB4cnkxVmJoSFRCclBteHRnUENNdmQ2bnpKVWRDMk5UcTNjX0dJU3hHWkJkRU1CVENEMFV0NXdsV3oteTl5ZTRBYUtDNF82cXZHOU1DbWpIMmlLWWlnVDY1WFo2NDh1bDU4dlE?oc=5",
+      "source": "테크M",
+      "pub_time": "14:09",
+      "round_step": 1
+    }
+  ]
 }
