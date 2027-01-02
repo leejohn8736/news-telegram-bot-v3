@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -401,6 +401,150 @@
       "source": "빅데이터뉴스",
       "pub_time": "22:03",
       "round_step": 4
+    },
+    {
+      "keyword": "사이버보안",
+      "title": "[인도 IT장관 \"AI가 사이버보안 뒤흔들 것… 온라인 세계 예전 같지 않다\"] AI 역량 발전에 따라 사이버보안 인프라의 광범위한 전면 개편이 불가피할 수 있으며, 조직들이 지난 30~50년간 구축한 보안 시스템과 프로세스, 투자를 재평가해야",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5KaGRucURMaTA5bWVCNnFrTTlVNDB0TVNmVkttbXBVbnJ1SmxYWHFJazkya2FORTltWUV5UGZ1VFo?oc=5",
+      "source": "AI넷",
+      "pub_time": "22:46",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "이란 혁명수비대 \"사우디·UAE 정유·석유화학 시설 3곳 보복 공격\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zWFdCeDdHVk1WM05mM29sR013cmdmTklZSjRwblJ2VGFUemxFNEd1WTlCbnRyUHVyejhNN29jQXRnclJTOHZGN2pZU0dYOVdqb3V4SnByeV9ENVQtWUxkaXV3?oc=5",
+      "source": "뉴스1",
+      "pub_time": "22:51",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "“2분 목소리만 있으면 똑같이”…‘아는 형님’서 김영철 AI 영상에 교실 뒤집혔다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LV1BvTjJUSWJPQlp6X1NqTGt1QUtXcEJxcHRaMVhZWmU0Q282QmViX29zanNVQk1yS3NSNmVPd0JfNW5jZEhUdl9FV1VxaFh2VU5EZE11eVI1aFBqQjVvRjFvdVRMOGM?oc=5",
+      "source": "제민일보",
+      "pub_time": "22:39",
+      "round_step": 5
+    },
+    {
+      "keyword": "금",
+      "title": "금·은, 2026년 하락폭 사상 최대…2027년 반등할 수 있을까?",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ya00zaXhFeEJnRS16WEM3aUdRZUM4ZjB2OWcycEoxUXhPRVhEaTNzaS01MXZRY2lPc2FqcmMtVlBSYVp1U1B4VWVsaVRHT2I2b29DaHRXWEZITEZnZnFUbjRvUHBvWl9VWVlpOWk5NERPNU1GT01fTHBMRk5yNm8?oc=5",
+      "source": "PANews",
+      "pub_time": "22:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "통신",
+      "title": "경북 소방정보통신시설 유지관리 평가 안동소방서 최우수, 경산 우수·영양 장려",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Wa1FvSXk1ZXdTeWVtRV9uUEF3N2d1VjhnLWVjMDdQLWdWYmcyMVRZVGpsd1JnUFRYNm9xLUZaN1Bod1ZTc05LdmFPM192ZFg1NkVONkQ0cUI2bmZ6dUUw?oc=5",
+      "source": "경상매일신문",
+      "pub_time": "22:59",
+      "round_step": 5
+    },
+    {
+      "keyword": "토큰",
+      "title": "Dyalith, 볼타 4장서 딥시크 초당 284.1토큰 생성",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2SkZRT3AyZGFpSExGR2tKdU0tVXRnS190eHA5bGx4anh1LWJNMmxjM0d3SXJZa1NMQU50clFpU1JkOGZCVHJwQ2M5cjNxRXpT0gFWQVVfeXFMTkdQN0VfaS1fQWpFUVJELWZtSm1RYzFQNGFuX3Mtb0U0VVYxNTVmeDhSQVJIQzQxNFduWmdOYzk2czZzaTlLcjVwV0ktbHVvRGR2cm1MZGc?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "22:43",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "2027년 5대 전망: ETH 보안 업그레이드 선두, 연준은 비둘기파로 전환",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BUkxIY084TnZwUDBwanNHc1JxZ0pYNVZBNmF4cHRZQXI0ZlA2TEpXUXVFWW9wUnJaY0lYVUN3bTBrWlozS0ZIOUJCQ2RURzlCTmpDUjRfcmtVcGM5alVXLTlvTTV5QTdFYlFOVGJDRlNPbEhHTUJMelRtd3J5eUU?oc=5",
+      "source": "PANews",
+      "pub_time": "22:33",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "[노동훈의 사례로 본 재택의료] 늙고 아플 때 내 집 침대에 누울 권리…2027년 통합돌봄에 묻다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRnZaVFVJbk1qS3RjdVFlaFRQcGtidTN3YnlDTlYydjRKS2hLY1hpcm5Zb1RyZmdwRTh1UnB6ZEZkWkQzSm5Dc1BwdmJDeEotU1ViZllkUXpYWTluOS16U3dwZGdoWUZxSURB?oc=5",
+      "source": "헬스경향",
+      "pub_time": "22:58",
+      "round_step": 5
+    },
+    {
+      "keyword": "안보",
+      "title": "\"이란 최고지도자 사망하면 실권은 최고국가안보회의에 집중\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tRVNJQ3FTSzJISEZxSm84UG5oOGxpeFhkSXJxWUtlYTVjV3BHUmNIWmZicnNpUUdaSlg1S19NQjRORENoN2Jnbnc5Q3g2M21lV25PWGF6cmVkZTdx?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "22:36",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "신한금융, 지주·은행 CIFO 지정…'포용금융 강화' : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNHM1ZmMtR1lXZzkwbEFfNk5lTndrUWJHSGcxRGhmQlZrY2RjMDhldlFnVlkyeXc3bUFoNDFjTVJCWEJRWkt2SEl6QmFMM0g3cUZZWnpOcGpETmNMelhzY2NkazJxSUFvX19KY1JBV0RGalZfZmVFVk1MaUNsTUZDQTZzSGV5OGhqcjdnZVl0bw?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "23:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "말 한마디 못하는데 500만원?…2만명 사로잡은 '느린 로봇'",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tQm5WWWVQTFBGUTNhNS1aMFJKRkR5RXdvQnQ3V1RnUnpReTh0RVNTLVMzaXA2bWxUUGg2YkNTLTFpZnVXNXFvWHRGczNXUDkyODJ1NDJLOEdEV1U4X0ZwMGtVT3RGcVXSAWxBVV95cUxNRnNfMUR6QU42Qi1aWC1sNVF5bld4S0FzanVOY05xZl82QjhWdWcxY1lCTWNqVlZrN2pucVR3d2t2RGdxNl8yQmlOYWZZZUVqdXlwaVVsZm1LVTBjMm52RHlqNHZselg1bU5kLVU?oc=5",
+      "source": "머니투데이",
+      "pub_time": "22:45",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "고려대 정보시스템 해킹…교수·직원 주민번호·계좌번호 유출",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UTGtZckpoMEpOWE1aSXJXOG01dTlJbTVBYktkWHFGVXYxcWF5YVd3Tm5CSHRvVS1HLWZHQmtYdVZpeXYzN3p2R25yandSTWxaRzNoc01kMVJuWDdvVXlYUHVsU2c?oc=5",
+      "source": "뉴스1",
+      "pub_time": "22:47",
+      "round_step": 5
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "이재용 삼성전자 회장, 신년 사장단 만찬…AI·로봇 등 미래전략 논의한듯",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HbTFGNVZqNTZ6TnBPMXROMzRZZ0RDUnEyOFhJdFNUdlhIRXh4SjlDVkE0SFVFV3hoak1oQ0RpbVdFaHNNaVFJbTJUanBaekhkWlRxMHNjc09YaXItemI0UzVn?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "22:53",
+      "round_step": 5
+    },
+    {
+      "keyword": "석유",
+      "title": "[속보] 이란 \"UAE·사우디 석유화학 시설 공격 개시…추가 공습 땐 더 강력 대응\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PWW80UUhyZHBQMWNYcl8xSE5hb1FTb3lGMjNBWW93ZHpJMmhoVTU3RUhBd2pqZno5TmdIZVlhOXBheWJZVGJPSlVKOTUyMHVBT1RjOGQ3QjZDdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "22:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "육군, 국방기술정보 특화 생성형 AI ‘AHAI(아하이)’ 개발 완료해 올해부터 군수지원 혁신",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rUmNXRjFnaWV2TTU5NUxFS3g4YXAxQlUtVTAzZXBOQ01DeEQxZXljWjRqbkplaG9TQUtJRUZsM3pQTGswOGJQNTFoRm45Z3BO?oc=5",
+      "source": "문화일보",
+      "pub_time": "22:35",
+      "round_step": 5
+    },
+    {
+      "keyword": "보안",
+      "title": "고려대, 교직원 주민번호·계좌번호 유출... 턴잇인 이어 연말 대학가 보안 ‘경고등’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wR0R2T1Q5SmNabVVFWWQxcWpxdmY0STFqaldtTXF1RGp1c18zcTRYMGZVbmJYLUxqSXBGelduaS1ibjZoTTBlSmNoT2RqOWp4UU1VWWNKZzN3SGN2WFN6MkMxS01xbEp0VGJv?oc=5",
+      "source": "보안뉴스",
+      "pub_time": "22:31",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "[제약+] 대원제약 대원헬스, '꿀잠젤리' 1월 출시 外 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcVZaNTRuVzJZX3Q4dzJUbGRwaVp2LWstQzRWaDJ1ajY3UW1lQ2lULTBsR2pfMmpsbjJQa29hMXhtYXowMXpXR2VYSHpQUDlsLTVzclpMT1pOcDhUUlFGMEprWHNrLWYzWW1NSzJmeGplNTdqQTNla0czSU5vLWtKRWx2R1AwNHFIWUpDNXotQQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "23:00",
+      "round_step": 5
+    },
+    {
+      "keyword": "해킹",
+      "title": "'정보보호 명문' 고려대마저…해킹에 주민번호·계좌번호 유출",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNnRTWmVKb2xhZWcwcnVrZEJjSE1VaTE2MzdWN1BoVUF1cFc5SHd2UWtzaHkzU0F6T3FYY210MngtTVVGZDZmYVJSaG1VQ19FZGNPdE5n?oc=5",
+      "source": "지디넷코리아",
+      "pub_time": "22:44",
+      "round_step": 5
     }
   ]
 }
