@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -241,6 +241,238 @@
       "source": "산경투데이",
       "pub_time": "11:07",
       "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "이란 최고안보회의 “국경 초월하는 전쟁으로 보복”…이스라엘에 미사일 30발",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalJIcUg3YU01NGhNNWNrLWVvMEpoQ3hESDVtSTVCZnZFeVM2NUxjVWZYNXNCUk1kWVJvWGdUVkgwZHdETFFIakRxSU1hRGxycXl1Qks1QWdWdjZELXhqd0VQLUdHMjUtZk4wWGNjNG1ER29zU3U5QWJKbnpIalduWjFB?oc=5",
+      "source": "한겨레",
+      "pub_time": "11:47",
+      "round_step": 2
+    },
+    {
+      "keyword": "로봇",
+      "title": "HL만도, 로봇 관절 수주 겨냥 북미 생산 검토",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY0FiU0JmaEpoZnkyZVFEY05EYnRILWhHdDZ5TVg2UEhEUXJaTE1ESXRpTjdLbm51ZEJtd0xCTkR4WlZTQm9CUkp3dTNWZjc3Y0RDZlduZXVNOEdPVldqUHlEcVFsUFN4Qk1fVA?oc=5",
+      "source": "스페셜경제",
+      "pub_time": "11:32",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "일반 구독형 LLM에 의료데이터 입력 불가…서버는 국내에, 저장·학습은 금지",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwOENzVmhhRE1FanlROUt1TV93Z19rX3JmX2NjVUNhQzRWS3FwRUxwcERWR0xDRk4temlqODFTeGJrZjFYeTBPY0JMYy05d1FsRlZZdnNn?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "11:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "뷰티",
+      "title": "[신년사] 식품의약품안전처 오유경 처장 “K-뷰티의 글로벌 규제 주도로 세계의 표준을 만드는 리더로 우뚝설 것”",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02dmdYcWF3QjdDdVM1cW9lYjhMXzdtZzdUSHpFeC1zTTRQR0g1UC1qN3JJRHRnSjdIME9hM2NSWl9LLU52ZVNoZnZ2SGY4aTdzVFQwWXByRHNLLXJ3MEk2YlZB?oc=5",
+      "source": "www.cncnews.co.kr",
+      "pub_time": "11:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "SK스페셜티·후성 합쳐도 中 한 곳에 밀린다…반도체 가스의 역습",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10S01Kc0k4WlZfOVBrY243X3FMQTNZTnZfbUVuS19pNlMzME41ZzJrSVZIcU5WMEswaWFYQUVpcmZQT1NFLU56dTRveDVBRDcyaE04dkFTc2t2Zw?oc=5",
+      "source": "한국경제",
+      "pub_time": "12:00",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "AI 해킹 공포에 휩싸인 미국…40개州 피해, 벌써 5개州 비상사태",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOOFNkZ1pVZ0haSjl4Y3RhbGllV3o1ekxpS0FQTDNCOUI3dDdZWlpoRWl3b1VyVkV1SFphbUViTUN5SURJMWpEam1TZldvUklvUUkxZHVGdzZTYlNLckg5am5TWWZab2pNYTF3?oc=5",
+      "source": "주간조선",
+      "pub_time": "11:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "프랑스 국가 신분증 발급기관 해킹…1억 2,042만 건 행정정보 탈취 주장",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yX3pTV0JrSUtuakRXMXFxMnU2MXV4MS1jVzlsbS1pS3g5d3ZHb1hEc3cycHRVOVQwQndPUGJMa2VxVGo2OVE3VV9LU19lYVdoQjZUOFVqWVlnTTZvY21rN2l5b19jQQ?oc=5",
+      "source": "제민일보",
+      "pub_time": "11:53",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[美 이란공격 재개] 트럼프, 새해벽두 전쟁 불길…쿠바 나흘만에 이란 때렸다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybGxLMWE0WW5YYkFYRmRmOFBTdk5RanByN3llX3hSS1ZJSlptRUgwV3J2S1Z3X3lLbjN4ZF9pVmdTVTd0bm9lU3dtRjZOZXNZa19ybVpXSUNab2vSAWBBVV95cUxOdkk3Q2Y0RmtYOTdhUDZ5NXFtb0VZZzBsaHZQTXdEakNVemo1VWtmcnBiVS1Oc01uNHhHT0Zha1JYVWI1eXFlaTZBWVVESXZxaHRSVDBHeGxtd2JKMEFDaWc?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "11:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "금",
+      "title": "1월 2일 금시세, 순금 한 돈 살 때 64만3400원·팔 때 57만1900원",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBraUVCZFV1blo5dXdFUm1CX0tfOHA3b0RLaTN3SDlRbzgtdWZ0VDU0dHRsYmpyMGREU0c1TmVST0JDQnJrYVpBTmZUTnVQeGlTMmNHNTA0WmU5RkI2YUNMVDNfQWdHZw?oc=5",
+      "source": "비건뉴스",
+      "pub_time": "11:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "[주말여행가이드] 빛으로 물든 겨울 서울…광화문 마켓·청계천·서울광장 1박2일",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqYURvQ1UxOFNibTlGLXREejF6dHczcW1EZWNXY2JFeXFLM3BkMlFoVktBRURqVlBYNnZjaUxrOU1CeEI4S0pkZkw4NmItaDJ5QU00MnMyRTRFa0Y3N3JYLTZXbzVKLVFBQ1BQMFNWOA?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "11:48",
+      "round_step": 2
+    },
+    {
+      "keyword": "항공",
+      "title": "[배구] 대한항공, 삼성화재 완파하고 2위 탈환",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82Z3BKYjBZRG9WWFA3ckZWQmdpOUNMZXdORFpiNWhPOXpVdzJVZGJHLVhqN3Fobm5pSG1nakg1RmZrY0RYNmxaY3lTQXlGY3ZEb0paYzZEWVZCeDRITExTZWY3Ukl4SWNoMUE?oc=5",
+      "source": "천지일보",
+      "pub_time": "11:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "네이버",
+      "title": "카페24, AI로 온라인 창업 문턱 낮춘다…소상공인 지원 확대 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkdEcVFZbk9CZHZVbHdqa0hrRWk1MmVVN3UzZXU0a28xb1J5TmluVUdlS2doWjNfcmpwMG9YREs0X25fcWItMXhTdEtOZ2oyUk9PWlNZZXZpRDNsVW5WYXNpajJEYzdtVTZ3M3o3enVxUEtPUi1JRTBCVmhvdHM4bTVpNnp4SzJ0ZlJnbVVR?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "11:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "[美 이란공격] 산업부, 원유 수급 긴급 점검…석유 최고가격제 재조정 가능성 주목",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBON3VCZEJMa214a1BabEpjUjVYekMyTzA2akE3Q1lqc3JKQ3FuX0tNNDI5X1l4bkd1OVpyZW9LOS04UzFjUmkzZE5YRDJSeERXSDdrZ3RuVE1KWDBJeVFiNk9TZzNZazZ3alE?oc=5",
+      "source": "서울파이낸스",
+      "pub_time": "11:55",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYW9ZWjJrUWVmRzBsMkxpaWJfZWNnVDQ5V2Itc3piN1NWZjVaWkNjQWx0LTU0Y3VhWURpQ2REaktGcWlWX0phQnVMZnZTS0VT?oc=5",
+      "source": "문화일보",
+      "pub_time": "11:35",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[신년사] SK하이닉스 곽노정 사장 \"AI가 세상을 바꾸는 속도보다 우리의 변화 빨라야\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwS05IUFRhMEkyNHQxQndOMnhiQmtuZ3M0RHYzR25NVXVJRDk0cEE5OVZhbU9ZbjBNZDl0b2U3SldNcE96b1BEckxRTTk5aUpDSjhucnlna0hZVnRkdGU0c2RNMk5SMFVGSEE?oc=5",
+      "source": "한국면세뉴스",
+      "pub_time": "11:44",
+      "round_step": 2
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:40",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "노태문 삼성전자 사장, 전자정보통신진흥회장 취임..3.7조 제조 전환 가교",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nZ0RKM1Z1LWVLZVR6bUctYXFZc2t2QmkwQ3YyX0tRZ1pUT3ZwZEZKNFpkbDFJSGg3TGpJaXdSamVpNVJMck5rN1dDNkM4SXVxbGc?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "11:42",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "상장사 '보안 성적표' 공개…깐깐해진 공시 잣대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icm05YUN4aXh4TUJpb3M3RFQtSy1SZm5VMlJhbWRmdzhQdTdPYlAxWjRpNmVoRUNtOVVXNFFVcXdZaHRSTVVZU0g3TXJsOVBnbDJKM3VyY0JvNUpjamtUZ0FaTXR3SDh6Zktn0gFvQVVfeXFMTXhYdDctakw2ZngyLXR4MHZaTGJHNFJhVXB6Yy1BRlJ4cGl2SmRwQXRybW9QblM5NHhSSUx4d1NZaWFxSXc2WS1rNGhTVElkQU1ySm1xT0ZnUTdzQ1dSM3RDNnNJXzJubmpHQ3hYVWJr?oc=5",
+      "source": "한스경제",
+      "pub_time": "11:54",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "[배구] SOOP 창단 첫 연승 이끈 유가람, 친정팀 GS 상대 첫 승… “기쁨이 두 배”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pbjc4ZllJRjh1eHA4WUYwWHhfNHZ4bmFNdUxYT0Y0NkVfNG5yUmJCejN5TVhpSC1ZMk5XY0V1NldBS2piX3VkZ0t4WDkyUEZrUTVNcE5MQnVxVDF4OFFVcXl1eXJkSGRLTmc?oc=5",
+      "source": "천지일보",
+      "pub_time": "11:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "바이오",
+      "title": "우주항공청, 누리호 6차 발사부터 우주바이오까지…2027년 우주항공 기술 로드맵 제시",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwd2t5SWlnNzNjTUNxVkhXUUZwNHBUZzE0dnpYc2lldFRFc3ZpRWNmMWRPOU4yWlNHZ2RFWHBjWjJaX2t4OExrVC1zX3pEUHIwVHFZakRYT0s3ZlVXUzJCU25nSUxoekd0dHpQd194cw?oc=5",
+      "source": "이코노미사이언스",
+      "pub_time": "11:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "\"이란 전 안보수장 사이드 잘릴리 사망\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BTWVPRUx5QmpZUTAxOVpVZVVZMUg5UFhMaUdscDZaanJJQ1p0T0E2RjNFSGtIR2d1YU5nMmRDOExlOTJtaTJwTFlNX2l3OWwtOElKdmJVU2NzWDRLRlRQTVZnMV9BZENwRFVSS0dXS1ZkV3M?oc=5",
+      "source": "마켓인",
+      "pub_time": "11:43",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "[2027 신년사] SKT 정재헌 \"'따뜻한 패기' 통해 AI 사업화 결실\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5peklTbThSZzZZX0RkVW9jOWxENS1xR2RJeFVmei0tbHY0NEZyeU1nckJRLWU4SEhyTF9qSWVCUzRjSFg0a3ZzRzZKYTEtRmRDVERWejFXNXUxNW94SW9kZXhkdUplWFRzbi1TSkRlWEM?oc=5",
+      "source": "신아일보",
+      "pub_time": "11:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "해킹",
+      "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDd0clVDTVd6clRTbnNIcjN5X0lMaG9sMTNBUzFlR2J0TzhQZExSZ3ppS1d5QlFDN21tTGJpQjRldkUyTDctVW1iZ0NBWXhsSlE?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "11:35",
+      "round_step": 2
+    },
+    {
+      "keyword": "석유",
+      "title": "美 재공격·이란 보복에 걸프 석유시설 위태... '오일 쇼크' 공포",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TMjZLNHRBN3hUdmQyUXpRRUdJTlJhR0wzZWgwWnNNUFVTLVl4RGhPb3dqWXRCUmQ0SGpBSXk2bmk4QmxIb2dLLWQ4RTh5bE8xOW9tUUhqZXJKaUtvTDJWR3V3Z3ZWN0Z1NW13bFl30gFzQVVfeXFMTWRObEs1NTNROGhxRVVYVExiSmo2U1VrZUFOblE2amJzVDhnd1FGcVR5RklsZlhWWTU2Y2tZd2pUcW11V25ZQ244eWJrVGVuT1NDYzdHa3ROQzB0cE5NcDFxZkp2QzRPZ3hjWHBaUUxlVjNtbw?oc=5",
+      "source": "한국일보",
+      "pub_time": "11:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xQjBGbWRaemhNb1ItUE01cGRsRTl6Z0ZXMWxUTkhaU2U2T0JrVUdzZENrbVFXTHJkcHd6XzhSLWhLRE9FbVkyLWZ3?oc=5",
+      "source": "코인리더스",
+      "pub_time": "11:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[신년사] 곽노정 SK하이닉스 CEO \"AI 시대 변화 속도 높여야\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Um45TkVLdnZxQlJsdDJxTk9BdkJ3anJILVNSbFIxMUhSb2d2R1p6OE15OXRQajlneFZONFN1cldQbm5xUmtzbnUwWUpPVzl6T0ZfUHBpTlFLQV9mWnlHT0xETC1ETzlZ?oc=5",
+      "source": "뉴스포스트",
+      "pub_time": "11:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[2027 정미년 전망] 갤럭시 구독 2년차 맞은 삼성전자…장기 가입자 유지 '시험대' : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDRESm90YWp1OU1TRUdQNmpXNFV3Q3FfUHpvTC1ZZkIwdVlJdFNoQ1BVcU82R3RNdkw5Zm12Vy1LMzRhWEd4ODY5Z0VkT1BWcWpyWEJqZVVUWVIzaHdGUVZBNk9jcy0zdTNEQjNPMTFucFdva3UzVVVmdzRPS1BkNkN1QkszUTl2cktXbl90QQ?oc=5",
+      "source": "Naver Blog",
+      "pub_time": "11:30",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "데이터센터, 보안주 2027 : 새해에도 적극적으로 관심을 가져야 하는 이유!",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUzZGVjUwM2dQcm56UERHaXpyX3pHNWxna0RXWklKZ2R4bVQ3UmZmUzNFcC1KVE5hWU4zX3V5Z2JGZDREdFFzUU5SVHk4ZHM4MUU0cGFrX0tELUZNaVFmNXpRRG1RZGtQYTI3ZE5haTZKX1lvd1U2VngwbklUYnlEOWFXRQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pub_time": "11:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "공격설에만 7% 뛰었는데 실제 이란 공습까지…국제유가 '비상'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UU0NMY0ZtMXQydTlWeG9QdnJFalh5ek8yeDBiaENTb0RCUkpMMjE2blg1MHpfb1BKSnhaY2NLQWcxR0RJWEF0TURYSk5RU21hVzBGTmNVbTNGQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "11:38",
+      "round_step": 2
     }
   ]
 }
