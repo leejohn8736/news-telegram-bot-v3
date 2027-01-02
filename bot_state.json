@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -241,6 +241,78 @@
       "source": "Chosunbiz",
       "pub_time": "21:21",
       "round_step": 2
+    },
+    {
+      "keyword": "상장",
+      "title": "[SPAC 시장 재개… 로봇 제조사들 줄서는 이유] 특수목적인수회사(SPAC)를 통한 상장에 몰리고 있다. 2026년 한 해 동안 방위·우주·교통 분야의 로봇 관련 스타트업 6곳이 SPAC과 합병해 상장",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1MdnRMUjZVeGVDU203Z2NiaUU5Z0FVdmxlRGkySm1adzlBUEh3czJOSHlxdGlKM213Y2VMcDY2anQ?oc=5",
+      "source": "AI넷",
+      "pub_time": "21:41",
+      "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "[주말여행가이드] 2027 전국 겨울축제 추천 10선...눈꽃부터 얼음낚시까지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHYzAtVTlVbUlELUNQMS01NVhrbUdIcGJrUWtGaDFXNS1PdHlHclMwaXl1SDhoYmE0SDJIb3Fja3F6UWpFelBCeHFKdFE5eVowUjR3NHoycU9jaXhWLVBGUVZTVWt0S0djTWpfbkdjSQ?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "21:34",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "[中 앤트그룹 로비언트, 9억 달러 조달… '범용 로봇 두뇌' 경쟁 본격화] 2027년의 승자는 최대 규모의 투자 유치가 아니라, 새로운 주방과 새로운 로봇에서 대부분의 경우 실패하지 않고 작동하는 두뇌가 될 전망",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE54c3R6SnJURmNBSkt0UTRfVTBzOFNBSVV4VUM2d25oc3czLU9oYU1nazlqdVRjbmFMRHhreVBGNHQ?oc=5",
+      "source": "AI넷",
+      "pub_time": "21:51",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[2027 신년사] 곽노정 SK하이닉스 사장 “거안사위·초신불망 정신으로 AI보다 빠르게 변해야”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVDRtQXBNSUZINnl2a0h0bHRLX2txWDRHbUlOd2NuLTZnRzhWcTZWRzNEY0IyQk02bmh3M01weWV1bXVPNmdpN005ZWtfOVZiRl82U3dMVFdTM0hVak4xZGcxcHJhRVFueGlQUlBR?oc=5",
+      "source": "S저널",
+      "pub_time": "21:31",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "국제유가 뛰고 금융시장 흔들리나…정부, 24시간 점검체계 가동",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByX2RYNnh1SDRGTzU0eDRKTVVReVZoY094aHlWMzYxOXQyT1RfZ0o3UWNoVXpZUUZ0Z3pVb1U5SFN3M0ZIY2xrVHlPSkhHSnNXVldzWGRJR1VyUkxEdDh3ZQ?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "21:53",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "소 이력 신고에 AI 사진 인식…축평원, 2027년 행정·안전 업무로 활용 확대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YdDVnWndLVXFZX3NBMHNEcEVjbmpsbDRkZWpWbE1DMkpmLWVSMVQ1SDZMMHBLYU5LZkIteGZ4aThxMk9adGs0eE51amdyR3JMU3Etd1pCblEybEZtbnpPcmxDNTlSWnZfTC1RM2d3?oc=5",
+      "source": "한국영농신문",
+      "pub_time": "21:30",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"비트코인 채굴, 신형 채굴기 쓰면 전력 소비 오히려 늘어\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92NjNFZGxtMjJFN2hLb2d2S1JJek8tb1VIeTAxbVlxRkYtLV9aakpuYkVleDBpVDBmUzBncGgtUFlheWZocmhBdUhiU1JUZHlp?oc=5",
+      "source": "블루밍비트",
+      "pub_time": "22:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "증권",
+      "title": "이란 재공습에 새해 증시 긴장…증권가가 경계한 세 가지",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HbkJsRVY3X0dkVGtLX2JXR2tiTTYxSm92TnlsNmZaODUySnEtVkhaWTV5YlFscDVFR1hvQjhoclV0dVg4YW1hc0ZRb1M1eWhiZXhsLXcwWDZBWGx3?oc=5",
+      "source": "뉴스핌",
+      "pub_time": "21:36",
+      "round_step": 3
+    },
+    {
+      "keyword": "유가",
+      "title": "정부 “중동 상황 다시 엄중해져…유가·금융시장 필요시 모든 조치”",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UkJiMk1uSHNFajNKV3RNdFFFSVM5QnZSWElOdk4wRVV1eGM3ckdBdHphOTBLMDNiQnV1OWZvb2RTdG9mdEVUNmlyYkpKNDZ3N09yM19BakVJY1hLaThYQ2I4RklRN3luSGZrN0dwbjlEdw?oc=5",
+      "source": "한겨레",
+      "pub_time": "21:43",
+      "round_step": 3
     }
   ]
 }
