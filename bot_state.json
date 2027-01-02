@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "통신",
@@ -313,6 +313,94 @@
       "source": "한겨레",
       "pub_time": "21:43",
       "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오톡 백업 방법…기기별로 무엇을 먼저 확인하나",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OMEZrZnkyVFVQeXRIc2o3TnF2Q01DX21Kdm9xWGMwMzFuY01ycDZua0dxRGUwNzN4ODJHOVo2ZHJGQzlQcFpVUVRYU0lEdzhhTEo2NTRBM1RZMkxnWGRvMXpFVVpza0U3aUNZa3d3Wm9NZw?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "22:22",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "사토시 시대 비트코인 지갑, 2027년 연초부터 활동 재개",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYXZFWVVMR2VTNWF5NkJYd3dsT2otbHYxVUNGcHpoZXVtTGM5M2txZXIxTDJRODRKcUpPMGtkYTMtN0FyU2QxcHhnaGtaUnhHeHFBQWUyTjI?oc=5",
+      "source": "블록미디어",
+      "pub_time": "22:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "中전문가 \"美·이란, 상대 전쟁 지속 능력 오판 땐 장기 소모전\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxU3RDTXBLZWMtUUdYc3BuRGgtUHVFVXl1TTNTS3p2cGxROGgtRGpxS2pRNVJscTBlY0FEN01PXzNXLUc4R1V2VmFjdjEwS2txRklzOEQ2MlhMVXB0UWc?oc=5",
+      "source": "뉴스1",
+      "pub_time": "22:08",
+      "round_step": 4
+    },
+    {
+      "keyword": "여행",
+      "title": "[가고 싶은 세계도시] 2027년 1월 상하이 2박 3일 가족여행…디즈니랜드부터 와이탄 야경까지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pUm5TSUpXdVhtQjBDM08zeG5oTUhHb1MyQmhFVFREQ2xxRFFVWkZJbVJmdzlpQ1diUmRVN2xEMkJ1cUg1OG9aX0EzRnFEWEV2VkxXYUk1ZGxRSzRkTTBPd1NEam1qbzJkc3pMREVHNA?oc=5",
+      "source": "강릉뉴스",
+      "pub_time": "22:17",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 대표 \"현실 직시하고 긴장의 끈 조여야\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yTGZLRUQ3ck5FTi1zUi03cTlNY0JaOFhCQ3Ziel9zUGJsMUVETWZxMG1OSkNuZUpNWEgyNW12LWt2YlpuTjhib3kwcHQwVlMzUHR5X2o1Nk9zOHF0eVBtSkRZaFluQQ?oc=5",
+      "source": "디일렉",
+      "pub_time": "22:16",
+      "round_step": 4
+    },
+    {
+      "keyword": "증권",
+      "title": "[2026 리그테이블] ②NH투자증권, 유상증자 3년 만에 1위 탈환...2위 한투·3위 KB",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qTlVqV0FDbngtY2lYREVhZHVGcUlmSVlFbW9QREo2SC0tZVZrZmF5aGpqMGt6VTZzRkpxczNBOU91ZjVzRXdva1B3d0RmU0hJNFo4Uw?oc=5",
+      "source": "더밸류뉴스",
+      "pub_time": "22:24",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "이란 혁명수비대 사령관 바히디, 에너지 시설 공습에 강경 대응 경고",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzS0lkZzJCTkZGVktpSmtJc3ZXQU8wemhwLXl6MHJpdVBCNTl3VjNSNDR1VVFIQnlFT0RIeGx4TmJRcFlhM1ZWMkFqZFJ1UUxlSXROR1ZUOGZuTXlRaXk3R1ZBLURiS0FhN0E?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_time": "22:25",
+      "round_step": 4
+    },
+    {
+      "keyword": "외교",
+      "title": "임웅순 외교 \"美, 이란 공습에 충돌 장기화 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vc0czckd5My0xRGFrWU9WbUozUzhjU2NSNVM5V0EtV08ycWI2NmQ5SjRqM01fNGRFMDZPV2NFNjlfNVpZT1BodUZLY0VNcmUwMU9wV21jRm91c2hMakhYYUdJUmZ1TnI0RWFJ?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "pub_time": "22:06",
+      "round_step": 4
+    },
+    {
+      "keyword": "배터리",
+      "title": "전기차 배터리 활용한 이동형 농기계 보급",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NMkZCMzNMcURPSjJvMUhUbzNSRFhxdWNRcnRnV3Jkc0xxZWRfV1R4Zk1XMlF5ekJwdFVZVFVpRENxNzFfYXBMWi1iRWZzd0QzR1NmNmhkSEtqczg?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "22:09",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "시프 “비트코인 새해 첫날 하락은 16년간 세 번뿐”…2027년이 더 나쁠 수 있다고 경고",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81TjlKZDYwMVJjdUVBcTRBLUxZaGhKXzBhOFQtQ01DeEtMTEVZRkpjMXhVRV85dWZMNmVET1gyQXk5V3VDbEhrVU9UN1VQVE5kWHlRRG1R?oc=5",
+      "source": "위키트리",
+      "pub_time": "22:03",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 사장 \"AI 시대, 기술 경쟁력 높이고 글로벌화 속도 내야\"",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWGF3Z2I5cnh5WG5HS0lsQ0FQVXR2ZGw1WnRuN0NIXzFhQzJDc1RESFpDV2tTeHozVHFSTUphWEdvSVYtOG5qUW03Y1E1cmxZSDI4VG9EUmhxQWwwWFJnZnNyeVBidVREMjdQQXhrbFNYRXJ4a1ZNWUpxano?oc=5",
+      "source": "빅데이터뉴스",
+      "pub_time": "22:03",
+      "round_step": 4
     }
   ]
 }
