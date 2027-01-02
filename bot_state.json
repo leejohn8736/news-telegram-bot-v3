@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 4,
+  "cycle_step": 5,
   "cycle_articles": [
     {
       "keyword": "비트코인",
@@ -737,6 +737,166 @@
       "source": "헬로티",
       "pub_time": "15:33",
       "round_step": 4
+    },
+    {
+      "keyword": "의료",
+      "title": "백남종 서울대병원장 “지역완결형 필수의료 구축·AI 의료혁신 선도”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZ1VBZUR5SWdtbTN0cFhEeFB0YU1CSWNTc2FXYjdKZm16M2hlU3Z4ckk3cmFFNEpBLVdIR3Z5MWUtcnQ1RlRsc0tGOFM4NDV2NGhhaWh3MWMydnpyRU1BcXducFZwbHNENko4?oc=5",
+      "source": "메디칼업저버",
+      "pub_time": "16:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "외교장관 \"중동 충돌 격화·장기화 가능성…교민 보호 총력\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRU0tGaENiWmxCY1pycmhXR1pKT2Z5SlZQQkJ5bnFFQ2lKTXhKZWUxTXQ0bG45ZmRVWmx6ZTFBY2g1dUlmYUlGOGk1eXVEN2RIWmljdUticjU2RFRTNmNFWHhYSTJyZ0U?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "16:18",
+      "round_step": 5
+    },
+    {
+      "keyword": "항공",
+      "title": "두바이 국제공항 지연·결항 속출…카타르항공 “역내 상황 주시”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UYzM5ejhiVml0MGxYUnR1XzNtVXp3SkxWS3VhOTZ1bThKZnNUNDFsZE5KdENmQTZEclEwMFN4OVFuVzVHdlFOSFAzSmx2N0VaM0pVdXpZcTh3b28?oc=5",
+      "source": "KBS 뉴스",
+      "pub_time": "16:16",
+      "round_step": 5
+    },
+    {
+      "keyword": "바이오",
+      "title": "[2027 전망] 기술이전 22조원에도 주가는 제자리…증권사 3곳이 꼽은 제약·바이오 반등 조건",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVdDlUTWIwRnpaTF9hUEFOaDFydl9wbmJBT09uSEY4N1ZuN3ZlV2tjWEVIOHMyMFp1MVd3aWZMSUNIWW9qUVh1b3E1LVlEeUh1OUpDVENyYw?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "16:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "젠슨황",
+      "title": "‘젠슨황 스캔들’에 44% 폭락한 엔비디아…“올해 66% 상승” 전망, 왜?",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LOFZGZVd6NVJudENlbVh2MkJZWDBPemQ4MEh0aEY1SnRXdXJJMWZqbUo1aWJJLWJBRHNJX0d1M1FXOHJvVjVuY3lFN0N4MElXVmZMdmV3?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "16:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "생성형 AI",
+      "title": "생성형 AI 저작권 상담사례집 나왔다…결과물·학습·침해 3대 쟁점",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HSVdmRkgtdGpPRERxUnEzdkZhaWZPdGYtQW1kVk1iNmxyRFp4bkh0UVZJelZ2RG56Zy1SNVN3aTRybi03YWp2NmVR?oc=5",
+      "source": "뉴스N연합",
+      "pub_time": "16:20",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "‘1~3분기 영업이익 181조’…SK하이닉스, 그룹 본사 서린빌딩에 전략·영업 모은다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ybmo3SWFJRVBMb2M2VmJaR1dYY0d2LUxoOWNGb1l1N3VMOEFQdHI4NDBTLWF2d1JWWE1NVVhyZUxrOHRzOGQ1VjdpakpVNzRHbWRz?oc=5",
+      "source": "유스연합",
+      "pub_time": "16:27",
+      "round_step": 5
+    },
+    {
+      "keyword": "배터리",
+      "title": "中 배터리 수출 세제 혜택 폐지…K배터리 새 변수",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRTZIVUhZajVacjZ3azlobUtwbVJ1VEJJNHpLWnRDV2MxeGNLRW01cnRhVWEwSExJMmxVamQ1ak84YkJBQ1B6RU1KaFFacXVMbEdEUV9uZVZuWlhSN1FNSTk5VEg4V0k3UGFR0gFvQVVfeXFMTktOc1l4WVA2YVAyS2lJS1cxbnBmTDBXUEdxSDFVVXdQc3kyN19WaTlleEp6SmxmOVl4RlJyZ2U3aXNKNGlZY2QzeTFNck5ZcmNQNnQ3YXFZQ2VHbklqLTJNRHR1RUVydzhaSjUtT25R?oc=5",
+      "source": "한스경제",
+      "pub_time": "16:12",
+      "round_step": 5
+    },
+    {
+      "keyword": "네이버",
+      "title": "네이버SEO, 서치어드바이저로 웹사이트 기본 항목 점검하기 - 마케팅 - 정보공유",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBheDh2YkNUWDhPRGFkbkl0VkJPNjBnTDZXM1otd19Kb19HekVSMU1XUVRUSUtPai1kd2ZsVW5jZkFGbjQ5ZWI5ZENIcl9nMVE?oc=5",
+      "source": "아이보스",
+      "pub_time": "16:03",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "조주홍 영덕군수 “청정에너지 중심도시 도약”···미래 100년 성장동력 구축",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yYlJxcXBKRzdSSGVyT0R6cUJQUndwbU1adzdyeHdQZTFtQjNybXRzQ0NyT0YwTUIzOEV4YWhaOXNJRElHbHNDb2hUQkpIaElXLTBJb3E0aUFHdmNlRG4zaDNaMzRIUjJOZ3pF?oc=5",
+      "source": "디트NEWS24",
+      "pub_time": "16:24",
+      "round_step": 5
+    },
+    {
+      "keyword": "부동산",
+      "title": "‘초대어’ 디에이치 반포124 청약 돌입···부동산 침체·대출 규제는 변수",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jVUhfMEFqV2JIenBQWEtIWU5HX3RGOWlyLXV5NURMVng1OXlMY0ozTi1faDljWkcxbjdIUGZYM0ppSTRvVHNiN1ZTVURwNlBkandnWElRUlRwQ0I5UTR4d0xEN19sUUp1M3BBU1lEX0RDUdIBdkFVX3lxTE5pV2RYOHZBemw1SThoWnRONDZsMnNrUEpnenlPQWpsdmxYUkdORmFubnBKSHZ5NnFYRTRJWGY4bHZ1c1hBaGl6WW53Vy1kSUtKeE9XQUxxYU0wTHFSak1QV29raUVEZUpYb1R5bVNKbHlPckRDVHc?oc=5",
+      "source": "시사저널e",
+      "pub_time": "16:10",
+      "round_step": 5
+    },
+    {
+      "keyword": "로봇",
+      "title": "레인보우로보틱스 2%대 상승·두산로보틱스 올라…로봇주 강세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSbEswVVFZemlETldidk92UndoSG1GZTU5UFJGOE5EMEhzNmNJOFl0R1FjQ2pFMHR6UHpyTG1YUmFweFVhX0txampHOVJjcXVoVUdwa01Yekt4S1NCNzBJRXhmbXRmT2Zh?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "16:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "휘발유 최고가 해제 하루 만에 美 공습…정부 \"유가 급등시 재도입 검토\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zdVN5U285WEJ3aVZvaXhuVGNobktsb1l2SmNuaXNoOXVoOGhvY1V6M0NaTHB2NjlDNGRaSUZOWElGd1lUMEE0VnhGdGFNblFBaF9GdmppY1JtdWxfNlhwazBYSUNRY2NUTnNtNnJxQkhhQQ?oc=5",
+      "source": "KB Think",
+      "pub_time": "16:29",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "지능은 국경을 넘고 부는 소수 국가에 쌓인다…AI 시대 과세 주권 전쟁",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lVHFrRWZiN2lBZ2ZIejJiSUQ4end2X0Etc2Q2QkRGZTJval9IUmJFWjJrZEdYR05sX2VHalRnX3JQbFJHeEVJQUdhX2ZzcmZfeFFtZHZKMFc1bUxtQkl4VnQwWjRxS1E?oc=5",
+      "source": "인공지능신문",
+      "pub_time": "16:25",
+      "round_step": 5
+    },
+    {
+      "keyword": "의료",
+      "title": "김택우 의협회장 “7대 의료악법 저지 위해 14만 의사 총력 투쟁”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qbFhKVkx5VXRrSVhLWEttLTVEM0RlZURWaWlEOUlPNFkzcE40WDNqREEwY3hDc2lPTUtWaG5DLXRtdFRMTkVDZmkySnhLMFRqN3VBVTBnMW1WTENqRUxheERhRzR5Rm44SkhJ?oc=5",
+      "source": "메디칼업저버",
+      "pub_time": "16:05",
+      "round_step": 5
+    },
+    {
+      "keyword": "외교",
+      "title": "\"그는 피 맛을 봤다\"…마두로 체포 1년, 트럼프 공세적 외교 어디까지",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1My1MRUptOV9rOEZkTlhjSU9Ld2xoZmpySXlDSzRHajZYeVY1WnBEZVhzV3hrQ3N4MDZ5Mmh5T3Z6MkxyTUp6Yzl3S3hwSVlIbWZhSFE4OGI?oc=5",
+      "source": "뉴스1",
+      "pub_time": "16:01",
+      "round_step": 5
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[신년사] 곽노정 SK하이닉스 사장 \"AI 시대 새로운 변곡점…경쟁력 강화\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hTGg0aTdfYnktUzg3T2xwYnpRbEVjR0ZTZ0RDT3FybFJJeWp3bXY5R2VfbHU4ekhGT0ZqUmdYSUNjSjZnRmlYVDlISU1mVjdqcy1mUk1PUnBySU9FYmVJY2NHbXZPWkNxYk5Z?oc=5",
+      "source": "마일드경제",
+      "pub_time": "16:17",
+      "round_step": 5
+    },
+    {
+      "keyword": "에너지",
+      "title": "이란전쟁 재개에 정부 긴급 대응…교민 안전·에너지 수급 비상",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DejhpUkxzQjJzMXBlT2U3NWNuQ0dOUUxXSmQzSC1BSHEweGUxeHNGOXEwSWpZeXU4dzF6QmFmbU9ESWgyT0VWaDBFUmlvNzFQc2ZlMHJHbkFPSGJvMDhNc2tzS01VbGxOLXY0ekt2Tm1Od1nSAXdBVV95cUxNa2U3UTB1OTlpSU1yTFlBeGNTSHRQaGRZNEsyZzBSSVRJdmI3dTNwZW9GbVo3Zm83eFFIUGdxcVlNYlo3RFBhN0tERFRWLVJIRkpOUmRZMUJMNi1vUDNhSEo0eGtyZmo4ZzZwRjZpSS1GVnB5bjlfSQ?oc=5",
+      "source": "스트레이트뉴스",
+      "pub_time": "16:08",
+      "round_step": 5
+    },
+    {
+      "keyword": "유가",
+      "title": "청와대, 중동 확전 긴급 점검…유가·공급망 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zVEViWnFRelRmN2VVVzFoMHl0SlFVT1dST21JTmdFT21sVUV2eGl6VmUtWThzTG5hVURfM3IzS3lFVG5fbjBySTlVMTFaN2t6UDZXSEFVQmFUQQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "16:27",
+      "round_step": 5
+    },
+    {
+      "keyword": "AI",
+      "title": "경산시, K-AI 동반성장 협약으로 제조기업 혁신 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBodF9XYmlXekMxajNqSHpMVkVLUjlJTS0wTE4xSFd0RXhPZ0JHTDFpQ1NFZEZLY0JyQzBhcGZzcVNPOFRTajRIQnBkZy1rcWpZdjhIN1Q0c0R3ZDk3eWIzSVd3Y1hPdExfR1Nr?oc=5",
+      "source": "디트NEWS24",
+      "pub_time": "16:23",
+      "round_step": 5
     }
   ]
 }
