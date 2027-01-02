@@ -1,5 +1,246 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "바이오",
+      "title": "중국 바이오 기술수출 1900억달러 돌파…글로벌 제약시장 판도 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwby1xbDlNVzdrVUZRdHowSXNCV3FxZ19fSjFVVXM1NGNJYWRNS3NjYlRSZS1kVy1uQjA0bmFKZXRXaXJNZGdrLVV1LVVuYS13elM2YTM3cGNWdHdUalp6ZXQzMjc?oc=5",
+      "source": "매일일보",
+      "pub_time": "11:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "포항 상장사 시총 2조 줄었다…2026년 힘겨운 성적표",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaXBQSEhrVk1hQW5YTXI0VFRrYWgwdTNHVzloQldLbl9ydWpMUlA0WUlPQ1JjVGVxSWdISGpqYk1TWDliYTl1Zlk0WlNDTlpQdVd3T1ljMmplUQ?oc=5",
+      "source": "경북매일",
+      "pub_time": "11:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "엔키화이트햇, 사이버방산·AI 보안관제 전담 조직 신설…日 법인도 설립",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zMnlLdVJxLWYwNW92WUUxUzFMNlVVS3N6YkJZT0pkVlNCWUI1b19PQ29WX1VDV2V1MXhoVmo3T01SWDZPRDlqbW1PX0xpdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "[아시아 부동산] 태국, 미분양 주택 해소 나선다…500억 바트 규모 저금리 대출 검토",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83bFZXdjNqX0Y4aldvVzN0czZhOVBzQ0oydEFxNEZWUGtpMUxQdzREZlNwOTB0Y3pvLWFMU01OZV9LZlEtSDZ1dUVKVF8?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "11:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "\"이란 공습에 비트코인 4% 급락\"…국제유가 7% 뛰었다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14cC1aSG02cUxMc1RGTmpMQUhVeERfbGpmZlRocDF2a0J2UHN5TGNFRllGTzJCM25EeXVvdW8xY0E3MTI3cEIxaEtBTnpzTU5vYVZqQURDNElqRUNEcDB1TDFn?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:16",
+      "round_step": 1
+    },
+    {
+      "keyword": "로봇",
+      "title": "[쇼츠] 눈 치우라 하자 ‘X’ 표시 후 줄행랑… 러시아 산타 로봇 화제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUHJCaDVkcThpNG1Uc0VIdko1UjRrOGt2TzVyOFlUaTU2SEFxMUpCZy14MUctV1FQV1IwYXdLb1ZpV1NqZlo1cU4zZnJYX1hWM1IxdE5wWXFfY1daQXBnZ2djRXdwSmVBYlE?oc=5",
+      "source": "천지일보",
+      "pub_time": "11:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "\"석유 가격 출렁이나\" 산업부, 원유 비상수급 점검 회의",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMaXVZZFlIVzZtdDFUeWdNUkMyRl9Gc3hBOXBkZW9rYzBYNy1CVXRuRDhOMUNUWFdyZEZ3emNSVUZzb2Jqak13VlNLLTc0SjV4cUItbjBhMVRDa3FpZjhsUA?oc=5",
+      "source": "KBC광주방송",
+      "pub_time": "11:08",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "[서학개미 레이더] 10개월 전쟁 재점화…일요일 유가 선물이 첫 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZYmEzcmwyNnpHU2QtWUNzWnNNWDM4ZGh3RDNXdW9uV0t4azI2OFl4Q0xkUF83ejJ2VVZYclJlcDJraVpzek1hQ0tR?oc=5",
+      "source": "코인리더스",
+      "pub_time": "11:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자 노조 동행, 오늘 서초사옥서 집회…이재용 회장에 소통 요구",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTUptLVVwaGtfcERHYmlzdVdacVJ5aW9MTkFMTFhfQWRPMWY1Vjl4LXdJRkItMUkteG5qSU5jYWJJMGdDRm1Rb3F0ZW5pNk1SX0JjVEdDTWZKVGs5aWVST28xdFJJaGtWMG1VeXB1UXk?oc=5",
+      "source": "연합인포맥스",
+      "pub_time": "11:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "항공",
+      "title": "대한항공, 새해 첫 하늘길에서 만난 설렘…통합 항공사 첫 입국 고객맞이",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93SUhwRkZ3RnJnQXg0RFJPTEdENEZtMExycWtQdW1vMjNUemIwc1pvYVMzV0hZUjkyNHZDdVJ6YW5RdjYybGpiMEZYdzdiWk5MYnJCNkdWTUxUa1VOMzJlQmZlR01qb1VMVUhTeU1ySQ?oc=5",
+      "source": "이코노미사이언스",
+      "pub_time": "11:14",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "[美 이란 재공격]\"강경파 지도자 前안보수장 사이드 잘릴리 사망\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mY3Vxb09nNEJFTk5Zekd3bzY3aHZDVXc5bVBIUUc2TDU3Y2pMdHM1aFlIRmpzQVlTSkphUDExSmlRUEhVZHhpSXFDcGxvWVR3OXAxOURDRHp3VWQwWEdqNUhB?oc=5",
+      "source": "뉴시스",
+      "pub_time": "11:23",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 사장 '거안사위' 강조..HBM4E·맞춤형 메모리 속도전",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CNnc0R1JrV1pON3dWMi1BNmhzX1dfSERmYTh0Y1lLNjZSdHRqM2p4RVpNYTkwMFNMOHpVVkIxQ250Nkxac3ZWWDZXM3VGSXdOdmc?oc=5",
+      "source": "한국정경신문",
+      "pub_time": "11:27",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "진보당 \"美 공습, 야만적인 침략전쟁…청해부대 확대배치 중단해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92ZVdHVkxldU9PTTU0UlY5ZUw1ZnhTV3RQQV8xQjhkV21LMDQwN2hMbnlaXzI1YUVUTlFpUU13ei1zVllJS3VDX0NpWFRnRDZqU2txZVlKMmdRYTh4RExTdzVJMXRqbDg?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "11:28",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "국내 료칸 숙소 추천 2027년, 올해 여행도 12월에 몰아서 갈 건가… 연차보다 먼저 여행 날짜를 확보하는 천안 엣스테이",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPWWVTOHZoQ2oxTVJJT3YwNWlhbWhjYms2Z2RFNnlGMks3bGJhWDZvdDhGbk5ZRlE0VmtIOGdia2dDS2IyOVQ2dldqS0g?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "11:25",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "뉴욕주 AI 안전법 발효…중대 사고 72시간 내 보고 의무",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc3hLa0UtaWU3STBZanpkNnFlaEFKYm9UYUl3Y0ZsWXQta2RWMUdkdTJRcTNwX1h0emhoZzNYZkExaWV3QzkwM04wWHNvWXNlOUpGaWIxVFJuQzE1QVBkVEtFdDJYUG9YMDJlU1h4ZkxpMFRGZl9JcHdkMDRpZXZPZVl3?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "11:20",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "반도체 소부장 산단 면적 4.3배 격차…‘규제 벽’에 엇갈린 안성·여주",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ba19LZ29lS2x3aWZJaDNkU3cwdzVaWmwwS2EtSkgtdmdKc3NnRDM4U0JDX3dudjRldk9wemp6X21RUERuVFJhbUdwZUFKd2dJXzJXYkRTalZHVVk?oc=5",
+      "source": "경기일보",
+      "pub_time": "11:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "엔비디아",
+      "title": "엔비디아는 휴지와 비슷한 이름으로 불릴 뻔했고, 젠슨 황에 대한 잘 알려지지 않은 사실들을 소개합니다.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUM0NlV6N2FlRjlMWFVFZS13NDZpSHZ4VHRVS0s1YmZRczFiQndPUnQzeHdVOFBGeDc0a1A2d2hwTHZidDE0T09Td1ZXWnh5b3FoSDV5ZlZlOTUyUGc1clI5eWNCNVlYa1Q4a0hJcms1WXZfRFdDZ3p0ZEppRkpFcGhIaUpOOURxSTVvWHhvemQyR1JYeFZqNWxXY2ZIbkl1bG0tTV9EQ3A?oc=5",
+      "source": "Vietnam.vn",
+      "pub_time": "11:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "에너지",
+      "title": "美·이스라엘, 이란 공격 재개…호르무즈 해운·에너지 공급망 다시 격랑 속으로",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW5FQUptNE5rTnRqNkswTTd4R1FlRTdKZ2YtSkUzTjRVOEFzd2k4VDZwOUgxb2p6b2hNTHpxZnR4UVdBZ0c5Q1VYcWdseldVUEZtTkxLbzhGbGwyWGZJWXU0a09ycTNjbTJV?oc=5",
+      "source": "해사신문",
+      "pub_time": "11:04",
+      "round_step": 1
+    },
+    {
+      "keyword": "화장품",
+      "title": "[신년사] 대한화장품협회 서경배 회장 \"새해에는 성장의 방식과 시장을 바라보는 시야는 새로워져야\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KekJFZVM4aFVzYWVpWFFkX0FPeG14ZjdrLWdOalUzRmtyclU3ZEJBR1EydzM4Q1pHbDJxNWZvbjlKQlNBVHlQZDNQN0R3Vmc3VDliNHRpdG54SkZ0ZExBQU9R?oc=5",
+      "source": "CNC NEWS",
+      "pub_time": "11:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "통신",
+      "title": "정재헌 SK텔레콤 CEO, 통신과 AI의 결합이 경쟁력…2027년 AI 사업화 본격 추진",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hSGkzOUZtV3JfdDF3NEl0ZGFXeHZtVk0xa0dSejdMV0EtSkFmYUZNZVZTV2VRVHVkalptUHM0cl9EMFE0Q2FLRWtmSk53RVdsMHoxU3lyMU1HelRBYUtVTlkyNElPWmNJVW9LQ2tWRQ?oc=5",
+      "source": "이코노미사이언스",
+      "pub_time": "11:17",
+      "round_step": 1
+    },
+    {
+      "keyword": "의료",
+      "title": "제이브이엠, 이집트 보건의료청과 약국 자동화 MOU 체결",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwN3pFSVJOMC1OQU9FWnFBcTdXRWQyNDc5d2ZFMkJSYm5pX2lsYVFSLVkxLXdabE16RW5nMTNzaFRFdlFEa2tRODg4SHdrdDh0NmY2V3J3VQ?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "11:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "증권",
+      "title": "미래에셋증권 압수수색 겪은 인니…현지 매체 제재 기사에 재차 언급",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fRmxrTUJRVUhNVWZuSWJsV0RWWnhmMFlUSURWSms1SDBXX2pHNUhINGRpNUowU3hzN0VpQ256N3RNZ010dm1qNlRzaUZ1SDQ?oc=5",
+      "source": "센머니",
+      "pub_time": "11:13",
+      "round_step": 1
+    },
+    {
+      "keyword": "보안",
+      "title": "바이낸스 월렛, 릴레이 프로토콜 보안 사고에 서비스 제공 중단",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GMUpQUGZub0FuZVVzT1YyWXltcnE2RUo4QnF0UkRoWG8yUmlsR3VNR3BPLWg2b3hVLUV5bXBiMlpmQ1lJcHRkTmdxSVlfM243X3phV2wxZ2RYOWhMUlRVbGl4VWJaMzVqM1UtbjhZSE9acWc?oc=5",
+      "source": "디지털투데이",
+      "pub_time": "11:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "中 헝다부동산 끝내 파산 선고…신고 채권 240조원에 현금은 760억원뿐",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4SUxoazR5Tl82TjRjQVhvT3ZXaU1kbEpWdmRIN19uN2VzcUNzbnJZY2xLWHRXeHhtTm5Fd0ZkMGl6YXY0bHd6QnQxOS1Lb0ZRYUt4MWRFQXpNdW9DQnZSLUdjbS1UZW96X0E?oc=5",
+      "source": "청년일보",
+      "pub_time": "11:03",
+      "round_step": 1
+    },
+    {
+      "keyword": "석유",
+      "title": "[기고] 석유를 줄이겠다는 약속, 우리 경제는 준비됐는가",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NWEwYTU1ME42a3lXWWUxWWFjU1Y2Qy1aSkZoRk15RUJoWE15NTFIaVpIN01WaE1nbG53NURGcUpiRzlrVlpHd1dsc1d4elAxdW9tNWNoMzFrc092TTZubk90VlRIMVHSAWtBVV95cUxQUnliaVVUMTRIVUMwWWdwOWpCT28wYWItSkFyU3RweGxOSG96dGJ5TXdVOEI2b1NQM2Ffd0RQYWdJSTE0NkZkN2NSV0tnOGItcWpJSGFZRF9KWXJINTRmc1BVeEY3WGt6NV94dw?oc=5",
+      "source": "이투뉴스",
+      "pub_time": "11:05",
+      "round_step": 1
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CYU5DYl9lT3lkQ2lMbmNwaDliX3o5MHpIRkQzQ0dZT2ZXSnpWRE1ENnNhNERHcHp2MzlrLWNERmNPYjRacWZYUmt4bmVtUGx3N2NpcHY2cUc1VUd3TXBvblcxemFnZ3ZJN3g5Um5vdw?oc=5",
+      "source": "엠투데이",
+      "pub_time": "11:02",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "[속보] ″이란 전 안보수장 사이드 잘릴리, 미·이스라엘 공습에 사망″",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zYkZNYjJkUjB3bC1XVkhYbHBCN1lMb25rcmV0NTR0YnVDcHZCUlFvVy1JOEdVSjJsOVhrZUREUUNWbm1YSFdXeGxJT2Nzd091el9Hekx6VEE0dw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "11:19",
+      "round_step": 1
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "SK하이닉스, 전략·재무·영업 조직 서린빌딩으로…SK이노베이션은 수송동 이전",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45V2NpcmI0SGpUSnhSRE1zQjAyUDM2Zkp2NlJ1bXB4dTNTb2M3V1RqLTE0M0ZiS2toOGNvVGJoSERxY21LaERpUnNXaFFudw?oc=5",
+      "source": "전자신문",
+      "pub_time": "11:22",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "027년 국내 료칸 숙소 5인·6인 가족여행, 자쿠지 5인용이라고 다섯 명 예약했다간 낭패… 천안 엣스테이의 제대로 된 객실 선택",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yRFoxUkNReXNpQWJLb0V3SEtHc0tsb0NudkxNeklQMUV2N0R5UGdxeHMyS19ZOFhOUUJpSjd5Q0dXSVJ1S3lJdDJyMFU?oc=5",
+      "source": "한국AI부동산신문",
+      "pub_time": "11:24",
+      "round_step": 1
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사] 곽노정 SK하이닉스 CEO, AI 시대 ‘변화와 실행 속도’ 강조",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByUDZ6ci03Y25fRF9ES2Z1d19Rck5MTldqNVFHVWdPX0p5eDlhZl9UT3Y0dG5LM1N1dHpiUnl0alZCeUI2VFlqNUlTV2w0Tm93TnFjSXdHUGduV2VuTTA3MGJGYVgzRFhnR1FnWVRQUDnSAXRBVV95cUxOaGNLYkE4MmdEVjhZVWI3LVlCRDloNkFKV2tIb3pYODlZWkRNem1BUVpYRXMzcXBPRHNZcDlsWkF1bDM0dFFVYjhhQ2dFbndNc1BGUGdQUkpzaGNvNlJBWUFFMzVwU3VGUTk5VEsxeFBHYjItdw?oc=5",
+      "source": "산경투데이",
+      "pub_time": "11:07",
+      "round_step": 1
+    }
+  ]
 }
