@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 1,
+  "cycle_step": 2,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -185,6 +185,158 @@
       "source": "뉴스핌",
       "pub_time": "17:04",
       "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "임웅순 “중동 충돌 장기화 우려…유가 상승·공급망 불안 가능성”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tQ3MwamJpVDFmczRPRHkwTzVEU0tHYzdub2V5UVdnT2NBd1M5ZzZJYkV0SkZvQ2N5TElJWUZ3c054OE5iZk5KdTRHLVZHYmhLMFpsWFZB?oc=5",
+      "source": "중앙일보",
+      "pub_time": "17:58",
+      "round_step": 2
+    },
+    {
+      "keyword": "부동산",
+      "title": "헝다부동산에 中 법원 파산 선고",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zYnlMamVlX09KZUg0OWx4WnFia0sxb21adk5FZVlZaFU1b1Rpd0FRd1doem95NjI2enF3bEhIbGMtQmJndDBXcmk5M3NndUtSNTFhV1JzZEo4V0tvUklNbzl5enk3MU1PNTVfS1hR?oc=5",
+      "source": "아시아투데이",
+      "pub_time": "17:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "이란 재공습에 5000선 시험대…코스피, 8일 삼성전자 실적이 분수령",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMm5PZENFamJ1cXd0V2NZakt4dXVJa0c2bHR5VmU2cS10MUtPVFU5dkFZZ3ROMGZ0aXRTdHlXN2hyWGctRlVrWXF0QXFQaURwUHAyLThDREIxdjB0dkJtNWxqOUFpLUNKVjFSOXFabw?oc=5",
+      "source": "마켓잉크",
+      "pub_time": "17:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "비트코인",
+      "title": "캄보디아서 구속된 25세 북한인, 비트코인 거래액만 1.6조…위조 여권 사용 혐의도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14eTNyelh1ZkJfdUZybXl5U0JpUkRVbml1RGZTcDZCOHdyY2VYQTYtRFZyd2dCLTZjUHl4dFhpSl9RTFkyZTVDU2dkcHNGdHVpd29aWmJraTk4WHlCUWtXSW95MUt4cWlJaWc?oc=5",
+      "source": "콕스뉴스",
+      "pub_time": "17:37",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "靑, 국가안보실서 이란전쟁 대응…부처별 대책 [미, 이란戰 재개]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yUXQ0M21TZkVVQ2xsaVdtQnpxWm5scWwyczJiN1JMOXR6OERSV2ZMaDgtLWItZG5NVUczd29SZHBGdm1fVkpDT0FtazItdngwV01OUzdmellUdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "17:59",
+      "round_step": 2
+    },
+    {
+      "keyword": "반도체",
+      "title": "수출 1조달러 시대 열었다…증가분 4분의 3이 반도체",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05aldJbVNhY2hrQVM1ZFotZURSTmc1VU5wRHRDWWFPcHhCSTBBdS16ZTRCSmUtcjNhYnpSb04zWmlianc3ZnozY1ZFVGdBWlpWa2ItTzYzWTZMb2l1LUNvR1N3?oc=5",
+      "source": "매일신문",
+      "pub_time": "17:41",
+      "round_step": 2
+    },
+    {
+      "keyword": "에너지",
+      "title": "모즈타바 겨눈 美, 원유 수출길 겨눈 이란…에너지 시설 놓고 맞불",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUZFdQeDhoUDVNd2hKZ2Z5a0ZVZEU3R3l2THBQOEo5bUtpQ2RLcDFRV05qMTJNYnR2MTRGbzhhSnZHdmQyMGNQWUhjc2tWVDVucU9WQXMyamtpQQ?oc=5",
+      "source": "아주경제",
+      "pub_time": "17:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "보안",
+      "title": "[IT/노동] 베트남 IT 채용 한파 속 AI·보안·데이터 직군 급증… 8개 직무 역주행",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqRDUzSHVUbDN2ZmhGSzhfWDNXRy1ONHNOQ202ME1Uay1tWjZFcjlvOGxKUWZKT1lxRGotOTRYTENNeUZEeGktNjdjWGJ2MW84UlZKSzdKb3hYQng5SEJvWE9fNUlsdGprQzB6eUpUaU0?oc=5",
+      "source": "굿모닝베트남미디어",
+      "pub_time": "17:33",
+      "round_step": 2
+    },
+    {
+      "keyword": "안보",
+      "title": "\"미, 이란 공습 직후 호르무즈 선박 안보 지원 중단\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pZmd4aEV6czJ1N1BuTjEwRjVnRWhsUWplS2dBTkJPdHhWcXV5cUhYUGkwOTRHT2dwZURYOS1nblpkQmdtWkFWMW0zQVVSMU1GLVZiZG9MN3JEV0NDeDZCanpDRzlueWc?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "17:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "IPO",
+      "title": "새해 첫 주 IPO 수요예측에 제이앤티지·태석광학·이나인페이 3곳 도전",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAteHdaN2trRXRINHQtbl9qUjZiUHZ3aXUwcTU1UUVGeUY1bWRWOFI2U0VLdEszYkxXSWdfeno3R0M2ZFJSUWVrQzlhS0lmSGtCN2FzSmJQaUdWVmx2czJ0Y053VTBKeTMy?oc=5",
+      "source": "CBC뉴스",
+      "pub_time": "17:50",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "\"한국 여행 땐 조심하세요\"…블로거 부부 '온돌'에 깜짝",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MdFpjUmIwMXNYV0ZldEZxdm5sWG9TNFVIakxyRi1CVnJlR05UbWVCaVpNSmJ6SFVnd2JCR3dLN1FOakRDSVRFcVZjcTdFZnJtMkdMdjBBY2txUQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "17:39",
+      "round_step": 2
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "용인 SK하이닉스 첫 물길 열렸다…하루 26.5만톤, 남은 세 가지 관문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54eVZISWJiaERrOW1BMWhFcF9VQW1UOGt5aHdRLWNfVFhseDB1c2RIb1RaQm5xTjlVZ2c2Y1p1ekNpbnBrTkQzVWNHTldSUjdrWTN1dENuSEd5dVZfYTBzVHVzM0pzaFBQdmc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "17:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "18세 미만은 클로드 못 쓴다…청소년에 문턱 높이는 AI 기업들",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51cHBvY0VuLTBVRmN3S0dIOG1pbURtNnFHYk9HWEZVNWh0N1hEMmFQaVZvSEhRRE1UckxDbnVkNnBJaVlsMUJ3a09kMDdCdmoyeFVIT2VtSS1kVHQ5aDRFTFQ0RnE3bTZEX2dB?oc=5",
+      "source": "대한데일리",
+      "pub_time": "17:52",
+      "round_step": 2
+    },
+    {
+      "keyword": "의료",
+      "title": "거짓 자료로 받은 체외진단의료기기 허가, 취소·과징금·벌칙 근거 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vdEZPSS00ZXNPQmNVMUY3WjVJUmllLWt6d1h6b3hBNWF6V3l4ekY3OEl3VzhEMXQycHZHUC02VDlUaFZjZ0VRc1FfbFlpR0hvaDF5dHcwRQ?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pub_time": "17:57",
+      "round_step": 2
+    },
+    {
+      "keyword": "외교",
+      "title": "외교부 \"국민 피해 없어\"…산업부 \"가용 수단 준비\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DYkFSUTIyMURGd3lobERCNFpOczJCUURWOUZqSTM0WU1DZlJ4eldhOUFMTE9HU0VrQlg3UnlZOHdENURYM29ROFhJVG5YZXlUOGFSbHpDWjFsLVNsTXRrQlZlbTJFN010NUprNWV3?oc=5",
+      "source": "OBS경인TV",
+      "pub_time": "17:51",
+      "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "산업부, 유가 급등시 최고가격제 재도입 검토",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zdkdTTVFVMi1Cel9wQmVqYWdKVVRzYl9jel92VFZkOHYxeU5URndPYWFSNXJTcF9CRVZYMnQtOENlSjZnbGlhTXRjRXFIOEd0eU8xRnlsbGRlbnl4X1RUaFpR?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "17:49",
+      "round_step": 2
+    },
+    {
+      "keyword": "전쟁",
+      "title": "혁신당·진보당 \"청해부대 임무 확대 즉각 보류...전쟁연루 우려\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IdkJlbWY0UldpNDNGTzBGZGQ4Y1VtMGlCR2N1NDhKV2E5cTV0c2FEVFBaQzE1dlJGZFg5aEZNSWxiN3FsSW05OVZlNU5fNnR3U2kybVNaU1BLRmYyWUJNSGFJeDZGQQ?oc=5",
+      "source": "싱글리스트",
+      "pub_time": "17:46",
+      "round_step": 2
+    },
+    {
+      "keyword": "여행",
+      "title": "‘그냥사람친구’ 벨기에 여행 마무리…최고 시청률 6.8%",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44Vzh6Qk1IWm0zOXloTmFKTGZxVDBiNmNkSnhYRXJyN2Fma3VocjljU19FWFlyaTFGWm1iYmU5Nk41ZjUxOVRwT0JKX0lGTm1MdmlvUXFOajNrT1pMVlFFYktXVWV1OU9FcHByejJDbmtLYnM?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "17:36",
+      "round_step": 2
+    },
+    {
+      "keyword": "AI",
+      "title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MTHp4N3FTWGxBaHJaX3FPM18tWm1FTGlSN3pHekZxZXB0bkRkVmk5SG9XUjEwUHJvbHBYZXNRekh5Mnl5M0ZOd3hHSVN2Yl9EZEdnNUxMSHBzanN4VktlSlR6N2U0S0ppc3c?oc=5",
+      "source": "AI타임스",
+      "pub_time": "17:47",
+      "round_step": 2
     }
   ]
 }
