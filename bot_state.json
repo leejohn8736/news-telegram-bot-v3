@@ -1,5 +1,126 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 0,
-  "cycle_articles": []
+  "cycle_step": 1,
+  "cycle_articles": [
+    {
+      "keyword": "통신",
+      "title": "캄보디아 사기단지 노동자, 챗GPT로 AP통신에 구조 요청",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RU2FtU0VTMFlhMU5MZldLM3VFWDN1dEpvVmpzS0IxbVY4NEZER3AyREt6Rk5hdGZ4OXdvajdzNG5uUTNzaHAybWxWWDRwc0RI0gFWQVVfeXFMUFIyQ0tWSmR1b0VtMjB2aTJQZ1FYV0VGMEhIQTA4ZVdIQjFNTloyT01sRjNuVGd4T3VMY2xFam53aUExNW9zeTRHdWwtekIxMThHcHdpb0E?oc=5",
+      "source": "토큰포스트",
+      "pub_time": "20:50",
+      "round_step": 1
+    },
+    {
+      "keyword": "비트코인",
+      "title": "“비트코인 분할매수가 정답이다” 3가지 투자전략 시뮬레이션",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XY0MxZjdpSW8zVDBKOE5uV2dtTmlTdkw4bHVYb3dKMG9pYmJqVy1WQVo3cDhSV2dnT3JzOF9VXzE5OWd0Uld1LW1aRjVpYnFFT1A3MHFvcGY?oc=5",
+      "source": "블록미디어",
+      "pub_time": "20:55",
+      "round_step": 1
+    },
+    {
+      "keyword": "반도체",
+      "title": "규제에 갈린 반도체 벨트 주택시장…동탄·기흥 주춤하자 처인구 부상",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iU09RcUxCX1ZFQmJWWUZ5S1pleHI2eGlFb1BrOWtEZ1ZEbFl0RlFPTllTeXpxUEk1eWt3OTFzU19neWNrRFZDUGdsRDhTWXprblRUa0JNdlBvellMTk55dVQ5TUx6bUlzODA2VThFcHhSNDA?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "20:40",
+      "round_step": 1
+    },
+    {
+      "keyword": "안보",
+      "title": "美, 호르무즈 선박 안보 지원 중단…국제유가· 글로벌 금융시장 후폭풍 불가피",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NVkFfSHpsRDBYSUx6MFVXaW1pQ3hXaE4xOVJHZUFRZGNCYTdmbnhuMmx3M2FxQXhMWk10czVMVGVubzJ3U2FaNHAySTlhY1VaTmFrMzdhSUFWRjY2T2t5S29B?oc=5",
+      "source": "디지털데일리",
+      "pub_time": "20:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "조선",
+      "title": "미국, 중국 견제에 동맹국 방산망 확대…한국 조선·항공 주목",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02SlZkdEdMcU1LcGtZckk3al92aEV2d0VxV014MUktdXE5cVEyY2ZrX1lSY1RoV1JWR3dHWFE0aEMwdUx4YjVrV2dCVE9HdHVNdXpSWXltT2VlbVg4S2s5X1ZISVdwUzVNaGc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_time": "20:35",
+      "round_step": 1
+    },
+    {
+      "keyword": "해킹",
+      "title": "경기도 장애인기회소득 클라우드 해킹…1만 5888명 계좌 털렸다",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RRU9vNU0xdXR3Q1RkeGk5bkExdlh4Y1kyc2J4RGNxejI2NkttbW93ZmwzaVA3b0JqZ29DYjFhUmc5XzBIN0xuUm1kRlVHYjA?oc=5",
+      "source": "센머니",
+      "pub_time": "20:48",
+      "round_step": 1
+    },
+    {
+      "keyword": "부동산",
+      "title": "한국부동산원, 국토부 공직복무관리 평가 우수기관 선정",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95cW1jUGc1ZWtXVEotUjhsYk55SUlUWEFRYTZvMm1DT0JLY2tILTBrMV9xS2pOOUlhMHRvTnpPRC02VEdRNTloNmVmMnExMHRCQlBfZ1FjRjdJUFppNUpOVHFrTDMwWDI5MEhWNjNycG5WeGc?oc=5",
+      "source": "핀포인트뉴스",
+      "pub_time": "20:37",
+      "round_step": 1
+    },
+    {
+      "keyword": "전쟁",
+      "title": "진보단체, 새해 첫날 美 이란 공습 규탄…\"침략행위이자 전쟁범죄\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14Z1BMQUJrSi0wVHJleGVWWktMSTRKbHpzbTVMWmV2SUoyNTBHU1ZIMUU0MV92NThlQndETnlEY2pkWllkWGRreTZRV3g5Rkg4UkRFRlRZclBSZVA5VmZ2V2lR?oc=5",
+      "source": "뉴스1",
+      "pub_time": "20:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "금리",
+      "title": "국가신용등급, 누가 어떤 기준으로 매기고 왜 금리를 움직일까?",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNElGZFZjSUpacVRZdU5GMHBRSzUyU05XWmZvb0JMTDVLRnI3ZkgxSnR6QnBaREtDa084LTlvVzR1UGh2U3VHVVpYZENyU3BNV3RlenlpYU1xdHF4RDVaVXV6ZUdvVFQ3UVgxMDJ2WS11aEswekhXX3YtUVdYdDBwZ1Q2U2NSUkN5SEVYWkZMWWhBMmpNTzdBNVhFaGVGT1ZITTBLUVkwNU1XRVVJYVN4TUQxTk9DcnUxLVRBT1NRZG9EYWRJQ0w5RkZwR21vT3BLRzU0NkM3ZjRmaDloTjN6MkFTSkJyVG1ONk8zOTBmWDBkZUlqaWtISklzTVpCUjJJVHEtdHlQY3FkV2N1?oc=5",
+      "source": "데일리바이트",
+      "pub_time": "20:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "상장",
+      "title": "“휴머노이드 손끝부터 관절까지 감각 심는다”… 에이딘로보틱스, 기술성평가 ‘A·A’ 획득하고 코스닥 상장 전격 도전",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNHlfUW8xNWE4Y1U5VWxrY2xZbF9uS3kxcHdnaVBzS2tKaDNvZnk4OTVPVkpDS25ZNzd4X1pISjhBdjFmaXl1NnhpY3BCTllmVU1iRGNqUHEtMU11VnZZ?oc=5",
+      "source": "헬로티",
+      "pub_time": "20:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "유럽, 미·이스라엘·이란에 자제 촉구…\"외교 협상 복귀해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hZG1VSEhsOUNlWEM1U190YWFLX2VvTVNGMHZxRVBVV0c3TkRRREQ4ZUpZb19sNWtKeVNqLTVpUThSQ3R0RTB3NzdzUktjUGdSNHpIcXE4RG1BdW1GZEdRUQ?oc=5",
+      "source": "아시아경제",
+      "pub_time": "20:51",
+      "round_step": 1
+    },
+    {
+      "keyword": "주식",
+      "title": "외국인들 1조원 넘게 쓸어 담았다…12월 국내 주식 순매수 'TOP 5' 보니",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPV3RWSnBTVXFXbWhsZElSM0JZT0dad0RiRmkzZUJ1X3NYQkd1Rm9nTFFMM0xrM1N0S0JGSVk4bWZIN0VrcS1mMTJMOVZXYTZuMld4cnVn?oc=5",
+      "source": "위키트리",
+      "pub_time": "20:38",
+      "round_step": 1
+    },
+    {
+      "keyword": "유가",
+      "title": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CNHRrTTQxVmM5LVNTTnFCSnU1UjZyaGFaTHJtVjJ2c2ZScGlqTElSN3JiWWt2bWpCdV9oRU1GY0pDSXQzb2dRTzhhdmNKSzdaRnkyQUxTSlhpdw?oc=5",
+      "source": "한국경제",
+      "pub_time": "20:36",
+      "round_step": 1
+    },
+    {
+      "keyword": "여행",
+      "title": "일본만 가던 여행객들 '중국'으로…새해 여행시장 판 바뀌나 [신용현의 트래블랩]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBneE5Ybk1OTGNFYTg0R1liNTd6bzl4bkt1emNIV1MwYjNSQ1g0cnFtaHgyM1RiRTFOVC0xclFRQzZkcWRQZ0N4bk5DQ3Q4RzZPc1pKMVFqSTAzQQ?oc=5",
+      "source": "한국경제",
+      "pub_time": "21:00",
+      "round_step": 1
+    },
+    {
+      "keyword": "외교",
+      "title": "사우디·이라크·카타르서 미 외교공관 드론 공격",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LM3lfV0pCdjZPdTBzWGFlbnVGb3BUenFnZlZPXzRaVEw0Y0N3VFNWbWxPSElWMEZfQUdtYnN6Y2ppWXJ4RTh4QkR6Q1p0WnF0OGZZR0hpcjJhOVA0a1ZJYUJnMFExS08tR1c4T1daLVdsRnM?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "20:50",
+      "round_step": 1
+    }
+  ]
 }
