@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 3,
+  "cycle_step": 4,
   "cycle_articles": [
     {
       "keyword": "바이오",
@@ -705,6 +705,190 @@
       "source": "CBC뉴스",
       "pub_time": "12:01",
       "round_step": 3
+    },
+    {
+      "keyword": "여행",
+      "title": "허니문리조트가 쇼핑 빼고 짠 2027년 하와이 신혼여행 예산.. 1인 300만·500만·800만 원대 호텔 조합",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rcVRUTndXZlFCOVFtX2J3dTVubzFYOW9ROE1YTnJ6MXBCSE9FSVVXbWRuRTgzRy1DNWVOaWdoLVUwbmN4eGY1NmRYYXZ2SGhYMlBoVWFWTzhoQXdnckpaaF9oVUJXcDQ?oc=5",
+      "source": "이로운뉴스",
+      "pub_time": "12:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "바이오",
+      "title": "[신년사] 오유경 식약처장 “AI로 의료제품 허가기간 단축…바이오 CDMO 수출 지원 본격화”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMZGkzSXpqanpRRW9xaklvMlM0YVlpVTF2SUF2TUpMSmRRYW02ZE1iRl9JUnFlSXppbzhhYUJ3WXFZVGJaTnpaTU5Mb0dHdw?oc=5",
+      "source": "전자신문",
+      "pub_time": "12:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZFRqZGRvQkVKUkhJOGlyeUVjVnc0dDBLVXZBS2lRU0tNbzhzb0xvYzg5UER4SkRuVjNSaWxjbE9LVm00RjF3R3lVcUNpR0U0S24xdWhkQWo3UjZPRTd4azkyN1NzcTRUXzVablh6dlREWnQ2?oc=5",
+      "source": "파이낸셜포스트",
+      "pub_time": "12:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "로봇",
+      "title": "[AI 인프라 전쟁] 中 로봇 AI 기업 로비앤트, 1.2조원 투자유치",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBX2t5R1BybV8xa0M1MlZnS3NXU1F0U18yeUpPZWJHTHZmTmszRktUQjB0UnFibWVpanQyWHF3MjdfcTREWE1LSy1aUGs5NW5CT3lPQjI3cGZjbWpZbDJOR2Z5WlBMS2JjYUFF?oc=5",
+      "source": "넘버스",
+      "pub_time": "12:45",
+      "round_step": 4
+    },
+    {
+      "keyword": "상장",
+      "title": "상장 예정이라던 비상장주식을 샀는데 사기인가요",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEM3ViWWFDNnVGTjRwS1FuNUpJQ3RKSXpITzRaVXhYR1J1Q3VrYXRHUTZFejZUbFhIbE1HV3MwRUh1UG5fUFdXeV9rZGFUb2M?oc=5",
+      "source": "로톡",
+      "pub_time": "12:36",
+      "round_step": 4
+    },
+    {
+      "keyword": "주식",
+      "title": "국내 투자자, 美 주식보다 채권 더 샀다…3개월 만에 역전",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGUkRtb0dJUEVNNllrVFBJa0FWenMweHpRWGthcVNrOUJtNGE0dmhaUGx0bWE5QmJQdHdDZTFEeW42WXlFRF9MZExVdWtUaGl3bFFjdXJDTmIyR1BpTG9USnh3OFA?oc=5",
+      "source": "서울경제TV",
+      "pub_time": "12:42",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "‘K-아카데미 시즌2’, ‘K-뷰티 & 이너뷰티 크리에이터 양성과정’ 성료ㅣ‘K-Academy Season 2’ Successfully Concludes 4-Week ‘K-Beauty & Inner Beauty Creator Course’",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HSkc4S21rclVMNVhYZkREMDR0dXByenB4eFdJZ3JIMWdwbGVNOTRCSHJjbGpmckFPVmg4OF9TSVBBeWU1YTUxbzBKcjlhUHBkNC1VbktkUmVKNEFPajRnTlFFX0hlR0xxcmQ3T0syRmU3Zw?oc=5",
+      "source": "글로벌휴먼타임즈",
+      "pub_time": "12:46",
+      "round_step": 4
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[美 이란공격 재개] 트럼프, 두 개의 전쟁 동시 진행하나…쿠바도 위기감 고조",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBZ2RpVmVNRDRvQ0F0ZWtXRWQxcTBiY1dDeW03WDZkTk1zSmNFbUh4NXJzeEppenBXbzJaMVdqeW9SU3pOR0U1dHQ4aWtacjFQa1RIZzNPcDgtYzTSAWBBVV95cUxPcHRmUFdnbkhuSUlHZXFDX1hqWDRYREVkQUhPM3Y2czZ2SjBNV1hFRzhBMnd6QlBMal9CU2Q3c1ZqTnVOZzJHb2Rzek1BYjVpczJaNEFZajNPUWNKWVpXS2E?oc=5",
+      "source": "연합뉴스",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "조선",
+      "title": "한국 조선·해양산업의 큰 별 지다…신동식 한국해사기술 회장 별세",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZEduQ0lVR0xKSVNuUUhiTnJtUXdaWVNRMXh0MHJSbXJYZXcyMTQ3bWdtMDVCNHNKemthRDdHWGtHV2R2OTdLckpRanlncmlqQzBKbkhZb2dEWVdUbllKdjRxNmxNRTdUOEt3?oc=5",
+      "source": "해사신문",
+      "pub_time": "12:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "유가",
+      "title": "[초점] 이란 공습에 휘발유값 비상…유가 100달러 우려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PdlBEMHRUOFBRaElxUmtZZG1JMWx0c2h0VUwzcEJxRUtaM21kTnhNWVZnNzJ1X2c0cng2bHpISjFVQVZVYXBIWE9BbTNwTzc1ZFBRbmV1UVJuSzc3NHJGck1hbjRMenl4?oc=5",
+      "source": "자본시장뉴스",
+      "pub_time": "12:32",
+      "round_step": 4
+    },
+    {
+      "keyword": "금리",
+      "title": "국제 금시장 새해 변곡점 맞나…월가, 금리와 중동 정세에 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLYi1uWHRYLWRwTTF6Q0tzTlJ3SHJ0djNIQjFaWGxGajFKZmFMajlGVEZTUmV3ZEJkRjJsa0VyWmRjalROemhEcFhnbG9qYVN5TzNKdEdDeDlqSXU1U2lNX1M2OExxWUE?oc=5",
+      "source": "제민일보",
+      "pub_time": "12:34",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "이란 안보 수장 \"전쟁 가담한 모든 이들의 이익 타격할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16YmJDOU1SU0JpRDFVam51eEo5SWxLeWIxYWJ4NE03ZjE0THNBeDNIeEowQUNpRDMxbl96VERPdDJJSzhzNWlKRmtEZmtVeGd1a1AxSWdJdl8?oc=5",
+      "source": "뉴스1",
+      "pub_time": "12:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "에너지",
+      "title": "새해 첫날 이란 때린 트럼프 “역내 에너지 시설 공격 땐 초토화”",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43MDAwTlJRaEd1MzUzbElsYzFCR3J5V1d5OTlqSF82VW5tZ3o2MUJmV3lSRUswV1lVU0VMZHdfR0cyMzRmZnEyMzlBUWpETjNHdEw3ZzZnQVZQckx1bGJSZkl3?oc=5",
+      "source": "이코노미스트",
+      "pub_time": "12:44",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 사장 \"거안사위·초심불망⋯다시 긴장의 끈 조일 때\"",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVTXIyZlVXM1A4QUNEN3g1NkdPTUx4NHFHektNLTFEZHpHb1NnWk8zMXE2ZXdHVnZfVWZhcFdUZVI4ZU5tLVI2aUNCbmU?oc=5",
+      "source": "아이뉴스24",
+      "pub_time": "12:33",
+      "round_step": 4
+    },
+    {
+      "keyword": "비트코인",
+      "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aYndGcC1VZklrZ3hBU2U2WFpNZGJUTXpYVWR6SVZqSEZWUHJyYkV3UGFMSk8wdTFrWWdfQUJkSnozNm9SWmRTMHJzWGRjRXFsZmc?oc=5",
+      "source": "매일경제 마켓",
+      "pub_time": "12:56",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "[김대호 진단] AI 종말론과 억만장자 벙커",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFlGWE1McWt3WWc4cm5ISVQwOG1weDNSV1NiMWlkMU43azE1SmNXU3RzelVNdXh3NmlWYmw2THkwS2ItQW9DbGRyUElCVGRNZXJ2b1pwWWI3TFVEQUg1cE9vM0hNdkwyODFkQ2NjQjcxbG80cWtHOWZtY2E3eGpGQmpXSnA?oc=5",
+      "source": "글로벌이코노믹",
+      "pub_time": "12:50",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "中법원, 헝다부동산에 파산 선고…신고 채권만 240조 원",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWDI1TFVwLXVxdkFieWVuUFN5ZXNpeTY4TWZveVJyRy1xOEdXc01jMlJhMWR3YzVkWE5Ob0Zualg3bnFjclRlWUp2c2pFRlZ2d0oxNXVTRnA1djBSNEE?oc=5",
+      "source": "뉴스1",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "금",
+      "title": "[오늘의 금시세] 미국·이스라엘 이란 재공습…지난해 전쟁 때 12% 하락한 금값, 이번에는?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92MWE2Q3FQRnh3bE1KUl90RFZiWEQ2OHNRTWFIZnlfaDhORzdCbU1Hd0VUWFNaTDFpWGtpeFZmYnBnSU1hb05fNC1LbGhlendLYTBHRk5qZHNFblRQYno3dmxqU3BIazBZQVJMWkpHeFRxZw?oc=5",
+      "source": "톱스타뉴스",
+      "pub_time": "12:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "뷰티",
+      "title": "키르기스스탄에 부는 K-뷰티 열풍…한국 화장품 수출 38% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRajJDa3Judy14Z1E2M1ZQQmphRnhjV05GeXdEbkt1OU1ncFZzS2t5OHNLSFlfVTJPMS1CRW8xR2xYamZxVU13Ri1fSnpPX1JKUnhTcm1vU1pkc2NWNzFmXzFxUm5CQQ?oc=5",
+      "source": "뉴스비전e",
+      "pub_time": "12:38",
+      "round_step": 4
+    },
+    {
+      "keyword": "안보",
+      "title": "美, 우주 시설 피격 땐 무력 대응한다… '달 주변'까지 안보 활동 확대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Zdk9ieEl0b2VibUZrVWpyNnZ5TXVpeVJhYVVJTmVmN3lkZ29iOVFVbWJ2SkxnZkE3S3dYZ19HWHUwY3ljZlB6S1hSQ0FDLWp6aFdGMDlRY1lPQXJEX1pMUEFzV0laSWFxcnBv0gFvQVVfeXFMTURQbVkxMEt3eDVNOEtNNEtyZzhSZHZaOFVubFR5U2Joa01fRk9ReDhVSkFsbFZCREF5N3g1dDlYZWNPRHNSVXlLZzNuS19FMEdRbkFWaGRTN0VnZkZwbDVJUU5sblZhd0lEODBmQWcw?oc=5",
+      "source": "더퍼블릭",
+      "pub_time": "12:53",
+      "round_step": 4
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "곽노정 SK하이닉스 사장 \"‘거안사위·초심불망’ 자세로 AI 변곡점 넘자”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KWjdHS0tSMGdvTzFEbTduckNvRjlsU0llUkR0SGxNTkxPVlRSNUxocHJoQTAtVEYyYTZiUk82Vi13MlVPYkc5X3g2ejMwWVJkSEdKME93UE5uUEZNTlFJcUJDdHJvaWZ1RXpBNA?oc=5",
+      "source": "뉴시안",
+      "pub_time": "12:31",
+      "round_step": 4
+    },
+    {
+      "keyword": "AI",
+      "title": "2028년부터 ‘새올’ 등 행정시스템 AI 기능 확대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85OXpFV1Fid2pNYzlHS1VNUDNTVkF2X0szcE8ySm1aNFdoMkJuOFByVmZ6THQ3QUZTeDNKcGtwN3U2eDhhUXczWUNOT19uSDRxdFBKUExsWlFxMC1mUXk2em5xc2tlVEJEWlo4?oc=5",
+      "source": "시정일보",
+      "pub_time": "12:41",
+      "round_step": 4
+    },
+    {
+      "keyword": "부동산",
+      "title": "강남 집값 떨어지는데 중저가 주택은 오른다…올해 부동산 시장 전망은",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SeEczS1IxcmdyRXVfYUlST2ZCOVZJV0w4b2JkYWc2S1dCamYwRU5WMEVqem44N3VMelJlcjdDemFaQVktb0ZHalVFYzVOSndKZmVPZzFOQ1JlOWtqRkdzOdIBeEFVX3lxTE8xZExOTHlPQmgtZGgtUUlrZjJ1MmkzU1l5NUtKY21CRVVOaHV5QWZCWm1XcHIwZHBvTkNFVG5aNHJoRjk0aW5QeU1maWFEWE1XNUtVM1Z5NGJ4Tms0aUJkQWNZSUpvZlNtZU9xanBMd25XTWFfeGQ0bQ?oc=5",
+      "source": "뉴시스",
+      "pub_time": "12:31",
+      "round_step": 4
     }
   ]
 }
