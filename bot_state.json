@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "cycle_step": 2,
+  "cycle_step": 3,
   "cycle_articles": [
     {
       "keyword": "원전",
@@ -337,6 +337,174 @@
       "source": "AI타임스",
       "pub_time": "17:47",
       "round_step": 2
+    },
+    {
+      "keyword": "유가",
+      "title": "정부, 美 이란 재공습에 국제유가 급등 시 최고가격제 재도입 검토",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WaE1WRy1KMVBjNnBIdVpLdkJZNW9lT04wVWVLLVhmbUN3RmNTaDMzWnBCNUkxRFVtcUtLRUhXd190Zk1ZU01oX2ZrY29oOWl2MWc?oc=5",
+      "source": "더나은미래",
+      "pub_time": "18:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "바이오",
+      "title": "식약처, 바이오의약품 원료물질 제조·품질 인증 지침 마련",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wRWgxR05Sb2FsRHZWWXRFa09nN09DRllQUUM3UkhBVHlQbVhPOVJHcnh3NW1VZU9HVlN3WWZSMDUwSE9rc2ZaWVBuUjFYSTZ5SzROSUU0V0VORGp6LUdsN0NzYXM?oc=5",
+      "source": "메디포뉴스",
+      "pub_time": "18:02",
+      "round_step": 3
+    },
+    {
+      "keyword": "삼성전자",
+      "title": "[증시 헤드라인] 새해 첫 증시부터 5000선 위태롭나…삼성전자·SK하이닉스에 겹친 3대 변수",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLMHlxbk1EZjA4V20xR3lNaVFaY25hNm0zamdkeU5ZWkktUU9xZk5FbHg2d0NDRlNUWTZVaC11c3cwSWpiYWExQXBreHhvYk51dEtqcFMyOTlaWUUzRHBQMjNLYmROUk1kN0VSSjR3?oc=5",
+      "source": "데일리25",
+      "pub_time": "18:12",
+      "round_step": 3
+    },
+    {
+      "keyword": "게임",
+      "title": "게임 '드래곤 퀘스트' 골렘 블록이 과자로 나왔다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBua1hJenJLSGRCb1VGemkzOExkZzFPYTNnY013YzYtSFpFS2thTHpMMjlTN2h3YnJ0bVJhU1AyLVZfYWJaQUpaTjhXeDd6OFBMNDdMYWhWeXo5aHlnSTNBbTlRdnBzNEx3LVhV?oc=5",
+      "source": "Korearetro",
+      "pub_time": "18:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "SK하이닉스",
+      "title": "[2027 신년사] 곽노정 SK하이닉스 대표 “AI 시대, 변화 속도 더 높여야”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtc19OMXY3TW9hbE5nbEIyMGJjVlhlaHRsRjVWay13NTYtUktEQkRSN0JvbnMzQVF6Mnc4WU9tVkJEWGdwbjJDRHc5NlVJd3FyR2Z0dUdPaE5BVEZOWEE?oc=5",
+      "source": "뉴스투데이",
+      "pub_time": "18:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "외교",
+      "title": "국힘, 전작권 조기 전환 비판하며 이재명 정부 외교·안보 정조준",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yMGpBV2JMUGp6UGRsTEExNXluUGRwWG9ORVZGbEd2MzVqYm1CU3AxYjRneE1fWGhvS1RpN1I1S3hFTHo3ZUtvYk5RR2o1U0hEZmE3QlFqYVRHeTJIeHplbmZSVVc1MnhkYS1KQjVvOE1qRDA?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "18:08",
+      "round_step": 3
+    },
+    {
+      "keyword": "금리",
+      "title": "美 연준 추가 인상 시사… 국내 대출금리·환율 영향은?",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1MYTNqbUd1bTNTT1R5clk4OUV4bDlhOHg0YWVweTY3Z3R6eEpLQktOSklXRmozdXJObnhpVVZ6dm12Nm8?oc=5",
+      "source": "한국공공정책신문",
+      "pub_time": "18:00",
+      "round_step": 3
+    },
+    {
+      "keyword": "비트코인",
+      "title": "지난해 43% 급락한 비트코인…올해 1억원 회복할까",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvOW9EV1E3QUxoc3pSQ0pUODVJS2xVWlRnbmktSlNiamo2WXEwZDJmQm92OUhMRkVIdU5CWXo2ZzVuMEh3RGMwdzUyaDE5Y0Q3SThsSGpZa1U4RURUTDJTSDlVNlJzc2VyVkdZ?oc=5",
+      "source": "애드뉴스인천",
+      "pub_time": "18:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "이란 최고지도자 생사 불명…미국, 호르무즈 선박 안보 지원 중단도",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWTRSLTZScUNaU3JKQlIxUjRRVVZsWWZKM2RoTnBRaDRXaTNkVmV4ZEh0Rm45U0VYdXpibEtKY1YwWGFjdzAwX1BsZmpfWkJCeWRzVHJn?oc=5",
+      "source": "위키트리",
+      "pub_time": "18:22",
+      "round_step": 3
+    },
+    {
+      "keyword": "해킹",
+      "title": "의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUEE0T2JGemtEWEZla0xmQ1lNbXhtNTFWN0VqM0lDN2xDSWlCaDRYeXBRR191SWdtSkpEYWRrRGVCRk81UWZsNG1NU0lTZjNLV3hGekhlOWhvSXFpaFo2bE9YalR1SkpzMEhvRw?oc=5",
+      "source": "데일리시큐",
+      "pub_time": "18:20",
+      "round_step": 3
+    },
+    {
+      "keyword": "카카오",
+      "title": "카카오페이, 생활 금융 입문서 『금융 워크북 (2쇄)』 출간",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lRVQyVlM0SDNPNFN2V2h0dXN1RWF5cEU1a2gwTkMwU19lMTlwNEFGaEdEYjNlazEyYkhIMFRkSjEtWmtUa082SFREcFFkZV9nRFB2dVFacTMyekladkNvd2tUZGJjTVpjWkFYRkpfM1BPdw?oc=5",
+      "source": "스페셜타임스",
+      "pub_time": "18:24",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "손훈모 순천시장, 방산·우주·반도체로 순천 경제판 바꾼다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yc01HbV9ZRG1MU1oyeDlwSXh4R3Z3SHFPcVdPMU9RUG5TT1NPaXBZOEdpWkpjNEdUTV9Yc29laFc2Tk80Q3ppX2kxbTlqZ0daNDFVQVhOVTJvYVRqN0NR?oc=5",
+      "source": "MTN 머니투데이방송",
+      "pub_time": "18:16",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "[2027년 대구경북 부동산 전망]대구 아파트 분양시장 회복 기대…공급 정상화 주목",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42bEZmYjRVbDdvclVPVTFsMVZQNHdjbHFGUHpwTHdBZTVWNjI2OWFkWm5idkRKZVluVG0xdnZyYUdHTFM2NlhtVnUyUExubmVoZ09oclRB?oc=5",
+      "source": "헤럴드경제",
+      "pub_time": "18:10",
+      "round_step": 3
+    },
+    {
+      "keyword": "AI",
+      "title": "[신년사] 박수현 충남지사 \"2027년 AI 수도·제2의 수도권 도약…지속가능 충남 100년 연다\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4Y0NvaHdodTRNN3FCN0xpZ09JdjB5LWFTNE9JQnJTcFhHLTlkeVRqcHpBcWY0b3ltVy0tNUVXR1dCRUllbTRITlFGTDl4a0dkQmhLeUxTRlhvaXVzSlJGRVpvTzU2RHZjWmo4Vw?oc=5",
+      "source": "프라임경제",
+      "pub_time": "18:07",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본 세계 기술 지도",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWWp1enh2XzFQck91d01UdVgyM0h1T3RtLVV5dDF0M0p2VENfWHd4U3pBeXI1ZXhHUWhoaldPNFUza0ZMWjFYR0FkNDloWEVnRUtjQWtCeXJNaGRRaWUzX3ZaaHk2ZGRBMUZ2TXVkbTXSAXRBVV95cUxQM1BOTnlmNWdwV0tYX01uVC10UUl3eTdDVjE5S0xWOEFCdVYyRkpvc2E0cXl3TlNRSGFSYkxFSjRydkpWdldBeTQ3ek9neGNhU0RnS3BjWFBWMVJjNUoxSGdiODZlVVFMZ25oWEhiOXF2UzdXeQ?oc=5",
+      "source": "더페어",
+      "pub_time": "18:15",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "이란, 유엔 안보리 소집 요청…\"침략전쟁 논의\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FUE5qSnNtSlh5SEp2aUpxampTMG0yX2kyUlp1ZjVhU2ZON0JRcUV2YXhZakwtbGJBU2FLbGIxaEFVdUFfQU9lMzFQT1NvSnBkYXZPVDBsaXA4eEsycTVwQkgyZWhNYnc?oc=5",
+      "source": "연합뉴스TV",
+      "pub_time": "18:27",
+      "round_step": 3
+    },
+    {
+      "keyword": "안보",
+      "title": "美, 호르무즈 운항선박 안보 지원 중단…청해부대 파견 '촉각' [미, 이란戰 재개]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SjFXcXF6LVJ5RlZONVh3a29wVGRJbzVOOWhOM0hiMWF3cE04c0hxWUVTNFNVWHhpeTZuUE5VTnJacEVzREpsS0IybUQySUY3QXFUcWhYVkxuQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_time": "18:14",
+      "round_step": 3
+    },
+    {
+      "keyword": "반도체",
+      "title": "[2027 신년사] 박정원 두산그룹 회장, 반도체·전자소재 증설 앞두고 단계적 투자 주문",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUHpnTEhmbkhMRnB1UVNRVklJeXNVZzZUWGhBZ1Y5Q0VIbXdkYmNWQlgwWWRHSzdYWnpqVXl4TEJWSm1sRThxVGh0Qkd1SFpFdm50VzhWTjJ2cV8tMWFaWW5yanpqOG1nMXAyelFEemc?oc=5",
+      "source": "시장경제신문",
+      "pub_time": "18:13",
+      "round_step": 3
+    },
+    {
+      "keyword": "부동산",
+      "title": "중국 헝다 부동산 결국 파산…갚을 돈 240조, 현금성 자산은 고작 761억뿐",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OSk0wNzl2QlBHeTVVVktoMnk3WGNFenZBRmlpY1RYc19haGZadmNZemtWeklOam5RSkRWQmIya3BaX1lXYVVQUm5ndTlvRVJiQ2c?oc=5",
+      "source": "매일경제",
+      "pub_time": "18:04",
+      "round_step": 3
+    },
+    {
+      "keyword": "로봇",
+      "title": "로봇 동아리 없던 일반계고 12명…ITU 로봇대회 본선, EBS가 담았다!",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40ZE9zVEpLUUpMLVpHRWVLYWtUTnBtQnhhSk1fMjZUNm9zWWs5c2twbEsyV210bUNldG9HV3J6Zm5rUVpKaFZoSHAxRmpRSG8?oc=5",
+      "source": "뉴스N연합",
+      "pub_time": "18:05",
+      "round_step": 3
+    },
+    {
+      "keyword": "전쟁",
+      "title": "[속보]새해부터 또 전쟁…정부 “휘발유 최고가격제 재도입 검토”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yQjBkaEZXRm9ybUNERHh2NkR0YXJMOHhxOXhKeFlCcHJxdWZrUjNObWtDVWlWT0Z6a25PVVNrQ3BDUjhlTFBQMkhUSENlVWtv?oc=5",
+      "source": "문화일보",
+      "pub_time": "18:16",
+      "round_step": 3
     }
   ]
 }
